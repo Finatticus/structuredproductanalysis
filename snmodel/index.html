@@ -61,6 +61,7 @@ button { cursor: pointer; }
 .band h2 i { font-family: var(--mono); font-style: normal; font-size: 14px; font-weight: 600; color: var(--gold); margin-right: 12px; }
 .band h2 small em { font-style: normal; font-weight: 700; color: var(--bad); }
 #kiWrap.disabled input { color: transparent; }
+#advArea h3 { margin-top: 22px; }
 .band h2 small { font-family: var(--sans); font-size: 12.5px; font-weight: 400; color: var(--muted); margin-left: 12px; letter-spacing: 0; }
 .band span { font-size: 12px; letter-spacing: .18em; color: var(--muted); white-space: nowrap; }
 .body { padding: 8px 34px 26px; }
@@ -377,6 +378,10 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
                     </select></div></div>
                 <div class="field"><label for="months">天期</label>
                     <div class="inp"><input type="number" id="months" value="6" min="1" max="36" step="1"><span class="unit">個月</span></div></div>
+                <div class="field" title="交易日（定價日）到發行日的日曆天數。期初價在交易日就定下，AKI 也從交易日開始觀察；計息、保證期與 KO 觀察從發行日起算。7 個日曆日以 5 個交易日計，14 個日曆日以 10 個交易日計。"><label for="issueLagDays">發行日距離</label>
+                    <div class="inp"><select id="issueLagDays">
+                        <option value="0">當日發行</option><option value="7" selected>7 個日曆日</option><option value="14">14 個日曆日</option>
+                    </select></div></div>
                 <div class="field" data-for="FCN DRA BULLET" id="couponField"><label for="coupon" id="couponLabel">年化配息率</label>
                     <div class="inp"><input type="number" id="coupon" value="15" step="0.01" min="0"><span class="unit" id="couponUnit">% p.a.</span></div></div>
                 <div class="field" data-for="FCN DRA" title="每幾個月配息一次，需能整除天期。配息在每期期末支付；觀察頻率選「每期」時，KO 也在每期期末觀察。"><label for="couponPeriod">配息週期</label>
@@ -412,7 +417,7 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
         </div>
 
         <div class="form-row">
-            <div class="row-head"><i>2</i><b>價位條件</b></div>
+            <div class="row-head"><i>3</i><b>價位條件</b></div>
             <div class="fields">
                 <div class="field" data-for="FCN DRA BULLET BEN DCN BOOSTER SUPERBULL TWINWIN" id="strikeField"><label for="strikePct">履約價 Strike</label>
                     <div class="inp"><input type="number" id="strikePct" value="75" step="0.1" min="1"><span class="unit">%</span></div></div>
@@ -430,7 +435,7 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
                     </div></div>
                 <div class="field" data-for="FCN DRA BULLET SUPERBEN" title="期間內不觀察提前出場，不可超過天期。"><label for="guaranteedMonths">保證領息期間</label>
                     <div class="inp" id="gpWrap"><input type="number" id="guaranteedMonths" value="1" min="0" step="1"><span class="unit" id="gpUnit">期</span></div></div>
-                <div class="field" data-for="BEN DCN" title="期初價取這段期間內的最低收盤價；期間結束後才開始觀察 KI。填 0 表示不回顧。"><label for="lookbackDays">回顧期間</label>
+                <div class="field" data-for="BEN DCN" title="自交易日起算。期初價取這段期間內的最低收盤價；期間結束後才開始觀察 KI。填 0 表示不回顧。"><label for="lookbackDays">回顧期間</label>
                     <div class="inp"><input type="number" id="lookbackDays" value="0" min="0" step="1"><span class="unit">交易日</span></div></div>
                 <div class="field" data-for="BULLBEAR"><label for="upperKoPct">上界價格</label>
                     <div class="inp"><input type="number" id="upperKoPct" value="125" step="0.1" min="100"><span class="unit">%</span></div></div>
@@ -440,11 +445,11 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
         </div>
 
         <div class="form-row">
-            <div class="row-head"><i>3</i><b>出場觀察</b></div>
+            <div class="row-head"><i>4</i><b>出場觀察</b></div>
             <div class="fields">
                 <div class="field" data-for="FCN DRA BULLET SHARKFIN SUPERBULL SUPERBEN TWINWIN" id="koField"><label for="koPct" id="koLabel">提前出場價 KO</label>
                     <div class="inp"><input type="number" id="koPct" value="100" step="0.1" min="0"><span class="unit">%</span></div></div>
-                <div class="field" data-for="FCN DRA BULLET" title="以期初價的百分點計，填 -5 表示 105% → 100% → 95%。保證領息期間結束那天第一次觀察用原始 KO 價，之後每期調整一次。"><label for="koStep">KO 每月調整</label>
+                <div class="field" data-for="FCN DRA BULLET" title="以期初價的百分點計，填 -5 表示 105% → 100% → 95%。保證領息期間結束那天第一次觀察用原始 KO 價，之後每期調整一次。"><label for="koStep">KO 每期調整</label>
                     <div class="inp"><input type="number" id="koStep" value="0" step="0.1"><span class="unit">百分點</span></div></div>
                 <div class="field" data-for="SHARKFIN" title="提前出場：敲出當天領回本金與紅利；持有到期：敲出後仍到期才領。"><label>敲出後</label>
                     <div class="seg" data-seg="koType">
@@ -474,7 +479,7 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
         </div>
 
         <div class="form-row">
-            <div class="row-head"><i>4</i><b>模型設定</b></div>
+            <div class="row-head"><i>5</i><b>模型設定</b></div>
             <div class="fields">
                 <div class="field target" id="targetField" hidden title="希望這檔商品的理論價值是多少（名目本金 = 100）。例如 98 代表發行機構保留 2% 的空間。系統會反求出讓理論價值等於這個數字的條件。"><label for="targetValue">目標理論價值</label>
                     <div class="inp"><input type="number" id="targetValue" value="98" step="0.1" min="1"><span class="unit">名目 = 100</span></div></div>
@@ -577,6 +582,11 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
                     <tbody id="greeksStocksBody"></tbody>
                 </table></div>
             </div>
+            <div class="toolbar">
+                <button type="button" class="btn ghost sm" id="advBtn" title="另外計算交叉 Gamma、相關性敏感度、分期限 Vega，以及股價與波動度同時變動的情境表。需要多跑一次模擬。">計算進階敏感度</button>
+                <span class="status" id="advStatus"></span>
+            </div>
+            <div id="advArea" hidden></div>
             <p class="note">敏感度以同一組模擬路徑重新評價求得。Gamma 以股價上下各 5% 的價值變化估計，再換算成每 1% 的單位，反映的是這個範圍內的平均曲度。利率增加時，股價的平均報酬與折現率同時增加。</p>
         </div>
     </div>
@@ -755,7 +765,7 @@ async function resumeSession() {
     try {
         const r = await api('resume');
         if (r.status === 'success') enterApp(r);
-        else { clearSession(); showAuth(''); }
+        else showAuth(r.message || '');      // 伺服器暫時出錯：保留憑證，下次開啟再試
     } catch (e) {
         // 連線失敗時保留憑證，下次開啟再試；登入失效則已在 api() 內清除
         if (!(e instanceof AuthError)) showAuth(e.message);
@@ -807,6 +817,9 @@ async function handleLogout() {
     clearSession();
     $('results').hidden = true;
     state.last = null;
+    state.presets = []; state.presetDraft = []; state.volOverride = {};
+    priceCache.clear();
+    fillPresetSelect();
     showAuth('');
 }
 
@@ -913,7 +926,7 @@ const PROTECTED = { loss: '本金虧損機率', lossSub: '這個架構到期保�
 const PRODUCT_INFO = {
     FCN: Object.assign({ ko: '提前出場', defaults: FCN_DEFAULTS, note: 'FCN：持有期間每日累計配息，每期期末支付。' }, DELIVERY),
     DRA: Object.assign({ ko: '提前出場', defaults: FCN_DEFAULTS, note: 'DRA：所有標的都在履約價之上的日子才計息，每期期末支付。' }, DELIVERY),
-    BULLET: Object.assign({ ko: '提前出場', defaults: FCN_DEFAULTS, note: 'Bullet FCN：只在第一個配息日配發一次，不隨持有時間增加。' }, DELIVERY),
+    BULLET: Object.assign({ ko: '提前出場', defaults: Object.assign({}, FCN_DEFAULTS, { coupon: 7.5 }), note: 'Bullet FCN：只在第一個配息日配發一次，不隨持有時間增加。' }, DELIVERY),
     BEN: Object.assign({ ko: '提前出場', defaults: { months: 1, strikePct: 100, couponStrikePct: 100, kiPct: 90, bonusPct: 5, lookbackDays: 0 },
         note: 'BEN：到期時最差標的不低於紅利基準即有紅利，並可參與上漲；觸及 KI 且低於履約價時以履約價實物交割。' }, DELIVERY),
     DCN: Object.assign({ ko: '提前出場', defaults: { months: 1, strikePct: 100, couponStrikePct: 100, kiPct: 90, bonusPct: 5, lookbackDays: 0 },
@@ -1005,9 +1018,11 @@ function readInputs(override) {
     const readKi = () => {
         inp.kiType = segValue.kiType;
         inp.kiPct = inp.kiType === 'NA' ? 0 : nonNeg('kiPct', '下限價');
-        if (inp.kiType !== 'NA' && inp.kiPct > inp.strikePct) throw new Error('下限價不應高於履約價');
+        if (inp.kiType !== 'NA' && inp.kiPct > inp.strikePct + 1e-9) throw new Error('下限價不應高於履約價');
     };
-    const kiText = () => `${inp.kiType === 'NA' ? '-' : inp.kiPct}(${inp.kiType})`;
+    // 第一次讀取（還沒有反求結果）時，被反求的欄位在紀錄裡寫「反求」而不是佔位值
+    const tx = (id, v) => (!override && isOv(id)) ? '反求' : v;
+    const kiText = () => `${inp.kiType === 'NA' ? '-' : tx('kiPct', inp.kiPct)}(${inp.kiType})`;
     const kiLevel = () => inp.kiType !== 'NA' ? [['KI', inp.kiPct, 'bad']] : [];
 
     if (fam) {
@@ -1026,11 +1041,11 @@ function readInputs(override) {
         if (!Number.isInteger(gp) || gp < 0) throw new Error('保證領息期間需為 0 以上的整數期');
         if (gp * period > months) throw new Error(`保證領息期間 ${gp} 期等於 ${gp * period} 個月，已超過天期`);
         inp.couponMonths = period; inp.gPeriods = gp; inp.gMonths = gp * period;
-        if (Math.abs(inp.koStepPct) > 100 || inp.koPct + inp.koStepPct * (months / period - 1) <= 0) throw new Error('KO 每期調整幅度過大，最後一期的 KO 價已小於等於 0');
+        if (Math.abs(inp.koStepPct) > 100 || inp.koPct + inp.koStepPct * (months / period - 1 - Math.max(0, gp - 1)) <= 0) throw new Error('KO 每期調整幅度過大，最後一期的 KO 價已小於等於 0');
         inp.koFreq = segValue.koFreq; inp.koMode = segValue.koMode;
         inp.levels = [['KO', inp.koPct, 'good'], ['Strike', inp.strikePct, 'gold']].concat(kiLevel());
-        inp.meta = { coupon: String(inp.couponPct), strike: String(inp.strikePct), ki: kiText(),
-            ko: `${inp.koPct}(${inp.koMode},${inp.koFreq})`, koStep: String(inp.koStepPct) };
+        inp.meta = { coupon: String(tx('coupon', inp.couponPct)), strike: String(tx('strikePct', inp.strikePct)), ki: kiText(),
+            ko: `${tx('koPct', inp.koPct)}(${inp.koMode},${inp.koFreq})`, koStep: String(inp.koStepPct) };
     } else if (product === 'BEN' || product === 'DCN') {
         readStrike();
         const cs = nonNeg('couponStrikePct', '紅利基準');
@@ -1039,7 +1054,7 @@ function readInputs(override) {
         if (!Number.isInteger(lb) || lb < 0 || lb >= months * DPM) throw new Error('回顧期間需為 0 以上的整數，且短於天期');
         inp.terms = { strike: inp.strikePct / 100, couponStrike: cs / 100, kiType: inp.kiType, ki: inp.kiPct / 100, bonus: bonus / 100, lookbackDays: lb };
         inp.levels = [['Strike', inp.strikePct, 'gold']].concat(cs !== inp.strikePct ? [['Coupon Strike', cs, 'good']] : []).concat(kiLevel());
-        inp.meta = { coupon: `紅利 ${bonus}`, strike: `${inp.strikePct} / 紅利基準 ${cs}`, ki: kiText(), ko: lb ? `回顧 ${lb} 天` : '-', koStep: '-' };
+        inp.meta = { coupon: `紅利 ${tx('bonusPct', bonus)}`, strike: `${tx('strikePct', inp.strikePct)} / 紅利基準 ${tx('couponStrikePct', cs)}`, ki: kiText(), ko: lb ? `回顧 ${lb} 天` : '-', koStep: '-' };
     } else if (product === 'BOOSTER') {
         readStrike();
         const lcs = pos('lcsPct', '下檔觸發價');
@@ -1070,7 +1085,7 @@ function readInputs(override) {
         const koText = `${inp.koPct}(${segValue.koMode},${segValue.koFreq}${base.koLast ? ',含到期日' : ''})`;
         if (product === 'SUPERBEN') {
             const gm = num('guaranteedMonths', '保證領息期間');
-            if (!Number.isInteger(gm) || gm < 0 || gm > months) throw new Error('保證領息期間需為 0 至天期之間的整數月');
+            if (!Number.isInteger(gm) || gm < 0 || gm > months) throw new Error('保證期間需為 0 至天期之間的整數月');
             inp.terms = Object.assign(base, { gMonths: gm });
             inp.levels = [['KO', inp.koPct, 'good']];
             inp.meta = { coupon: `年化 ${rate}`, strike: '-', ki: '-', ko: koText, koStep: `保證 ${gm} 月` };
@@ -1106,6 +1121,9 @@ function readInputs(override) {
     const skewPct = parseFloat($('volSkew').value) || 0;
     if (skewPct <= -100) throw new Error('波動度調整需大於 -100%');
     const years = parseInt($('chartYears').value, 10);
+    // 發行日距離：市場慣例以日曆日表示，換算成交易日（每 7 個日曆日 = 5 個交易日）
+    const lagCal = parseInt($('issueLagDays').value, 10) || 0;
+    inp.issueLagCal = lagCal; inp.issueLag = Math.round(lagCal * 5 / 7);
     const apiKey = state.user ? state.user.apiKey : '';
     if (!apiKey) throw new Error('找不到 API Key，請重新登入');
 
@@ -1240,12 +1258,13 @@ async function run() {
     try { inp = readInputs(); } catch (e) { setStatus(e.message, true); return; }
     // 價位類的反求要反覆模擬，時間明顯較長，先讓使用者確認
     if (inp.solve && SOLVE_UI[inp.solve.field].slow
-        && !window.confirm(`反求「${SOLVE_UI[inp.solve.field].name}」需要反覆模擬，計算時間約為一般計算的 3 到 7 倍。\n\n確定要開始計算嗎？`)) {
+        && !window.confirm(`反求「${SOLVE_UI[inp.solve.field].name}」需要反覆模擬，計算時間約為一般計算的 2 到 5 倍。\n\n確定要開始計算嗎？`)) {
         setStatus('已取消計算');
         return;
     }
 
     btn.disabled = true; btn.textContent = '計算中';
+    $('inputForm').inert = true;
     setStatus('正在取得股價資料');
     try {
         const D = inp.months * DPM;
@@ -1253,7 +1272,7 @@ async function run() {
         const raw = {};
         await Promise.all(inp.symbols.map(async s => { raw[s] = await fetchSeries(s, outputSize, inp.apiKey); }));
         const { dates, series } = alignSeries(inp.symbols, raw);
-        if (dates.length < Math.max(40, D + 2)) throw new Error(`共同交易日只有 ${dates.length} 天，不足以計算 ${inp.months} 個月的商品`);
+        if (dates.length < Math.max(40, D + inp.issueLag + 2)) throw new Error(`共同交易日只有 ${dates.length} 天，不足以計算 ${inp.months} 個月的商品`);
 
         // 歷史波動度：最近 D 個日報酬的樣本標準差，年化後再套用波動度調整
         const volMult = 1 + inp.skewPct / 100;
@@ -1278,7 +1297,7 @@ async function run() {
             const params = {
                 product: inp.product, symbols: inp.symbols, S0,
                 V, spread: inp.spreadPct / 100, COR, N: inp.N, D, r: inp.rPct / 100,
-                totalMonths: inp.months
+                totalMonths: inp.months, issueLag: inp.issueLag
             };
             if (inp.solve) params.solve = inp.solve;
             if (inp.terms) params.terms = inp.terms;
@@ -1317,6 +1336,7 @@ async function run() {
         console.error(e);
     } finally {
         btn.disabled = false; btn.textContent = '開始計算';
+        $('inputForm').inert = false;
     }
 }
 
@@ -1362,7 +1382,8 @@ function renderTiles() {
         $('tValueSub').textContent = `名目本金 = 100，模擬誤差約 ±${fmt(1.96 * (res.stdErr || 0))}`;
     }
     $('tDays').textContent = `${fmt(res.avgDay, 0)} 天`;
-    $('tDaysSub').textContent = `約 ${fmt(res.avgDay / DPM, 1)} 個月，天期 ${params.totalMonths} 個月（${params.D} 個交易日）`;
+    $('tDaysSub').textContent = `約 ${fmt(res.avgDay / DPM, 1)} 個月，天期 ${params.totalMonths} 個月（${params.D} 個交易日）`
+        + (params.issueLag ? `，自發行日起算；交易日後 ${params.issueLag} 個交易日發行` : '');
     $('tSafe').textContent = `${fmt(p.ko + p.cash, 1)}%`;
     const info = PRODUCT_INFO[params.product];
     $('tSafeSub').textContent = p.ko > 0 ? `${info.ko} ${fmt(p.ko, 1)}%，到期領回 ${fmt(p.cash, 1)}%` : '全部持有到期';
@@ -1472,8 +1493,66 @@ function renderRisk() {
     [99, 97, 95, 90, 85].forEach(l => { setSigned('var' + l, rr['VaR' + l], 2); setSigned('cvar' + l, rr['CVaR' + l], 2); });
 }
 
+// 進階敏感度：按下按鈕才向伺服器多算一次
+async function runAdvanced() {
+    if (!state.last) return;
+    const btn = $('advBtn'), st = $('advStatus');
+    const params = Object.assign({}, state.last.params);
+    delete params.solve;                       // 反求的結果已經帶回參數裡，這裡直接用最後的條件
+    btn.disabled = true; btn.textContent = '計算中';
+    st.textContent = ''; st.className = 'status';
+    try {
+        const r = await api('run_simulation', { params: JSON.stringify(params), meta: '{}', advanced: '1' });
+        if (r.status !== 'success' || !r.advanced) throw new Error(r.message || '進階敏感度計算失敗');
+        renderAdvanced(r.advanced);
+    } catch (e) {
+        if (!(e instanceof AuthError)) { st.textContent = e.message; st.className = 'status err'; }
+    } finally {
+        btn.disabled = false; btn.textContent = '計算進階敏感度';
+    }
+}
+
+function renderAdvanced(a) {
+    const syms = a.symbols, num = (v, d = 3) => `<td class="num ${signClass(v)}">${signed(v, d)}%</td>`;
+    let html = '';
+
+    if (syms.length > 1) {
+        html += `<h3>交叉 Gamma<small>橫列的標的上漲 1% 時，商品對直欄標的的 Delta 變動多少；對角線是各標的自己的 Gamma</small></h3>
+            <div class="tbl-wrap"><table class="data"><thead><tr><th></th>${syms.map(s => `<th class="num">${esc(s)}</th>`).join('')}</tr></thead>
+            <tbody>${syms.map((s, i) => `<tr><td class="key">${esc(s)}</td>${a.crossGamma[i].map(v => num(v)).join('')}</tr>`).join('')}</tbody></table></div>`;
+    }
+
+    html += '<div class="cols-2">';
+    if (a.correlation) {
+        const c = a.correlation, per = c.avgBump > 0 ? c.change / c.avgBump * 0.01 : 0;
+        html += `<div><h3>相關性敏感度<small>標的之間走勢更一致時的價值變動</small></h3>
+            <div class="tbl-wrap"><table class="data"><thead><tr><th>情境</th><th class="num">價值變動</th></tr></thead><tbody>
+            <tr><td>每一對相關係數都往 1 靠近 10%<small>平均相關係數增加 ${fmt(c.avgBump, 3)}</small></td>${num(c.change)}</tr>
+            <tr><td>換算成平均相關係數增加 0.01</td>${num(per)}</tr>
+            </tbody></table></div></div>`;
+    }
+    html += `<div><h3>分期限 Vega<small>只有某一段期間的波動度增加 1 個百分點</small></h3>
+        <div class="tbl-wrap"><table class="data"><thead><tr><th>期間（自交易日起算的交易日）</th><th class="num">價值變動</th></tr></thead><tbody>
+        ${a.vegaBuckets.map(b => `<tr><td>第 ${b.from + 1} 至 ${b.to} 天</td>${num(b.vega)}</tr>`).join('')}
+        <tr><td class="key">合計</td>${num(a.vegaBuckets.reduce((x, b) => x + b.vega, 0))}</tr>
+        </tbody></table></div></div>`;
+    html += '</div>';
+
+    const g = a.grid, sp = v => v === 0 ? '股價不變' : `股價 ${v > 0 ? '+' : ''}${v}%`;
+    const vl = v => v === 0 ? '波動度不變' : `波動度 ${v > 0 ? '+' : ''}${v} 個百分點`;
+    html += `<h3>股價 × 波動度情境表<small>全部標的的股價與波動度同時變動後的理論價值（名目本金 = 100）</small></h3>
+        <div class="tbl-wrap"><table class="data"><thead><tr><th></th>${g.spots.map(s => `<th class="num">${sp(s)}</th>`).join('')}</tr></thead>
+        <tbody>${g.vols.map((v, vi) => `<tr><td class="key">${vl(v)}</td>${g.values[vi].map(x => `<td class="num ${x < a.base - 1e-9 ? 'neg' : ''}">${fmt(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+        <p class="note">進階敏感度另外模擬一次，基準理論價值 ${fmt(a.base)}，模擬誤差約 ±${fmt(1.96 * a.stdErr)}。交叉 Gamma 以兩檔標的同時上下各 5% 的價值變化估計，數值小時容易被模擬誤差蓋過，建議提高模擬次數再解讀。情境表中低於基準的數字以紅色標示。</p>`;
+
+    $('advArea').innerHTML = html;
+    $('advArea').hidden = false;
+}
+
 function renderGreeks() {
     const g = state.last.greeks, syms = state.last.params.symbols;
+    // 重新計算後，上一次的進階敏感度已不適用
+    $('advArea').hidden = true; $('advArea').innerHTML = ''; $('advStatus').textContent = '';
     if (!g) return;
     setSigned('gDelta', g.product.delta, 3); setSigned('gGamma', g.product.gamma, 3);
     setSigned('gVega', g.product.vega, 3); setSigned('gTheta', g.product.theta, 3); setSigned('gRho', g.product.rho, 3);
@@ -1545,7 +1624,7 @@ function renderSimCharts() {
 
     // 到期損益分布：橫軸是每條路徑最終賺賠的百分比（未折現），紅色為虧損
     const h = res.payoffHist;
-    const dec = h.binSize >= 1 ? 0 : (h.binSize * 10 % 1 === 0 ? 1 : 2);
+    const dec = Number.isInteger(h.binSize) ? 0 : (Number.isInteger(Math.round(h.binSize * 1e6) / 1e5) ? 1 : 2);
     const edge = i => h.min + i * h.binSize;
     const pctText = v => (v > 1e-9 ? '+' : '') + (Math.abs(v) < 1e-9 ? 0 : v).toFixed(dec) + '%';
     if (isFinite(res.avgNominalReturn)) {
@@ -1566,7 +1645,8 @@ function renderSimCharts() {
     // 最差標的路徑
     const paths = res.topWorstPaths || [];
     $('pathsSub').textContent = `前 ${paths.length} 條模擬路徑中，每天表現最差的標的相對期初價的水位；提前結束的路徑在當日結束。`;
-    const days = Array.from({ length: params.D + 1 }, (_, i) => i);
+    const lag = params.issueLag || 0;          // 橫軸以發行日為第 0 天，發行日之前為負數
+    const days = Array.from({ length: params.D + lag + 1 }, (_, i) => i - lag);
     const level = (label, data, color, extra) => Object.assign({ label, data, borderColor: color, borderWidth: 2, borderDash: [6, 4], pointRadius: 0, fill: false, order: 1 }, extra || {});
     const datasets = paths.map(p => ({ label: '', data: p.map(v => v === null ? null : v * 100), borderColor: 'rgba(47,93,140,0.07)', borderWidth: 1, pointRadius: 0, fill: false, order: 2 }));
     inp.levels.forEach(([label, pctv, color]) => {
@@ -1582,7 +1662,7 @@ function renderSimCharts() {
         type: 'line', data: { labels: days, datasets },
         options: { responsive: true, maintainAspectRatio: false, animation: false, events: [],
             plugins: { legend: { labels: { filter: it => !!it.text } }, tooltip: { enabled: false } },
-            scales: { x: { grid: { display: false }, ticks: { maxTicksLimit: 14 }, title: { display: true, text: '交易日' } },
+            scales: { x: { grid: { display: false }, ticks: { maxTicksLimit: 14 }, title: { display: true, text: lag ? '交易日（0 = 發行日，負數為交易日到發行日之間）' : '交易日' } },
                       y: { suggestedMin: Math.min(...lv, 100) - 15, suggestedMax: Math.max(110, Math.max(...lv) + 10), title: { display: true, text: '相對期初價 (%)' } } } }
     });
 }
@@ -1592,7 +1672,7 @@ function renderSimCharts() {
 // ============================================================
 function setupBacktest() {
     const { params } = state.last, sel = $('btDateSelect');
-    const maxIdx = state.dates.length - params.D - 1;
+    const maxIdx = state.dates.length - params.D - (params.issueLag || 0) - 1;
     sel.innerHTML = '';
     if (maxIdx < 0) { ['btStart', 'btEnd', 'btStatus', 'btDays', 'btReturn'].forEach(id => $(id).textContent = '資料不足'); return; }
     const frag = document.createDocumentFragment();
@@ -1605,8 +1685,9 @@ function setupBacktest() {
 // 規則與伺服器端模型一致，差別只在股價用實際歷史資料，且損益不折現
 function runBacktest(startIndex) {
     const out = state.last.params.terms ? backtestOther(startIndex) : backtestFcn(startIndex);
-    $('btStart').textContent = state.dates[startIndex];
-    $('btEnd').textContent = state.dates[startIndex + out.days];
+    const lag = state.last.params.issueLag || 0;
+    $('btStart').textContent = state.dates[startIndex] + (lag ? `（發行日 ${state.dates[startIndex + lag]}）` : '');
+    $('btEnd').textContent = state.dates[startIndex + lag + out.days];
     $('btStatus').textContent = out.event;
     $('btDays').textContent = `${out.days} 天`;
     const ret = out.payoff - 100;
@@ -1619,7 +1700,9 @@ function backtestOther(startIndex) {
     const { params } = state.last, T = params.terms, prod = params.product;
     const syms = params.symbols, D = params.D;
     const start = syms.map(s => state.series[s].prices[startIndex]);
-    const raw = d => syms.map((s, i) => state.series[s].prices[startIndex + d] / start[i]);
+    const L = params.issueLag || 0;            // 交易日到發行日的交易日數
+    const rawAbs = a => syms.map((s, i) => state.series[s].prices[startIndex + a] / start[i]);   // 交易日起算第 a 天
+    const raw = d => rawAbs(d + L);                                                              // 發行日起算第 d 天
     const min = a => Math.min(...a), max = a => Math.max(...a);
     const worstName = a => syms[a.indexOf(min(a))];
     const isObs = d => T.koFreq === 'Daily' || d % DPM === 0;
@@ -1627,11 +1710,12 @@ function backtestOther(startIndex) {
 
     if (prod === 'BEN' || prod === 'DCN' || prod === 'BOOSTER') {
         const LB = T.lookbackDays || 0;
-        const base = syms.map((_, i) => { let b = 1; for (let d = 1; d <= LB; d++) b = Math.min(b, raw(d)[i]); return b; });
+        const lbEnd = LB;                      // 回顧期間：交易日起算 LB 天
+        const base = syms.map((_, i) => { let b = 1; for (let a = 1; a <= lbEnd; a++) b = Math.min(b, rawAbs(a)[i]); return b; });
         const perf = d => raw(d).map((x, i) => x / base[i]);
         const fin = perf(D), w = min(fin);
         let ki = T.kiType === 'NA';                       // 無 KI：到期低於履約價即交割
-        if (T.kiType === 'AKI') { for (let d = LB + 1; d <= D; d++) if (min(perf(d)) < T.ki) { ki = true; break; } }
+        if (T.kiType === 'AKI') { for (let d = LB - L + 1; d <= D; d++) if (min(perf(d)) < T.ki) { ki = true; break; } }   // AKI 從交易日（有回顧期時從回顧期結束）起觀察
         if (T.kiType === 'EKI' && w < T.ki) ki = true;
         const extra = prod === 'BOOSTER' ? Math.max(0, T.pr * (w / T.lcs - 1)) : (w >= T.couponStrike ? T.bonus : 0);
         if (ki && w < T.strike) { pay = w / T.strike + extra; event = `到期實物交割（${worstName(fin)}）`; }
@@ -1668,10 +1752,11 @@ function backtestOther(startIndex) {
     } else if (prod === 'SUPERBEN' || prod === 'TWINWIN') {
         const flags = syms.map(() => false);
         let hit = 0, ki = T.kiType === 'NA';
+        for (let a = 1; a <= L; a++) if (prod === 'TWINWIN' && T.kiType === 'AKI' && min(rawAbs(a)) < T.ki) ki = true;   // 發行日之前只觀察 AKI
         for (let d = 1; d <= D && !hit; d++) {
             const cur = raw(d);
             if (prod === 'TWINWIN' && T.kiType === 'AKI' && min(cur) < T.ki) ki = true;
-            if (d < Math.max(1, T.gMonths * DPM) || !isObs(d) || (d === D && !T.koLast)) continue;
+            if (d < Math.max(1, (T.gMonths || 0) * DPM) || !isObs(d) || (d === D && !T.koLast)) continue;
             const now = cur.map(x => x >= T.ko);
             now.forEach((f, i) => { if (f) flags[i] = true; });
             if (T.koMode === 'Memory' ? flags.every(Boolean) : now.every(Boolean)) hit = d;
@@ -1701,8 +1786,9 @@ function backtestOther(startIndex) {
 function backtestFcn(startIndex) {
     const { params, inp } = state.last;
     const syms = params.symbols, D = params.D, dim = syms.length;
-    const px = d => syms.map(s => state.series[s].prices[startIndex + d]);
-    const start = px(0);
+    const L = params.issueLag || 0;            // 交易日到發行日的交易日數
+    const px = d => syms.map(s => state.series[s].prices[startIndex + L + d]);      // 發行日起算第 d 天
+    const start = syms.map(s => state.series[s].prices[startIndex]);                // 期初價：交易日收盤
     const KO = start.map(s => s * inp.koPct / 100), KI = start.map(s => s * inp.kiPct / 100), K = start.map(s => s * inp.strikePct / 100);
     const bullet = params.couponType === 'Bullet';
     const alwaysAccrue = params.couponType === 'Fixed' || bullet;
@@ -1711,6 +1797,8 @@ function backtestFcn(startIndex) {
 
     let kiTouched = params.kiType === 'NA', accrued = 0, days = D, payoff = 0, event = '';
     const reach = new Array(dim).fill(false);
+    // 發行日之前只觀察 AKI
+    for (let a = 1 - L; a <= 0; a++) { if (params.kiType === 'AKI' && px(a).some((p, i) => p < KI[i])) kiTouched = true; }
     for (let d = 1; d <= D; d++) {
         const cur = px(d);
         const allAboveStrike = cur.every((p, i) => p >= K[i]);
@@ -1794,7 +1882,7 @@ function rollingStats(sym) {
         mdd: mdd * 100, mddFrom, mddTo,
         kiProb: n ? touchKI / n * 100 : null,
         strikeProb: n ? belowStrike / n * 100 : null,
-        avgRecover: recoverDays.length ? mean(recoverDays) : null,
+        avgRecover: recoverDays.length ? mean(recoverDays) : null, recovered: recoverDays.length,
         unrecoveredPct: belowStrike ? unrecovered / belowStrike * 100 : null,
         belowStrike,
         daysBelowStrike: px.filter(p => p < cur * strikeRatio).length,
@@ -1821,7 +1909,7 @@ function buildStockBlocks() {
         return `
         <div class="stock">
             <div class="stock-head">
-                <h3>${esc(s)}<small>${state.series[s].prices.length < inp.years * DPY ? `目前只載入 ${state.series[s].prices.length} 個交易日，重新計算才會取得完整的 ${inp.years} 年` : `最近 ${inp.years} 年`}</small></h3>
+                <h3>${esc(s)}<small>${state.series[s].prices.length < inp.years * DPY + params.D ? `目前只載入 ${state.series[s].prices.length} 個交易日，重新計算才會取得完整的 ${inp.years} 年` : `最近 ${inp.years} 年`}</small></h3>
                 <button type="button" class="linkbtn" data-reset-zoom="${i}">還原縮放</button>
             </div>
             <div class="chart price"><canvas id="stockChart${i}"></canvas></div>
@@ -1838,7 +1926,7 @@ function buildStockBlocks() {
             <div class="figs">
                 ${fig('持有期間曾跌破 KI', noKI ? '-' : pct(st.kiProb), 'neg')}
                 ${fig('到期低於 Strike', pct(st.strikeProb), 'neg')}
-                ${fig('回到 Strike 的平均天數', na(st.avgRecover) ? '-' : fmt(st.avgRecover, 0) + ' 天', '', st.belowStrike ? `到期後起算，${st.belowStrike} 個樣本` : '沒有低於 Strike 的樣本')}
+                ${fig('回到 Strike 的平均天數', na(st.avgRecover) ? '-' : fmt(st.avgRecover, 0) + ' 天', '', st.belowStrike ? `到期後起算，已回到的 ${st.recovered} 個樣本` : '沒有低於 Strike 的樣本')}
                 ${fig('至今仍未回到 Strike', na(st.unrecoveredPct) ? '-' : pct(st.unrecoveredPct))}
                 ${fig('收盤低於 Strike 的天數', `${st.daysBelowStrike} 天`, '', `占 ${fmt(st.daysBelowStrike / st.days * 100, 1)}%`)}
                 ${fig('收盤低於 KI 的天數', noKI ? '-' : `${st.daysBelowKI} 天`, '', noKI ? '' : `占 ${fmt(st.daysBelowKI / st.days * 100, 1)}%`)}
@@ -1945,7 +2033,7 @@ function saveDisplay() {
 // ============================================================
 const PRESET_FIELDS = ['productType', 'symbols', 'months', 'coupon', 'couponPeriod', 'strikePct', 'kiPct', 'koPct', 'koStep', 'guaranteedMonths',
     'bonusPct', 'prPct', 'koRebate', 'minCoupon', 'couponStrikePct', 'lcsPct', 'lookbackDays', 'upperKoPct', 'lowerKoPct', 'koEveryMonths', 'koObs', 'ratePct',
-    'riskFreeRate', 'creditSpread', 'simN', 'volSkew', 'chartYears', 'targetValue', 'solveField'];
+    'riskFreeRate', 'creditSpread', 'simN', 'volSkew', 'chartYears', 'targetValue', 'solveField', 'issueLagDays'];
 const PRESET_SEGS = ['kiType', 'koFreq', 'koMode', 'koType', 'koLast'];
 
 function fillPresetSelect() {
@@ -1978,16 +2066,19 @@ async function savePreset() {
 function applyPreset() {
     const p = state.presets[$('presetSelect').value];
     if (!p) return;
+    if ($('runBtn').disabled) { setStatus('計算進行中，完成後再套用參數組合', true); $('presetSelect').value = ''; return; }
     let data;
     try { data = JSON.parse(p.data); } catch (e) { setStatus('這組參數的資料已損毀', true); return; }
     // 舊的參數組合只有 couponType（Fixed / Floating / Bullet），沒有 productType
     const legacy = { Fixed: 'FCN', Floating: 'DRA', Bullet: 'BULLET' };
     $('productType').value = data.productType || legacy[data.couponType] || 'FCN';
+    syncProduct(false);      // 先依新商品更新各選項可不可選，否則上一個商品反灰的選項帶不進來
     // 舊的參數組合沒有信用利差，套用時視為 0
     PRESET_FIELDS.forEach(id => {
         if (id === 'productType') return;
         if (data[id] !== undefined && data[id] !== null) $(id).value = data[id];
         else if (id === 'creditSpread') $(id).value = '0';
+        else if (id === 'issueLagDays') $(id).value = '0';      // 舊的參數組合：交易日當天發行
         else if (id === 'couponPeriod') $(id).value = '1';      // 舊的參數組合：每月配息，保證期的期數等於月數
     });
     hiddenToSymbolBoxes();
@@ -2091,7 +2182,7 @@ function renderAdmin() {
     } else {
         $('adminHead').innerHTML = head(['時間', '名字', '架構', '標的', '天期', '配息', 'Strike', 'KI', 'KO', 'KO 調整', '保證期', '理論價值', '平均天數']);
         $('adminBody').innerHTML = a.usageLogs.length === 0 ? empty(13) : a.usageLogs.map(l =>
-            `<tr>${td(l.time)}${td(l.name)}${td(l.pType)}${td(l.symbols)}${td(l.tenor + 'M')}${td(l.coupon + '%')}${td(l.strike)}${td(l.ki)}${td(l.ko)}${td(l.koStep)}${td(l.gp)}<td class="key">${esc(l.mu)}</td>${td(l.avgDay)}</tr>`).join('');
+            `<tr>${td(l.time)}${td(l.name)}${td(l.pType)}${td(l.symbols)}${td(l.tenor + 'M')}${td(/^-?[\d.]+$/.test(String(l.coupon)) ? l.coupon + '%' : l.coupon)}${td(l.strike)}${td(l.ki)}${td(l.ko)}${td(l.koStep)}${td(l.gp)}<td class="key">${esc(l.mu)}</td>${td(l.avgDay)}</tr>`).join('');
     }
 }
 async function onAdminBodyClick(e) {
@@ -2105,6 +2196,7 @@ async function onAdminBodyClick(e) {
         if (r.status === 'success') await loadAdminData();
         else alert('更新失敗：' + (r.message || ''));
     } catch (err) { if (!(err instanceof AuthError)) alert(err.message); }
+    finally { b.disabled = false; }
 }
 
 // 共用 API Key：內容存在伺服器端，只有管理員登入後才取得
@@ -2152,6 +2244,7 @@ function init() {
 
     $('productType').addEventListener('change', () => syncProduct(true));
     $('solveField').addEventListener('change', () => { syncProduct(false); setStatus(''); });
+    $('advBtn').addEventListener('click', runAdvanced);
     ['couponPeriod', 'guaranteedMonths'].forEach(id => $(id).addEventListener('input', syncPeriodUi));
     hiddenToSymbolBoxes();
     $('runBtn').addEventListener('click', run);
