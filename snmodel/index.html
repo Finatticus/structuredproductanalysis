@@ -583,7 +583,7 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
                 </table></div>
             </div>
             <div class="toolbar">
-                <button type="button" class="btn ghost sm" id="advBtn" title="另外計算交叉 Gamma、相關性敏感度、分期限 Vega，以及股價與波動度同時變動的情境表。需要多跑一次模擬。">計算進階敏感度</button>
+                <button type="button" class="btn" id="advBtn" title="另外計算交叉 Gamma、相關性敏感度、分期限 Vega，以及股價與波動度同時變動時的理論價值情境表。需要多跑一次模擬。">計算進階敏感度</button>
                 <span class="status" id="advStatus"></span>
             </div>
             <div id="advArea" hidden></div>
@@ -1540,7 +1540,7 @@ function renderAdvanced(a) {
 
     const g = a.grid, sp = v => v === 0 ? '股價不變' : `股價 ${v > 0 ? '+' : ''}${v}%`;
     const vl = v => v === 0 ? '波動度不變' : `波動度 ${v > 0 ? '+' : ''}${v} 個百分點`;
-    html += `<h3>股價 × 波動度情境表<small>全部標的的股價與波動度同時變動後的理論價值（名目本金 = 100）</small></h3>
+    html += `<h3>理論價值情境表<small>全部標的的股價與波動度同時變動後，理論價值會是多少（名目本金 = 100）</small></h3>
         <div class="tbl-wrap"><table class="data"><thead><tr><th></th>${g.spots.map(s => `<th class="num">${sp(s)}</th>`).join('')}</tr></thead>
         <tbody>${g.vols.map((v, vi) => `<tr><td class="key">${vl(v)}</td>${g.values[vi].map(x => `<td class="num ${x < a.base - 1e-9 ? 'neg' : ''}">${fmt(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
         <p class="note">進階敏感度另外模擬一次，基準理論價值 ${fmt(a.base)}，模擬誤差約 ±${fmt(1.96 * a.stdErr)}。交叉 Gamma 以兩檔標的同時上下各 5% 的價值變化估計，數值小時容易被模擬誤差蓋過，建議提高模擬次數再解讀。情境表中低於基準的數字以紅色標示。</p>`;
