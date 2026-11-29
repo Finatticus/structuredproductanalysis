@@ -1740,8 +1740,8 @@ function buildStockBlocks() {
                 ${fig('到期低於 Strike', pct(st.strikeProb), 'neg')}
                 ${fig('回到 Strike 的平均天數', na(st.avgRecover) ? '-' : fmt(st.avgRecover, 0) + ' 天', '', st.belowStrike ? `到期後起算，${st.belowStrike} 個樣本` : '沒有低於 Strike 的樣本')}
                 ${fig('至今仍未回到 Strike', na(st.unrecoveredPct) ? '-' : pct(st.unrecoveredPct))}
-                ${fig('收盤低於現價 Strike 的天數', `${st.daysBelowStrike} 天`, '', `占 ${fmt(st.daysBelowStrike / st.days * 100, 1)}%`)}
-                ${fig('收盤低於現價 KI 的天數', noKI ? '-' : `${st.daysBelowKI} 天`, '', noKI ? '' : `占 ${fmt(st.daysBelowKI / st.days * 100, 1)}%`)}
+                ${fig('收盤低於 Strike 的天數', `${st.daysBelowStrike} 天`, '', `占 ${fmt(st.daysBelowStrike / st.days * 100, 1)}%`)}
+                ${fig('收盤低於 KI 的天數', noKI ? '-' : `${st.daysBelowKI} 天`, '', noKI ? '' : `占 ${fmt(st.daysBelowKI / st.days * 100, 1)}%`)}
             </div>` : ''}
         </div>`;
     }).join('') + `<p class="note">樣本每天只差一天、彼此高度重疊，數字用來看歷史上的大致輪廓，不代表未來的機率。最大回撤是回測期間內從高點到低點的最大跌幅，與持有天數無關。</p>`;
