@@ -59,6 +59,7 @@ button { cursor: pointer; }
 .band { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; background: var(--brand-tint); border-left: 4px solid var(--brand); border-bottom: 1px solid var(--brand-line); padding: 13px 34px 13px 30px; }
 .band h2 { margin: 0; font-family: var(--serif); font-size: 21px; color: var(--brand-ink); font-weight: 700; }
 .band h2 i { font-family: var(--mono); font-style: normal; font-size: 14px; font-weight: 600; color: var(--gold); margin-right: 12px; }
+.band h2 small { font-family: var(--sans); font-size: 12.5px; font-weight: 400; color: var(--muted); margin-left: 12px; letter-spacing: 0; }
 .band span { font-size: 12px; letter-spacing: .18em; color: var(--muted); white-space: nowrap; }
 .body { padding: 8px 34px 26px; }
 .block { padding-top: 26px; }
@@ -347,7 +348,7 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
 
 <!-- 01 輸入條件 -->
 <section class="sheet">
-    <div class="band"><h2><i>01</i>輸入條件</h2><span>INPUTS</span></div>
+    <div class="band"><h2><i>01</i>輸入條件<small>（FCN / DRA / Bullet FCN / BEN / DCN 支援反求 Coupon / Bonus）</small></h2><span>INPUTS</span></div>
     <div class="body" id="inputForm">
         <div class="form-row">
             <div class="row-head"><i>1</i><b>商品</b></div>
@@ -368,11 +369,18 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
                     </select></div></div>
                 <div class="field"><label for="months">天期</label>
                     <div class="inp"><input type="number" id="months" value="6" min="1" max="36" step="1"><span class="unit">個月</span></div></div>
-                <div class="field" data-for="FCN DRA BULLET"><label for="coupon" id="couponLabel">年化配息率</label>
+                <div class="field" data-for="FCN DRA BULLET BEN DCN" title="理論價值：填配息率（紅利率），算出理論價值。反求：填目標理論價值，算出對應的配息率（紅利率）。"><label>計算欄位</label>
+                    <div class="seg" data-seg="solveFor">
+                        <button type="button" data-value="value" class="on">理論價值</button>
+                        <button type="button" data-value="coupon" id="solveBtn">配息率</button>
+                    </div></div>
+                <div class="field" data-for="FCN DRA BULLET BEN DCN" id="targetField" title="希望這檔商品的理論價值是多少（名目本金 = 100）。例如 98 代表發行機構保留 2% 的空間。"><label for="targetValue">目標理論價值</label>
+                    <div class="inp"><input type="number" id="targetValue" value="98" step="0.1" min="1"><span class="unit">名目 = 100</span></div></div>
+                <div class="field" data-for="FCN DRA BULLET" id="couponField"><label for="coupon" id="couponLabel">年化配息率</label>
                     <div class="inp"><input type="number" id="coupon" value="15" step="0.01" min="0"><span class="unit" id="couponUnit">% p.a.</span></div></div>
                 <div class="field" data-for="FCN DRA" title="每幾個月配息一次，需能整除天期。配息在每期期末支付；觀察頻率選「每期」時，KO 也在每期期末觀察。"><label for="couponPeriod">配息週期</label>
                     <div class="inp"><input type="number" id="couponPeriod" value="1" min="1" step="1"><span class="unit">個月</span></div></div>
-                <div class="field" data-for="BEN DCN SHARKFIN SUPERBULL" title="整期一次給付的比率，不是年化。"><label for="bonusPct">紅利率</label>
+                <div class="field" data-for="BEN DCN SHARKFIN SUPERBULL" id="bonusField" title="整期一次給付的比率，不是年化。"><label for="bonusPct">紅利率</label>
                     <div class="inp"><input type="number" id="bonusPct" value="5" step="0.1" min="0"><span class="unit">% flat</span></div></div>
                 <div class="field" data-for="SUPERBEN TWINWIN" title="達到 KO 出場時，依持有時間按這個年率計算收益；Super BEN 到期時也用它計算紅利。"><label for="ratePct">年化出場收益</label>
                     <div class="inp"><input type="number" id="ratePct" value="7" step="0.1" min="0"><span class="unit">% p.a.</span></div></div>
@@ -501,7 +509,7 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
     <div class="body">
         <div id="sec-tiles" data-toggle="理論價值與機率">
             <div class="tiles">
-                <div class="tile"><label>理論價值</label><b id="tValue">-</b><span id="tValueSub">名目本金 = 100</span></div>
+                <div class="tile"><label id="tValueLabel">理論價值</label><b id="tValue">-</b><span id="tValueSub">名目本金 = 100</span></div>
                 <div class="tile gold"><label>平均存續期間</label><b id="tDays">-</b><span id="tDaysSub"></span></div>
                 <div class="tile good"><label>領回全部本金的機率</label><b id="tSafe">-</b><span id="tSafeSub"></span></div>
                 <div class="tile bad"><label id="tDeliveryLabel">實物交割機率</label><b id="tDelivery">-</b><span id="tDeliverySub"></span></div>
@@ -809,6 +817,7 @@ function setSeg(name, value) {
     el.querySelectorAll('button').forEach(b => b.classList.toggle('on', b === btn));
     segValue[name] = btn.dataset.value;
     if (name === 'kiType') syncKiField();
+    if (name === 'solveFor') syncSolveUi();
     if (name === 'tech') renderAllStockCharts();
 }
 function initSegs() {
@@ -853,6 +862,17 @@ function syncPeriodUi() {
 }
 
 const FCN_TYPES = { FCN: 'Fixed', DRA: 'Floating', BULLET: 'Bullet' };
+// 支援「填目標理論價值、反求配息率或紅利率」的商品
+const SOLVE_TYPES = ['FCN', 'DRA', 'BULLET', 'BEN', 'DCN'];
+const isSolving = prod => SOLVE_TYPES.includes(prod) && segValue.solveFor === 'coupon';
+const solveName = prod => FCN_TYPES[prod] ? (prod === 'BULLET' ? '實質配息率' : '年化配息率') : '紅利率';
+// 反求時：隱藏配息率（紅利率）欄位，改顯示目標理論價值
+function syncSolveUi() {
+    const prod = $('productType').value, can = SOLVE_TYPES.includes(prod), solving = isSolving(prod);
+    $('solveBtn').textContent = FCN_TYPES[prod] ? '配息率' : '紅利率';
+    $('targetField').hidden = !solving;
+    if (can) { $(FCN_TYPES[prod] ? 'couponField' : 'bonusField').hidden = solving; }
+}
 const FCN_DEFAULTS = { months: 6, coupon: 15, couponPeriod: 1, strikePct: 75, kiPct: 60, koPct: 100, koStep: 0, guaranteedMonths: 1 };
 const DELIVERY = { loss: '實物交割機率', lossSub: '到期時以履約價承接表現最差的標的', worst: '實物交割的標的' };
 const PROTECTED = { loss: '本金虧損機率', lossSub: '這個架構到期保本，不含發行機構信用風險', worst: '' };
@@ -884,6 +904,7 @@ const PRODUCT_INFO = {
 function syncProduct(applyDefaults) {
     const prod = $('productType').value, info = PRODUCT_INFO[prod], bullet = prod === 'BULLET';
     document.querySelectorAll('#inputForm [data-for]').forEach(el => { el.hidden = !el.dataset.for.split(' ').includes(prod); });
+    syncSolveUi();
     let n = 0;
     document.querySelectorAll('#inputForm .form-row').forEach(row => {
         const any = Array.from(row.querySelectorAll('.field')).some(f => !f.hidden);
@@ -898,7 +919,7 @@ function syncProduct(applyDefaults) {
     dailyBtn.setAttribute('aria-disabled', noDaily ? 'true' : 'false');
     if (applyDefaults) {
         Object.keys(info.defaults).forEach(id => { $(id).value = info.defaults[id]; });
-        const segs = Object.assign({ kiType: 'AKI', koFreq: 'Daily', koMode: 'Memory', koType: 'Early', koLast: 'No' }, info.segs || {});
+        const segs = Object.assign({ kiType: 'AKI', koFreq: 'Daily', koMode: 'Memory', koType: 'Early', koLast: 'No', solveFor: 'value' }, info.segs || {});
         Object.keys(segs).forEach(k => setSeg(k, segs[k]));
     }
 
@@ -937,7 +958,8 @@ function readInputs() {
 
     const product = $('productType').value, fam = FCN_TYPES[product];
     // levels：畫在圖上的價位線 [名稱, 期初價的百分比, 顏色]；meta：寫進使用紀錄的摘要
-    const inp = { product, symbols, months, couponType: fam || null, terms: null, hasStrike: false, strikePct: null, kiType: 'NA', kiPct: 0, koPct: null, levels: [] };
+    const solving = isSolving(product);
+    const inp = { product, symbols, months, couponType: fam || null, solve: null, terms: null, hasStrike: false, strikePct: null, kiType: 'NA', kiPct: 0, koPct: null, levels: [] };
     const readStrike = () => { inp.strikePct = pos('strikePct', '履約價'); inp.hasStrike = true; };
     const readKi = () => {
         inp.kiType = segValue.kiType;
@@ -948,7 +970,7 @@ function readInputs() {
     const kiLevel = () => inp.kiType !== 'NA' ? [['KI', inp.kiPct, 'bad']] : [];
 
     if (fam) {
-        inp.couponPct = nonNeg('coupon', '配息率');
+        inp.couponPct = solving ? 0 : nonNeg('coupon', '配息率');
         readStrike(); readKi();
         inp.koPct = pos('koPct', '提前出場價');
         inp.koStepPct = parseFloat($('koStep').value) || 0;
@@ -972,7 +994,7 @@ function readInputs() {
         readStrike();
         const cs = nonNeg('couponStrikePct', '紅利基準');
         readKi();
-        const bonus = nonNeg('bonusPct', '紅利率'), lb = num('lookbackDays', '回顧期間');
+        const bonus = solving ? 0 : nonNeg('bonusPct', '紅利率'), lb = num('lookbackDays', '回顧期間');
         if (!Number.isInteger(lb) || lb < 0 || lb >= months * DPM) throw new Error('回顧期間需為 0 以上的整數，且短於天期');
         inp.terms = { strike: inp.strikePct / 100, couponStrike: cs / 100, kiType: inp.kiType, ki: inp.kiPct / 100, bonus: bonus / 100, lookbackDays: lb };
         inp.levels = [['Strike', inp.strikePct, 'gold']].concat(cs !== inp.strikePct ? [['Coupon Strike', cs, 'good']] : []).concat(kiLevel());
@@ -1026,6 +1048,13 @@ function readInputs() {
         inp.terms = { strike: inp.strikePct / 100, ko: inp.koPct / 100, koEveryMonths: every, koObs: obs, bonus: bonus / 100 };
         inp.levels = inp.koPct !== inp.strikePct ? [['KO', inp.koPct, 'good'], ['Strike', inp.strikePct, 'gold']] : [['KO / Strike', inp.koPct, 'good']];
         inp.meta = { coupon: `紅利 ${bonus}`, strike: String(inp.strikePct), ki: '-', ko: `${inp.koPct}(每 ${every} 月 x ${obs})`, koStep: '-' };
+    }
+
+    if (solving) {
+        const target = num('targetValue', '目標理論價值');
+        if (target < 1 || target > 1000) throw new Error('目標理論價值需介於 1 至 1000（名目本金 = 100）');
+        inp.solve = { target };
+        inp.meta.coupon = `反求（目標 ${target}）`;
     }
 
     const rPct = num('riskFreeRate', '無風險利率');
@@ -1204,6 +1233,7 @@ async function run() {
             V, spread: inp.spreadPct / 100, COR, N: inp.N, D, r: inp.rPct / 100,
             totalMonths: inp.months
         };
+        if (inp.solve) params.solve = inp.solve;
         if (inp.terms) params.terms = inp.terms;
         else Object.assign(params, {
             KO: S0.map(s => s * inp.koPct / 100),
@@ -1219,12 +1249,19 @@ async function run() {
         const r = await api('run_simulation', { params: JSON.stringify(params), meta: JSON.stringify(meta) });
         if (r.status !== 'success') throw new Error(r.message || '模型伺服器運算失敗');
 
+        // 反求：把算出來的配息率（紅利率）填回參數，後面的歷史回測就用這個數字
+        const solved = (inp.solve && r.solved) ? r.solved : null;
+        if (solved) {
+            if (params.terms) params.terms.bonus = solved.value; else params.R = solved.value;
+            inp.couponPct = solved.value * 100;
+        }
         state.series = series; state.dates = dates;
-        state.last = { inp, params, calcVols, overridden, res: r.mcResult, greeks: r.greeks };
+        state.last = { inp, params, calcVols, overridden, res: r.mcResult, greeks: r.greeks, solved };
 
         $('results').hidden = false;
         renderAll();
-        setStatus(`完成，資料至 ${dates[dates.length - 1]}`);
+        if (solved && solved.value < 0) setStatus(`目標理論價值過低：算出的${solveName(inp.product)}為負數，僅供參考`, true);
+        else setStatus(`完成，資料至 ${dates[dates.length - 1]}`);
     } catch (e) {
         if (!(e instanceof AuthError)) setStatus(e.message, true);
         console.error(e);
@@ -1258,9 +1295,20 @@ function probs() {
 function renderTiles() {
     const { res, params } = state.last, p = probs();
     const value = 100 + res.avgReturn;
-    $('tValue').textContent = fmt(value);
-    $('tValue').className = value >= 100 ? '' : 'neg';
-    $('tValueSub').textContent = `名目本金 = 100，模擬誤差約 ±${fmt(1.96 * (res.stdErr || 0))}`;
+    const solved = state.last.solved;
+    if (solved) {
+        // 反求：主數字改顯示算出來的配息率（紅利率），理論價值就是使用者填的目標
+        $('tValueLabel').textContent = '反求' + solveName(params.product);
+        $('tValue').textContent = fmt(solved.value * 100) + '%';
+        $('tValue').className = solved.value >= 0 ? '' : 'neg';
+        $('tValueSub').textContent = (solved.value < 0 ? '目標理論價值過低，僅供參考。' : '')
+            + `目標理論價值 ${fmt(solved.target)}，模擬誤差約 ±${fmt(1.96 * (solved.stdErr || 0) * 100)}%`;
+    } else {
+        $('tValueLabel').textContent = '理論價值';
+        $('tValue').textContent = fmt(value);
+        $('tValue').className = value >= 100 ? '' : 'neg';
+        $('tValueSub').textContent = `名目本金 = 100，模擬誤差約 ±${fmt(1.96 * (res.stdErr || 0))}`;
+    }
     $('tDays').textContent = `${fmt(res.avgDay, 0)} 天`;
     $('tDaysSub').textContent = `約 ${fmt(res.avgDay / DPM, 1)} 個月，天期 ${params.totalMonths} 個月（${params.D} 個交易日）`;
     $('tSafe').textContent = `${fmt(p.ko + p.cash, 1)}%`;
@@ -1845,8 +1893,8 @@ function saveDisplay() {
 // ============================================================
 const PRESET_FIELDS = ['productType', 'symbols', 'months', 'coupon', 'couponPeriod', 'strikePct', 'kiPct', 'koPct', 'koStep', 'guaranteedMonths',
     'bonusPct', 'prPct', 'koRebate', 'minCoupon', 'couponStrikePct', 'lcsPct', 'lookbackDays', 'upperKoPct', 'lowerKoPct', 'koEveryMonths', 'koObs', 'ratePct',
-    'riskFreeRate', 'creditSpread', 'simN', 'volSkew', 'chartYears'];
-const PRESET_SEGS = ['kiType', 'koFreq', 'koMode', 'koType', 'koLast'];
+    'riskFreeRate', 'creditSpread', 'simN', 'volSkew', 'chartYears', 'targetValue'];
+const PRESET_SEGS = ['kiType', 'koFreq', 'koMode', 'koType', 'koLast', 'solveFor'];
 
 function fillPresetSelect() {
     const sel = $('presetSelect');
@@ -1892,6 +1940,7 @@ function applyPreset() {
     });
     hiddenToSymbolBoxes();
     PRESET_SEGS.forEach(k => { if (data[k] !== undefined) setSeg(k, data[k]); });
+    if (data.solveFor === undefined) setSeg('solveFor', 'value');      // 舊的參數組合：一律是算理論價值
     syncProduct(false);
     setStatus(`已套用「${p.name}」`);
 }
