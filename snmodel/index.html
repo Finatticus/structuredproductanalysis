@@ -93,10 +93,7 @@ button { cursor: pointer; }
 .seg button.off { background: var(--tint); color: #a9b1bd; cursor: not-allowed; }
 #symGrid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .inp input.sym { text-transform: uppercase; }
-.inp input.sym::placeholder, .inp input.div::placeholder { color: #a9b1bd; }
-.inp.divrow { height: 30px; margin-top: -1px; }
-.inp.divrow input { text-align: right; font-size: 13.5px; }
-.inp .unit.lead { border-left: 0; border-right: 1px solid var(--rule); font-family: var(--sans); font-weight: 400; color: var(--muted); }
+.inp input.sym::placeholder { color: #a9b1bd; font-family: var(--sans); font-size: 13px; }
 .seg.small { display: inline-flex; height: 34px; }
 .seg.small button { flex: none; padding: 0 12px; font-size: 13.5px; }
 .actions { display: flex; align-items: center; gap: 12px; padding-top: 14px; flex-wrap: wrap; }
@@ -387,21 +384,16 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
             <div class="row-head"><i>2</i><b>連結標的</b></div>
             <div class="fields" id="symGrid">
                 <div class="field"><label for="sym0">標的 1</label>
-                    <div class="inp"><input type="text" class="sym" id="sym0" placeholder="代號" maxlength="15" spellcheck="false" autocomplete="off"></div>
-                    <div class="inp divrow" title="年化股利率，沒有可留白"><span class="unit lead">股利率</span><input type="number" class="div" id="div0" placeholder="0" step="0.1" min="0" aria-label="標的 1 的年化股利率"><span class="unit">%</span></div></div>
+                    <div class="inp"><input type="text" class="sym" id="sym0" placeholder="代號" maxlength="15" spellcheck="false" autocomplete="off"></div></div>
                 <div class="field"><label for="sym1">標的 2</label>
-                    <div class="inp"><input type="text" class="sym" id="sym1" placeholder="代號" maxlength="15" spellcheck="false" autocomplete="off"></div>
-                    <div class="inp divrow" title="年化股利率，沒有可留白"><span class="unit lead">股利率</span><input type="number" class="div" id="div1" placeholder="0" step="0.1" min="0" aria-label="標的 2 的年化股利率"><span class="unit">%</span></div></div>
+                    <div class="inp"><input type="text" class="sym" id="sym1" placeholder="代號" maxlength="15" spellcheck="false" autocomplete="off"></div></div>
                 <div class="field"><label for="sym2">標的 3</label>
-                    <div class="inp"><input type="text" class="sym" id="sym2" placeholder="代號" maxlength="15" spellcheck="false" autocomplete="off"></div>
-                    <div class="inp divrow" title="年化股利率，沒有可留白"><span class="unit lead">股利率</span><input type="number" class="div" id="div2" placeholder="0" step="0.1" min="0" aria-label="標的 3 的年化股利率"><span class="unit">%</span></div></div>
+                    <div class="inp"><input type="text" class="sym" id="sym2" placeholder="代號" maxlength="15" spellcheck="false" autocomplete="off"></div></div>
                 <div class="field"><label for="sym3">標的 4</label>
-                    <div class="inp"><input type="text" class="sym" id="sym3" placeholder="代號" maxlength="15" spellcheck="false" autocomplete="off"></div>
-                    <div class="inp divrow" title="年化股利率，沒有可留白"><span class="unit lead">股利率</span><input type="number" class="div" id="div3" placeholder="0" step="0.1" min="0" aria-label="標的 4 的年化股利率"><span class="unit">%</span></div></div>
+                    <div class="inp"><input type="text" class="sym" id="sym3" placeholder="代號" maxlength="15" spellcheck="false" autocomplete="off"></div></div>
                 <div class="field"><label for="sym4">標的 5</label>
-                    <div class="inp"><input type="text" class="sym" id="sym4" placeholder="代號" maxlength="15" spellcheck="false" autocomplete="off"></div>
-                    <div class="inp divrow" title="年化股利率，沒有可留白"><span class="unit lead">股利率</span><input type="number" class="div" id="div4" placeholder="0" step="0.1" min="0" aria-label="標的 5 的年化股利率"><span class="unit">%</span></div></div>
-                <input type="hidden" id="symbols" value="TSLA,TSM,NVDA"><input type="hidden" id="divYield" value="0">
+                    <div class="inp"><input type="text" class="sym" id="sym4" placeholder="代號" maxlength="15" spellcheck="false" autocomplete="off"></div></div>
+                <input type="hidden" id="symbols" value="TSLA,TSM,NVDA">
             </div>
         </div>
 
@@ -519,7 +511,7 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
                 <div>
                     <h3>歷史波動度<small id="volPeriod"></small></h3>
                     <div class="tbl-wrap"><table class="data">
-                        <thead><tr><th>標的</th><th class="num">期初價</th><th class="num">股利率</th><th class="num">歷史波動度</th><th class="num">模型採用</th><th></th></tr></thead>
+                        <thead><tr><th>標的</th><th class="num">期初價</th><th class="num">歷史波動度</th><th class="num">模型採用</th><th></th></tr></thead>
                         <tbody id="volBody"></tbody>
                     </table></div>
                     <p class="note">「模型採用」可以直接修改，改完重新計算才會生效。歷史波動度已包含上方的波動度調整；它不含選擇權市場對下跌風險的加價，要貼近市場報價時可把波動度調高。</p>
@@ -547,7 +539,7 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
                     <tr><td class="key">CVaR 條件風險值<small>比 VaR 更差的情境之平均損益</small></td><td class="num" id="cvar99">-</td><td class="num" id="cvar97">-</td><td class="num" id="cvar95">-</td><td class="num" id="cvar90">-</td><td class="num" id="cvar85">-</td></tr>
                 </tbody>
             </table></div>
-            <p class="note">機率與風險值是在風險中立假設下算出的：股價的平均報酬設為無風險利率減股利率，不是對股價走勢的預測。</p>
+            <p class="note">機率與風險值是在風險中立假設下算出的：股價的平均報酬設為無風險利率，不是對股價走勢的預測。</p>
         </div>
         <div class="block" id="sec-greeks" data-toggle="敏感度分析 (Greeks)">
             <h3>敏感度<small>市場參數變動時，理論價值的變動（名目本金的百分比）</small></h3>
@@ -646,7 +638,7 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
     <h4>RISK DISCLOSURE</h4>
     <p style="margin: 0;">本工具的分析數據（包含理論價值、機率與風險指標）是以蒙地卡羅模擬與歷史股價計算，並假設各標的為相關的幾何布朗運動、每年 252 與每月 21 個交易日、未來的波動與相關性和歷史資料一致。結果僅供研究與參考，不代表也不保證未來的市場表現或實際投資收益。</p>
     <ul>
-        <li><b>模型限制：</b>統計模型無法預測極端事件、政治動盪或公司的結構性改變。波動度取自歷史股價，沒有反映選擇權市場的隱含波動度，理論價值可能高於市場的合理價格。股利率與發行機構信用利差未填寫時視為 0。</li>
+        <li><b>模型限制：</b>統計模型無法預測極端事件、政治動盪或公司的結構性改變。波動度取自歷史股價，沒有反映選擇權市場的隱含波動度，理論價值可能高於市場的合理價格。模型未計入股利；發行機構信用利差未填寫時視為 0。</li>
         <li><b>歷史回測：</b>過去的走勢不必然在未來重複發生。</li>
         <li><b>產品風險：</b>FCN 屬高風險結構型商品，可能導致本金重大損失或實物交割。</li>
         <li><b>審慎評估：</b>申購前請詳閱產品說明書與投資人須知，確認自身風險承受能力，並自行負擔投資損益。</li>
@@ -829,31 +821,20 @@ function syncKiField() {
     $('kiPct').disabled = off;
     $('kiWrap').classList.toggle('disabled', off);
 }
-// 連結標的與股利率：畫面上是一格一格的輸入框，另有兩個隱藏欄位（symbols、divYield）存逗號字串，
+// 連結標的：畫面上是一格一格的輸入框，另有一個隱藏欄位 symbols 存逗號字串，
 // 讓參數組合的儲存格式和舊版相同
 function readSymbolBoxes() {
-    const rows = [];
+    const list = [];
     for (let i = 0; i < MAX_SYMBOLS; i++) {
         const sym = $('sym' + i).value.trim().toUpperCase();
-        if (!sym) continue;
-        const raw = $('div' + i).value.trim();
-        rows.push({ sym, div: raw === '' ? 0 : Number(raw) });
+        if (sym && !list.includes(sym)) list.push(sym);      // 空白的格子略過，重複的代號只留第一個
     }
-    return rows;
+    return list;
 }
-function symbolBoxesToHidden() {
-    const rows = readSymbolBoxes();
-    $('symbols').value = rows.map(r => r.sym).join(',');
-    $('divYield').value = rows.map(r => isFinite(r.div) ? r.div : 0).join(',');
-}
+function symbolBoxesToHidden() { $('symbols').value = readSymbolBoxes().join(','); }
 function hiddenToSymbolBoxes() {
     const syms = $('symbols').value.split(/[,，\s]+/).map(x => x.trim().toUpperCase()).filter(Boolean).slice(0, MAX_SYMBOLS);
-    const divs = $('divYield').value.split(/[,，\s]+/).filter(Boolean);
-    for (let i = 0; i < MAX_SYMBOLS; i++) {
-        $('sym' + i).value = syms[i] || '';
-        const v = divs.length === 1 ? divs[0] : divs[i];      // 舊格式：只填一個數字代表套用全部標的
-        $('div' + i).value = (syms[i] && v !== undefined && Number(v) > 0) ? v : '';
-    }
+    for (let i = 0; i < MAX_SYMBOLS; i++) $('sym' + i).value = syms[i] || '';
 }
 
 // 配息週期旁的換算、每期 / 每月的字樣
@@ -939,14 +920,9 @@ function readInputs() {
         if (!isFinite(v)) throw new Error(`請填寫「${label}」`);
         return v;
     };
-    // 連結標的：空白的格子略過，重複的代號只留第一個
-    const symRows = [];
-    readSymbolBoxes().forEach(r => { if (!symRows.some(x => x.sym === r.sym)) symRows.push(r); });
-    const symbols = symRows.map(r => r.sym);
+    const symbols = readSymbolBoxes();
     if (symbols.length === 0) throw new Error('請輸入至少一檔連結標的');
     symbols.forEach(s => { if (!/^[A-Z0-9.:^\-]{1,15}$/.test(s)) throw new Error(`標的代號格式不正確：${s}`); });
-    symRows.forEach(r => { if (!isFinite(r.div) || r.div < 0 || r.div > 50) throw new Error(`${r.sym} 的股利率需為 0 至 50 的數字`); });
-    const divPct = symRows.map(r => r.div);
     symbolBoxesToHidden();
 
     const months = num('months', '天期');
@@ -1059,7 +1035,7 @@ function readInputs() {
     const apiKey = state.user ? state.user.apiKey : '';
     if (!apiKey) throw new Error('找不到 API Key，請重新登入');
 
-    return Object.assign(inp, { rPct, divPct, spreadPct, N, skewPct, years, apiKey });
+    return Object.assign(inp, { rPct, spreadPct, N, skewPct, years, apiKey });
 }
 
 // ============================================================
@@ -1203,7 +1179,7 @@ async function run() {
         const S0 = inp.symbols.map(s => series[s].prices[series[s].prices.length - 1]);
         const params = {
             product: inp.product, symbols: inp.symbols, S0,
-            V, Q: inp.divPct.map(v => v / 100), spread: inp.spreadPct / 100, COR, N: inp.N, D, r: inp.rPct / 100,
+            V, spread: inp.spreadPct / 100, COR, N: inp.N, D, r: inp.rPct / 100,
             totalMonths: inp.months
         };
         if (inp.terms) params.terms = inp.terms;
@@ -1315,7 +1291,6 @@ function renderVolTable() {
         <tr>
             <td class="key">${esc(s)}</td>
             <td class="num">${fmt(params.S0[i])}</td>
-            <td class="num">${fmt(params.Q[i] * 100)}%</td>
             <td class="num">${fmt(calcVols[i] * 100)}%</td>
             <td class="num"><input type="number" class="vol-input${overridden[i] ? ' edited' : ''}" data-symbol="${esc(s)}" value="${fmt(params.V[i] * 100)}" step="0.1" min="0.1" aria-label="${esc(s)} 模型採用的波動度"> %</td>
             <td>${overridden[i] ? `<button type="button" class="linkbtn" data-vol-reset="${esc(s)}">還原</button>` : ''}</td>
@@ -1850,7 +1825,7 @@ function saveDisplay() {
 // ============================================================
 const PRESET_FIELDS = ['productType', 'symbols', 'months', 'coupon', 'couponPeriod', 'strikePct', 'kiPct', 'koPct', 'koStep', 'guaranteedMonths',
     'bonusPct', 'prPct', 'koRebate', 'minCoupon', 'couponStrikePct', 'lcsPct', 'lookbackDays', 'upperKoPct', 'lowerKoPct', 'koEveryMonths', 'koObs', 'ratePct',
-    'riskFreeRate', 'divYield', 'creditSpread', 'simN', 'volSkew', 'chartYears'];
+    'riskFreeRate', 'creditSpread', 'simN', 'volSkew', 'chartYears'];
 const PRESET_SEGS = ['kiType', 'koFreq', 'koMode', 'koType', 'koLast'];
 
 function fillPresetSelect() {
@@ -1888,11 +1863,11 @@ function applyPreset() {
     // 舊的參數組合只有 couponType（Fixed / Floating / Bullet），沒有 productType
     const legacy = { Fixed: 'FCN', Floating: 'DRA', Bullet: 'BULLET' };
     $('productType').value = data.productType || legacy[data.couponType] || 'FCN';
-    // 舊的參數組合沒有股利率與信用利差，套用時視為 0
+    // 舊的參數組合沒有信用利差，套用時視為 0
     PRESET_FIELDS.forEach(id => {
         if (id === 'productType') return;
         if (data[id] !== undefined && data[id] !== null) $(id).value = data[id];
-        else if (id === 'divYield' || id === 'creditSpread') $(id).value = '0';
+        else if (id === 'creditSpread') $(id).value = '0';
         else if (id === 'couponPeriod') $(id).value = '1';      // 舊的參數組合：每月配息，保證期的期數等於月數
     });
     hiddenToSymbolBoxes();
