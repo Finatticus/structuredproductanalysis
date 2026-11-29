@@ -350,9 +350,11 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
                         <option value="BEN">BEN</option>
                         <option value="DCN">DCN</option>
                         <option value="BOOSTER">Booster</option>
-                        <option value="BULLBEAR">BullBear</option>
+                        <option value="BULLBEAR">BullBear（保本 Twinwin）</option>
                         <option value="SHARKFIN">Sharkfin</option>
                         <option value="SUPERBULL">SuperBull</option>
+                        <option value="SUPERBEN">Super BEN（保本）</option>
+                        <option value="TWINWIN">Twinwin（不保本）</option>
                     </select></div></div>
                 <div class="field w2"><label for="symbols">連結標的（逗號分隔，最多 5 檔）</label>
                     <div class="inp"><input type="text" id="symbols" value="TSLA,TSM,NVDA" spellcheck="false" style="text-transform: uppercase;"></div></div>
@@ -362,6 +364,8 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
                     <div class="inp"><input type="number" id="coupon" value="15" step="0.01" min="0"><span class="unit" id="couponUnit">% p.a.</span></div></div>
                 <div class="field" data-for="BEN DCN SHARKFIN SUPERBULL" title="整期一次給付的比率，不是年化。"><label for="bonusPct">紅利率</label>
                     <div class="inp"><input type="number" id="bonusPct" value="5" step="0.1" min="0"><span class="unit">% flat</span></div></div>
+                <div class="field" data-for="SUPERBEN TWINWIN" title="達到 KO 出場時，依持有時間按這個年率計算收益；Super BEN 到期時也用它計算紅利。"><label for="ratePct">年化出場收益</label>
+                    <div class="inp"><input type="number" id="ratePct" value="7" step="0.1" min="0"><span class="unit">% p.a.</span></div></div>
                 <div class="field" data-for="BOOSTER" title="最差標的高於下檔觸發價的漲幅，乘上這個比率作為收益。"><label for="prPct">參與率</label>
                     <div class="inp"><input type="number" id="prPct" value="180" step="1" min="0"><span class="unit">%</span></div></div>
                 <div class="field" data-for="BULLBEAR" title="出界時領取的收益，於到期支付。"><label for="koRebate">出界收益</label>
@@ -374,21 +378,21 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
         <div class="form-row">
             <div class="row-head"><i>2</i><b>價位條件</b></div>
             <div class="fields">
-                <div class="field" data-for="FCN DRA BULLET BEN DCN BOOSTER SUPERBULL"><label for="strikePct">履約價 Strike</label>
+                <div class="field" data-for="FCN DRA BULLET BEN DCN BOOSTER SUPERBULL TWINWIN"><label for="strikePct">履約價 Strike</label>
                     <div class="inp"><input type="number" id="strikePct" value="75" step="0.1" min="1"><span class="unit">%</span></div></div>
                 <div class="field" data-for="BEN DCN" title="到期時最差標的不低於這個價位才有紅利。"><label for="couponStrikePct">紅利基準 Coupon Strike</label>
                     <div class="inp"><input type="number" id="couponStrikePct" value="100" step="0.1" min="0"><span class="unit">%</span></div></div>
                 <div class="field" data-for="BOOSTER" title="Lower Call Strike：最差標的高於這個價位的部分才計算參與收益。"><label for="lcsPct">下檔觸發價 LCS</label>
                     <div class="inp"><input type="number" id="lcsPct" value="100" step="0.1" min="1"><span class="unit">%</span></div></div>
-                <div class="field" data-for="FCN DRA BULLET BEN DCN BOOSTER"><label for="kiPct">下限價 KI</label>
+                <div class="field" data-for="FCN DRA BULLET BEN DCN BOOSTER TWINWIN"><label for="kiPct">下限價 KI</label>
                     <div class="inp" id="kiWrap"><input type="number" id="kiPct" value="60" step="0.1" min="0"><span class="unit">%</span></div></div>
-                <div class="field" data-for="FCN DRA BULLET BEN DCN BOOSTER" title="AKI 每日觀察；EKI 僅到期日觀察；無 KI 時到期低於履約價即交割。"><label>KI 觀察方式</label>
+                <div class="field" data-for="FCN DRA BULLET BEN DCN BOOSTER TWINWIN" title="AKI 每日觀察；EKI 僅到期日觀察；無 KI 時到期低於履約價即交割。"><label>KI 觀察方式</label>
                     <div class="seg" data-seg="kiType">
                         <button type="button" data-value="AKI" class="on">AKI</button>
                         <button type="button" data-value="EKI">EKI</button>
                         <button type="button" data-value="NA">無</button>
                     </div></div>
-                <div class="field" data-for="FCN DRA BULLET" title="期間內不觀察提前出場，不可超過天期。"><label for="guaranteedMonths">保證領息期間</label>
+                <div class="field" data-for="FCN DRA BULLET SUPERBEN" title="期間內不觀察提前出場，不可超過天期。"><label for="guaranteedMonths">保證領息期間</label>
                     <div class="inp" id="gpWrap"><input type="number" id="guaranteedMonths" value="1" min="0" step="1"><span class="unit">個月</span></div></div>
                 <div class="field" data-for="BEN DCN" title="期初價取這段期間內的最低收盤價；期間結束後才開始觀察 KI。填 0 表示不回顧。"><label for="lookbackDays">回顧期間</label>
                     <div class="inp"><input type="number" id="lookbackDays" value="0" min="0" step="1"><span class="unit">交易日</span></div></div>
@@ -402,7 +406,7 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
         <div class="form-row">
             <div class="row-head"><i>3</i><b>出場觀察</b></div>
             <div class="fields">
-                <div class="field" data-for="FCN DRA BULLET SHARKFIN SUPERBULL"><label for="koPct" id="koLabel">提前出場價 KO</label>
+                <div class="field" data-for="FCN DRA BULLET SHARKFIN SUPERBULL SUPERBEN TWINWIN"><label for="koPct" id="koLabel">提前出場價 KO</label>
                     <div class="inp"><input type="number" id="koPct" value="100" step="0.1" min="0"><span class="unit">%</span></div></div>
                 <div class="field" data-for="FCN DRA BULLET" title="以期初價的百分點計，填 -5 表示 105% → 100% → 95%。"><label for="koStep">KO 每月調整</label>
                     <div class="inp"><input type="number" id="koStep" value="0" step="0.1"><span class="unit">百分點</span></div></div>
@@ -411,15 +415,20 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
                         <button type="button" data-value="Early" class="on">提前出場</button>
                         <button type="button" data-value="Maturity">持有到期</button>
                     </div></div>
-                <div class="field" data-for="FCN DRA BULLET BULLBEAR SHARKFIN"><label>觀察頻率</label>
+                <div class="field" data-for="FCN DRA BULLET BULLBEAR SHARKFIN SUPERBEN TWINWIN"><label>觀察頻率</label>
                     <div class="seg" data-seg="koFreq">
                         <button type="button" data-value="Daily" class="on">每日</button>
                         <button type="button" data-value="PeriodEnd">每月</button>
                     </div></div>
-                <div class="field" data-for="FCN DRA BULLET SHARKFIN" title="記憶：各標的曾在觀察日達標即可；不記憶：需同一天全部達標。"><label>達標方式</label>
+                <div class="field" data-for="FCN DRA BULLET SHARKFIN SUPERBEN TWINWIN" title="記憶：各標的曾在觀察日達標即可；不記憶：需同一天全部達標。"><label>達標方式</label>
                     <div class="seg" data-seg="koMode">
                         <button type="button" data-value="Memory" class="on">記憶</button>
                         <button type="button" data-value="Simultaneous">不記憶</button>
+                    </div></div>
+                <div class="field" data-for="SUPERBEN TWINWIN" title="到期日當天是否也觀察 KO。選「否」時，到期一律照到期條件結算。"><label>到期日觀察 KO</label>
+                    <div class="seg" data-seg="koLast">
+                        <button type="button" data-value="No" class="on">否</button>
+                        <button type="button" data-value="Yes">是</button>
                     </div></div>
                 <div class="field" data-for="SUPERBULL" title="每隔幾個月觀察一次是否提前出場。"><label for="koEveryMonths">KO 觀察間隔</label>
                     <div class="inp"><input type="number" id="koEveryMonths" value="3" step="0.5" min="0.5"><span class="unit">個月</span></div></div>
@@ -800,7 +809,7 @@ const PROTECTED = { loss: '本金虧損機率', lossSub: '這個架構到期保�
 const PRODUCT_INFO = {
     FCN: Object.assign({ ko: '提前出場', defaults: FCN_DEFAULTS, note: 'FCN：持有期間每日累計配息，每月支付。' }, DELIVERY),
     DRA: Object.assign({ ko: '提前出場', defaults: FCN_DEFAULTS, note: 'DRA：所有標的都在履約價之上的日子才計息，每月支付。' }, DELIVERY),
-    BULLET: Object.assign({ ko: '提前出場', defaults: FCN_DEFAULTS, note: 'Bullet FCN：只配發一次，不隨持有時間增加。' }, DELIVERY),
+    BULLET: Object.assign({ ko: '提前出場', defaults: FCN_DEFAULTS, note: 'Bullet FCN：只在第一個配息日配發一次，不隨持有時間增加。' }, DELIVERY),
     BEN: Object.assign({ ko: '提前出場', defaults: { months: 1, strikePct: 100, couponStrikePct: 100, kiPct: 90, bonusPct: 5, lookbackDays: 0 },
         note: 'BEN：到期時最差標的不低於紅利基準即有紅利，並可參與上漲；觸及 KI 且低於履約價時以履約價實物交割。' }, DELIVERY),
     DCN: Object.assign({ ko: '提前出場', defaults: { months: 1, strikePct: 100, couponStrikePct: 100, kiPct: 90, bonusPct: 5, lookbackDays: 0 },
@@ -811,6 +820,10 @@ const PRODUCT_INFO = {
         note: 'BullBear：觀察日任一標的碰到上界或下界即出界，領取出界收益；未出界時領取最差標的漲跌幅的絕對值，不低於最小收益。收益一律到期支付。' }, PROTECTED),
     SHARKFIN: Object.assign({ ko: '敲出', defaults: { months: 18, koPct: 80, bonusPct: 5 },
         note: 'Sharkfin：觀察日全部標的都跌到 KO 以下（記憶式不必同一天）即敲出並領取紅利；未敲出時，表現最強的標的下跌多少就領多少，上漲則只領回本金。' }, PROTECTED),
+    SUPERBEN: Object.assign({ ko: '出場', defaults: { months: 24, koPct: 105, ratePct: 7, guaranteedMonths: 3 }, segs: { koFreq: 'PeriodEnd', koMode: 'Memory', koLast: 'No' },
+        note: 'Super BEN：保證期後的觀察日全部標的達到 KO 即出場，領取年化收益 × 持有時間；否則到期領回 100% ＋ 年化收益 × 年數 ± 最差標的漲跌幅，最低 100%。' }, PROTECTED),
+    TWINWIN: Object.assign({ ko: '出場', defaults: { months: 6, strikePct: 100, kiPct: 80, koPct: 100, ratePct: 15 }, segs: { koFreq: 'PeriodEnd', koMode: 'Memory', koLast: 'No', kiType: 'AKI' },
+        note: 'Twinwin：觀察日全部標的達到 KO 即出場，領取年化收益 × 持有時間；否則到期時，沒觸及 KI 領漲跌幅的絕對值，曾觸及 KI 則高於履約價領回本金與漲幅、低於履約價以履約價實物交割。' }, DELIVERY),
     SUPERBULL: { ko: '提前出場', defaults: { months: 6, strikePct: 80, koPct: 80, koEveryMonths: 3, koObs: 1, bonusPct: 10 },
         note: 'SuperBull：指定的觀察日最差標的不低於 KO 即提前出場並領取紅利；否則到期領回「最差標的 ÷ 履約價」。',
         loss: '到期虧損機率', lossSub: '沒有提前出場，且最差標的低於履約價', worst: '造成虧損的標的' }
@@ -826,11 +839,17 @@ function syncProduct(applyDefaults) {
         row.hidden = !any;
         if (any) row.querySelector('.row-head i').textContent = ++n;
     });
-    if (applyDefaults) Object.keys(info.defaults).forEach(id => { $(id).value = info.defaults[id]; });
+    if (applyDefaults) {
+        Object.keys(info.defaults).forEach(id => { $(id).value = info.defaults[id]; });
+        const segs = Object.assign({ kiType: 'AKI', koFreq: 'Daily', koMode: 'Memory', koType: 'Early', koLast: 'No' }, info.segs || {});
+        Object.keys(segs).forEach(k => setSeg(k, segs[k]));
+    }
 
     $('couponLabel').textContent = bullet ? '實質配息率' : '年化配息率';
     $('couponUnit').textContent = bullet ? '% flat' : '% p.a.';
     $('koLabel').textContent = prod === 'SHARKFIN' ? '敲出價 KO' : '提前出場價 KO';
+    document.querySelector('label[for="guaranteedMonths"]').textContent = prod === 'SUPERBEN' ? '保證期間' : '保證領息期間';
+    syncKiField();
     $('formNote').textContent = info.note
         + (FCN_TYPES[prod] ? ' KO 每月調整以期初價的百分點計（-5 表示 105% → 100% → 95%）。' : '')
         + ' 股利率可填一個數字套用全部標的，或依標的順序以逗號分隔（例：0,1.6,0.5）。';
@@ -915,6 +934,23 @@ function readInputs() {
         inp.terms = { ko: inp.koPct / 100, koType: segValue.koType, koFreq: segValue.koFreq, koMode: segValue.koMode, bonus: bonus / 100 };
         inp.levels = [['KO', inp.koPct, 'good']];
         inp.meta = { coupon: `紅利 ${bonus}`, strike: '-', ki: '-', ko: `${inp.koPct}(${segValue.koType},${segValue.koMode},${segValue.koFreq})`, koStep: '-' };
+    } else if (product === 'SUPERBEN' || product === 'TWINWIN') {
+        inp.koPct = pos('koPct', '提前出場價');
+        const rate = nonNeg('ratePct', '年化出場收益');
+        const base = { ko: inp.koPct / 100, koFreq: segValue.koFreq, koMode: segValue.koMode, koLast: segValue.koLast === 'Yes', rate: rate / 100 };
+        const koText = `${inp.koPct}(${segValue.koMode},${segValue.koFreq}${base.koLast ? ',含到期日' : ''})`;
+        if (product === 'SUPERBEN') {
+            const gm = num('guaranteedMonths', '保證領息期間');
+            if (!Number.isInteger(gm) || gm < 0 || gm > months) throw new Error('保證領息期間需為 0 至天期之間的整數月');
+            inp.terms = Object.assign(base, { gMonths: gm });
+            inp.levels = [['KO', inp.koPct, 'good']];
+            inp.meta = { coupon: `年化 ${rate}`, strike: '-', ki: '-', ko: koText, koStep: `保證 ${gm} 月` };
+        } else {
+            readStrike(); readKi();
+            inp.terms = Object.assign(base, { strike: inp.strikePct / 100, kiType: inp.kiType, ki: inp.kiPct / 100 });
+            inp.levels = (inp.koPct !== inp.strikePct ? [['KO', inp.koPct, 'good'], ['Strike', inp.strikePct, 'gold']] : [['KO / Strike', inp.koPct, 'good']]).concat(kiLevel());
+            inp.meta = { coupon: `年化 ${rate}`, strike: String(inp.strikePct), ki: kiText(), ko: koText, koStep: '-' };
+        }
     } else {  // SUPERBULL
         readStrike();
         inp.koPct = pos('koPct', '提前出場價');
@@ -1449,6 +1485,27 @@ function backtestOther(startIndex) {
             pay = 1 + Math.max(0, drop);
             event = drop > 0 ? '未敲出，下跌獲利' : '未敲出，僅領回本金';
         }
+    } else if (prod === 'SUPERBEN' || prod === 'TWINWIN') {
+        const flags = syms.map(() => false);
+        let hit = 0, ki = T.kiType === 'NA';
+        for (let d = 1; d <= D && !hit; d++) {
+            const cur = raw(d);
+            if (prod === 'TWINWIN' && T.kiType === 'AKI' && min(cur) < T.ki) ki = true;
+            if (d < Math.max(1, T.gMonths * DPM) || !isObs(d) || (d === D && !T.koLast)) continue;
+            const now = cur.map(x => x >= T.ko);
+            now.forEach((f, i) => { if (f) flags[i] = true; });
+            if (T.koMode === 'Memory' ? flags.every(Boolean) : now.every(Boolean)) hit = d;
+        }
+        const fin = raw(D), w = min(fin);
+        if (hit) { pay = 1 + T.rate * hit / DPY; days = hit; event = `第 ${hit} 個交易日達到 KO 出場`; }
+        else if (prod === 'SUPERBEN') { pay = Math.max(1, T.rate * D / DPY + w); event = pay > 1 ? '到期領取紅利並參與漲跌' : '到期僅領回本金'; }
+        else {
+            if (T.kiType === 'EKI' && w < T.ki) ki = true;
+            if (T.kiType === 'NA') ki = w < T.strike;
+            if (!ki) { pay = 1 + Math.abs(w - 1); event = '未觸及下限，領取漲跌幅絕對值'; }
+            else if (w >= T.strike) { pay = Math.max(1, w); event = '曾觸及下限，領回本金與漲幅'; }
+            else { pay = w / T.strike; event = `到期實物交割（${worstName(fin)}）`; }
+        }
     } else {  // SUPERBULL
         let hit = 0;
         for (let k = 1; k <= T.koObs && !hit; k++) {
@@ -1700,9 +1757,9 @@ function saveDisplay() {
 // 參數組合
 // ============================================================
 const PRESET_FIELDS = ['productType', 'symbols', 'months', 'coupon', 'strikePct', 'kiPct', 'koPct', 'koStep', 'guaranteedMonths',
-    'bonusPct', 'prPct', 'koRebate', 'minCoupon', 'couponStrikePct', 'lcsPct', 'lookbackDays', 'upperKoPct', 'lowerKoPct', 'koEveryMonths', 'koObs',
+    'bonusPct', 'prPct', 'koRebate', 'minCoupon', 'couponStrikePct', 'lcsPct', 'lookbackDays', 'upperKoPct', 'lowerKoPct', 'koEveryMonths', 'koObs', 'ratePct',
     'riskFreeRate', 'divYield', 'creditSpread', 'simN', 'volSkew', 'chartYears'];
-const PRESET_SEGS = ['kiType', 'koFreq', 'koMode', 'koType'];
+const PRESET_SEGS = ['kiType', 'koFreq', 'koMode', 'koType', 'koLast'];
 
 function fillPresetSelect() {
     const sel = $('presetSelect');
