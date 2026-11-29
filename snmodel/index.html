@@ -502,7 +502,7 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
     <div class="band"><h2><i>03</i>風險與敏感度</h2><span>RISK &amp; GREEKS</span></div>
     <div class="body">
         <div class="block" id="sec-risk" data-toggle="風險分析 (VaR / CVaR)">
-            <h3>風險值<small>以折現後的到期價值相對名目本金計算</small></h3>
+            <h3>風險值<small>以每條模擬路徑最終的損益計算，相對名目本金的百分比，未折現</small></h3>
             <div class="tbl-wrap"><table class="data">
                 <thead><tr><th>信心水準</th><th class="num">99%</th><th class="num">97%</th><th class="num">95%</th><th class="num">90%</th><th class="num">85%</th></tr></thead>
                 <tbody>
@@ -545,8 +545,8 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
                 <div id="worstCol"><h3 id="worstTitle">實物交割的標的</h3><p class="sub">各標的造成交割或虧損的機率，合計等於右上方的機率</p><div class="chart"><canvas id="worstChart"></canvas></div></div>
             </div>
         </div>
-        <div class="block" id="sec-hist" data-toggle="到期價值分布">
-            <h3>到期價值分布</h3><p class="sub">每條模擬路徑折現後的價值（含配息，名目本金 = 100）</p>
+        <div class="block" id="sec-hist" data-toggle="到期損益分布">
+            <h3>到期損益分布</h3><p class="sub" id="payoffSub">每條模擬路徑最後賺或賠多少（含配息，相對名目本金的百分比，未折現）</p>
             <div class="chart"><canvas id="payoffChart"></canvas></div>
         </div>
         <div class="block" id="sec-paths" data-toggle="最差標的模擬路徑">
@@ -810,7 +810,7 @@ const PRODUCT_INFO = {
     BULLBEAR: Object.assign({ ko: '出界', defaults: { months: 18, upperKoPct: 125, lowerKoPct: 75, koRebate: 3, minCoupon: 3 },
         note: 'BullBear：觀察日任一標的碰到上界或下界即出界，領取出界收益；未出界時領取最差標的漲跌幅的絕對值，不低於最小收益。收益一律到期支付。' }, PROTECTED),
     SHARKFIN: Object.assign({ ko: '敲出', defaults: { months: 18, koPct: 80, bonusPct: 5 },
-        note: 'Sharkfin：觀察日全部標的都跌破 KO 即敲出並領取紅利；未敲出時，表現最強的標的下跌多少就領多少，上漲則只領回本金。' }, PROTECTED),
+        note: 'Sharkfin：觀察日全部標的都跌到 KO 以下（記憶式不必同一天）即敲出並領取紅利；未敲出時，表現最強的標的下跌多少就領多少，上漲則只領回本金。' }, PROTECTED),
     SUPERBULL: { ko: '提前出場', defaults: { months: 6, strikePct: 80, koPct: 80, koEveryMonths: 3, koObs: 1, bonusPct: 10 },
         note: 'SuperBull：指定的觀察日最差標的不低於 KO 即提前出場並領取紅利；否則到期領回「最差標的 ÷ 履約價」。',
         loss: '到期虧損機率', lossSub: '沒有提前出場，且最差標的低於履約價', worst: '造成虧損的標的' }
@@ -897,6 +897,7 @@ function readInputs() {
         const lcs = pos('lcsPct', '下檔觸發價');
         readKi();
         const pr = nonNeg('prPct', '參與率');
+        if (pr > 5000) throw new Error('參與率過大');
         inp.terms = { strike: inp.strikePct / 100, lcs: lcs / 100, kiType: inp.kiType, ki: inp.kiPct / 100, pr: pr / 100 };
         inp.levels = [['Strike', inp.strikePct, 'gold']].concat(lcs !== inp.strikePct ? [['LCS', lcs, 'good']] : []).concat(kiLevel());
         inp.meta = { coupon: `參與率 ${pr}`, strike: `${inp.strikePct} / LCS ${lcs}`, ki: kiText(), ko: '-', koStep: '-' };
@@ -909,6 +910,7 @@ function readInputs() {
         inp.meta = { coupon: `出界 ${rebate} / 最小 ${minC}`, strike: '-', ki: '-', ko: `${lower}~${upper}(${segValue.koFreq})`, koStep: '-' };
     } else if (product === 'SHARKFIN') {
         inp.koPct = pos('koPct', '敲出價');
+        if (inp.koPct >= 100) throw new Error('Sharkfin 的敲出價需低於 100%');
         const bonus = nonNeg('bonusPct', '紅利率');
         inp.terms = { ko: inp.koPct / 100, koType: segValue.koType, koFreq: segValue.koFreq, koMode: segValue.koMode, bonus: bonus / 100 };
         inp.levels = [['KO', inp.koPct, 'good']];
@@ -925,6 +927,7 @@ function readInputs() {
     }
 
     const rPct = num('riskFreeRate', '無風險利率');
+    if (rPct < -20 || rPct > 100) throw new Error('無風險利率需介於 -20% 至 100%');
     const N = Math.floor(num('simN', '模擬次數'));
     if (N < 100 || N > 100000) throw new Error('模擬次數需介於 100 至 100,000');
     const divParts = $('divYield').value.split(/[,，\s]+/).filter(Boolean).map(Number);
@@ -976,12 +979,19 @@ const Calc = {
         return out;
     },
     BIAS(p, n) { const ma = Calc.MA(p, n); return p.map((v, i) => ma[i] ? (v - ma[i]) / ma[i] * 100 : null); },
-    RSI(p, n) {                         // 以簡單平均計算 n 日漲跌幅
+    RSI(p, n) {                         // Wilder 平滑，與一般看盤軟體的算法相同
         const out = new Array(p.length).fill(null);
-        for (let i = n; i < p.length; i++) {
-            let g = 0, l = 0;
-            for (let j = i - n + 1; j <= i; j++) { const d = p[j] - p[j - 1]; if (d > 0) g += d; else l -= d; }
-            out[i] = (g + l === 0) ? 50 : 100 * g / (g + l);
+        if (p.length <= n) return out;
+        const val = (g, l) => (g + l === 0) ? 50 : 100 * g / (g + l);
+        let g = 0, l = 0;
+        for (let i = 1; i <= n; i++) { const d = p[i] - p[i - 1]; if (d > 0) g += d; else l -= d; }
+        g /= n; l /= n;
+        out[n] = val(g, l);
+        for (let i = n + 1; i < p.length; i++) {
+            const d = p[i] - p[i - 1];
+            g = (g * (n - 1) + Math.max(d, 0)) / n;
+            l = (l * (n - 1) + Math.max(-d, 0)) / n;
+            out[i] = val(g, l);
         }
         return out;
     },
@@ -1009,6 +1019,15 @@ async function fetchSeries(symbol, outputSize, apiKey) {
     const rows = res.values.map(v => ({ date: String(v.datetime).slice(0, 10), close: parseFloat(v.close), volume: parseFloat(v.volume) }))
         .filter(v => isFinite(v.close) && v.close > 0);
     rows.sort((a, b) => a.date < b.date ? -1 : (a.date > b.date ? 1 : 0));
+    // 交易所當地時間 18 點前，日期為「今天」的那一筆可能是盤中價，不拿來當期初價
+    const tz = res.meta && res.meta.exchange_timezone;
+    if (tz && rows.length > 1) {
+        try {
+            const parts = new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' }).formatToParts(new Date());
+            const get = t => parts.find(x => x.type === t).value;
+            if (rows[rows.length - 1].date === `${get('year')}-${get('month')}-${get('day')}` && parseInt(get('hour'), 10) < 18) rows.pop();
+        } catch (e) { /* 時區無法辨識時照原資料使用 */ }
+    }
     return rows;
 }
 
@@ -1152,7 +1171,7 @@ function renderSummary() {
     const v99 = res.riskResults.VaR99, c99 = res.riskResults.CVaR99;
     rows.push(['極端情境', v99 < 0
         ? `有 1% 的機率損失超過 ${fmt(-v99)}%；在這最差的 1% 情境中，平均損失 ${fmt(-c99)}%。`
-        : `即使是最差的 1% 情境，折現後仍未虧損（${signed(v99)}%）。`]);
+        : `即使是最差的 1% 情境也沒有虧損（${signed(v99)}%）。`]);
 
     if (greeks) {
         rows.push(['對股價與波動的反應', `全部標的同時上漲 1%，理論價值變動 ${signed(greeks.product.delta, 3)}%；波動度全面增加 1 個百分點，變動 ${signed(greeks.product.vega, 3)}%。`]);
@@ -1310,16 +1329,23 @@ function renderSimCharts() {
                       y: { grid: { display: false }, ticks: { font: { family: '"IBM Plex Mono", monospace', size: 13 }, color: C.ink } } } }
     });
 
+    // 到期損益分布：橫軸是每條路徑最終賺賠的百分比（未折現），紅色為虧損
     const h = res.payoffHist;
+    const dec = h.binSize >= 1 ? 0 : (h.binSize * 10 % 1 === 0 ? 1 : 2);
+    const edge = i => h.min + i * h.binSize;
+    const pctText = v => (v > 1e-9 ? '+' : '') + (Math.abs(v) < 1e-9 ? 0 : v).toFixed(dec) + '%';
+    if (isFinite(res.avgNominalReturn)) {
+        $('payoffSub').textContent = `每條模擬路徑最後賺或賠多少（含配息，相對名目本金的百分比，未折現）。平均 ${signed(res.avgNominalReturn)}%。`;
+    }
     replaceChart('payoff', 'payoffChart', {
         type: 'bar',
-        data: { labels: h.probs.map((_, i) => (h.min + i * h.binSize).toFixed(h.binSize < 2 ? 1 : 0)),
-                datasets: [{ data: h.probs, backgroundColor: h.probs.map((_, i) => (h.min + (i + 1) * h.binSize) <= 100 ? C.bad : C.brand), barPercentage: 1, categoryPercentage: 0.96 }] },
+        data: { labels: h.probs.map((_, i) => pctText(edge(i))),
+                datasets: [{ data: h.probs, backgroundColor: h.probs.map((_, i) => edge(i + 1) <= 1e-9 ? C.bad : C.brand), barPercentage: 1, categoryPercentage: 0.96 }] },
         options: { responsive: true, maintainAspectRatio: false,
             plugins: { legend: { display: false }, tooltip: { callbacks: {
-                title: it => { const lo = h.min + it[0].dataIndex * h.binSize; return `價值 ${lo.toFixed(1)} 至 ${(lo + h.binSize).toFixed(1)}`; },
+                title: it => `損益 ${pctText(edge(it[0].dataIndex))} 至 ${pctText(edge(it[0].dataIndex + 1))}`,
                 label: c => `機率 ${c.parsed.y.toFixed(2)}%` } } },
-            scales: { x: { grid: { display: false }, ticks: { maxTicksLimit: 16, maxRotation: 0 }, title: { display: true, text: '折現後價值（紅色為低於名目本金）' } },
+            scales: { x: { grid: { display: false }, ticks: { maxTicksLimit: 16, maxRotation: 0 }, title: { display: true, text: '到期損益（紅色為虧損）' } },
                       y: { beginAtZero: true, title: { display: true, text: '機率 (%)' } } } }
     });
 
@@ -1460,7 +1486,7 @@ function backtestFcn(startIndex) {
             const hit = params.koMode === 'Memory' ? reach.every(Boolean) : cur.every((p, i) => p >= KO[i] + start[i] * ka);
             if (hit) {
                 payoff = 100 * (1 + (bullet ? params.R : accrued / DPY * params.R));
-                days = d; event = `第 ${d} 個交易日提前出場`;
+                days = d; event = d === D ? '到期領回本金' : `第 ${d} 個交易日提前出場`;
                 break;
             }
         }
@@ -1487,7 +1513,7 @@ function rollingStats(sym) {
     const { inp, params } = state.last;
     const all = state.series[sym].prices, allDates = state.dates;
     const holdDays = params.D;
-    const count = Math.min(all.length, inp.years * DPY);
+    const count = Math.min(all.length, inp.years * DPY + holdDays);
     const offset = all.length - count;
     const px = all.slice(offset), dts = allDates.slice(offset);
     const kiRatio = inp.kiPct / 100, strikeRatio = (inp.strikePct || 100) / 100;
@@ -1558,7 +1584,7 @@ function buildStockBlocks() {
         return `
         <div class="stock">
             <div class="stock-head">
-                <h3>${esc(s)}<small>最近 ${inp.years} 年，共 ${st.days} 個交易日</small></h3>
+                <h3>${esc(s)}<small>${state.series[s].prices.length < inp.years * DPY ? `目前只載入 ${state.series[s].prices.length} 個交易日，重新計算才會取得完整的 ${inp.years} 年` : `最近 ${inp.years} 年`}</small></h3>
                 <button type="button" class="linkbtn" data-reset-zoom="${i}">還原縮放</button>
             </div>
             <div class="chart price"><canvas id="stockChart${i}"></canvas></div>
