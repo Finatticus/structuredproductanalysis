@@ -159,6 +159,10 @@ table.data input.vol-input.edited { border-color: var(--bad); color: var(--bad);
 .figs label { display: block; font-size: 12.5px; color: var(--muted); line-height: 1.45; }
 .figs b { display: block; font-family: var(--mono); font-size: 17px; font-weight: 600; color: var(--ink); margin-top: 3px; }
 .figs small { display: block; font-size: 11.5px; color: var(--muted); font-family: var(--mono); }
+.figs.four { grid-template-columns: repeat(4, 1fr); }
+.howto { margin: 18px 0 0; padding: 12px 16px 13px; border: 1px solid var(--rule); border-left: 3px solid var(--brand-deep); }
+.howto b { display: block; font-size: 14px; color: var(--ink-2); margin-bottom: 4px; }
+.howto ol { margin: 0; padding-left: 20px; font-size: 13.5px; line-height: 1.75; color: var(--ink-2); }
 .figs-title { margin: 20px 0 0; font-size: 14.5px; font-weight: 700; color: var(--ink-2); }
 .figs-title small { font-weight: 400; color: var(--muted); font-size: 13px; margin-left: 8px; }
 .toolbar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 16px; }
@@ -213,6 +217,7 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
     .tiles { grid-template-columns: 1fr 1fr; }
     .cols-2, .cols-wide { grid-template-columns: 1fr; }
     .figs { grid-template-columns: repeat(3, 1fr); }
+    .figs.four { grid-template-columns: repeat(2, 1fr); }
     .band { padding: 12px 18px 12px 16px; }
     .band span { display: none; }
     .body { padding: 4px 18px 24px; }
@@ -430,7 +435,7 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
             <div class="fields">
                 <div class="field" data-for="FCN DRA BULLET SHARKFIN SUPERBULL SUPERBEN TWINWIN"><label for="koPct" id="koLabel">提前出場價 KO</label>
                     <div class="inp"><input type="number" id="koPct" value="100" step="0.1" min="0"><span class="unit">%</span></div></div>
-                <div class="field" data-for="FCN DRA BULLET" title="以期初價的百分點計，填 -5 表示 105% → 100% → 95%。"><label for="koStep">KO 每月調整</label>
+                <div class="field" data-for="FCN DRA BULLET" title="以期初價的百分點計，填 -5 表示 105% → 100% → 95%。保證領息期間結束那天第一次觀察用原始 KO 價，之後每期調整一次。"><label for="koStep">KO 每月調整</label>
                     <div class="inp"><input type="number" id="koStep" value="0" step="0.1"><span class="unit">百分點</span></div></div>
                 <div class="field" data-for="SHARKFIN" title="提前出場：敲出當天領回本金與紅利；持有到期：敲出後仍到期才領。"><label>敲出後</label>
                     <div class="seg" data-seg="koType">
@@ -1103,24 +1108,41 @@ const Calc = {
 // ============================================================
 // 股價資料
 // ============================================================
+// 同一檔標的在短時間內重複計算時直接沿用已抓到的資料，不重複呼叫 Twelve Data
+const PRICE_CACHE_MS = 10 * 60 * 1000;
+const priceCache = new Map();           // symbol -> { rows, tz, size, complete, time, key }
+
+// 交易所當地時間 18 點前，日期為「今天」的那一筆可能是盤中價，不拿來當期初價
+function isPartialBar(rows, tz, at) {
+    if (!tz || rows.length < 2) return false;
+    try {
+        const parts = new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' }).formatToParts(at);
+        const get = t => parts.find(x => x.type === t).value;
+        return rows[rows.length - 1].date === `${get('year')}-${get('month')}-${get('day')}` && parseInt(get('hour'), 10) < 18;
+    } catch (e) { return false; }      // 時區無法辨識時照原資料使用
+}
+
 async function fetchSeries(symbol, outputSize, apiKey) {
-    const url = `https://api.twelvedata.com/time_series?symbol=${encodeURIComponent(symbol)}&interval=1day&adjust=splits&outputsize=${outputSize}&apikey=${encodeURIComponent(apiKey)}`;
-    let res;
-    try { res = await fetch(url).then(r => r.json()); }
-    catch (e) { throw new Error(`無法取得 ${symbol} 的股價資料`); }
-    if (!res || !Array.isArray(res.values)) throw new Error(`${symbol} 資料錯誤：${(res && res.message) || '請檢查代號與 API Key'}`);
-    const rows = res.values.map(v => ({ date: String(v.datetime).slice(0, 10), close: parseFloat(v.close), volume: parseFloat(v.volume) }))
-        .filter(v => isFinite(v.close) && v.close > 0);
-    rows.sort((a, b) => a.date < b.date ? -1 : (a.date > b.date ? 1 : 0));
-    // 交易所當地時間 18 點前，日期為「今天」的那一筆可能是盤中價，不拿來當期初價
-    const tz = res.meta && res.meta.exchange_timezone;
-    if (tz && rows.length > 1) {
-        try {
-            const parts = new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' }).formatToParts(new Date());
-            const get = t => parts.find(x => x.type === t).value;
-            if (rows[rows.length - 1].date === `${get('year')}-${get('month')}-${get('day')}` && parseInt(get('hour'), 10) < 18) rows.pop();
-        } catch (e) { /* 時區無法辨識時照原資料使用 */ }
+    const now = Date.now();
+    let hit = priceCache.get(symbol);
+    // 快取要夠新、筆數足夠、同一把 API Key，而且「最後一筆是否為盤中價」的判斷沒有因為時間經過而改變
+    if (hit && (now - hit.time > PRICE_CACHE_MS || hit.key !== apiKey || (hit.size < outputSize && !hit.complete)
+        || isPartialBar(hit.rows, hit.tz, new Date(hit.time)) !== isPartialBar(hit.rows, hit.tz, new Date(now)))) hit = null;
+    if (!hit) {
+        const url = `https://api.twelvedata.com/time_series?symbol=${encodeURIComponent(symbol)}&interval=1day&adjust=splits&outputsize=${outputSize}&apikey=${encodeURIComponent(apiKey)}`;
+        let res;
+        try { res = await fetch(url).then(r => r.json()); }
+        catch (e) { throw new Error(`無法取得 ${symbol} 的股價資料`); }
+        if (!res || !Array.isArray(res.values)) throw new Error(`${symbol} 資料錯誤：${(res && res.message) || '請檢查代號與 API Key'}`);
+        const all = res.values.map(v => ({ date: String(v.datetime).slice(0, 10), close: parseFloat(v.close), volume: parseFloat(v.volume) }))
+            .filter(v => isFinite(v.close) && v.close > 0);
+        all.sort((a, b) => a.date < b.date ? -1 : (a.date > b.date ? 1 : 0));
+        hit = { rows: all, tz: res.meta && res.meta.exchange_timezone, size: outputSize, complete: res.values.length < outputSize, time: now, key: apiKey };
+        priceCache.set(symbol, hit);
     }
+    // 快取的筆數可能比這次需要的多：只取最近 outputSize 筆，結果與直接抓 outputSize 筆相同
+    const rows = hit.rows.slice(-outputSize);
+    if (isPartialBar(rows, hit.tz, new Date(now))) rows.pop();
     return rows;
 }
 
@@ -1450,7 +1472,8 @@ function renderSimCharts() {
     inp.levels.forEach(([label, pctv, color]) => {
         if (isFcn && label === 'KO') {   // FCN 的 KO 價會每月調整
             const dpp = DPM * (params.couponMonths || 1);
-            const koLine = days.map(d => pctv + (d <= 0 ? 0 : Math.floor((d - 1) / dpp)) * params.koStep * 100);
+            const skip = Math.max(0, Math.floor((params.couponType === 'Bullet' ? 0 : params.gMonths * DPM) / dpp) - 1);
+            const koLine = days.map(d => pctv + (d <= 0 ? 0 : Math.max(0, Math.floor((d - 1) / dpp) - skip)) * params.koStep * 100);
             datasets.push(level(label, koLine, C[color], { stepped: 'before' }));
         } else datasets.push(level(label, days.map(() => pctv), C[color]));
     });
@@ -1596,7 +1619,7 @@ function backtestFcn(startIndex) {
         if (alwaysAccrue || d <= minKoDays || allAboveStrike) accrued++;
 
         if (d >= minKoDays && (params.koFreq === 'Daily' || d % DPP === 0)) {
-            const ka = Math.floor((d - 1) / DPP) * params.koStep;
+            const ka = Math.max(0, Math.floor((d - 1) / DPP) - Math.max(0, Math.floor(minKoDays / DPP) - 1)) * params.koStep;
             cur.forEach((p, i) => { if (p >= KO[i] + start[i] * ka) reach[i] = true; });
             const hit = params.koMode === 'Memory' ? reach.every(Boolean) : cur.every((p, i) => p >= KO[i] + start[i] * ka);
             if (hit) {
@@ -1662,18 +1685,12 @@ function rollingStats(sym) {
     }
 
     const cur = px[px.length - 1];
-    let gain = 0, loss = 0;
-    returns.forEach(r => { if (r > 0) gain += r; else loss -= r; });
-    const sd = n > 1 ? stdev(returns) : 0;
     return {
         n, holdDays, days: px.length, first: dts[0], last: n > 0 ? dts[n - 1] : '-',
         winRate: n ? up / n * 100 : null,
         avgRet: n ? mean(returns) * 100 : null,
         maxRet: n ? Math.max(...returns) * 100 : null,
         minRet: n ? Math.min(...returns) * 100 : null,
-        // 年化夏普比率：持有期報酬的平均 ÷ 標準差，再乘上 √(252 ÷ 持有天數)，未扣除無風險利率
-        sharpe: sd > 0 ? mean(returns) / sd * Math.sqrt(DPY / holdDays) : null,
-        profitFactor: n ? (loss > 0 ? gain / loss : Infinity) : null,
         mdd: mdd * 100, mddFrom, mddTo,
         kiProb: n ? touchKI / n * 100 : null,
         strikeProb: n ? belowStrike / n * 100 : null,
@@ -1692,7 +1709,12 @@ function buildStockBlocks() {
     const na = v => v === null || v === undefined;
     const pct = (v, d = 1) => na(v) ? '-' : fmt(v, d) + '%';
 
-    $('stockArea').innerHTML = params.symbols.map((s, i) => {
+    const howto = `<div class="howto"><b>滾動回測怎麼看</b><ol>
+        <li>把最近 ${inp.years} 年的每一個交易日都當成進場日，各自持有 ${params.D} 個交易日（與商品天期 ${params.totalMonths} 個月相同）。</li>
+        <li>每次進場算一筆結果，進場日每天往後滾一天，全部樣本合起來統計。</li>
+        <li>上排是單純持有股票的漲跌${inp.hasStrike ? '；下排把進場價當作期初價，套上這次的 Strike / KI，看歷史上多常跌破' : ''}。</li>
+    </ol></div>`;
+    $('stockArea').innerHTML = howto + params.symbols.map((s, i) => {
         const st = rollingStats(s);
         const noKI = inp.kiType === 'NA';
         const fig = (label, value, cls, small) => `<div><label>${label}</label><b class="${cls || ''}">${value}</b>${small ? `<small>${small}</small>` : ''}</div>`;
@@ -1705,16 +1727,14 @@ function buildStockBlocks() {
             <div class="chart price"><canvas id="stockChart${i}"></canvas></div>
 
             <p class="figs-title">持有 ${params.totalMonths} 個月的滾動回測<small>進場日 ${esc(st.first)} 至 ${esc(st.last)}，共 ${st.n} 個樣本</small></p>
-            <div class="figs">
-                ${fig('上漲機率', pct(st.winRate), na(st.winRate) ? '' : (st.winRate >= 50 ? 'pos' : 'neg'))}
-                ${fig('平均報酬', na(st.avgRet) ? '-' : signed(st.avgRet) + '%', signClass(st.avgRet))}
-                ${fig('最佳 / 最差', na(st.maxRet) ? '-' : `${signed(st.maxRet, 1)}% / ${signed(st.minRet, 1)}%`)}
-                ${fig('夏普比率（年化）', na(st.sharpe) ? '-' : fmt(st.sharpe))}
-                ${fig('獲利因子', na(st.profitFactor) ? '-' : (isFinite(st.profitFactor) ? fmt(st.profitFactor) : '無虧損樣本'))}
+            <div class="figs four">
+                ${fig('上漲機率', pct(st.winRate), na(st.winRate) ? '' : (st.winRate >= 50 ? 'pos' : 'neg'), '期滿時高於進場價的比例')}
+                ${fig('平均報酬', na(st.avgRet) ? '-' : signed(st.avgRet) + '%', signClass(st.avgRet), '全部樣本的平均')}
+                ${fig('最佳 / 最差', na(st.maxRet) ? '-' : `${signed(st.maxRet, 1)}% / ${signed(st.minRet, 1)}%`, '', '單一樣本的最高與最低')}
                 ${fig('最大回撤', fmt(st.mdd, 1) + '%', 'neg', `${esc(st.mddFrom)} 至 ${esc(st.mddTo)}`)}
             </div>
 
-            ${inp.hasStrike ? `<p class="figs-title">以目前的價位條件檢視<small>Strike ${fmt(inp.strikePct, 1)}%${noKI ? '' : `，KI ${fmt(inp.kiPct, 1)}%`}</small></p>
+            ${inp.hasStrike ? `<p class="figs-title">套用這次的價位條件<small>Strike ${fmt(inp.strikePct, 1)}%${noKI ? '' : `，KI ${fmt(inp.kiPct, 1)}%`}</small></p>
             <div class="figs">
                 ${fig('持有期間曾跌破 KI', noKI ? '-' : pct(st.kiProb), 'neg')}
                 ${fig('到期低於 Strike', pct(st.strikeProb), 'neg')}
@@ -1724,7 +1744,7 @@ function buildStockBlocks() {
                 ${fig('收盤低於現價 KI 的天數', noKI ? '-' : `${st.daysBelowKI} 天`, '', noKI ? '' : `占 ${fmt(st.daysBelowKI / st.days * 100, 1)}%`)}
             </div>` : ''}
         </div>`;
-    }).join('') + `<p class="note">滾動回測把期間內每個交易日都當作一次進場、固定持有 ${params.D} 個交易日，樣本之間高度重疊。上漲機率是持有期滿時股價高於進場價的比例；獲利因子是所有樣本的總獲利除以總虧損；夏普比率未扣除無風險利率。</p>`;
+    }).join('') + `<p class="note">樣本每天只差一天、彼此高度重疊，數字用來看歷史上的大致輪廓，不代表未來的機率。最大回撤是回測期間內從高點到低點的最大跌幅，與持有天數無關。</p>`;
 
     renderAllStockCharts();
 }
