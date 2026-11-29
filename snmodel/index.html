@@ -90,6 +90,13 @@ button { cursor: pointer; }
 .seg button { flex: 1; border: 0; border-left: 1px solid var(--rule); background: transparent; padding: 0 3px; font-size: 13.5px; color: var(--ink-2); white-space: nowrap; }
 .seg button:first-child { border-left: 0; }
 .seg button.on { background: var(--brand); color: #fff; font-weight: 600; }
+.seg button.off { background: var(--tint); color: #a9b1bd; cursor: not-allowed; }
+#symGrid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.inp input.sym { text-transform: uppercase; }
+.inp input.sym::placeholder, .inp input.div::placeholder { color: #a9b1bd; }
+.inp.divrow { height: 30px; margin-top: -1px; }
+.inp.divrow input { text-align: right; font-size: 13.5px; }
+.inp .unit.lead { border-left: 0; border-right: 1px solid var(--rule); font-family: var(--sans); font-weight: 400; color: var(--muted); }
 .seg.small { display: inline-flex; height: 34px; }
 .seg.small button { flex: none; padding: 0 12px; font-size: 13.5px; }
 .actions { display: flex; align-items: center; gap: 12px; padding-top: 14px; flex-wrap: wrap; }
@@ -205,6 +212,7 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
     .topbar { position: static; }
     .form-row { grid-template-columns: 1fr; gap: 8px; }
     .fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #symGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .tiles { grid-template-columns: 1fr 1fr; }
     .cols-2, .cols-wide { grid-template-columns: 1fr; }
     .figs { grid-template-columns: repeat(3, 1fr); }
@@ -356,12 +364,12 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
                         <option value="SUPERBEN">Super BEN（保本）</option>
                         <option value="TWINWIN">Twinwin（不保本）</option>
                     </select></div></div>
-                <div class="field w2"><label for="symbols">連結標的（逗號分隔，最多 5 檔）</label>
-                    <div class="inp"><input type="text" id="symbols" value="TSLA,TSM,NVDA" spellcheck="false" style="text-transform: uppercase;"></div></div>
                 <div class="field"><label for="months">天期</label>
                     <div class="inp"><input type="number" id="months" value="6" min="1" max="36" step="1"><span class="unit">個月</span></div></div>
                 <div class="field" data-for="FCN DRA BULLET"><label for="coupon" id="couponLabel">年化配息率</label>
                     <div class="inp"><input type="number" id="coupon" value="15" step="0.01" min="0"><span class="unit" id="couponUnit">% p.a.</span></div></div>
+                <div class="field" data-for="FCN DRA" title="每幾個月配息一次，需能整除天期。配息在每期期末支付；觀察頻率選「每期」時，KO 也在每期期末觀察。"><label for="couponPeriod">配息週期</label>
+                    <div class="inp"><input type="number" id="couponPeriod" value="1" min="1" step="1"><span class="unit">個月</span></div></div>
                 <div class="field" data-for="BEN DCN SHARKFIN SUPERBULL" title="整期一次給付的比率，不是年化。"><label for="bonusPct">紅利率</label>
                     <div class="inp"><input type="number" id="bonusPct" value="5" step="0.1" min="0"><span class="unit">% flat</span></div></div>
                 <div class="field" data-for="SUPERBEN TWINWIN" title="達到 KO 出場時，依持有時間按這個年率計算收益；Super BEN 到期時也用它計算紅利。"><label for="ratePct">年化出場收益</label>
@@ -372,6 +380,28 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
                     <div class="inp"><input type="number" id="koRebate" value="3" step="0.1" min="0"><span class="unit">% flat</span></div></div>
                 <div class="field" data-for="BULLBEAR" title="未出界時的最低收益。"><label for="minCoupon">最小收益</label>
                     <div class="inp"><input type="number" id="minCoupon" value="3" step="0.1" min="0"><span class="unit">% flat</span></div></div>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="row-head"><i>2</i><b>連結標的</b></div>
+            <div class="fields" id="symGrid">
+                <div class="field"><label for="sym0">標的 1</label>
+                    <div class="inp"><input type="text" class="sym" id="sym0" placeholder="代號" maxlength="15" spellcheck="false" autocomplete="off"></div>
+                    <div class="inp divrow" title="年化股利率，沒有可留白"><span class="unit lead">股利率</span><input type="number" class="div" id="div0" placeholder="0" step="0.1" min="0" aria-label="標的 1 的年化股利率"><span class="unit">%</span></div></div>
+                <div class="field"><label for="sym1">標的 2</label>
+                    <div class="inp"><input type="text" class="sym" id="sym1" placeholder="代號" maxlength="15" spellcheck="false" autocomplete="off"></div>
+                    <div class="inp divrow" title="年化股利率，沒有可留白"><span class="unit lead">股利率</span><input type="number" class="div" id="div1" placeholder="0" step="0.1" min="0" aria-label="標的 2 的年化股利率"><span class="unit">%</span></div></div>
+                <div class="field"><label for="sym2">標的 3</label>
+                    <div class="inp"><input type="text" class="sym" id="sym2" placeholder="代號" maxlength="15" spellcheck="false" autocomplete="off"></div>
+                    <div class="inp divrow" title="年化股利率，沒有可留白"><span class="unit lead">股利率</span><input type="number" class="div" id="div2" placeholder="0" step="0.1" min="0" aria-label="標的 3 的年化股利率"><span class="unit">%</span></div></div>
+                <div class="field"><label for="sym3">標的 4</label>
+                    <div class="inp"><input type="text" class="sym" id="sym3" placeholder="代號" maxlength="15" spellcheck="false" autocomplete="off"></div>
+                    <div class="inp divrow" title="年化股利率，沒有可留白"><span class="unit lead">股利率</span><input type="number" class="div" id="div3" placeholder="0" step="0.1" min="0" aria-label="標的 4 的年化股利率"><span class="unit">%</span></div></div>
+                <div class="field"><label for="sym4">標的 5</label>
+                    <div class="inp"><input type="text" class="sym" id="sym4" placeholder="代號" maxlength="15" spellcheck="false" autocomplete="off"></div>
+                    <div class="inp divrow" title="年化股利率，沒有可留白"><span class="unit lead">股利率</span><input type="number" class="div" id="div4" placeholder="0" step="0.1" min="0" aria-label="標的 5 的年化股利率"><span class="unit">%</span></div></div>
+                <input type="hidden" id="symbols" value="TSLA,TSM,NVDA"><input type="hidden" id="divYield" value="0">
             </div>
         </div>
 
@@ -393,7 +423,7 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
                         <button type="button" data-value="NA">無</button>
                     </div></div>
                 <div class="field" data-for="FCN DRA BULLET SUPERBEN" title="期間內不觀察提前出場，不可超過天期。"><label for="guaranteedMonths">保證領息期間</label>
-                    <div class="inp" id="gpWrap"><input type="number" id="guaranteedMonths" value="1" min="0" step="1"><span class="unit">個月</span></div></div>
+                    <div class="inp" id="gpWrap"><input type="number" id="guaranteedMonths" value="1" min="0" step="1"><span class="unit" id="gpUnit">期</span></div></div>
                 <div class="field" data-for="BEN DCN" title="期初價取這段期間內的最低收盤價；期間結束後才開始觀察 KI。填 0 表示不回顧。"><label for="lookbackDays">回顧期間</label>
                     <div class="inp"><input type="number" id="lookbackDays" value="0" min="0" step="1"><span class="unit">交易日</span></div></div>
                 <div class="field" data-for="BULLBEAR"><label for="upperKoPct">上界價格</label>
@@ -420,7 +450,7 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
                         <button type="button" data-value="Daily" class="on">每日</button>
                         <button type="button" data-value="PeriodEnd">每月</button>
                     </div></div>
-                <div class="field" data-for="FCN DRA BULLET SHARKFIN SUPERBEN TWINWIN" title="記憶：各標的曾在觀察日達標即可；不記憶：需同一天全部達標。"><label>達標方式</label>
+                <div class="field" data-for="FCN DRA BULLET SHARKFIN SUPERBEN TWINWIN" title="記憶：各標的曾在觀察日達標即可；不記憶：需同一天全部達標。"><label>是否記憶</label>
                     <div class="seg" data-seg="koMode">
                         <button type="button" data-value="Memory" class="on">記憶</button>
                         <button type="button" data-value="Simultaneous">不記憶</button>
@@ -442,8 +472,6 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
             <div class="fields">
                 <div class="field"><label for="riskFreeRate">無風險利率</label>
                     <div class="inp"><input type="number" id="riskFreeRate" value="5" step="0.1"><span class="unit">%</span></div></div>
-                <div class="field" title="各標的的年化股利率。填一個數字套用到全部標的，或依標的順序以逗號分隔。"><label for="divYield">股利率</label>
-                    <div class="inp"><input type="text" id="divYield" value="0" spellcheck="false" inputmode="decimal"><span class="unit">%</span></div></div>
                 <div class="field" title="發行機構的信用利差，會加在折現率上。"><label for="creditSpread">發行機構信用利差</label>
                     <div class="inp"><input type="number" id="creditSpread" value="0" step="0.1" min="0"><span class="unit">%</span></div></div>
                 <div class="field" title="將歷史波動度整體放大或縮小，例如 10 代表乘以 1.1。"><label for="volSkew">波動度調整</label>
@@ -780,7 +808,7 @@ function setSeg(name, value) {
     const el = document.querySelector(`.seg[data-seg="${name}"]`);
     if (!el) return;
     const btn = Array.from(el.querySelectorAll('button')).find(b => b.dataset.value === String(value));
-    if (!btn) return;
+    if (!btn || btn.classList.contains('off')) return;      // off：這個商品目前不支援的選項
     el.querySelectorAll('button').forEach(b => b.classList.toggle('on', b === btn));
     segValue[name] = btn.dataset.value;
     if (name === 'kiType') syncKiField();
@@ -801,14 +829,51 @@ function syncKiField() {
     $('kiPct').disabled = off;
     $('kiWrap').classList.toggle('disabled', off);
 }
+// 連結標的與股利率：畫面上是一格一格的輸入框，另有兩個隱藏欄位（symbols、divYield）存逗號字串，
+// 讓參數組合的儲存格式和舊版相同
+function readSymbolBoxes() {
+    const rows = [];
+    for (let i = 0; i < MAX_SYMBOLS; i++) {
+        const sym = $('sym' + i).value.trim().toUpperCase();
+        if (!sym) continue;
+        const raw = $('div' + i).value.trim();
+        rows.push({ sym, div: raw === '' ? 0 : Number(raw) });
+    }
+    return rows;
+}
+function symbolBoxesToHidden() {
+    const rows = readSymbolBoxes();
+    $('symbols').value = rows.map(r => r.sym).join(',');
+    $('divYield').value = rows.map(r => isFinite(r.div) ? r.div : 0).join(',');
+}
+function hiddenToSymbolBoxes() {
+    const syms = $('symbols').value.split(/[,，\s]+/).map(x => x.trim().toUpperCase()).filter(Boolean).slice(0, MAX_SYMBOLS);
+    const divs = $('divYield').value.split(/[,，\s]+/).filter(Boolean);
+    for (let i = 0; i < MAX_SYMBOLS; i++) {
+        $('sym' + i).value = syms[i] || '';
+        const v = divs.length === 1 ? divs[0] : divs[i];      // 舊格式：只填一個數字代表套用全部標的
+        $('div' + i).value = (syms[i] && v !== undefined && Number(v) > 0) ? v : '';
+    }
+}
+
+// 配息週期旁的換算、每期 / 每月的字樣
+function syncPeriodUi() {
+    const prod = $('productType').value, fam = !!FCN_TYPES[prod];
+    const period = (prod === 'FCN' || prod === 'DRA') ? (parseInt($('couponPeriod').value, 10) || 1) : 1;
+    const gp = parseInt($('guaranteedMonths').value, 10);
+    $('gpUnit').textContent = !fam ? '個月' : (period > 1 && gp >= 0 ? `期＝${gp * period}個月` : '期');
+    document.querySelector('.seg[data-seg="koFreq"] button[data-value="PeriodEnd"]').textContent = fam ? '每期' : '每月';
+    document.querySelector('label[for="koStep"]').textContent = 'KO 每期調整';
+}
+
 const FCN_TYPES = { FCN: 'Fixed', DRA: 'Floating', BULLET: 'Bullet' };
-const FCN_DEFAULTS = { months: 6, coupon: 15, strikePct: 75, kiPct: 60, koPct: 100, koStep: 0, guaranteedMonths: 1 };
+const FCN_DEFAULTS = { months: 6, coupon: 15, couponPeriod: 1, strikePct: 75, kiPct: 60, koPct: 100, koStep: 0, guaranteedMonths: 1 };
 const DELIVERY = { loss: '實物交割機率', lossSub: '到期時以履約價承接表現最差的標的', worst: '實物交割的標的' };
 const PROTECTED = { loss: '本金虧損機率', lossSub: '這個架構到期保本，不含發行機構信用風險', worst: '' };
 // note：表單下方的一句說明；ko：提前結束的說法；defaults：切換到這個商品時帶入的條件
 const PRODUCT_INFO = {
-    FCN: Object.assign({ ko: '提前出場', defaults: FCN_DEFAULTS, note: 'FCN：持有期間每日累計配息，每月支付。' }, DELIVERY),
-    DRA: Object.assign({ ko: '提前出場', defaults: FCN_DEFAULTS, note: 'DRA：所有標的都在履約價之上的日子才計息，每月支付。' }, DELIVERY),
+    FCN: Object.assign({ ko: '提前出場', defaults: FCN_DEFAULTS, note: 'FCN：持有期間每日累計配息，每期期末支付。' }, DELIVERY),
+    DRA: Object.assign({ ko: '提前出場', defaults: FCN_DEFAULTS, note: 'DRA：所有標的都在履約價之上的日子才計息，每期期末支付。' }, DELIVERY),
     BULLET: Object.assign({ ko: '提前出場', defaults: FCN_DEFAULTS, note: 'Bullet FCN：只在第一個配息日配發一次，不隨持有時間增加。' }, DELIVERY),
     BEN: Object.assign({ ko: '提前出場', defaults: { months: 1, strikePct: 100, couponStrikePct: 100, kiPct: 90, bonusPct: 5, lookbackDays: 0 },
         note: 'BEN：到期時最差標的不低於紅利基準即有紅利，並可參與上漲；觸及 KI 且低於履約價時以履約價實物交割。' }, DELIVERY),
@@ -839,6 +904,12 @@ function syncProduct(applyDefaults) {
         row.hidden = !any;
         if (any) row.querySelector('.row-head i').textContent = ++n;
     });
+    // Super BEN 目前只支援每期觀察
+    const dailyBtn = document.querySelector('.seg[data-seg="koFreq"] button[data-value="Daily"]');
+    const noDaily = prod === 'SUPERBEN';
+    dailyBtn.classList.toggle('off', noDaily);
+    dailyBtn.title = noDaily ? '目前無支援' : '';
+    dailyBtn.setAttribute('aria-disabled', noDaily ? 'true' : 'false');
     if (applyDefaults) {
         Object.keys(info.defaults).forEach(id => { $(id).value = info.defaults[id]; });
         const segs = Object.assign({ kiType: 'AKI', koFreq: 'Daily', koMode: 'Memory', koType: 'Early', koLast: 'No' }, info.segs || {});
@@ -850,9 +921,10 @@ function syncProduct(applyDefaults) {
     $('koLabel').textContent = prod === 'SHARKFIN' ? '敲出價 KO' : '提前出場價 KO';
     document.querySelector('label[for="guaranteedMonths"]').textContent = prod === 'SUPERBEN' ? '保證期間' : '保證領息期間';
     syncKiField();
+    if (noDaily && segValue.koFreq === 'Daily') setSeg('koFreq', 'PeriodEnd');
+    syncPeriodUi();
     $('formNote').textContent = info.note
-        + (FCN_TYPES[prod] ? ' KO 每月調整以期初價的百分點計（-5 表示 105% → 100% → 95%）。' : '')
-        + ' 股利率可填一個數字套用全部標的，或依標的順序以逗號分隔（例：0,1.6,0.5）。';
+        + (FCN_TYPES[prod] ? ' KO 每期調整以期初價的百分點計（-5 表示 105% → 100% → 95%）。' : '');
     const g = $('guaranteedMonths');
     if (bullet) g.value = 1;
     g.disabled = bullet;
@@ -867,10 +939,15 @@ function readInputs() {
         if (!isFinite(v)) throw new Error(`請填寫「${label}」`);
         return v;
     };
-    const symbols = Array.from(new Set($('symbols').value.split(/[,，\s]+/).map(s => s.trim().toUpperCase()).filter(Boolean)));
+    // 連結標的：空白的格子略過，重複的代號只留第一個
+    const symRows = [];
+    readSymbolBoxes().forEach(r => { if (!symRows.some(x => x.sym === r.sym)) symRows.push(r); });
+    const symbols = symRows.map(r => r.sym);
     if (symbols.length === 0) throw new Error('請輸入至少一檔連結標的');
-    if (symbols.length > MAX_SYMBOLS) throw new Error(`連結標的最多 ${MAX_SYMBOLS} 檔`);
     symbols.forEach(s => { if (!/^[A-Z0-9.:^\-]{1,15}$/.test(s)) throw new Error(`標的代號格式不正確：${s}`); });
+    symRows.forEach(r => { if (!isFinite(r.div) || r.div < 0 || r.div > 50) throw new Error(`${r.sym} 的股利率需為 0 至 50 的數字`); });
+    const divPct = symRows.map(r => r.div);
+    symbolBoxesToHidden();
 
     const months = num('months', '天期');
     if (!Number.isInteger(months) || months < 1 || months > 36) throw new Error('天期需為 1 至 36 的整數月');
@@ -894,10 +971,18 @@ function readInputs() {
         readStrike(); readKi();
         inp.koPct = pos('koPct', '提前出場價');
         inp.koStepPct = parseFloat($('koStep').value) || 0;
-        if (Math.abs(inp.koStepPct) > 100 || inp.koPct + inp.koStepPct * (months - 1) <= 0) throw new Error('KO 每月調整幅度過大，最後一個月的 KO 價已小於等於 0');
-        inp.gMonths = product === 'BULLET' ? 1 : num('guaranteedMonths', '保證領息期間');
-        if (!Number.isInteger(inp.gMonths) || inp.gMonths < 0) throw new Error('保證領息期間需為 0 以上的整數月');
-        if (inp.gMonths > months) throw new Error('保證領息期間不可超過天期');
+        // 配息週期：每幾個月為一期，需整除天期；保證領息期間以「期」為單位
+        const period = product === 'BULLET' ? 1 : num('couponPeriod', '配息週期');
+        if (!Number.isInteger(period) || period < 1 || period > months) throw new Error('配息週期需為 1 至天期之間的整數月');
+        if (months % period !== 0) {
+            const ok = []; for (let k = 1; k <= months; k++) if (months % k === 0) ok.push(k);
+            throw new Error(`配息週期需能整除天期：${months} 個月的天期可填 ${ok.join('、')}`);
+        }
+        const gp = product === 'BULLET' ? 1 : num('guaranteedMonths', '保證領息期間');
+        if (!Number.isInteger(gp) || gp < 0) throw new Error('保證領息期間需為 0 以上的整數期');
+        if (gp * period > months) throw new Error(`保證領息期間 ${gp} 期等於 ${gp * period} 個月，已超過天期`);
+        inp.couponMonths = period; inp.gPeriods = gp; inp.gMonths = gp * period;
+        if (Math.abs(inp.koStepPct) > 100 || inp.koPct + inp.koStepPct * (months / period - 1) <= 0) throw new Error('KO 每期調整幅度過大，最後一期的 KO 價已小於等於 0');
         inp.koFreq = segValue.koFreq; inp.koMode = segValue.koMode;
         inp.levels = [['KO', inp.koPct, 'good'], ['Strike', inp.strikePct, 'gold']].concat(kiLevel());
         inp.meta = { coupon: String(inp.couponPct), strike: String(inp.strikePct), ki: kiText(),
@@ -966,10 +1051,6 @@ function readInputs() {
     if (rPct < -20 || rPct > 100) throw new Error('無風險利率需介於 -20% 至 100%');
     const N = Math.floor(num('simN', '模擬次數'));
     if (N < 100 || N > 100000) throw new Error('模擬次數需介於 100 至 100,000');
-    const divParts = $('divYield').value.split(/[,，\s]+/).filter(Boolean).map(Number);
-    if (divParts.some(v => !isFinite(v) || v < 0 || v > 50)) throw new Error('股利率需為 0 至 50 的數字');
-    if (divParts.length > 1 && divParts.length !== symbols.length) throw new Error(`股利率填了 ${divParts.length} 個數字，但連結標的有 ${symbols.length} 檔；請填一個數字或依標的順序逐一填寫`);
-    const divPct = symbols.map((_, i) => divParts.length === 0 ? 0 : (divParts.length === 1 ? divParts[0] : divParts[i]));
     const spreadPct = parseFloat($('creditSpread').value) || 0;
     if (spreadPct < 0 || spreadPct > 50) throw new Error('信用利差需介於 0 至 50%');
     const skewPct = parseFloat($('volSkew').value) || 0;
@@ -1130,7 +1211,7 @@ async function run() {
             KO: S0.map(s => s * inp.koPct / 100),
             AKI: S0.map(s => s * inp.kiPct / 100),
             K: S0.map(s => s * inp.strikePct / 100),
-            R: inp.couponPct / 100, gMonths: inp.gMonths,
+            R: inp.couponPct / 100, gMonths: inp.gMonths, couponMonths: inp.couponMonths,
             koFreq: inp.koFreq, koMode: inp.koMode, kiType: inp.kiType,
             koStep: inp.koStepPct / 100, couponType: inp.couponType
         });
@@ -1393,7 +1474,8 @@ function renderSimCharts() {
     const datasets = paths.map(p => ({ label: '', data: p.map(v => v === null ? null : v * 100), borderColor: 'rgba(47,93,140,0.07)', borderWidth: 1, pointRadius: 0, fill: false, order: 2 }));
     inp.levels.forEach(([label, pctv, color]) => {
         if (isFcn && label === 'KO') {   // FCN 的 KO 價會每月調整
-            const koLine = days.map(d => pctv + (d <= 0 ? 0 : Math.floor((d - 1) / DPM)) * params.koStep * 100);
+            const dpp = DPM * (params.couponMonths || 1);
+            const koLine = days.map(d => pctv + (d <= 0 ? 0 : Math.floor((d - 1) / dpp)) * params.koStep * 100);
             datasets.push(level(label, koLine, C[color], { stepped: 'before' }));
         } else datasets.push(level(label, days.map(() => pctv), C[color]));
     });
@@ -1527,6 +1609,7 @@ function backtestFcn(startIndex) {
     const bullet = params.couponType === 'Bullet';
     const alwaysAccrue = params.couponType === 'Fixed' || bullet;
     const minKoDays = (bullet ? 1 : params.gMonths) * DPM;
+    const DPP = DPM * (params.couponMonths || 1);       // 每個配息期間的交易日數
 
     let kiTouched = params.kiType === 'NA', accrued = 0, days = D, payoff = 0, event = '';
     const reach = new Array(dim).fill(false);
@@ -1537,8 +1620,8 @@ function backtestFcn(startIndex) {
         if (params.kiType === 'AKI' && anyBelowKI) kiTouched = true;
         if (alwaysAccrue || d <= minKoDays || allAboveStrike) accrued++;
 
-        if (d >= minKoDays && (params.koFreq === 'Daily' || d % DPM === 0)) {
-            const ka = Math.floor((d - 1) / DPM) * params.koStep;
+        if (d >= minKoDays && (params.koFreq === 'Daily' || d % DPP === 0)) {
+            const ka = Math.floor((d - 1) / DPP) * params.koStep;
             cur.forEach((p, i) => { if (p >= KO[i] + start[i] * ka) reach[i] = true; });
             const hit = params.koMode === 'Memory' ? reach.every(Boolean) : cur.every((p, i) => p >= KO[i] + start[i] * ka);
             if (hit) {
@@ -1730,10 +1813,19 @@ function renderStockChart(sym, idx) {
 // ============================================================
 // 顯示設定
 // ============================================================
-function loadDisplay() { try { return JSON.parse(localStorage.getItem(DISPLAY_KEY) || '{}') || {}; } catch (e) { return {}; } }
+// 預設不顯示的區塊；使用者在顯示設定勾選後才會出現
+const DISPLAY_DEFAULT_OFF = ['sec-summary'];
+function loadDisplay() {
+    let m;
+    try { m = JSON.parse(localStorage.getItem(DISPLAY_KEY) || '{}') || {}; } catch (e) { m = {}; }
+    // 舊版存下來的設定裡，預設關閉的區塊都被記成「顯示」，第一次載入時回到新的預設
+    if (!m.v2) { DISPLAY_DEFAULT_OFF.forEach(id => { delete m[id]; }); m.v2 = true; }
+    return m;
+}
+function isShown(map, id) { return map[id] === undefined ? !DISPLAY_DEFAULT_OFF.includes(id) : map[id] !== false; }
 function applyDisplay() {
     const hiddenMap = loadDisplay();
-    document.querySelectorAll('[data-toggle]').forEach(el => { el.hidden = hiddenMap[el.id] === false; });
+    document.querySelectorAll('[data-toggle]').forEach(el => { el.hidden = !isShown(hiddenMap, el.id); });
     document.querySelectorAll('[data-group]').forEach(g => {
         g.hidden = Array.from(g.querySelectorAll('[data-toggle]')).every(el => el.hidden);
     });
@@ -1742,11 +1834,11 @@ function applyDisplay() {
 function openDisplay() {
     const map = loadDisplay();
     $('displayOptions').innerHTML = Array.from(document.querySelectorAll('[data-toggle]')).map(el =>
-        `<label><input type="checkbox" data-target="${esc(el.id)}" ${map[el.id] === false ? '' : 'checked'}>${esc(el.dataset.toggle)}</label>`).join('');
+        `<label><input type="checkbox" data-target="${esc(el.id)}" ${isShown(map, el.id) ? 'checked' : ''}>${esc(el.dataset.toggle)}</label>`).join('');
     $('displayModal').hidden = false;
 }
 function saveDisplay() {
-    const map = {};
+    const map = { v2: true };
     $('displayOptions').querySelectorAll('input').forEach(cb => { map[cb.dataset.target] = cb.checked; });
     try { localStorage.setItem(DISPLAY_KEY, JSON.stringify(map)); } catch (e) {}
     $('displayModal').hidden = true;
@@ -1756,7 +1848,7 @@ function saveDisplay() {
 // ============================================================
 // 參數組合
 // ============================================================
-const PRESET_FIELDS = ['productType', 'symbols', 'months', 'coupon', 'strikePct', 'kiPct', 'koPct', 'koStep', 'guaranteedMonths',
+const PRESET_FIELDS = ['productType', 'symbols', 'months', 'coupon', 'couponPeriod', 'strikePct', 'kiPct', 'koPct', 'koStep', 'guaranteedMonths',
     'bonusPct', 'prPct', 'koRebate', 'minCoupon', 'couponStrikePct', 'lcsPct', 'lookbackDays', 'upperKoPct', 'lowerKoPct', 'koEveryMonths', 'koObs', 'ratePct',
     'riskFreeRate', 'divYield', 'creditSpread', 'simN', 'volSkew', 'chartYears'];
 const PRESET_SEGS = ['kiType', 'koFreq', 'koMode', 'koType', 'koLast'];
@@ -1776,6 +1868,7 @@ async function savePreset() {
     const name = (prompt('請輸入這組條件的名稱（例如：保守型 TSLA）') || '').trim();
     if (!name) return;
     const data = {};
+    symbolBoxesToHidden();
     PRESET_FIELDS.forEach(id => data[id] = $(id).value);
     PRESET_SEGS.forEach(k => data[k] = segValue[k]);
     const btn = $('presetSaveNew');
@@ -1800,7 +1893,9 @@ function applyPreset() {
         if (id === 'productType') return;
         if (data[id] !== undefined && data[id] !== null) $(id).value = data[id];
         else if (id === 'divYield' || id === 'creditSpread') $(id).value = '0';
+        else if (id === 'couponPeriod') $(id).value = '1';      // 舊的參數組合：每月配息，保證期的期數等於月數
     });
+    hiddenToSymbolBoxes();
     PRESET_SEGS.forEach(k => { if (data[k] !== undefined) setSeg(k, data[k]); });
     syncProduct(false);
     setStatus(`已套用「${p.name}」`);
@@ -1956,6 +2051,8 @@ function init() {
     $('logoutBtn').addEventListener('click', handleLogout);
 
     $('productType').addEventListener('change', () => syncProduct(true));
+    ['couponPeriod', 'guaranteedMonths'].forEach(id => $(id).addEventListener('input', syncPeriodUi));
+    hiddenToSymbolBoxes();
     $('runBtn').addEventListener('click', run);
     $('displayBtn').addEventListener('click', openDisplay);
     $('displayCancel').addEventListener('click', () => { $('displayModal').hidden = true; });
