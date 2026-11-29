@@ -59,6 +59,8 @@ button { cursor: pointer; }
 .band { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; background: var(--brand-tint); border-left: 4px solid var(--brand); border-bottom: 1px solid var(--brand-line); padding: 13px 34px 13px 30px; }
 .band h2 { margin: 0; font-family: var(--serif); font-size: 21px; color: var(--brand-ink); font-weight: 700; }
 .band h2 i { font-family: var(--mono); font-style: normal; font-size: 14px; font-weight: 600; color: var(--gold); margin-right: 12px; }
+.band h2 small em { font-style: normal; font-weight: 700; color: var(--bad); }
+#kiWrap.disabled input { color: transparent; }
 .band h2 small { font-family: var(--sans); font-size: 12.5px; font-weight: 400; color: var(--muted); margin-left: 12px; letter-spacing: 0; }
 .band span { font-size: 12px; letter-spacing: .18em; color: var(--muted); white-space: nowrap; }
 .body { padding: 8px 34px 26px; }
@@ -354,7 +356,7 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
 
 <!-- 01 輸入條件 -->
 <section class="sheet">
-    <div class="band"><h2><i>01</i>輸入條件<small>（FCN / DRA / Bullet FCN / BEN / DCN 支援反求 Coupon / Bonus 等條件）</small></h2><span>INPUTS</span></div>
+    <div class="band"><h2><i>01</i>輸入條件<small>（FCN / DRA / Bullet FCN / BEN / DCN 支援反求<em>其他</em>條件）</small></h2><span>INPUTS</span></div>
     <div class="body" id="inputForm">
         <div class="form-row">
             <div class="row-head"><i>1</i><b>商品</b></div>
@@ -495,9 +497,9 @@ textarea.plain { width: 100%; height: 110px; border: 1px solid var(--rule); padd
         <p class="form-note" id="formNote"></p>
 
         <div class="actions">
+            <button type="button" class="btn" id="runBtn">開始計算</button>
             <label class="solve-pick" for="solveField" title="理論價值：照填入的條件算出理論價值。選其他欄位：改填目標理論價值，反求出那個欄位應該是多少。">反求欄位
                 <select id="solveField"><option value="value">理論價值</option></select></label>
-            <button type="button" class="btn" id="runBtn">開始計算</button>
             <button type="button" class="btn ghost" id="displayBtn">顯示設定</button>
             <span class="status" id="runStatus"></span>
         </div>
@@ -867,17 +869,22 @@ const FCN_TYPES = { FCN: 'Fixed', DRA: 'Floating', BULLET: 'Bullet' };
 // 反求：填目標理論價值，算出某一個條件。各商品可以反求的欄位：
 const SOLVE_OPTIONS = {
     FCN: ['coupon', 'strike', 'ki'], DRA: ['coupon', 'strike', 'ki'], BULLET: ['coupon', 'strike', 'ki', 'ko'],
-    BEN: ['bonus', 'strike', 'ki', 'couponStrike'], DCN: ['bonus', 'strike', 'ki', 'couponStrike']
+    BEN: ['bonus', 'strike', 'ki', 'couponStrike', 'strikeCs'], DCN: ['bonus', 'strike', 'ki', 'couponStrike', 'strikeCs']
 };
-// box：表單上要收起來的那一格；input：對應的輸入框；hold：送出時暫時填入的佔位值（伺服器會換成反求的結果）
+// boxes：表單上要收起來的格子；inputs：對應的輸入框；hold：送出時暫時填入的佔位值（伺服器會換成反求的結果）
+// slow：需要反覆模擬、計算時間明顯較長的欄位，開始計算前會先詢問
 const SOLVE_UI = {
-    coupon: { name: '配息率', box: 'couponField', input: 'coupon', hold: 0 },
-    bonus: { name: '紅利率', box: 'bonusField', input: 'bonusPct', hold: 0 },
-    strike: { name: '履約價', box: 'strikeField', input: 'strikePct', hold: 1000 },
-    ki: { name: '下限價', box: 'kiField', input: 'kiPct', hold: 0 },
-    ko: { name: '提前出場價', box: 'koField', input: 'koPct', hold: 1000 },
-    couponStrike: { name: '紅利基準', box: 'couponStrikeField', input: 'couponStrikePct', hold: 100 }
+    coupon: { name: '配息率', boxes: ['couponField'], inputs: ['coupon'], hold: 0 },
+    bonus: { name: '紅利率', boxes: ['bonusField'], inputs: ['bonusPct'], hold: 0 },
+    strike: { name: '履約價', boxes: ['strikeField'], inputs: ['strikePct'], hold: 1000, slow: true },
+    ki: { name: '下限價', boxes: ['kiField'], inputs: ['kiPct'], hold: 0, slow: true },
+    ko: { name: '提前出場價', boxes: ['koField'], inputs: ['koPct'], hold: 1000, slow: true },
+    couponStrike: { name: '紅利基準', boxes: ['couponStrikeField'], inputs: ['couponStrikePct'], hold: 100, slow: true },
+    // 履約價和紅利基準設成同一個數字，一起反求
+    strikeCs: { name: '履約價＋紅利基準', boxes: ['strikeField', 'couponStrikeField'], inputs: ['strikePct', 'couponStrikePct'], hold: 1000, slow: true }
 };
+// 把同一個數值填進這個反求欄位對應的所有輸入框
+const solveOverride = (field, value) => { const o = {}; SOLVE_UI[field].inputs.forEach(id => { o[id] = value; }); return o; };
 // 目前要反求的欄位；算理論價值時回傳 null
 function solveField(prod) {
     const v = $('solveField').value;
@@ -896,7 +903,7 @@ function fillSolveOptions(prod) {
 function syncSolveUi() {
     const field = solveField($('productType').value);
     $('targetField').hidden = !field;
-    if (field) $(SOLVE_UI[field].box).hidden = true;
+    if (field) SOLVE_UI[field].boxes.forEach(id => { $(id).hidden = true; });
 }
 
 const FCN_DEFAULTS = { months: 6, coupon: 15, couponPeriod: 1, strikePct: 75, kiPct: 60, koPct: 100, koStep: 0, guaranteedMonths: 1 };
@@ -973,7 +980,7 @@ function readInputs(override) {
     const prod0 = $('productType').value, field0 = solveField(prod0);
     if (field0 === 'ki' && segValue.kiType === 'NA') throw new Error('KI 觀察方式選「無」時不能反求下限價');
     // 反求時那一格還沒有數字，先放佔位值讓其餘檢查照常進行
-    const ov = override || (field0 ? { [SOLVE_UI[field0].input]: SOLVE_UI[field0].hold } : null);
+    const ov = override || (field0 ? solveOverride(field0, SOLVE_UI[field0].hold) : null);
     const isOv = id => !!ov && Object.prototype.hasOwnProperty.call(ov, id);
     const num = (id, label) => {
         if (isOv(id)) return ov[id];
@@ -1231,6 +1238,12 @@ async function run() {
     const btn = $('runBtn');
     let inp;
     try { inp = readInputs(); } catch (e) { setStatus(e.message, true); return; }
+    // 價位類的反求要反覆模擬，時間明顯較長，先讓使用者確認
+    if (inp.solve && SOLVE_UI[inp.solve.field].slow
+        && !window.confirm(`反求「${SOLVE_UI[inp.solve.field].name}」需要反覆模擬，計算時間約為一般計算的 3 到 7 倍。\n\n確定要開始計算嗎？`)) {
+        setStatus('已取消計算');
+        return;
+    }
 
     btn.disabled = true; btn.textContent = '計算中';
     setStatus('正在取得股價資料');
@@ -1289,7 +1302,7 @@ async function run() {
         // 反求：把算出來的條件帶回去重建一次輸入與參數，後面的圖表與歷史回測都用這個結果
         const solved = (inp.solve && r.solved && SOLVE_UI[r.solved.field]) ? r.solved : null;
         if (solved) {
-            inp = readInputs({ [SOLVE_UI[solved.field].input]: solved.value * 100 });
+            inp = readInputs(solveOverride(solved.field, solved.value * 100));
             params = buildParams(inp);
         }
         state.series = series; state.dates = dates;
