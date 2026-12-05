@@ -26,7 +26,7 @@
 
 ### 0.2 前置檢查
 
-1. 用系統時間確認今天日期、星期與現在時間。報告日期 D ＝ 觸發排程的那個平日（第八節）。**現在早於 14:50，代表是前一天漏跑的補跑：不產出，回報「午報略過（補跑時間不對）」。**（排程 15:00 開始準備，時間界線仍是 15:30，見第三節「午報分兩段」。）
+1. 照 RULES.md 步驟 0 第 2 項確認台北日期與時間；D ＝觸發排程的平日（第八節）。**現在早於 14:50，代表是前一天漏跑的補跑：不產出，回報「午報略過（補跑時間不對）」。**（排程 15:00 開始準備，時間界線仍是 15:30，見第三節「午報分兩段」。）
 2. 確認 D 台股有開市（RULES.md 4.7「休市判斷」）；休市就不出午報，直接回報「台股休市，午報略過」。
 3. **上鎖：** 在 `C:\Users\User\Desktop\news` 執行 `python daily/tools/runlock.py acquire pm`。印出 BUSY 代表早報還在執行：改跑 `python daily/tools/runlock.py wait pm`（每次最多等 9 分鐘），最多 5 次；還是 BUSY 就停止並回報。上鎖後，之後不論發布成功或中途停止，最後都要執行 `python daily/tools/runlock.py release pm`。
    接著執行 `python daily/tools/runlock.py stash pm`：前一次中斷留下的未 commit 殘檔（含已 add 未 commit 的、規則檔與 `daily/tools/` 的改動、沒做完的 rebase）會存到 `_research/interrupted/`，再還原成最新 commit。印出 STASHED 時在回報寫一句「前一次中斷的殘檔已收存到 …」，照常產出（週報會在流程檢討裡記錄）；訊息裡有「還原後仍有殘檔」就停止並回報。然後 `git status`、`git pull --rebase --autostash origin main`。

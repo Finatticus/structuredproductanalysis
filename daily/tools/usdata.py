@@ -253,8 +253,14 @@ def rowday(sym, name, cutoff, yld):
     bars, note = completed(meta, bars, cutoff)
     if len(bars) < 2:
         return f"| {name} | {sym} | 查無 | | | | | {note or '資料不足'} |"
+    if is_us(meta):  # Yahoo 偶爾在美股假日留一筆（例如 ^VIX 11/26），週漲跌數 5 個交易日時要跳過
+        bars = [b for b in bars if b["date"].isoformat() not in US_HOLIDAYS] or bars
+        if len(bars) < 2:
+            return f"| {name} | {sym} | 查無 | | | | | 資料不足 |"
     last, prev = bars[-1], bars[-2]
     wk = bars[-6] if len(bars) >= 6 else None
+    if wk and wk["date"] != last["date"] - timedelta(days=7):
+        note = (note + "；" if note else "") + f"週漲跌比較日 {wk['date']:%m/%d}（5 個交易日前）"
     yb = next((b for b in reversed(bars) if b["date"].year < last["date"].year), None)
     xtz = timezone(timedelta(seconds=meta.get("gmtoffset", 0)))
     exp, close_t = expected_date(meta, cutoff)

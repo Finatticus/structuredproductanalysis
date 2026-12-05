@@ -9,7 +9,7 @@
 ## 〇、開始前（必做）
 
 1. 讀本檔全文，以及 RULES.md 的：一、最高原則；4.3 立場與機率；4.6 常見錯誤；4.7 分析方法細則（含口徑固定）；5.1 版面原則；5.5 專題與視覺工具；5.7 行事曆；5.8 新聞卡片格式；5.9 HTML 與 class 規格（含手機檢查）；第六節寫作標準；步驟 5 查核、步驟 6 發布。讀 `daily/state/lessons.md` 全文。Read 顯示 PARTIAL 時用 offset 讀完。
-2. **確認日期與時間：** 報告日期 D＝觸發排程的那個週六。**現在不是週六、早於週六 09:20、或已晚於週六 20:00：不產出**，回報「週報略過」。不補做過去的週報。
+2. **確認日期與時間（`TZ=CST-8 date`）：** 報告日期 D＝觸發排程的那個週六。**現在不是週六、早於週六 09:20、或已晚於週六 20:00：不產出**，回報「週報略過」。不補做過去的週報。
 3. **上鎖與同步：** `python daily/tools/runlock.py wait wk`（最多等 9 分鐘，仍 BUSY 就停止回報），最後一定 `release wk`。接著執行 `python daily/tools/runlock.py stash wk`：前一次中斷留下的未 commit 殘檔（含已 add 未 commit 的、規則檔與 `daily/tools/` 的改動、沒做完的 rebase）會存到 `_research/interrupted/`，再還原成最新 commit。印出 STASHED 時在回報寫一句「前一次中斷的殘檔已收存到 …」，照常產出（週報會在流程檢討裡記錄）；訊息裡有「還原後仍有殘檔」就停止並回報。然後 `git status`、`git pull --rebase --autostash origin main`。防重複只認已 commit 的：`git ls-files daily/reports/D-wk.html` 有輸出或 `reports.js` 已有 D 的週報：停止，回報「已產出」；停止前先看 `git status -sb`：有 ahead（已 commit 但上次 push 失敗），就先 `git pull --rebase` 再 push，並用 curl 確認網址 200，然後才回報「已產出（補推送）」。stash 的輸出不是 CLEAN 或 STASHED 開頭（例如指令出錯），也停止並回報。
 4. 讀 `daily/state/view-log.md` 本週所有節（週一早報到週五午報）；讀最近一份早報與最近一份午報的觀點頁（用 Grep 找「情境」「翻轉條件」只讀那幾段）；讀最近一份週報（`reports/*-wk.html`，第一份沒有）的「下週展望」與隱藏區塊的「規則檢視」，本週成績單要檢驗它的判斷，也要追蹤上週建議的處理結果。讀 `daily/state/changelog.md` 本週的條目。`RULES.md`、`RULES-PM.md` 全文只交給 AI 自我檢討子代理讀（規則檢視要用）；主筆到第八節真的要改時，才讀要改的那幾節。
 
