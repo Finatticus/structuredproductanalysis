@@ -1527,3 +1527,14 @@ mark.stop-todo { background: var(--mark); color: var(--ink); padding: 1px 3px; m
   .days .day { border-bottom: 1px solid #bbb; }
   .days .day .day-side { position: static; background: none; }
 }
+
+/* ============ 行李：AI 依行程建議 ============ */
+.pk-item:has(+ .pk-why) { border-bottom: 0; padding-bottom: 0; }
+.pk-why { margin: 0; padding: 0 0 8px 46px; border-bottom: 1px solid var(--line); font-size: .76rem; line-height: 1.5; color: var(--muted); }
+@media (max-width: 720px) { .pk-why { padding-left: 50px; } }
+.pk-ai-wait { margin: 18px 0 26px; color: var(--ink-2); }
+.pk-ai-list { border-top: 1px solid var(--line); }
+.pk-ai-list label { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 12px; align-items: start; padding: 11px 2px; border-bottom: 1px solid var(--line); cursor: pointer; }
+.pk-ai-list input { width: 18px; height: 18px; margin: 3px 0 0; accent-color: var(--primary); }
+.pk-ai-list b { display: block; font-weight: 500; }
+.pk-ai-list small { display: block; color: var(--muted); font-size: .8rem; line-height: 1.5; }

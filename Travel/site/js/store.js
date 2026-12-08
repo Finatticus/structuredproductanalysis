@@ -295,7 +295,7 @@
   // ---------- 連線細節 ----------
   async function callOnce(action, payload) {
     const ctrl = new AbortController();
-    const timer = setTimeout(() => ctrl.abort(), ['save', 'importImages', 'checkLinks'].includes(action) ? 90000 : 30000);
+    const timer = setTimeout(() => ctrl.abort(), ['save', 'importImages', 'checkLinks', 'packAI'].includes(action) ? 90000 : 30000);
     let res, text;
     try {
       res = await fetch(Store.gasUrl(), {

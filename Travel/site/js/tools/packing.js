@@ -133,6 +133,64 @@
     return [...map.values()];
   }
 
+  // ---------- AI 依行程建議（由 Apps Script 呼叫 Claude，金鑰不在網站裡） ----------
+  const AI = '__ai';
+  const aiCard = () => `<label class="pk-tpl pk-ai"><input type="checkbox" value="${AI}"><b>AI 依行程建議</b>
+    <small>看過你每天的行程和備註，補上特別需要的東西。會把這些內容傳給 Claude，每次約台幣 2–3 元</small></label>`;
+  /** 給 AI 看的行程文字：不含訂位代號、金額、電話、訂位備註 */
+  function tripText(t, clim) {
+    const R = TA.rich;
+    const out = [`旅程：${t.title}`, `日期：${t.startDate || '未定'} 到 ${t.endDate || '未定'}，共 ${UI.nDays(t) || 1} 天`,
+      `國家：${(t.countries || []).join('、')}`];
+    if (clim?.list.length) out.push(`去年同期氣溫：${clim.list.map(c => `${c.name} ${c.min}–${c.max}°C`).join('、')}`);
+    for (const b of t.bookings || []) {
+      if (b.type === 'flight') out.push(`航班：${[b.airline, b.from && b.to ? `${b.from} 到 ${b.to}` : '', b.bag && `行李額度 ${b.bag}`].filter(Boolean).join('，')}`);
+      if (b.type === 'car') out.push('有租車自駕');
+      if (b.type === 'ticket' && b.name) out.push(`門票／活動：${b.name}${b.when ? `（${b.when.slice(0, 10)}）` : ''}`);
+    }
+    (t.days || []).forEach((d, i) => {
+      out.push('', `D${i + 1} ${d.date || ''} ${d.title || ''}`.trimEnd());
+      (d.stops || []).forEach(p => p.name && out.push(`- ${p.time ? p.time + ' ' : ''}${p.name}`));
+      // 換行和清單項目之間補空白，文字才不會黏在一起
+      const note = R.textOf(String(d.notes || '').replace(/<(br|\/p|\/li|\/h\d|\/tr|\/td)[^>]*>/gi, ' $&'));
+      if (note) out.push(`備註：${note}`);
+    });
+    return out.join('\n');
+  }
+  /** 打開對話框等 AI 回答，勾選後加入；中途關掉就不會加 */
+  function askAI(t, clim, onAdd) {
+    const m = U.modal('<div id="pk-ai-body"></div>', { title: 'AI 依行程建議' });
+    const body = U.$('#pk-ai-body', m.el);
+    const run = async () => {
+      body.innerHTML = '<p class="pk-ai-wait" role="status">正在看你的行程，大約 10–40 秒…</p>';
+      let list;
+      try {
+        const r = await S.call('packAI', { trip: tripText(t, clim), have: t.packing.items.map(i => i.name) });
+        const have = new Set(t.packing.items.map(i => i.name));
+        list = (r.items || []).map(x => ({ ...x, name: String(x.name || '').trim(), why: String(x.why || '').trim() }))
+          .filter(x => x.name && !have.has(x.name) && have.add(x.name));
+      } catch (e) {
+        if (!body.isConnected) return;
+        const msg = /未知動作/.test(e.message) ? '雲端程式還是舊版，請先更新 Code.gs 並重新部署（步驟在「設定 → 網站說明 → 行李打包清單」）' : e.message.replace(/^(Error:\s*)+/, '');
+        body.innerHTML = `<p>${E(msg)}</p><div class="modal-actions"><button class="btn ghost" data-close>關閉</button><button class="btn primary" id="pk-ai-retry">再試一次</button></div>`;
+        U.$('#pk-ai-retry', body).onclick = run;
+        return;
+      }
+      if (!body.isConnected) return;
+      if (!list.length) { body.innerHTML = '<p>看完行程，目前的清單已經夠用，沒有要補的。</p><div class="modal-actions"><button class="btn primary" data-close>好</button></div>'; return; }
+      body.innerHTML = `<p class="hint">不需要的取消勾選。AI 可能會看錯，入境規定請以出發須知和官方公告為準。</p>
+        <div class="pk-ai-list">${list.map((x, i) => `<label><input type="checkbox" value="${i}" checked><span><b>${E(x.name)}${x.qty > 1 ? ` × ${+x.qty}` : ''}</b><small>${E(x.why)}</small></span></label>`).join('')}</div>
+        <div class="modal-actions"><button class="btn ghost" data-close>取消</button><button class="btn primary" id="pk-ai-ok">加入清單</button></div>`;
+      U.$('#pk-ai-ok', body).onclick = () => {
+        const add = U.$$('input:checked', body).map(i => list[+i.value]).map(x => ({
+          id: U.uid('k'), name: x.name, cat: CATS.includes(x.cat) ? x.cat : '其他', bag: MUST_CARRY.test(x.name) ? 'carry' : (x.bag in BAGS ? x.bag : ''),
+          qty: Math.min(99, Math.max(1, Math.round(+x.qty) || 1)), done: false, back: false, from: 'AI', why: x.why }));
+        m.close(); if (add.length) onAdd(add);
+      };
+    };
+    run();
+  }
+
   // ---------- 出發須知 ----------
   function tzRow(ctry, t) {
     const tz = ctry && TA.countries.tzFor(ctry, t.cities);
@@ -207,7 +265,7 @@
           const auto = tp.rule === 'always' || reasons[tp.rule];
           return `<label class="pk-tpl"><input type="checkbox" value="${tp.id}" ${auto ? 'checked' : ''} ${tp.rule === 'always' ? 'disabled' : ''}>
             <b>${E(tp.name)}</b><small>${tp.rule === 'always' ? '每次都套用' : reasons[tp.rule] ? '建議：' + E(reasons[tp.rule]) : `${tp.items.length} 項`}</small></label>`;
-        }).join('')}</div>
+        }).join('')}${aiCard()}</div>
         <p class="hint">另外會依目的地自動加入入境文件與轉接頭。</p>
         <div class="add-row"><button class="btn primary" data-act="gen">產生清單</button><a class="btn ghost" href="#/tool/packing/templates">管理模板</a></div>
       </section>`;
@@ -245,11 +303,12 @@
               <div class="pk-qty"><button data-act="minus" aria-label="減少">−</button><span>${x.qty}</span><button data-act="plus" aria-label="增加">+</button></div>
               <button class="pk-bag b-${x.bag || 'none'}" data-act="bag" title="切換隨身／託運">${BAGS[x.bag || '']}</button>
               <button class="icon-btn pk-del" data-act="del" title="移除">${UI.icon('x', 14)}</button>
-            </div>${MUST_CARRY.test(x.name) ? '<p class="pk-warn">鋰電池類禁止託運，請放隨身行李</p>' : ''}`).join('')}
+            </div>${x.why ? `<p class="pk-why">${E(x.why)}</p>` : ''}${MUST_CARRY.test(x.name) ? '<p class="pk-warn">鋰電池類禁止託運，請放隨身行李</p>' : ''}`).join('')}
           </div>`;
         }).join('')}
         ${onlyLeft && items.every(x => x[key]) ? '<p class="empty-box">全部完成了，一路順風。</p>' : ''}
         <div class="add-row pk-tools">
+          <button class="btn sm ghost" data-act="ai">AI 依行程建議</button>
           <button class="btn sm ghost" data-act="more">加入其他模板</button>
           <button class="btn sm ghost" data-act="reset">清除${key === 'back' ? '回程' : '去程'}勾選</button>
           <button class="btn sm ghost" data-act="remove">刪除整份清單</button>
@@ -268,6 +327,7 @@
     climate(t).then(c => { clim = c; safePaint(); });
     bindConverter(el);
 
+    const addFromAI = () => askAI(t, clim, add => { t.packing.items.push(...add); S.upsert(t); paint(); U.toast(`加入了 ${add.length} 項`); });
     const find = node => t.packing.items.find(x => x.id === node.closest('.pk-item')?.dataset.id);
     el.addEventListener('submit', e => {
       if (!e.target.classList.contains('pk-add')) return;
@@ -289,10 +349,14 @@
       const x = a.closest('.pk-item') ? find(a) : null;
       switch (a.dataset.act) {
         case 'gen': {
-          const ids = U.$$('.pk-tpl input', el).filter(i => i.checked).map(i => i.value);
+          const checked = U.$$('.pk-tpl input', el).filter(i => i.checked).map(i => i.value);
+          const ids = checked.filter(v => v !== AI);
           t.packing = { items: generate(t, ids), mode: 'go', templates: ids, createdAt: new Date().toISOString() };
-          S.upsert(t); paint(); U.toast(`已產生 ${t.packing.items.length} 項`); return;
+          S.upsert(t); paint(); U.toast(`已產生 ${t.packing.items.length} 項`);
+          if (checked.includes(AI)) addFromAI();   // 模板清單先存好，AI 失敗也不影響
+          return;
         }
+        case 'ai': if (await U.confirm('把這趟的每日行程和備註傳給 Claude，請它補上特別需要的東西？每次約台幣 2–3 元。', { ok: '開始' })) addFromAI(); return;
         case 'tick': x[key] = !x[key]; S.upsert(t); paint(); return;
         case 'plus': x.qty++; save(); paint(); return;
         case 'minus': x.qty = Math.max(1, x.qty - 1); save(); paint(); return;
@@ -415,5 +479,5 @@
     if (sub) { el.innerHTML = `<div class="empty-box">找不到這段旅程<br><a class="btn" href="#/tool/packing">回行李打包清單</a></div>`; return; }
     return renderOverview(el);
   };
-  TA.packing = { analyze, generate };
+  TA.packing = { analyze, generate, tripText };
 })();
