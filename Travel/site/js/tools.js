@@ -3,7 +3,7 @@
  * render 可回傳 cleanup 函式。路由為 #/tool/<id>，或 #/tool/<id>/<tripId>（綁定某趟行程）。 */
 (function () {
   const TOOLS = [
-    { id: 'packing', name: '行李打包清單', desc: '依天數、天氣、目的地產生清單，可存成模板重複使用', status: 'soon', perTrip: true, plan: [] },
+    { id: 'packing', name: '行李打包清單', desc: 'AI 依天數、天氣和每天的行程列清單，出發前逐項勾選', status: 'soon', perTrip: true, plan: [] },
     { id: 'wishlist', name: '願望清單', desc: '想去的地方、看到的好店先收藏，排行程時拉進來', status: 'soon', plan: [] },
     { id: 'expense', name: '記帳與分帳', desc: '旅途中隨手記花費，自動換算台幣、算出每人分攤與誰該給誰', status: 'soon', perTrip: true, plan: [] },
     { id: 'weather', name: '旅途天氣', desc: '現在天氣、16 天預報、最近一個月與歷年同期氣溫', status: 'soon', perTrip: true, plan: [] },

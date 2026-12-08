@@ -43,7 +43,7 @@
     saveProfile(p) {
       Store.upsert({ ...p, id: PROFILE_ID, kind: 'profile', v: 2, title: '個人足跡（非旅程）' });
     },
-    /** 其他設定型資料（例如行李模板），跟旅程一起存在雲端 */
+    /** 其他設定型資料（例如偏好設定），跟旅程一起存在雲端 */
     record(id) { return trips.find(t => t.id === id && !t.deleted) || null; },
     /** 同一種類的所有紀錄（例如訪客新增的願望，每筆一列） */
     records(kind) { return trips.filter(t => t.kind === kind && !t.deleted); },
@@ -295,7 +295,7 @@
   // ---------- 連線細節 ----------
   async function callOnce(action, payload) {
     const ctrl = new AbortController();
-    const timer = setTimeout(() => ctrl.abort(), ['save', 'importImages', 'checkLinks', 'packAI'].includes(action) ? 90000 : 30000);
+    const timer = setTimeout(() => ctrl.abort(), ['save', 'importImages', 'checkLinks', 'packList'].includes(action) ? 90000 : 30000);
     let res, text;
     try {
       res = await fetch(Store.gasUrl(), {
