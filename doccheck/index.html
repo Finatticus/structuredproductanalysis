@@ -180,6 +180,17 @@
     </section>
   </main>
 
+  <!-- 查看 prompt -->
+  <div class="modal" id="promptModal" hidden>
+    <div class="modal-card" role="dialog" aria-labelledby="promptTitle">
+      <div class="section-head">
+        <h2 id="promptTitle">Prompt</h2>
+        <button class="btn ghost" id="promptClose">關閉</button>
+      </div>
+      <div id="promptBody"></div>
+    </div>
+  </div>
+
   <!-- 密碼畫面：通過後瀏覽器會記住，之後不用再輸入 -->
   <div class="login" id="login" hidden>
     <form class="login-card" id="loginForm" autocomplete="off">

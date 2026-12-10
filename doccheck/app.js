@@ -99,7 +99,7 @@ let running = false;
 
 // Excel 欄位名稱（和 Prompts.gs 的 FIELD_HEADERS 對應）
 const COL = {
-  code: ["產品編號"], type: ["商品細項"], strike: ["STRIKE", "履約價"], ki: ["KI", "下限價"],
+  code: ["產品編號"], isin: ["ISIN", "ISIN CODE"], type: ["商品細項"], strike: ["STRIKE", "履約價"], ki: ["KI", "下限價"],
   kiType: ["KI觀察頻率"], ko: ["KO", "提前出場價"], tradeDate: ["申購交易日"],
   u: ["標的1", "標的2", "標的3", "標的4", "標的5"],
 };
@@ -128,6 +128,60 @@ const rowSig = (row) => hashStr((SETTINGS?.prompt_version || "") + "|" +
 const fileSig = (files) => hashStr([...files.prospectus, ...files.notice].map((f) => `${f.name}:${f.size}`).join("|"));
 function savePassed() { localStorage.setItem(LS_PASSED, JSON.stringify(PASSED)); }
 
+/* ── 每個商品最近一次核對的資訊：ISIN、TDCC、實際送出的 prompt ── */
+const LS_INFO = "doccheck_info";
+let INFO = (() => { try { return JSON.parse(localStorage.getItem(LS_INFO) || "{}"); } catch { return {}; } })();
+function saveInfo() {
+  const codes = Object.keys(INFO).sort((a, b) => String(INFO[b].date).localeCompare(String(INFO[a].date)));
+  for (const c of codes.slice(300)) delete INFO[c];   // 最多留 300 個商品
+  try { localStorage.setItem(LS_INFO, JSON.stringify(INFO)); }
+  catch { for (const c of codes.slice(100)) delete INFO[c]; localStorage.setItem(LS_INFO, JSON.stringify(INFO)); }
+}
+
+/* ── ISIN（XS + 10 位數字）／TDCC 商品代號（12 位數字）檢查 ── */
+const ID_RULE = {
+  isin: { label: "ISIN", re: /^XS\d{10}$/, fmt: "XS 開頭接 10 個數字" },
+  tdcc: { label: "TDCC商品代號", re: /^\d{12}$/, fmt: "12 位數字" },
+};
+const shortDoc = (d) => (d === "產品說明書" ? "說明書" : "須知");
+
+/** 整理 Claude 找到的每一處 → { value, ok, problems[], where } */
+function analyzeId(kind, found, excelValue) {
+  const rule = ID_RULE[kind];
+  const clean = (v) => String(v || "").replace(/[\s\-]/g, "").toUpperCase();
+  const list = found.map((f) => ({ ...f, v: clean(f.value) })).filter((f) => f.v);
+  const values = [...new Set(list.map((f) => f.v))];
+  const problems = [];
+  const where = list.map((f) => `${shortDoc(f.document)} p.${String(f.page).replace(/^p\.?\s*/i, "")}：${f.value}`).join("\n");
+  if (!list.some((f) => f.document === "產品說明書")) problems.push({ level: "error", msg: "產品說明書中找不到" + rule.label });
+  if (list.length && !list.some((f) => f.document === "投資人須知")) problems.push({ level: "warn", msg: "投資人須知中找不到" + rule.label });
+  if (values.length > 1) problems.push({ level: "error", msg: `文件中出現不同的${rule.label}：${values.join("、")}` });
+  for (const v of values) if (!rule.re.test(v)) problems.push({ level: "error", msg: `${v} 格式不符（應為${rule.fmt}）` });
+  const ex = clean(excelValue);
+  if (ex && values.length && !values.includes(ex)) problems.push({ level: "error", msg: `與 Excel 的 ${ex} 不同` });
+  // 以出現最多次的值為代表
+  const count = (v) => list.filter((f) => f.v === v).length;
+  const value = values.sort((a, b) => count(b) - count(a))[0] || "";
+  return { kind, value, values, ok: !problems.some((p) => p.level === "error"), problems, where, excel: ex };
+}
+
+function idIssues(a) {
+  if (!a) return [];
+  return a.problems.map((p) => ({
+    level: p.level, field: ID_RULE[a.kind].label, expected: a.excel || ID_RULE[a.kind].fmt,
+    document: "無", page: "", found: a.where.replace(/\n/g, "；"), explanation: p.msg,
+  }));
+}
+
+function idCell(a) {
+  if (!a) return '<span class="muted small">—</span>';
+  const bad = a.problems.filter((p) => p.level === "error");
+  const tip = esc(a.where || "未找到") + (a.problems.length ? "\n\n" + esc(a.problems.map((p) => p.msg).join("\n")) : "");
+  if (!a.value) return `<span class="chip fail" title="${tip}">未找到</span>`;
+  return `<code class="id-val ${bad.length ? "err-text" : ""}" title="${tip}">${esc(a.value)}</code>` +
+    (bad.length ? `<div class="small err-text">${esc(bad[0].msg)}</div>` : a.problems.length ? `<div class="small muted">${esc(a.problems[0].msg)}</div>` : "");
+}
+
 /** 依 Excel 每一列配對 PDF，產生核對清單 */
 function buildPlan() {
   const types = (SETTINGS?.check_types || ["FCN"]).map((t) => t.toUpperCase());
@@ -155,7 +209,7 @@ function buildPlan() {
     } else if (files.prospectus.length > 1 || files.notice.length > 1) {
       state = "fail"; reason = "同一類文件有多份，請只保留一份：" + [...files.prospectus, ...files.notice].map((f) => f.name).join("、");
     }
-    return { row, code, type, files, state, reason, issues: [], underlyings: [], tasksDone: 0 };
+    return { row, code, type, files, state, reason, issues: [], underlyings: [], tasksDone: 0, isinFound: [], tdccFound: [], prompts: [] };
   });
   const unmatched = pdfFiles.filter((f) => !used.has(f.name)).map((f) => f.name);
   return { items, unmatched };
@@ -200,16 +254,22 @@ function renderUploadState() {
   const { items, unmatched } = buildPlan();
   const fileCell = (arr) => !arr.length ? '<span class="chip fail">缺少</span>'
     : arr.map((f) => `<div class="muted small">${esc(f.name)}</div>`).join("");
-  let html = "<tr><th>產品編號</th><th>細項</th><th>中文產品說明書</th><th>中文投資人須知</th><th>狀態</th></tr>";
+  let html = "<tr><th>產品編號</th><th>細項</th><th>中文產品說明書</th><th>中文投資人須知</th><th>狀態</th><th>ISIN</th><th>TDCC</th><th>Prompt</th></tr>";
+  const LAST = { error: "上次核對有錯誤", fail: "上次核對失敗", ok: "上次核對正確" };
   for (const it of items) {
+    const info = it.code ? INFO[it.code] : null;
+    const canPrompt = it.code && it.state !== "skip";
     html += `<tr><td><b>${esc(it.code || "（空白）")}</b></td><td>${esc(it.type)}</td>` +
       (it.state === "skip" || (it.state === "passed" && !it.files.prospectus.length && !it.files.notice.length)
         ? '<td colspan="2" class="muted small">—</td>' : `<td>${fileCell(it.files.prospectus)}</td><td>${fileCell(it.files.notice)}</td>`) +
       `<td><span class="chip ${it.state === "passed" ? "ok" : it.state}">${STATE_LABEL[it.state]}</span>` +
       (it.reason && it.state === "fail" ? `<div class="small err-text">${esc(it.reason)}</div>` : "") +
-      (it.state === "passed" ? `<div class="small muted">${esc(it.reason)}，不再送出</div>` : "") + "</td></tr>";
+      (it.state === "passed" ? `<div class="small muted">${esc(it.reason)}，不再送出</div>` : "") +
+      (it.state === "pending" && info && LAST[info.state] ? `<div class="small muted">${LAST[info.state]}（${esc(info.date)}）</div>` : "") + "</td>" +
+      `<td>${idCell(info && info.isin)}</td><td>${idCell(info && info.tdcc)}</td>` +
+      `<td>${canPrompt ? `<button class="btn ghost small-btn" data-prompt="${esc(it.code)}">${info && info.prompts && info.prompts.length ? "查看" : "預覽"}</button>` : ""}</td></tr>`;
   }
-  for (const n of unmatched) html += `<tr><td colspan="5"><span class="chip warn">沒有對應的 Excel 列</span> ${esc(n)}</td></tr>`;
+  for (const n of unmatched) html += `<tr><td colspan="8"><span class="chip warn">沒有對應的 Excel 列</span> ${esc(n)}</td></tr>`;
   $("#pairingTable").innerHTML = html;
   const ready = items.filter((i) => i.state === "pending").length;
   const skip = items.filter((i) => i.state === "skip").length;
@@ -264,6 +324,57 @@ $("#excelInput").addEventListener("change", (e) => { setExcel(e.target.files[0])
 let JOB = null;
 
 $("#startCheck").addEventListener("click", startCheck);
+
+/* ── 查看送出的 prompt ── */
+$("#pairingTable").addEventListener("click", (e) => {
+  const code = e.target.dataset && e.target.dataset.prompt;
+  if (code) openPrompt(code);
+});
+$("#promptClose").addEventListener("click", () => ($("#promptModal").hidden = true));
+$("#promptModal").addEventListener("click", (e) => { if (e.target.id === "promptModal") $("#promptModal").hidden = true; });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") $("#promptModal").hidden = true; });
+
+function promptBlocks(p, tasks) {
+  const meta = `模型 ${esc(p.model)} · effort ${esc(p.effort)} · prompt 版本 ${esc(p.version || "")}`;
+  return `<div class="muted small">${meta}</div>` +
+    `<details class="prompt-sys"><summary>系統提示（每次呼叫都相同）</summary><pre>${esc(p.system)}</pre></details>` +
+    tasks.map((t, i) => `<h3>第 ${i + 1} 次呼叫：${esc(t.name)}</h3>` +
+      `<div class="muted small">附件：${(t.attachments || p.attachments || []).map(esc).join("、") || "產品說明書 PDF、投資人須知 PDF"}（PDF 放在文字前面）</div>` +
+      `<pre>${esc(t.instruction)}</pre>`).join("") +
+    '<p class="muted small">每次呼叫另外附上回傳格式（JSON schema），讓 Claude 依固定欄位回覆。</p>';
+}
+
+async function openPrompt(code) {
+  const info = INFO[code];
+  $("#promptTitle").textContent = `Prompt：${code}`;
+  $("#promptModal").hidden = false;
+  const body = $("#promptBody");
+  const plan = buildPlan().items.find((i) => i.code === code);
+  const attachments = plan ? [...plan.files.prospectus, ...plan.files.notice].map((f) => f.name) : [];
+  let html = "";
+  if (info && info.prompts && info.prompts.length) {
+    const p = info.prompts[0];
+    html += `<div class="prompt-head"><span class="chip ok">已送出</span> ${esc(info.date)} 實際送出的內容</div>` + promptBlocks(p, info.prompts);
+    html += `<div class="btn-row"><button class="btn ghost" id="promptPreviewBtn">預覽依目前 Excel 與規則會送出的 prompt</button></div><div id="promptPreview"></div>`;
+    body.innerHTML = html;
+    $("#promptPreviewBtn").addEventListener("click", () => loadPreview(code, plan, attachments, $("#promptPreview")));
+  } else {
+    body.innerHTML = '<div id="promptPreview"></div>';
+    loadPreview(code, plan, attachments, $("#promptPreview"));
+  }
+}
+
+async function loadPreview(code, plan, attachments, box) {
+  if (!plan) { box.innerHTML = '<p class="err-text">目前上傳的 Excel 裡沒有這個產品編號。</p>'; return; }
+  box.innerHTML = '<p class="muted">產生中…（不會呼叫 Claude，不花費用）</p>';
+  try {
+    const p = await gs("previewPrompts", { code, row: plan.row });
+    p.attachments = attachments;
+    box.innerHTML = `<div class="prompt-head"><span class="chip pending">預覽</span> 尚未送出，依目前的 Excel 與核對規則產生</div>` + promptBlocks(p, p.tasks);
+  } catch (err) {
+    box.innerHTML = `<p class="err-text">${esc(err.message.includes("未知的動作") ? "GAS 後端還是舊版，請更新 Code.gs、Prompts.gs 並部署新版本。" : err.message)}</p>`;
+  }
+}
 $("#recheckAll").addEventListener("click", () => {
   if (!confirm("清除這個瀏覽器的「已核對正確」紀錄，所有商品都會重新送出核對（會再花費 API 費用），確定？")) return;
   PASSED = {}; savePassed(); renderUploadState();
@@ -309,6 +420,8 @@ async function startCheck() {
             });
           }
           it.underlyings.push(...(res.underlyings || []));
+          if (res.isin_found) { it.idsReturned = true; it.isinFound.push(...res.isin_found); it.tdccFound.push(...(res.tdcc_found || [])); }
+          if (res.prompt) it.prompts.push({ name: res.taskName, ...res.prompt });
           it.tasksDone++; renderJob();
         }
         it.claudeDone = true;
@@ -325,9 +438,23 @@ async function startCheck() {
 
   // 3) 期初價格與價格算術（程式比對）
   for (const it of todo) {
-    if (it.claudeDone) it.issues.push(...priceIssues(it));
+    if (it.claudeDone) {
+      it.issues.push(...priceIssues(it));
+      if (it.idsReturned) {
+        it.isin = analyzeId("isin", it.isinFound, col(it.row, COL.isin));
+        it.tdcc = analyzeId("tdcc", it.tdccFound, "");
+        it.issues.push(...idIssues(it.isin), ...idIssues(it.tdcc));
+      }
+    }
     it.state = it.failed ? "fail" : it.issues.some((x) => x.level === "error") ? "error" : "ok";
   }
+  // 每個商品最近一次的結果（ISIN、TDCC、送出的 prompt）記在瀏覽器
+  const now = new Date().toLocaleString("sv-SE").slice(0, 16).replace(/-/g, "/");
+  for (const it of todo) {
+    if (it.failed && !it.prompts.length) continue;
+    INFO[it.code] = { date: now, state: it.state, isin: it.isin || null, tdcc: it.tdcc || null, prompts: it.prompts };
+  }
+  saveInfo();
   // 完全沒有問題（連提醒都沒有）的商品記下來，下次不再送出
   const today = new Date().toLocaleDateString("sv-SE").replace(/-/g, "/");
   for (const it of todo) {

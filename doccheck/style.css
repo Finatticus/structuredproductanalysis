@@ -193,3 +193,13 @@ code { font-size: .92em; }
 .login-card .btn { width: 100%; justify-content: center; }
 .break { word-break: break-all; }
 [hidden] { display: none !important; }
+
+/* prompt 檢視、ISIN／TDCC */
+.modal { position: fixed; inset: 0; z-index: 40; background: rgba(0,0,0,.35); display: flex; align-items: flex-start; justify-content: center; padding: 40px 16px; overflow-y: auto; }
+.modal-card { width: 100%; max-width: 860px; background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); padding: 20px 24px; }
+.modal-card pre { white-space: pre-wrap; word-break: break-word; background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 12px; font-size: 13px; line-height: 1.6; max-height: 420px; overflow-y: auto; }
+.prompt-head { margin: 4px 0 8px; font-weight: 600; }
+.prompt-sys summary { cursor: pointer; color: var(--muted); font-size: 13px; margin: 8px 0; }
+#promptPreview { margin-top: 18px; }
+.small-btn { padding: 3px 10px; font-size: 12.5px; }
+.id-val { font-size: 12.5px; white-space: nowrap; cursor: help; }

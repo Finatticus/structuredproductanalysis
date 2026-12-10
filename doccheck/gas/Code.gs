@@ -59,7 +59,7 @@ function doGet() {
 function doPost(e) {
   var actions = {
     bootstrap: getBootstrap, saveSettings: saveSettings, testConnection: testConnection,
-    runCheckTask: runCheckTask, fetchClosePrices: fetchClosePrices, chat: chat,
+    runCheckTask: runCheckTask, previewPrompts: previewPrompts, fetchClosePrices: fetchClosePrices, chat: chat,
     getUsage: getUsage, clearUsage: clearUsage
   };
   try {
@@ -284,7 +284,23 @@ function runCheckTask(req) {
   return {
     taskId: req.taskId, taskName: task.name,
     results: parsed.results || [], underlyings: parsed.underlyings || [],
-    model: out.message.model, usage: out.usage, cost: out.cost, notice: out.notice
+    isin_found: parsed.isin_found || [], tdcc_found: parsed.tdcc_found || [],
+    model: out.message.model, usage: out.usage, cost: out.cost, notice: out.notice,
+    // 實際送出的 prompt，給前端「查看 Prompt」用
+    prompt: { system: CHECK_SYSTEM_PROMPT, instruction: task.instruction, model: settings.check_model,
+      effort: settings.check_effort, attachments: [req.prospectus.name, req.notice.name], version: PROMPT_VERSION }
+  };
+}
+
+/** 不呼叫 Claude，只組出會送出的 prompt（給前端在送出前預覽） */
+function previewPrompts(req) {
+  var settings = loadSettings_();
+  return {
+    system: CHECK_SYSTEM_PROMPT, model: settings.check_model, effort: settings.check_effort, version: PROMPT_VERSION,
+    tasks: CHECK_TASKS.map(function (t) {
+      var built = buildCheckTask(t.id, req.code, req.row);
+      return { id: t.id, name: built.name, instruction: built.instruction };
+    })
   };
 }
 

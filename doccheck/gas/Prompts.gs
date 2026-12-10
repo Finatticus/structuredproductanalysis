@@ -13,11 +13,12 @@
  * 改了 prompt 請順手把 PROMPT_VERSION 加一，用量紀錄比較好追。
  */
 
-var PROMPT_VERSION = 'FCN-v1';
+var PROMPT_VERSION = 'FCN-v2';
 
 /* Excel 欄位：key → 可接受的表頭名稱（不分大小寫、忽略空白） */
 var FIELD_HEADERS = {
   code: ['產品編號'],
+  isin: ['ISIN', 'ISIN CODE'],
   type: ['商品細項'],
   currency: ['幣別'],
   tenor: ['商品天期(M)', '商品天期'],
@@ -214,12 +215,14 @@ var CHECK_TASKS = [
   {
     id: 'basic', name: '基本條件與日期',
     fields: ['code', 'currency', 'tenor', 'coupon', 'freq', 'uf', 'tradeDate', 'issueDate', 'valuationDate', 'maturityDate'],
-    extractUnderlyings: false
+    extractUnderlyings: false,
+    extractIdentifiers: true
   },
   {
     id: 'structure', name: '結構條款與連結標的',
     fields: ['strike', 'ki', 'kiType', 'ko', 'koFreq', 'koLock', 'koMemory', 'underlyings'],
-    extractUnderlyings: true
+    extractUnderlyings: true,
+    extractIdentifiers: false
   }
 ];
 
@@ -237,6 +240,16 @@ function buildCheckTask(taskId, code, row) {
       '\n   核對方式：' + FIELD_RULES[key](value, row);
   });
   var text = '產品編號：' + code + '\n\n請核對以下 ' + task.fields.length + ' 個欄位，每個欄位回傳一筆結果：\n\n' + lines.join('\n\n');
+  if (task.extractIdentifiers) {
+    text += '\n\n另外，請在兩份文件中找出 ISIN 與 TDCC 商品代號，逐一列出每一處出現的位置（同一份文件同一頁出現多次只列一次，每份文件最多各列 10 處）：\n' +
+      '- isin_found：ISIN 代碼，格式通常是「XS」後面接 10 個數字（例如 XS2947592048），常出現在封面商品名稱下方、「ISIN 代碼」條目等處。' +
+      '照抄文件上的原文（不要自行修正），找不到就回傳空陣列。\n' +
+      '- tdcc_found：TDCC 商品代號，是 12 位數字（例如 037001024031），文件可能稱為「TDCC商品代號」「集保編號」「集保代號」或只寫「商品代號」。' +
+      '注意「受託或銷售機構商品代號」（例如 ' + code + '）不是 TDCC 商品代號，不要列入。照抄原文，找不到就回傳空陣列。\n' +
+      '每一筆的 document 填「產品說明書」或「投資人須知」，page 填頁碼，context 引用該處前後約 20 字的原文。';
+  } else {
+    text += '\n\nisin_found 與 tdcc_found 請回傳空陣列。';
+  }
   if (task.extractUnderlyings) {
     text += '\n\n另外，請把兩份文件中的連結標的表格完整抽取到 underlyings：每份文件的每一檔標的各一筆，' +
       'document 填「產品說明書」或「投資人須知」，code 填文件上的彭博代碼原文（例如 DELL UN），name 填中文名稱，' +
@@ -293,7 +306,22 @@ var CHECK_RESULT_FORMAT = {
         }
       }
     },
-    required: ['results', 'underlyings'],
+    required: ['results', 'underlyings', 'isin_found', 'tdcc_found'],
     additionalProperties: false
   }
 };
+
+// ISIN / TDCC 每一處出現的位置
+var IDENTIFIER_ITEM_SCHEMA = {
+  type: 'object',
+  properties: {
+    value: { type: 'string', description: '文件上的原文' },
+    document: { type: 'string', enum: ['產品說明書', '投資人須知'] },
+    page: { type: 'string' },
+    context: { type: 'string', description: '前後約 20 字原文' }
+  },
+  required: ['value', 'document', 'page', 'context'],
+  additionalProperties: false
+};
+CHECK_RESULT_FORMAT.schema.properties.isin_found = { type: 'array', items: IDENTIFIER_ITEM_SCHEMA };
+CHECK_RESULT_FORMAT.schema.properties.tdcc_found = { type: 'array', items: IDENTIFIER_ITEM_SCHEMA };
