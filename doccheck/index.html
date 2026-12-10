@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <title>文件核對工作台</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.8.0/mammoth.browser.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.6/purify.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">文件核對工作台</div>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-tab="check" role="tab">文件核對</button>
+      <button class="tab" data-tab="chat" role="tab">AI 助理</button>
+      <button class="tab" data-tab="settings" role="tab">設定</button>
+    </nav>
+    <div class="budget-pill" id="budgetPill" hidden></div>
+  </header>
+
+  <main>
+    <!-- ───────────── 文件核對 ───────────── -->
+    <section class="panel active" id="tab-check">
+      <div class="intro">
+        <h1>產品說明書／投資人須知 核對</h1>
+        <p>上傳整批 PDF 與商品條件 Excel，系統依產品編號自動配對，核對兩份文件與商品條件是否一致，並用 Yahoo Finance 收盤價核對期初價格。</p>
+      </div>
+
+      <div class="upload-grid">
+        <div class="dropzone" id="pdfDrop">
+          <div class="dz-title">① PDF 文件</div>
+          <div class="dz-hint">檔名需含產品編號與「中文產品說明書」或「中文投資人須知」<br>可一次拖曳多個檔案或整個資料夾</div>
+          <div class="dz-actions">
+            <label class="btn">選擇檔案<input type="file" id="pdfInput" accept=".pdf" multiple hidden></label>
+            <label class="btn ghost">選擇資料夾<input type="file" id="pdfFolderInput" webkitdirectory hidden></label>
+          </div>
+          <div class="dz-count" id="pdfCount">尚未選擇</div>
+        </div>
+
+        <div class="dropzone" id="excelDrop">
+          <div class="dz-title">② 商品條件 Excel</div>
+          <div class="dz-hint">第一列為表頭，之後每一列一個商品<br>需有「產品編號」「商品細項」等欄位</div>
+          <div class="dz-actions">
+            <label class="btn">選擇 Excel<input type="file" id="excelInput" accept=".xlsx,.xlsm,.xls" hidden></label>
+          </div>
+          <div class="dz-count" id="excelName">尚未選擇</div>
+        </div>
+      </div>
+
+      <div class="pairing" id="pairing" hidden>
+        <div class="section-head">
+          <h2>配對預覽</h2>
+          <span class="muted" id="pairingNote"></span>
+        </div>
+        <div class="table-wrap"><table id="pairingTable"></table></div>
+      </div>
+
+      <div class="actions-row">
+        <button class="btn primary big" id="startCheck" disabled>開始核對</button>
+        <span class="muted" id="checkModelNote"></span>
+      </div>
+
+      <div class="job" id="jobBox" hidden>
+        <div class="section-head">
+          <h2 id="jobTitle">核對進度</h2>
+          <div class="job-actions">
+            <button class="btn" id="downloadErrors" hidden>下載錯誤清單 Excel</button>
+          </div>
+        </div>
+        <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+        <div class="stat-row" id="jobStats"></div>
+        <div class="items" id="jobItems"></div>
+
+        <div class="summary" id="errorSummary" hidden>
+          <h2>錯誤總整理</h2>
+          <div class="table-wrap"><table id="errorTable"></table></div>
+          <div id="skippedBox"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── AI 助理 ───────────── -->
+    <section class="panel" id="tab-chat">
+      <div class="chat">
+        <div class="chat-head">
+          <div><strong>AI 助理</strong> <span class="muted" id="chatModelNote"></span></div>
+          <button class="btn ghost" id="newChat">新對話</button>
+        </div>
+        <div class="chat-log" id="chatLog">
+          <div class="chat-empty" id="chatEmpty">可以直接提問，或附上圖片、PDF、Word、Excel、文字檔。</div>
+        </div>
+        <div class="composer" id="composer">
+          <div class="attachments" id="attachments"></div>
+          <div class="composer-row">
+            <label class="icon-btn" title="附加檔案">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M21 11.5l-8.6 8.6a5.5 5.5 0 01-7.8-7.8l8.6-8.6a3.7 3.7 0 015.2 5.2l-8.6 8.6a1.8 1.8 0 01-2.6-2.6l7.9-7.9"/></svg>
+              <input type="file" id="chatFiles" multiple hidden>
+            </label>
+            <textarea id="chatInput" rows="1" placeholder="輸入訊息，Enter 送出，Shift+Enter 換行"></textarea>
+            <button class="btn primary" id="sendChat">送出</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── 設定 ───────────── -->
+    <section class="panel" id="tab-settings">
+      <div class="settings-grid">
+        <div class="card span-2">
+          <div class="section-head">
+            <h2>API 使用量統計</h2>
+            <div class="job-actions">
+              <a class="btn ghost" id="usageSheetLink" target="_blank" rel="noopener" hidden>開啟紀錄試算表</a>
+              <button class="btn ghost" id="refreshUsage">重新整理</button>
+              <button class="btn ghost danger" id="clearUsage">清除紀錄</button>
+            </div>
+          </div>
+          <p class="muted small">每次呼叫 Claude API 都會記錄 token 數到一份 Google 試算表，費用依下方價格表估算；正式帳單以 Claude Console 為準。</p>
+          <div class="kpis" id="usageKpis"><div class="muted">讀取中…</div></div>
+          <h3>近 30 天每日費用</h3>
+          <div class="chart" id="usageChart"></div>
+          <div class="two-col">
+            <div><h3>依功能</h3><div class="table-wrap"><table id="usageByFeature"></table></div></div>
+            <div><h3>依模型</h3><div class="table-wrap"><table id="usageByModel"></table></div></div>
+          </div>
+          <h3>最近 50 次呼叫</h3>
+          <div class="table-wrap tall"><table id="usageRecent"></table></div>
+        </div>
+
+        <div class="card">
+          <h2>API 連線</h2>
+          <div id="apiKeyStatus" class="small"></div>
+          <p class="muted small">API key 與網站密碼存在 Apps Script 的「專案設定 → 指令碼屬性」（<code>ANTHROPIC_API_KEY</code>、<code>APP_PASSWORD</code>），只有伺服器端讀得到，網頁上看不到也改不了。</p>
+          <div class="btn-row">
+            <button class="btn ghost" id="testKey">測試連線</button>
+            <button class="btn ghost danger" id="logout">登出這個瀏覽器</button>
+          </div>
+          <div class="small" id="testResult"></div>
+          <p class="muted small">後端：<code id="backendUrl" class="break"></code></p>
+        </div>
+
+        <div class="card">
+          <h2>模型與參數</h2>
+          <label class="field"><span>文件核對模型</span><select id="checkModel"></select></label>
+          <label class="field"><span>文件核對思考深度（effort）</span><select id="checkEffort"></select></label>
+          <label class="field"><span>同時核對幾個商品（1–10）</span><input type="number" id="checkConcurrency" min="1" max="10"></label>
+          <label class="field"><span>AI 助理模型</span><select id="chatModel"></select></label>
+          <label class="field"><span>AI 助理思考深度（effort）</span><select id="chatEffort"></select></label>
+          <label class="field"><span>每月預算提醒（美元，0 = 不提醒）</span><input type="number" id="budget" min="0" step="1"></label>
+        </div>
+
+        <div class="card">
+          <h2>檔案辨識規則</h2>
+          <label class="field"><span>產品說明書檔名關鍵字（逗號分隔）</span><input id="prospectusKeywords"></label>
+          <label class="field"><span>投資人須知檔名關鍵字（逗號分隔）</span><input id="noticeKeywords"></label>
+          <label class="field"><span>要核對的商品細項（逗號分隔，其他細項列為未檢核）</span><input id="checkTypes"></label>
+          <p class="muted small">目前的核對 prompt 是為 FCN 寫的（版本 <span id="promptVersion"></span>）。</p>
+        </div>
+
+        <div class="card">
+          <h2>AI 助理系統提示</h2>
+          <label class="field"><span>每次對話開頭給模型的指示</span><textarea id="chatSystem" rows="6"></textarea></label>
+        </div>
+
+        <div class="card span-2">
+          <h2>價格表（美元 / 每百萬 tokens）</h2>
+          <div class="table-wrap"><table id="pricingTable"></table></div>
+        </div>
+
+        <div class="span-2 save-bar">
+          <button class="btn primary" id="saveSettings">儲存設定</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 密碼畫面：通過後瀏覽器會記住，之後不用再輸入 -->
+  <div class="login" id="login" hidden>
+    <form class="login-card" id="loginForm" autocomplete="off">
+      <div class="brand">文件核對工作台</div>
+      <label class="field" id="loginUrlRow" hidden>
+        <span>後端網址（GAS 網頁應用程式網址）</span>
+        <input id="loginUrl" placeholder="https://script.google.com/macros/s/…/exec">
+      </label>
+      <label class="field">
+        <span>請輸入密碼</span>
+        <input type="password" id="loginPassword" inputmode="numeric" required>
+      </label>
+      <button class="btn primary big" id="loginBtn" type="submit">進入</button>
+      <div class="small err-text" id="loginMsg"></div>
+    </form>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
