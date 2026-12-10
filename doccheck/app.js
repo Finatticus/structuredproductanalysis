@@ -118,6 +118,16 @@ function pdfKind(name) {
   return null;
 }
 
+/* ── 已核對正確的紀錄（存在這個瀏覽器）──
+ * 條件（Excel 該列內容＋prompt 版本）和 PDF（檔名＋大小）都沒變，就不用再送一次。 */
+const LS_PASSED = "doccheck_passed";
+let PASSED = (() => { try { return JSON.parse(localStorage.getItem(LS_PASSED) || "{}"); } catch { return {}; } })();
+function hashStr(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); }
+const rowSig = (row) => hashStr((SETTINGS?.prompt_version || "") + "|" +
+  JSON.stringify(Object.keys(row).sort().map((k) => [norm(k), String(row[k]).trim()])));
+const fileSig = (files) => hashStr([...files.prospectus, ...files.notice].map((f) => `${f.name}:${f.size}`).join("|"));
+function savePassed() { localStorage.setItem(LS_PASSED, JSON.stringify(PASSED)); }
+
 /** 依 Excel 每一列配對 PDF，產生核對清單 */
 function buildPlan() {
   const types = (SETTINGS?.check_types || ["FCN"]).map((t) => t.toUpperCase());
@@ -132,8 +142,14 @@ function buildPlan() {
       if (kind) { files[kind].push(f); used.add(f.name); }
     }
     let state = "pending", reason = "";
+    const rec = code && PASSED[code];
+    const filesGiven = files.prospectus.length || files.notice.length;
     if (!code) { state = "fail"; reason = `Excel 第 ${i + 2} 列沒有產品編號`; }
     else if (!types.includes(type.toUpperCase())) { state = "skip"; reason = `商品細項為「${type || "空白"}」，本次未檢核`; }
+    // 之前核對正確、Excel 條件沒變、PDF 沒換（或這次沒附 PDF）→ 不再送出
+    else if (rec && rec.row === rowSig(row) && (!filesGiven || rec.files === fileSig(files))) {
+      state = "passed"; reason = `${rec.date} 已核對正確`;
+    }
     else if (!files.prospectus.length || !files.notice.length) {
       state = "fail"; reason = "缺少" + [!files.prospectus.length && "中文產品說明書", !files.notice.length && "中文投資人須知"].filter(Boolean).join("與");
     } else if (files.prospectus.length > 1 || files.notice.length > 1) {
@@ -168,7 +184,7 @@ async function setExcel(file) {
   renderUploadState();
 }
 
-const STATE_LABEL = { pending: "待核對", running: "核對中", ok: "正確", error: "有錯誤", fail: "無法核對", skip: "未檢核" };
+const STATE_LABEL = { pending: "待核對", running: "核對中", ok: "正確", passed: "正確", error: "有錯誤", fail: "無法核對", skip: "未檢核" };
 
 function renderUploadState() {
   $("#pdfCount").textContent = pdfFiles.length ? `已選 ${pdfFiles.length} 個 PDF` : "尚未選擇";
@@ -187,14 +203,20 @@ function renderUploadState() {
   let html = "<tr><th>產品編號</th><th>細項</th><th>中文產品說明書</th><th>中文投資人須知</th><th>狀態</th></tr>";
   for (const it of items) {
     html += `<tr><td><b>${esc(it.code || "（空白）")}</b></td><td>${esc(it.type)}</td>` +
-      (it.state === "skip" ? '<td colspan="2" class="muted small">—</td>' : `<td>${fileCell(it.files.prospectus)}</td><td>${fileCell(it.files.notice)}</td>`) +
-      `<td><span class="chip ${it.state}">${STATE_LABEL[it.state]}</span>${it.reason && it.state === "fail" ? `<div class="small err-text">${esc(it.reason)}</div>` : ""}</td></tr>`;
+      (it.state === "skip" || (it.state === "passed" && !it.files.prospectus.length && !it.files.notice.length)
+        ? '<td colspan="2" class="muted small">—</td>' : `<td>${fileCell(it.files.prospectus)}</td><td>${fileCell(it.files.notice)}</td>`) +
+      `<td><span class="chip ${it.state === "passed" ? "ok" : it.state}">${STATE_LABEL[it.state]}</span>` +
+      (it.reason && it.state === "fail" ? `<div class="small err-text">${esc(it.reason)}</div>` : "") +
+      (it.state === "passed" ? `<div class="small muted">${esc(it.reason)}，不再送出</div>` : "") + "</td></tr>";
   }
   for (const n of unmatched) html += `<tr><td colspan="5"><span class="chip warn">沒有對應的 Excel 列</span> ${esc(n)}</td></tr>`;
   $("#pairingTable").innerHTML = html;
   const ready = items.filter((i) => i.state === "pending").length;
   const skip = items.filter((i) => i.state === "skip").length;
-  $("#pairingNote").textContent = `可核對 ${ready} 個` + (skip ? `，未檢核 ${skip} 個` : "") + (unmatched.length ? `，${unmatched.length} 個 PDF 沒有對應` : "");
+  const passed = items.filter((i) => i.state === "passed").length;
+  $("#pairingNote").textContent = `待核對 ${ready} 個` + (passed ? `，已正確 ${passed} 個` : "") + (skip ? `，未檢核 ${skip} 個` : "") +
+    (unmatched.length ? `，${unmatched.length} 個 PDF 沒有對應` : "");
+  $("#recheckAll").hidden = !passed;
   $("#pairing").hidden = false;
   $("#startCheck").disabled = running || ready === 0;
 }
@@ -242,6 +264,10 @@ $("#excelInput").addEventListener("change", (e) => { setExcel(e.target.files[0])
 let JOB = null;
 
 $("#startCheck").addEventListener("click", startCheck);
+$("#recheckAll").addEventListener("click", () => {
+  if (!confirm("清除這個瀏覽器的「已核對正確」紀錄，所有商品都會重新送出核對（會再花費 API 費用），確定？")) return;
+  PASSED = {}; savePassed(); renderUploadState();
+});
 
 async function startCheck() {
   const { items, unmatched } = buildPlan();
@@ -302,6 +328,13 @@ async function startCheck() {
     if (it.claudeDone) it.issues.push(...priceIssues(it));
     it.state = it.failed ? "fail" : it.issues.some((x) => x.level === "error") ? "error" : "ok";
   }
+  // 完全沒有問題（連提醒都沒有）的商品記下來，下次不再送出
+  const today = new Date().toLocaleDateString("sv-SE").replace(/-/g, "/");
+  for (const it of todo) {
+    if (it.state === "ok" && !it.issues.length) PASSED[it.code] = { row: rowSig(it.row), files: fileSig(it.files), date: today };
+    else delete PASSED[it.code];
+  }
+  savePassed();
   JOB.done = true; running = false;
   renderJob(); renderUploadState();
   toast("核對完成"); refreshBudget();
@@ -399,7 +432,7 @@ function renderJob() {
   $("#jobStats").innerHTML = job.done
     ? `<span>核對 <b>${total}</b> 個</span><span class="ok-text">正確 <b>${cnt("ok")}</b></span>` +
       `<span class="err-text">有錯誤 <b>${cnt("error")}</b></span><span class="err-text">無法核對 <b>${cnt("fail")}</b></span>` +
-      `<span>未檢核 <b>${cnt("skip")}</b></span><span>模型 ${esc(job.model)}</span><span>本次約 ${fmtUsd(job.cost)}</span>`
+      `<span>未檢核 <b>${cnt("skip")}</b></span>` + (cnt("passed") ? `<span class="ok-text">先前已正確 <b>${cnt("passed")}</b>（未送出）</span>` : "") + `<span>模型 ${esc(job.model)}</span><span>本次約 ${fmtUsd(job.cost)}</span>`
     : `<span>模型 ${esc(job.model)}</span><span>目前約 ${fmtUsd(job.cost)}</span>`;
   $("#jobItems").innerHTML = active.map((it) => {
     const label = it.state === "running" ? `核對中 ${it.tasksDone}/${it.tasksTotal || "?"}` : it.state === "checked" ? "等待價格比對" : STATE_LABEL[it.state];
@@ -438,7 +471,7 @@ function renderJob() {
 function errorRows() {
   const rows = [];
   for (const it of JOB.items) {
-    if (it.state === "skip") continue;
+    if (it.state === "skip" || it.state === "passed") continue;
     if (it.state === "fail" && !it.planned) {
       rows.push({ code: it.code || "（無編號）", level: "error", field: "（檔案）", expected: "", document: "無", page: "", found: "", explanation: it.reason });
     }
