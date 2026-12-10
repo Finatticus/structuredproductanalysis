@@ -153,8 +153,8 @@ function analyzeId(kind, found, excelValue) {
   const values = [...new Set(list.map((f) => f.v))];
   const problems = [];
   const where = list.map((f) => `${shortDoc(f.document)} p.${String(f.page).replace(/^p\.?\s*/i, "")}：${f.value}`).join("\n");
-  if (!list.some((f) => f.document === "產品說明書")) problems.push({ level: "error", msg: "產品說明書中找不到" + rule.label });
-  if (list.length && !list.some((f) => f.document === "投資人須知")) problems.push({ level: "warn", msg: "投資人須知中找不到" + rule.label });
+  // 兩份文件其中一份有寫就好
+  if (!list.length) problems.push({ level: "error", msg: "兩份文件都找不到" + rule.label });
   if (values.length > 1) problems.push({ level: "error", msg: `文件中出現不同的${rule.label}：${values.join("、")}` });
   for (const v of values) if (!rule.re.test(v)) problems.push({ level: "error", msg: `${v} 格式不符（應為${rule.fmt}）` });
   const ex = clean(excelValue);
@@ -502,25 +502,33 @@ function priceIssues(it) {
 
     if (!docs.length) continue; // 標的不在文件中：Claude 的「連結標的」欄位已會列出
 
+    // 只看有寫期初價格的文件；兩份文件其中一份有寫就好
+    const priced = docs.filter((u) => parseNum(u.initial_price) != null);
+    if (!priced.length) {
+      out.push({ level: "error", field: `期初價格 ${ticker}`, expected: yahoo.close != null ? `Yahoo ${yahoo.date} 收盤 ${yahoo.close}` : "",
+        document: "兩份文件", page: "", found: "", explanation: `兩份文件都找不到 ${ticker} 的期初價格` });
+      continue;
+    }
+
     // (a) 期初價格 vs Yahoo 收盤價
     if (yahoo.close == null) {
       out.push({ level: "warn", field: `期初價格 ${ticker}`, expected: "", document: "無", page: "",
-        found: docs.map((u) => `${u.document}：${u.initial_price}`).join("；"),
+        found: priced.map((u) => `${u.document}：${u.initial_price}`).join("；"),
         explanation: `無法取得 Yahoo ${date} 收盤價（${JOB.priceError || yahoo.error || "未知原因"}），請人工確認` });
     } else {
-      for (const u of docs) {
+      for (const u of priced) {
         const p = parseNum(u.initial_price);
-        if (p != null && Math.abs(p - yahoo.close) <= 0.005 + 1e-9) continue;
-        const prevHint = p != null && yahoo.prevClose != null && Math.abs(p - yahoo.prevClose) <= 0.005 + 1e-9
+        if (Math.abs(p - yahoo.close) <= 0.005 + 1e-9) continue;
+        const prevHint = yahoo.prevClose != null && Math.abs(p - yahoo.prevClose) <= 0.005 + 1e-9
           ? `（文件價格等於前一交易日 ${yahoo.prevDate} 的收盤價）` : "";
         out.push({ level: "error", field: `期初價格 ${ticker}`, expected: `Yahoo ${yahoo.date} 收盤 ${yahoo.close}`,
-          document: u.document, page: pageOf(u), found: `${u.document}：${u.initial_price || "（未抽到）"}`,
-          explanation: `文件期初價格 ${u.initial_price || "空白"}，與 Yahoo ${yahoo.date} 收盤價 ${yahoo.close} 不同${prevHint}` });
+          document: u.document, page: pageOf(u), found: `${u.document}：${u.initial_price}`,
+          explanation: `文件期初價格 ${u.initial_price}，與 Yahoo ${yahoo.date} 收盤價 ${yahoo.close} 不同${prevHint}` });
       }
     }
 
-    // (b) 兩份文件的期初價格互相比對
-    const ps = docs.find((u) => u.document === "產品說明書"), nt = docs.find((u) => u.document === "投資人須知");
+    // (b) 兩份文件都有寫時，期初價格要相同
+    const ps = priced.find((u) => u.document === "產品說明書"), nt = priced.find((u) => u.document === "投資人須知");
     if (ps && nt && parseNum(ps.initial_price) !== parseNum(nt.initial_price)) {
       out.push({ level: "error", field: `期初價格 ${ticker}`, expected: "兩份文件應相同", document: "兩份文件", page: "",
         found: `說明書：${ps.initial_price}；須知：${nt.initial_price}`, explanation: "產品說明書與投資人須知的期初價格不同" });
