@@ -203,3 +203,9 @@ code { font-size: .92em; }
 #promptPreview { margin-top: 18px; }
 .small-btn { padding: 3px 10px; font-size: 12.5px; }
 .id-val { font-size: 12.5px; white-space: nowrap; cursor: help; }
+
+/* 勾選要核對的商品 */
+th.pick, td.pick { width: 28px; text-align: center; padding-left: 6px; padding-right: 2px; }
+td.pick input, th.pick input { width: 16px; height: 16px; cursor: pointer; accent-color: var(--accent); }
+tr.unpicked td:not(.pick) { opacity: .5; }
+.items .item .muted.small { margin-left: 6px; }

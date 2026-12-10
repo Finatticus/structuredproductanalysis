@@ -230,6 +230,7 @@ async function setExcel(file) {
     excelRows = XLSX.utils.sheet_to_json(ws, { raw: false, defval: "", dateNF: "yyyy/mm/dd" })
       .filter((r) => Object.values(r).some((v) => String(v).trim() !== ""));
     excelFile = file;
+    PICK.clear();
     if (!excelRows.length) toast("Excel 第一個工作表沒有資料列", 5000);
     else if (!Object.keys(excelRows[0]).some((k) => norm(k) === norm("產品編號"))) toast("Excel 找不到「產品編號」欄位", 6000);
   } catch (err) {
@@ -239,6 +240,15 @@ async function setExcel(file) {
 }
 
 const STATE_LABEL = { pending: "待核對", running: "核對中", ok: "正確", passed: "正確", error: "有錯誤", fail: "無法核對", skip: "未檢核" };
+
+/* ── 勾選要核對的商品：待核對預設全勾；已正確的預設不勾，勾了會重新核對 ── */
+const PICK = new Map();   // code → true/false（使用者改過的才記）
+const canPick = (it) => it.code && (it.state === "pending" ||
+  (it.state === "passed" && it.files.prospectus.length === 1 && it.files.notice.length === 1));
+const isPicked = (it) => canPick(it) && (PICK.has(it.code) ? PICK.get(it.code) : it.state === "pending");
+
+const fmtSecs = (s) => s == null ? "" : s < 60 ? `${Math.round(s)} 秒` : `${Math.floor(s / 60)} 分 ${String(Math.round(s % 60)).padStart(2, "0")} 秒`;
+const elapsedOf = (it) => it.t0 ? ((it.t1 || Date.now()) - it.t0) / 1000 : null;
 
 function renderUploadState() {
   $("#pdfCount").textContent = pdfFiles.length ? `已選 ${pdfFiles.length} 個 PDF` : "尚未選擇";
@@ -254,31 +264,49 @@ function renderUploadState() {
   const { items, unmatched } = buildPlan();
   const fileCell = (arr) => !arr.length ? '<span class="chip fail">缺少</span>'
     : arr.map((f) => `<div class="muted small">${esc(f.name)}</div>`).join("");
-  let html = "<tr><th>產品編號</th><th>細項</th><th>中文產品說明書</th><th>中文投資人須知</th><th>狀態</th><th>ISIN</th><th>TDCC</th><th>Prompt</th></tr>";
+  // 核對進行中：狀態欄顯示即時進度
+  const live = running && JOB ? new Map(JOB.items.filter((i) => i.planned).map((i) => [i.code, i])) : new Map();
+  const pickable = items.filter(canPick), picked = items.filter(isPicked);
+  const allOn = pickable.length > 0 && picked.length === pickable.length;
+  let html = `<tr><th class="pick"><input type="checkbox" id="pickAll" title="全選／全不選" ${allOn ? "checked" : ""} ${running || !pickable.length ? "disabled" : ""}></th>` +
+    "<th>產品編號</th><th>細項</th><th>中文產品說明書</th><th>中文投資人須知</th><th>狀態</th><th>ISIN</th><th>TDCC</th><th>Prompt</th></tr>";
   const LAST = { error: "上次核對有錯誤", fail: "上次核對失敗", ok: "上次核對正確" };
   for (const it of items) {
     const info = it.code ? INFO[it.code] : null;
     const canPrompt = it.code && it.state !== "skip";
-    html += `<tr><td><b>${esc(it.code || "（空白）")}</b></td><td>${esc(it.type)}</td>` +
+    const lv = live.get(it.code);
+    let status;
+    if (lv) {
+      const label = lv.state === "running" ? `核對中 ${lv.tasksDone}/${lv.tasksTotal || "?"}` : lv.state === "checked" ? "等待價格比對" : "排隊中";
+      status = `<span class="chip running">${label}</span>` + (lv.t0 ? `<div class="small muted">已 ${fmtSecs(elapsedOf(lv))}</div>` : "");
+    } else {
+      const secs = info && info.secs != null ? `，${fmtSecs(info.secs)}` : "";
+      status = `<span class="chip ${it.state === "passed" ? "ok" : it.state}">${STATE_LABEL[it.state]}</span>` +
+        (it.reason && it.state === "fail" ? `<div class="small err-text">${esc(it.reason)}</div>` : "") +
+        (it.state === "passed" ? `<div class="small muted">${esc(it.reason)}${secs}，${isPicked(it) ? "將重新核對" : "不再送出"}</div>` : "") +
+        (it.state === "pending" && info && LAST[info.state] ? `<div class="small muted">${LAST[info.state]}（${esc(info.date)}${secs}）</div>` : "");
+    }
+    const box = canPick(it) ? `<input type="checkbox" data-pick="${esc(it.code)}" ${isPicked(it) ? "checked" : ""} ${running ? "disabled" : ""}>` : "";
+    html += `<tr class="${canPick(it) && !isPicked(it) ? "unpicked" : ""}"><td class="pick">${box}</td><td><b>${esc(it.code || "（空白）")}</b></td><td>${esc(it.type)}</td>` +
       (it.state === "skip" || (it.state === "passed" && !it.files.prospectus.length && !it.files.notice.length)
         ? '<td colspan="2" class="muted small">—</td>' : `<td>${fileCell(it.files.prospectus)}</td><td>${fileCell(it.files.notice)}</td>`) +
-      `<td><span class="chip ${it.state === "passed" ? "ok" : it.state}">${STATE_LABEL[it.state]}</span>` +
-      (it.reason && it.state === "fail" ? `<div class="small err-text">${esc(it.reason)}</div>` : "") +
-      (it.state === "passed" ? `<div class="small muted">${esc(it.reason)}，不再送出</div>` : "") +
-      (it.state === "pending" && info && LAST[info.state] ? `<div class="small muted">${LAST[info.state]}（${esc(info.date)}）</div>` : "") + "</td>" +
+      `<td>${status}</td>` +
       `<td>${idCell(info && info.isin)}</td><td>${idCell(info && info.tdcc)}</td>` +
       `<td>${canPrompt ? `<button class="btn ghost small-btn" data-prompt="${esc(it.code)}">${info && info.prompts && info.prompts.length ? "查看" : "預覽"}</button>` : ""}</td></tr>`;
   }
-  for (const n of unmatched) html += `<tr><td colspan="8"><span class="chip warn">沒有對應的 Excel 列</span> ${esc(n)}</td></tr>`;
+  for (const n of unmatched) html += `<tr><td></td><td colspan="8"><span class="chip warn">沒有對應的 Excel 列</span> ${esc(n)}</td></tr>`;
   $("#pairingTable").innerHTML = html;
+  const allBox = $("#pickAll");
+  if (allBox) allBox.indeterminate = picked.length > 0 && !allOn;
   const ready = items.filter((i) => i.state === "pending").length;
   const skip = items.filter((i) => i.state === "skip").length;
   const passed = items.filter((i) => i.state === "passed").length;
   $("#pairingNote").textContent = `待核對 ${ready} 個` + (passed ? `，已正確 ${passed} 個` : "") + (skip ? `，未檢核 ${skip} 個` : "") +
-    (unmatched.length ? `，${unmatched.length} 個 PDF 沒有對應` : "");
+    (unmatched.length ? `，${unmatched.length} 個 PDF 沒有對應` : "") + `；已勾選 ${picked.length} 個`;
   $("#recheckAll").hidden = !passed;
   $("#pairing").hidden = false;
-  $("#startCheck").disabled = running || ready === 0;
+  $("#startCheck").disabled = running || picked.length === 0;
+  $("#startCheck").textContent = running ? "核對中…" : `開始核對（${picked.length} 個）`;
 }
 
 function wireDrop(zone, onFiles) {
@@ -329,6 +357,15 @@ $("#startCheck").addEventListener("click", startCheck);
 $("#pairingTable").addEventListener("click", (e) => {
   const code = e.target.dataset && e.target.dataset.prompt;
   if (code) openPrompt(code);
+});
+$("#pairingTable").addEventListener("change", (e) => {
+  const t = e.target;
+  if (t.id === "pickAll") {
+    for (const it of buildPlan().items) if (canPick(it)) PICK.set(it.code, t.checked);
+  } else if (t.dataset && t.dataset.pick) {
+    PICK.set(t.dataset.pick, t.checked);
+  } else return;
+  renderUploadState();
 });
 $("#promptClose").addEventListener("click", () => ($("#promptModal").hidden = true));
 $("#promptModal").addEventListener("click", (e) => { if (e.target.id === "promptModal") $("#promptModal").hidden = true; });
@@ -382,12 +419,14 @@ $("#recheckAll").addEventListener("click", () => {
 
 async function startCheck() {
   const { items, unmatched } = buildPlan();
-  const todo = items.filter((i) => i.state === "pending");
+  const todo = items.filter(isPicked);
   if (!todo.length) return;
-  todo.forEach((it) => { it.planned = true; });
+  todo.forEach((it) => { it.planned = true; it.state = "pending"; });
+  JOB = { items, unmatched, done: false, model: SETTINGS.check_model, cost: 0, prices: {}, priceError: "", t0: Date.now() };
   running = true; renderUploadState();
-  JOB = { items, unmatched, done: false, model: SETTINGS.check_model, cost: 0, prices: {}, priceError: "" };
   renderJob();
+  // 每秒更新經過時間
+  const ticker = setInterval(() => { renderJob(); renderUploadState(); }, 1000);
 
   // 1) 先整批抓 Yahoo 收盤價（和 Claude 核對同時進行）
   const priceReq = [];
@@ -403,7 +442,7 @@ async function startCheck() {
   const queue = [...todo];
   const worker = async () => {
     for (let it = queue.shift(); it; it = queue.shift()) {
-      it.state = "running"; renderJob();
+      it.state = "running"; it.t0 = Date.now(); renderJob();
       try {
         const prospectus = { name: it.files.prospectus[0].name, data: await getB64(it.files.prospectus[0]) };
         const notice = { name: it.files.notice[0].name, data: await getB64(it.files.notice[0]) };
@@ -429,6 +468,7 @@ async function startCheck() {
         it.issues.push({ level: "error", field: "（系統）", expected: "", document: "無", page: "", found: "", explanation: "核對失敗：" + err.message });
         it.failed = true;
       }
+      it.t1 = Date.now();   // 經過時間＝這個商品送 Claude 核對的時間
       it.state = "checked"; renderJob();
     }
   };
@@ -452,7 +492,7 @@ async function startCheck() {
   const now = new Date().toLocaleString("sv-SE").slice(0, 16).replace(/-/g, "/");
   for (const it of todo) {
     if (it.failed && !it.prompts.length) continue;
-    INFO[it.code] = { date: now, state: it.state, isin: it.isin || null, tdcc: it.tdcc || null, prompts: it.prompts };
+    INFO[it.code] = { date: now, state: it.state, secs: Math.round(elapsedOf(it)), isin: it.isin || null, tdcc: it.tdcc || null, prompts: it.prompts };
   }
   saveInfo();
   // 完全沒有問題（連提醒都沒有）的商品記下來，下次不再送出
@@ -460,9 +500,11 @@ async function startCheck() {
   for (const it of todo) {
     if (it.state === "ok" && !it.issues.length) PASSED[it.code] = { row: rowSig(it.row), files: fileSig(it.files), date: today };
     else delete PASSED[it.code];
+    PICK.delete(it.code);   // 核對過的商品回到預設勾選
   }
   savePassed();
-  JOB.done = true; running = false;
+  clearInterval(ticker);
+  JOB.t1 = Date.now(); JOB.done = true; running = false;
   renderJob(); renderUploadState();
   toast("核對完成"); refreshBudget();
 }
@@ -567,12 +609,13 @@ function renderJob() {
   $("#jobStats").innerHTML = job.done
     ? `<span>核對 <b>${total}</b> 個</span><span class="ok-text">正確 <b>${cnt("ok")}</b></span>` +
       `<span class="err-text">有錯誤 <b>${cnt("error")}</b></span><span class="err-text">無法核對 <b>${cnt("fail")}</b></span>` +
-      `<span>未檢核 <b>${cnt("skip")}</b></span>` + (cnt("passed") ? `<span class="ok-text">先前已正確 <b>${cnt("passed")}</b>（未送出）</span>` : "") + `<span>模型 ${esc(job.model)}</span><span>本次約 ${fmtUsd(job.cost)}</span>`
-    : `<span>模型 ${esc(job.model)}</span><span>目前約 ${fmtUsd(job.cost)}</span>`;
+      `<span>未檢核 <b>${cnt("skip")}</b></span>` + (cnt("passed") ? `<span class="ok-text">先前已正確 <b>${cnt("passed")}</b>（未送出）</span>` : "") + `<span>模型 ${esc(job.model)}</span><span>本次約 ${fmtUsd(job.cost)}</span><span>共 ${fmtSecs((job.t1 - job.t0) / 1000)}</span>`
+    : `<span>模型 ${esc(job.model)}</span><span>目前約 ${fmtUsd(job.cost)}</span><span>已 ${fmtSecs((Date.now() - job.t0) / 1000)}</span>`;
   $("#jobItems").innerHTML = active.map((it) => {
     const label = it.state === "running" ? `核對中 ${it.tasksDone}/${it.tasksTotal || "?"}` : it.state === "checked" ? "等待價格比對" : STATE_LABEL[it.state];
     const cls = it.state === "checked" ? "running" : it.state;
-    return `<div class="item"><span class="code">${esc(it.code)}</span><span class="chip ${cls}">${label}</span></div>`;
+    const secs = it.t0 ? `<span class="muted small">${fmtSecs(elapsedOf(it))}</span>` : "";
+    return `<div class="item"><span class="code">${esc(it.code)}</span><span class="chip ${cls}">${label}</span>${secs}</div>`;
   }).join("");
 
   $("#downloadErrors").hidden = !job.done;
