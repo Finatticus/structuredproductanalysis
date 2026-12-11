@@ -31,6 +31,7 @@ PROBE = r"""
   function run() {
     document.documentElement.classList.add('vault-on');  // 隱藏區塊（週報 AI 成績單）也要檢查
     document.querySelectorAll('section.panel, .subpanel').forEach(function (p) { p.classList.add('on'); });
+    document.querySelectorAll('details').forEach(function (d) { d.open = true; });  // 摺疊區塊（詳細數據與來源、新聞卡片）也要檢查
     var W = window.innerWidth, sw = document.documentElement.scrollWidth, bad = [];
     function clipped(el) {
       for (var a = el.parentElement; a && a !== document.body; a = a.parentElement) {
