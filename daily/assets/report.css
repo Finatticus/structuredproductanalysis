@@ -603,3 +603,13 @@ section.panel.vault { border: 1px dashed var(--ink-3); }
 @media (max-width: 1000px) { .home-grid { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 860px) { .sched { grid-template-columns: minmax(0, 1fr); gap: 8px; } }
 @media (max-width: 600px) { .arc-tabs button { font-size: .92rem; padding: 6px 10px 8px; } .arc-tabs button small { margin-left: 3px; } }
+
+/* 摺疊的詳細數據與來源（2026-12-11 起的精簡版型） */
+details.more { margin-top: 18px; border-top: 1px solid var(--rule); }
+details.more > summary { list-style: none; cursor: pointer; padding: 10px 0; font-size: .84rem; font-weight: 700; color: var(--navy-2); }
+details.more > summary::-webkit-details-marker { display: none; }
+details.more > summary::before { content: "＋ "; }
+details.more[open] > summary::before { content: "－ "; }
+details.more > summary + * { margin-top: 4px; }
+details.more > * + * { margin-top: 14px; }
+@media print { details.more > * { display: block; } }
