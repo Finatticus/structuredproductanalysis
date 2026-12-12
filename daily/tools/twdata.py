@@ -203,6 +203,12 @@ def market(d, cut):
              "報告以截止時已公布的版本為準：查核重跑時和主筆的數字不同，先比對主筆的 raw-tools 原始檔與抓取時間，截止後的修正不算錯誤。\n")
     rows = []
     PRICES = {}
+    EXREF = {}
+
+    def exnote(code):
+        if code not in EXREF:
+            return ""
+        return f"〔除權息，對參考價 {fmt(EXREF[code])}〕" if EXREF[code] else "〔除權息，參考價查無，漲跌未計算〕"
 
     def s1():
         nonlocal rows
@@ -340,12 +346,28 @@ def market(d, cut):
                 continue
             sign = -1 if "green" in r[ix["漲跌(+/-)"]] or "-" in re.sub("<[^>]+>", "", r[ix["漲跌(+/-)"]]) else 1
             dif = sign * abs(dif)
+            if "X" in re.sub("<[^>]+>", "", r[ix["漲跌(+/-)"]]):
+                EXREF[code] = None  # 除權息：漲跌欄標 X、漲跌 0，改用 TWT49U 參考價
             lst.append((code, r[ix["證券名稱"]].strip(), c, dif / (c - dif) * 100 if c != dif else 0, amt / 1e8))
             PRICES[code] = lst[-1]
+        if EXREF:
+            jx = getj(f"{TWSE}exRight/TWT49U?startDate={ymd(d)}&endDate={ymd(d)}&response=json", f"TWT49U_{ymd(d)}.json") or {}
+            fx = jx.get("fields") or []
+            for r in jx.get("data") or []:
+                if "股票代號" in fx and "除權息參考價" in fx and r[fx.index("股票代號")].strip() in EXREF:
+                    EXREF[r[fx.index("股票代號")].strip()] = num(r[fx.index("除權息參考價")])
+            for i, x in enumerate(lst):
+                ref = EXREF.get(x[0])
+                if ref:
+                    lst[i] = (x[0], x[1], x[2], (x[2] / ref - 1) * 100, x[4])
+                    PRICES[x[0]] = lst[i]
+                elif x[0] in EXREF:
+                    lst[i] = (x[0], x[1], x[2], 0, x[4])
+                    PRICES[x[0]] = lst[i]
         lst.sort(key=lambda x: -x[4])
         emit("| 排名 | 個股 | 收盤 | 漲跌幅 | 成交金額（億元） |\n|---|---|---|---|---|")
         for i, x in enumerate(lst[:20], 1):
-            emit(f"| {i} | {x[1]}（{x[0]}） | {fmt(x[2])} | {sgn(x[3])}% | {fmt(x[4])} |")
+            emit(f"| {i} | {x[1]}（{x[0]}）{exnote(x[0])} | {fmt(x[2])} | {sgn(x[3])}% | {fmt(x[4])} |")
         top = lst[:100]
         up = sorted(top, key=lambda x: -x[3])[:5]
         dn = sorted(top, key=lambda x: x[3])[:5]
@@ -595,7 +617,8 @@ def market(d, cut):
                 continue
             ctb = base * wt / 100 * pz[3] / 100
             tot += ctb
-            emit(f"| {name}（{code}） | {wt:.2f}% | {fmt(pz[2])} | {sgn(pz[3])}% | {sgn(ctb, ',.0f')} |")
+            ex = exnote(code)
+            emit(f"| {name}（{code}）{ex} | {wt:.2f}% | {fmt(pz[2])} | {sgn(pz[3])}% | {sgn(ctb, ',.0f')} |")
         emit(f"\n前 20 大權值股合計貢獻約 {sgn(tot, ',.0f')} 點；當天加權漲跌 {sgn(rows[-1]['chg'])} 點。")
         emit("\n來源：期交所「臺灣證券交易所發行量加權股價指數成分股暨市值比重」https://www.taifex.com.tw/cht/9/futuresQADetail ；個股價格同 3b 節。\n")
 

@@ -30,7 +30,7 @@
 cd /c/Users/User/Desktop/news
 python daily/tools/twdata.py market 本週五日期 --cutoff "D 10:00" --out _research/D-wk     # 本週逐日收盤、開高低與缺口、法人逐日與本週累計、融資（當天）、期貨、P/C
 python daily/tools/usdata.py quotes --cutoff "D 09:30" --out _research/D-wk/prep            # 開始時先跑：週五美股收盤已確定，給成績單與深度主題子代理用（報告數字用 10:05 的正式版）
-python daily/tools/waituntil.py 10:05 && python daily/tools/usdata.py quotes --cutoff "D 10:00" --out _research/D-wk   # 用 &&（RULES.md 步驟 1）；美股、跨資產、其他市場
+until python daily/tools/waituntil.py 10:05; do :; done && python daily/tools/usdata.py quotes --cutoff "D 10:00" --out _research/D-wk   # 美股、跨資產、其他市場
 ```
 
 - 腳本沒有的一週資料，主筆用官方端點補抓並存成 `_research/D-wk/*.md`（附來源網址）：每天的上市融資（證交所 MI_MARGN）與上櫃融資（櫃買中心 margin/balance）、上週五外資台指期淨未平倉（期交所 futContractsDate）、美股主要指數逐日收盤（Yahoo 日線）、台積電逐日（證交所 STOCK_DAY）。
@@ -126,7 +126,7 @@ python daily/tools/waituntil.py 10:05 && python daily/tools/usdata.py quotes --c
 2. **AI 可以自己改的範圍：** `RULES.md`、`RULES-PM.md`、`RULES-WK.md` 的分析方法、查核項目、子代理分工與字數、時間預算的分配；`daily/tools/` 的腳本（修正錯誤、增加輸出）；`lessons.md`、`view-log.md` 的整理。
    **不可以自己改**（建議表狀態寫「需要使用者」，同時寫進 `lessons.md`「需要使用者（不阻擋）」，不用每週重提）：資料截止時間與排程時間、報告的主分頁結構、首頁與 `daily/assets/`、發布與 git 流程、`runlock.py`、`newreport.py`、`residue.py`、`mobilecheck.py`、`crosscheck.py`（鎖、骨架與查核用的工具）、安全限制（只動 `daily/`、排程不用會跳出「允許」視窗的工具）、三個核心目標，以及本節。
 3. **改法：**
-   - 每週最多採用 3 項。改之前先讀現行條文，改成一條清楚的規則，不疊加例外。**規則檔只能變精簡：** 新增一條時，同時刪掉或合併已過時、重複的條文；三份規則檔合計字元數不可以超過改之前（每週淨增加 ≤ 0），而且絕對上限 75,000 字元（2026-12-05 使用者要求加入補做例外後約 68,900）；使用者在對話中要求的修改不受這兩條限制，但要同步更新這裡的上限與基準。字元數一律用 `python -c "import glob;print(sum(len(open(f,encoding='utf-8').read()) for f in glob.glob('daily/RULES*.md')))"` 計算（這台的 `wc -m` 算的是位元組，不能用）。
+   - 每週最多採用 3 項。改之前先讀現行條文，改成一條清楚的規則，不疊加例外。**規則檔只能變精簡：** 新增一條時，同時刪掉或合併已過時、重複的條文；三份規則檔合計字元數不可以超過改之前（每週淨增加 ≤ 0），而且絕對上限 75,000 字元（12/11 使用者改版型後約 70,960）；使用者在對話中要求的修改不受這兩條限制，但要同步更新這裡的上限與基準。字元數一律用 `python -c "import glob;print(sum(len(open(f,encoding='utf-8').read()) for f in glob.glob('daily/RULES*.md')))"` 計算（這台的 `wc -m` 算的是位元組，不能用）。
    - 改腳本：先把原檔複製到 `_research/D-wk/bak/`；改完先 `python -m py_compile`，再用最近兩個截止時間（一份早報、一份午報），改到哪個子指令就各跑一次新舊兩版，輸出一律指定 `--out _research/D-wk/test/old`、`--out _research/D-wk/test/new`（不可以寫進其他日期的研究資料夾），比對輸出，只有預期的地方不同才採用；語法錯誤或結果不對就還原，狀態改成「不採用（測試未過）」。
    - **獨立審查：** 開一個新的子代理，檢查改過的條文和其他條文有沒有矛盾、是否符合第 1 項的標準、腳本測試結果；有問題就修正或還原。
 4. **記錄：** `changelog.md` 加一行（註明「週報 AI 自行採用」與證據）；狀態和週報寫的不同時（例如測試未過），在同一個 commit 裡改已發布週報的 `wk-prompt` 表。

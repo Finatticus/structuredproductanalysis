@@ -92,14 +92,14 @@
 
    **午報分兩段（15:00 開始準備，15:30 截止不變）：**
    - **第一段（15:00–15:30，準備）：** 第〇節；`newreport.py pm D` 建骨架；`python daily/tools/twdata.py market D --cutoff "D 15:30" --out _research/D/prep`（只用來選股：收盤、類股、成交金額前 20 名在 14:30 前都已公布；法人可能還沒公布，沒關係）、`python daily/tools/usdata.py quotes --cutoff "D 15:30" --out _research/D/prep`（只用來選股：美股、日韓中都已收盤）；5 分鐘內選股並跑個股腳本；開台股、新聞（窗口 07:00 到開跑當下，記下開跑時間）與兩個個股子代理。公司介紹、財報、法說、目標價都不受 15:30 影響，這一段就要開始。
-   - **第二段（15:30 以後）：** 跑 2. 的正式腳本（`&&` 規則同 RULES.md 步驟 1）；開最後新聞掃描子代理（窗口：新聞子代理開跑時間到 15:30，約 8 次搜尋，交新聞卡片 HTML，規則同新聞子代理）。**報告裡的數字一律用第二段的正式輸出**，`prep` 只用於選股。
+   - **第二段（15:30 以後）：** 跑 2. 的正式腳本（寫法同 RULES.md 步驟 1）；開最後新聞掃描子代理（窗口：新聞子代理開跑時間到 15:30，約 8 次搜尋，交新聞卡片 HTML，規則同新聞子代理）。**報告裡的數字一律用第二段的正式輸出**，`prep` 只用於選股。
    - 開始時已晚於 15:30：不分兩段，新聞窗口直接到 15:30，不開最後新聞掃描。
 2. **第二段的正式腳本（15:30 以後跑，約 3 分鐘，官方數字一律以這裡的輸出為準）：**
 
    ```bash
    cd /c/Users/User/Desktop/news
-   python daily/tools/waituntil.py 15:30 && python daily/tools/twdata.py market D --cutoff "D 15:30" --out _research/D   # 台股大盤、類股、成交金額前 20 名、三大法人（含連續天數與月累計）、期貨；外資個股、P/C、融資照 2.2
-   python daily/tools/waituntil.py 15:35 && python daily/tools/usdata.py quotes --cutoff "D 15:30" --out _research/D   #日韓中收盤、日韓重點個股、美股 AI 與大型科技股（選股參考）、匯率、商品（美股期貨不寫）
+   until python daily/tools/waituntil.py 15:30; do :; done && python daily/tools/twdata.py market D --cutoff "D 15:30" --out _research/D   # 台股大盤、類股、成交金額前 20 名、三大法人（含連續天數與月累計）、期貨；外資個股、P/C、融資照 2.2
+   until python daily/tools/waituntil.py 15:35; do :; done && python daily/tools/usdata.py quotes --cutoff "D 15:30" --out _research/D   #日韓中收盤、日韓重點個股、美股 AI 與大型科技股（選股參考）、匯率、商品（美股期貨不寫）
    ```
 
    - 一律用 Bash 工具，在背景執行或把 timeout 設成 600000。同一時間只跑一支 twdata.py（證交所有頻率限制），usdata.py 可以同時跑。腳本寫「尚未公布」的項目照寫（2.1「抓不到就寫明」），不要另外找替代數字；寫「抓取失敗」或「腳本錯誤」的，要手動到官方網站確認後再寫（2.2 列的幾項除外，照 2.2）。
@@ -160,7 +160,7 @@
    2. **修正：** 報告、reports.js、view-log 三處都要改，而且要一致。個股圖表要用 stockviz.py 重新產生。
    3. **複核：** 修正後再開一個新的獨立查核子代理（同一個範本），逐項確認上一輪的必改項目都已改對，並重新檢查所有被改動的段落與相關數字（同一個數字在摘要、表格、圖表、reports.js、view-log 出現的每一處）。
    4. 複核 1 輪（7 分鐘內交回）。複核仍有必改項目：只能改成複核員給的、有來源的值，或刪除、改寫成不含該數字的句子（找不到可靠來源就寫「查無」），用 grep 確認每一處都改了，然後發布，不再開第 2 輪。
-   5. 發布前主筆再跑一次 `python daily/tools/residue.py 新報告 範本報告`，確認沒有範本殘留，並用 `grep -c '【待' 新報告` 確認是 0。
+   5. 發布前主筆再跑一次 `python daily/tools/residue.py 新報告 範本報告`，確認沒有範本殘留，並用 `grep -cE '【待|主筆' 新報告` 確認是 0。
    6. 回報裡寫明查核與複核各修正了幾處。
    7. **記錄教訓：** 同 RULES.md 步驟 5「記錄教訓」（午報排程不可改規則檔與腳本，問題寫進「待週報處理」，含腳本還原例外）。
 7. **發布：**
