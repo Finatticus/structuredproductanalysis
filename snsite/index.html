@@ -1282,6 +1282,36 @@ const S = {
 if (S.session && !(S.session.token && S.session.user)) { S.session = null; lsSet(LS.session, null); }
 const isAdmin = () => !!S.session && !S.guest;
 
+/* 開啟位址檢核：後端確認過「這個位址」可以使用後才顯示內容。
+   通過的紀錄只對同一個位址有效（檔案複製到別處開啟就要重新檢核），12 小時內免等待；
+   使用中每次換頁，距離上次確認超過 10 分鐘就在背景再確認一次，不符合立即封鎖整個網站。 */
+const HERE = location.href.split('#')[0];
+const LOC_KEY = 'sn_loc_ok', LOC_TTL = 12 * 3600000, LOC_RECHECK = 600000;
+S.blocked = false; S.locAt = 0;
+(function () { const p = lsGet(LOC_KEY); if (p && p.href === HERE && Date.now() - p.at < LOC_TTL) S.locAt = p.at; })();
+const locationOk = () => !S.blocked && (S.locAt > 0 || S.api.indexOf('mock:') === 0);
+function markLocationOk() { if (S.blocked) return; S.locAt = Date.now(); lsSet(LOC_KEY, { href: HERE, at: S.locAt }); }
+function locationError() { const e = new Error('請從內部共用資料夾開啟本網站'); e.code = 'LOCATION'; return e; }
+function blockSite() {
+  if (S.blocked) return;
+  S.blocked = true; S.data = null; S.locAt = 0;
+  try {
+    // 清掉這台電腦上存的網站內容，避免從其他位置開啟時還能看到
+    Object.keys(localStorage).filter(k => k === LS.cache || k === LOC_KEY || k.indexOf(LS.img) === 0).forEach(k => localStorage.removeItem(k));
+  } catch (e) { /* ignore */ }
+  document.documentElement.classList.remove('wf-wait');
+  document.title = '無法使用';
+  document.body.innerHTML = '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;font-family:system-ui,\'Microsoft JhengHei\',sans-serif;background:#f4f6f9;color:#1f2a37">' +
+    '<div style="max-width:440px;background:#fff;border:1px solid #dde3ea;border-radius:10px;padding:28px 32px;text-align:center">' +
+    '<h1 style="font-size:20px;margin:0 0 12px">無法使用本網站</h1>' +
+    '<p style="margin:0;line-height:1.7">請從內部共用資料夾開啟本網站。</p></div></div>';
+}
+function recheckLocation() {
+  if (S.blocked || !S.api || S.api.indexOf('mock:') === 0 || S.locChecking || Date.now() - S.locAt < LOC_RECHECK) return;
+  S.locChecking = true;
+  http({ action: 'check' }).catch(() => { /* 網路問題不封鎖；位址不符時 http() 已處理 */ }).finally(() => { S.locChecking = false; });
+}
+
 /* =====================================================================
    1. 後端連線
    ===================================================================== */
@@ -1293,18 +1323,24 @@ async function http(params, body) {
     if (!m) throw new Error('mock backend unavailable');
     return body ? m.post(body) : m.get(params);
   }
+  if (S.blocked) throw locationError();
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), body && (body.action === 'import' || body.action === 'export' || body.action === 'migrateSnqa') ? 330000 : 60000);
   try {
     let res;
-    if (body) res = await fetch(url, { method: 'POST', body: JSON.stringify(body), signal: ctrl.signal, redirect: 'follow' });
-    else res = await fetch(url + (url.indexOf('?') >= 0 ? '&' : '?') + new URLSearchParams(params).toString(), { signal: ctrl.signal, redirect: 'follow' });
+    // 每個請求都附上網站目前的開啟位址，由後端比對指令碼屬性 ALLOWED_PATHS
+    if (body) res = await fetch(url, { method: 'POST', body: JSON.stringify(Object.assign({}, body, { loc: HERE })), signal: ctrl.signal, redirect: 'follow' });
+    else res = await fetch(url + (url.indexOf('?') >= 0 ? '&' : '?') + new URLSearchParams(Object.assign({}, params, { loc: HERE })).toString(), { signal: ctrl.signal, redirect: 'follow' });
     const text = await res.text();
-    try { return JSON.parse(text); }
+    let r;
+    try { r = JSON.parse(text); }
     catch (e) {
       if (/<html|<!DOCTYPE/i.test(text)) throw new Error('後端回應的不是資料：請確認網址是「網頁應用程式」的部署網址（結尾 /exec），且存取權設為「所有人」。');
       throw new Error('後端回應格式錯誤');
     }
+    if (r && r.code === 'LOCATION') { blockSite(); throw locationError(); }
+    if (r && r.ok && !(params && params.action === 'ping')) markLocationOk();
+    return r;
   } catch (e) {
     if (e.name === 'AbortError') throw new Error('連線逾時，請稍後再試');
     if (e instanceof TypeError) throw new Error('無法連線到後端（請檢查網路或後端網址）');
@@ -1379,6 +1415,7 @@ function applyFresh(r) {
 async function loadData() {
   try { applyFresh(await fetchData()); }
   catch (e) {
+    if (e.code === 'LOCATION') throw e;
     const c = readCache();
     if (c) { S.data = normalize(c.data); S.dataRole = 'public'; S.offline = true; S.cachedAt = c.at; S.loadError = e.message; }
     else throw e;
@@ -1625,6 +1662,7 @@ const ROUTES = [
   [/^#\/admin(?:\/(\w+))?$/, m => adminOnly(() => viewAdmin(m[1] || 'products'))]
 ];
 function route() {
+  if (S.blocked) return;
   const h = location.hash || '#/';
   if (S.skipHash) { S.skipHash = false; return; }
   if (S.dirty && h !== S.lastHash) {
@@ -1636,7 +1674,8 @@ function route() {
   const prev = S.lastHash;
   S.lastHash = h;
   if (!S.api) { viewSetup(); return; }
-  if (!S.data) return;
+  if (!S.data || !locationOk()) return;
+  recheckLocation();
   for (const [re, fn] of ROUTES) {
     const m = h.match(re);
     if (m) { fn(m); if (prev.split('?')[0] !== h.split('?')[0] && !/^#\/(c\/|tools$)/.test(h)) window.scrollTo(0, 0); return; }
@@ -5653,8 +5692,10 @@ function adminPublish() {
    ===================================================================== */
 async function boot() {
   if (!S.api) { S.lastHash = location.hash || '#/'; viewSetup(); return; }
+  if (S.blocked) return;
   const cached = readCache();
-  if (cached && !(S.session && /^#\/admin/.test(location.hash))) {
+  // 上次的內容只在「這個位址」最近確認過可以使用時才先顯示；否則等後端確認完再顯示
+  if (cached && locationOk() && !(S.session && /^#\/admin/.test(location.hash))) {
     // 上次載入過：立即顯示，背景同步
     S.data = normalize(cached.data); S.dataRole = 'public'; S.cachedAt = cached.at; S.offline = false;
     S.lastHash = '';
@@ -5666,6 +5707,7 @@ async function boot() {
   try {
     await loadData();
   } catch (e) {
+    if (S.blocked) return;
     S.data = null;
     setChrome('');
     $('#app').innerHTML = '<div class="wrap"><div class="setup"><div class="setup-head"><h1>無法載入網站內容</h1></div><div class="setup-body"><p class="neg">' + esc(e.message) + '</p>' +

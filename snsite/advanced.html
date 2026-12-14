@@ -2,6 +2,39 @@
 <html lang="zh-Hant" data-theme="light">
 <head>
 <meta charset="utf-8">
+<style id="locGate">html { visibility: hidden; }</style>
+<script>
+/* 開啟位址檢核（與主網站相同）：後端確認這個位址可以使用後才顯示頁面。
+   後端網址需與主網站 index.html 的 DEFAULT_API 相同。 */
+(function () {
+  var API = "https://script.google.com/macros/s/AKfycbwPgm62fpZy5pxS1V_V-Xux2esqpM7xdkfZ9fWTABsuU8LHu69Amr09M9V3w7HbG7Rh/exec";
+  var HERE = location.href.split('#')[0], KEY = 'sn_loc_ok_adv', TTL = 12 * 3600000;
+  function show() { var g = document.getElementById('locGate'); if (g) g.remove(); }
+  function block(msg) {
+    try { localStorage.removeItem(KEY); } catch (e) { /* ignore */ }
+    var draw = function () {
+      document.title = '無法使用';
+      document.body.innerHTML = '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;font-family:system-ui,\'Microsoft JhengHei\',sans-serif;background:#f4f6f9;color:#1f2a37">' +
+        '<div style="max-width:440px;background:#fff;border:1px solid #dde3ea;border-radius:10px;padding:28px 32px;text-align:center">' +
+        '<h1 style="font-size:20px;margin:0 0 12px">無法使用本網站</h1><p style="margin:0;line-height:1.7">' + msg + '</p></div></div>';
+      show();
+    };
+    if (document.body) draw(); else document.addEventListener('DOMContentLoaded', draw);
+  }
+  var pass = null;
+  try { pass = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { /* ignore */ }
+  var trusted = pass && pass.href === HERE && Date.now() - pass.at < TTL;
+  if (trusted) show();
+  fetch(API + '?action=check&loc=' + encodeURIComponent(HERE), { redirect: 'follow' })
+    .then(function (r) { return r.json(); })
+    .then(function (r) {
+      if (r && r.code === 'LOCATION') return block('請從內部共用資料夾開啟本網站。');
+      if (r && r.ok) { try { localStorage.setItem(KEY, JSON.stringify({ href: HERE, at: Date.now() })); } catch (e) { /* ignore */ } show(); }
+      else if (!trusted) block('暫時無法確認開啟位置，請稍後重新整理。');
+    })
+    .catch(function () { if (!trusted) block('無法連線到後端，請檢查網路後重新整理。'); });
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>進階模型及避險概念 · 境外結構型商品專區</title>
