@@ -4409,6 +4409,8 @@ setTimeout(runFcnUI, 400);
    ===================================================================== */
 // 發佈用 HTML 會把後端網址寫在這一行（管理後台 →「發佈 HTML」會自動產生）
 const DEFAULT_API = "https://script.google.com/macros/s/AKfycbzM1oHADO9T1bue1DdSC7rLfMqB8IumxbMtDvF_8QFU4NXPHn0TmQlXBSJyzXRCs83c/exec";
+// 存取金鑰：只寫在放共用資料夾的那份 HTML（管理後台「發佈給同事使用」下載時自動寫入）；GitHub 與原始檔保持空白
+const ACCESS_KEY = "";
 const SOURCE_HTML = '<!DOCTYPE html>\n' + document.documentElement.outerHTML.replace(/^<html([^>]*?) class="wf-wait"/, '<html$1');
 
 const LS = { api: 'sn_api', cache: 'sn_cache_v1', session: 'sn_session_v1', img: 'sn_img_' };
@@ -4455,7 +4457,7 @@ const isAdmin = () => !!S.session && !S.guest;
    使用中每次換頁，距離上次確認超過 10 分鐘就在背景再確認一次，不符合立即封鎖整個網站。 */
 const HERE = location.href.split('#')[0];
 const LOC_KEY = 'sn_loc_ok', LOC_TTL = 12 * 3600000, LOC_RECHECK = 600000;
-S.blocked = false; S.locAt = 0;
+S.blocked = false; S.locAt = 0; S.accessKey = ACCESS_KEY;
 (function () { const p = lsGet(LOC_KEY); if (p && p.href === HERE && Date.now() - p.at < LOC_TTL) S.locAt = p.at; })();
 const locationOk = () => !S.blocked && (S.locAt > 0 || S.api.indexOf('mock:') === 0);
 function markLocationOk() { if (S.blocked) return; S.locAt = Date.now(); lsSet(LOC_KEY, { href: HERE, at: S.locAt }); }
@@ -4472,7 +4474,7 @@ function blockSite() {
   document.body.innerHTML = '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;font-family:system-ui,\'Microsoft JhengHei\',sans-serif;background:#f4f6f9;color:#1f2a37">' +
     '<div style="max-width:440px;background:#fff;border:1px solid #dde3ea;border-radius:10px;padding:28px 32px;text-align:center">' +
     '<h1 style="font-size:20px;margin:0 0 12px">無法使用本網站</h1>' +
-    '<p style="margin:0;line-height:1.7">請從內部共用資料夾開啟本網站。</p></div></div>';
+    '<p style="margin:0;line-height:1.7">請從內部共用資料夾重新開啟本網站。</p></div></div>';
 }
 function recheckLocation() {
   if (S.blocked || !S.api || S.api.indexOf('mock:') === 0 || S.locChecking || Date.now() - S.locAt < LOC_RECHECK) return;
@@ -4496,9 +4498,10 @@ async function http(params, body) {
   const timer = setTimeout(() => ctrl.abort(), body && (body.action === 'import' || body.action === 'export' || body.action === 'migrateSnqa') ? 330000 : 60000);
   try {
     let res;
-    // 每個請求都附上網站目前的開啟位址，由後端比對指令碼屬性 ALLOWED_PATHS
-    if (body) res = await fetch(url, { method: 'POST', body: JSON.stringify(Object.assign({}, body, { loc: HERE })), signal: ctrl.signal, redirect: 'follow' });
-    else res = await fetch(url + (url.indexOf('?') >= 0 ? '&' : '?') + new URLSearchParams(Object.assign({}, params, { loc: HERE })).toString(), { signal: ctrl.signal, redirect: 'follow' });
+    // 每個請求都附上網站目前的開啟位址與存取金鑰，由後端比對（ALLOWED_PATHS、ACCESS_KEY）
+    const gate = { loc: HERE, k: S.accessKey || '' };
+    if (body) res = await fetch(url, { method: 'POST', body: JSON.stringify(Object.assign({}, body, gate)), signal: ctrl.signal, redirect: 'follow' });
+    else res = await fetch(url + (url.indexOf('?') >= 0 ? '&' : '?') + new URLSearchParams(Object.assign({}, params, gate)).toString(), { signal: ctrl.signal, redirect: 'follow' });
     const text = await res.text();
     let r;
     try { r = JSON.parse(text); }
@@ -7548,7 +7551,7 @@ function editCategory(id) {
 /* =====================================================================
    13. 管理後台
    ===================================================================== */
-const ADMIN_TABS = [['products', '商品與類別'], ['qa', '常見 QA'], ['suggest', '待辦 QA'], ['pages', '內容頁'], ['rfqs', '報價表'], ['health', '內容健檢'], ['settings', '網站設定'], ['history', '版本紀錄'], ['log', '操作紀錄'], ['backup', '備份與匯入'], ['publish', '發佈 HTML']];
+const ADMIN_TABS = [['products', '商品與類別'], ['qa', '常見 QA'], ['suggest', '待辦 QA'], ['pages', '內容頁'], ['rfqs', '報價表'], ['health', '內容健檢'], ['settings', '網站設定'], ['history', '版本紀錄'], ['log', '操作紀錄'], ['backup', '備份與匯入'], ['publish', '發佈與金鑰']];
 function adminShell(tab, inner, headRight) {
   return '<div class="adm"><div class="adm-head"><div><h1>管理後台</h1><p>登入者：' + esc(S.session.user.name) + '　·　資料存放於 Google 試算表，所有修改都會留下版本紀錄。</p></div>' + (headRight || '') + '</div>' +
     '<nav class="adm-tabs">' + ADMIN_TABS.map(t => '<a href="#/admin/' + t[0] + '" class="' + (t[0] === tab ? 'on' : '') + '">' + t[1] + (t[0] === 'suggest' && S.data.qaSuggest.length ? '<span class="cnt">' + S.data.qaSuggest.length + '</span>' : '') + '</a>').join('') + '</nav>' + inner + '</div>';
@@ -8865,21 +8868,94 @@ function adminBackup() {
 }
 
 /* ---------- 發佈 HTML ---------- */
-function adminPublish() {
-  render(adminShell('publish', '<div class="panel"><div class="panel-head"><h2>發佈給同事使用</h2></div><div class="panel-body">' +
-    '<p>網站只需要這一個 HTML 檔。下載「已內建後端網址」的版本發給同事，對方雙擊開啟就能看到最新內容，不需要任何設定。內容都存在後端，<b>之後修改商品不必重新發檔</b>。</p>' +
-    '<label class="f"><span>後端網址</span><input class="inp" id="pubApi" value="' + esc(S.api) + '"></label>' +
-    '<div class="actions"><button class="btn" id="pubDl">下載發佈版 HTML</button><button class="btn ghost" id="pubSave">只更新這台電腦的後端網址</button></div>' +
-    '<p class="muted" style="font-size:13px;margin-top:16px">提醒：後端網址等同網站的入口，請只在內部流通。一般使用者只能讀取已上架的內容；新增、修改、刪除都必須以管理員帳號登入。</p></div></div>'), 'admin');
-  $('#pubDl').addEventListener('click', () => {
-    const url = $('#pubApi').value.trim();
-    if (!/^https:\/\/script\.google\.com\//.test(url)) { toast('網址格式不正確，應以 https://script.google.com/ 開頭', 'err'); return; }
-    const marker = new RegExp('const DEFAULT_' + 'API = "[^"]*";');
-    if (!marker.test(SOURCE_HTML)) { toast('產生失敗：找不到網址設定行', 'err'); return; }
-    const html = SOURCE_HTML.replace(marker, 'const DEFAULT_' + 'API = ' + JSON.stringify(url) + ';');
-    download((S.data.settings.siteName || '境外結構型商品專區') + '.html', html, 'text/html');
-    toast('已下載發佈版 HTML', 'ok');
+/* 產生放共用資料夾用的 HTML：寫入後端網址與存取金鑰 */
+function buildPublishHtml(api, key) {
+  const apiLine = new RegExp('const DEFAULT_' + 'API = "[^"]*";');
+  const keyLine = new RegExp('const ACCESS_' + 'KEY = "[^"]*";');
+  if (!apiLine.test(SOURCE_HTML) || !keyLine.test(SOURCE_HTML)) throw new Error('產生失敗：找不到網址或金鑰設定行');
+  return SOURCE_HTML.replace(apiLine, 'const DEFAULT_' + 'API = ' + JSON.stringify(api) + ';')
+    .replace(keyLine, 'const ACCESS_' + 'KEY = ' + JSON.stringify(key || '') + ';');
+}
+function publishFileName() { return (S.data.settings.siteName || '境外結構型商品專區') + '.html'; }
+async function adminPublish() {
+  const step = (n, html) => '<li style="margin:6px 0"><b>步驟 ' + n + '</b>　' + html + '</li>';
+  render(adminShell('publish',
+    '<div class="panel"><div class="panel-head"><h2>存取金鑰狀態</h2></div><div class="panel-body" id="keyStatus"><p class="muted">讀取中…</p></div></div>' +
+    '<div class="panel"><div class="panel-head"><h2>定期更換金鑰（建議每月一次）</h2></div><div class="panel-body">' +
+      '<p>放在共用資料夾的網站檔案裡藏有一組「存取金鑰」，後端只接受帶著有效金鑰的請求。定期更換金鑰後，' +
+      '<b>被複製帶出去的舊檔案會失效</b>；同事不需要做任何事，照常從共用資料夾打開即可。</p>' +
+      '<ol style="list-style:none;padding-left:0;line-height:1.8">' +
+        step(1, '按下方「更換金鑰並下載新版 HTML」。瀏覽器會下載 <code>' + esc(publishFileName()) + '</code>。') +
+        step(2, '打開共用資料夾，用剛下載的檔案<b>覆蓋</b>原本的網站檔案（檔名保持一樣）。') +
+        step(3, '從共用資料夾打開這個新檔案，確認可以正常瀏覽。') +
+        step(4, '完成。舊金鑰會再有效 <b>24 小時</b>，讓你有時間換檔案；之後所有舊檔案（包含被帶出去的）都無法使用。') +
+      '</ol>' +
+      '<p class="muted" style="font-size:13px">請在 24 小時內完成步驟 2。萬一來不及，同事會看到「請從內部共用資料夾重新開啟」，這時用下方「重新下載目前版本」再放一次檔案即可恢復。</p>' +
+      '<label style="display:flex;gap:8px;align-items:flex-start;margin:14px 0"><input type="checkbox" id="pubExpire" style="margin-top:4px">' +
+        '<span>舊金鑰<b>立即作廢</b>，不等 24 小時。發現檔案外流時使用；同事開著的舊頁面會馬上被擋，請盡快完成步驟 2。</span></label>' +
+      '<div class="actions"><button class="btn" id="pubRotate" type="button">更換金鑰並下載新版 HTML</button></div>' +
+    '</div></div>' +
+    '<div class="panel"><div class="panel-head"><h2>其他操作</h2></div><div class="panel-body">' +
+      '<div class="actions"><button class="btn ghost" id="pubDl" type="button">重新下載目前版本（不換金鑰）</button>' +
+      '<button class="btn ghost" id="pubExpireNow" type="button" hidden>立即作廢舊金鑰</button></div>' +
+      '<p class="muted" style="font-size:13px">「重新下載目前版本」用於檔案被誤刪、或換檔時漏掉的情況，不會影響任何人。</p>' +
+      '<p class="muted" style="font-size:13px;margin-top:12px">注意事項：</p>' +
+      '<ul class="muted" style="font-size:13px;padding-left:20px;line-height:1.8">' +
+        '<li>下載的檔案內含金鑰，<b>只能放在共用資料夾</b>，不要寄給別人、放到個人電腦或上傳 GitHub。</li>' +
+        '<li>網站內容存在後端，修改商品、QA 等內容<b>不需要</b>重新發檔；只有更換金鑰時才需要。</li>' +
+        '<li>共用資料夾搬家或改名時，要到 Google Apps Script →「專案設定」→「指令碼屬性」修改 <code>ALLOWED_PATHS</code>，否則所有人都會被擋。</li>' +
+      '</ul>' +
+      '<details style="margin-top:12px"><summary class="muted" style="font-size:13px;cursor:pointer">後端網址（一般不需要更動）</summary>' +
+        '<label class="f" style="margin-top:10px"><span>後端網址</span><input class="inp" id="pubApi" value="' + esc(S.api) + '"></label>' +
+        '<div class="actions"><button class="btn ghost" id="pubSave" type="button">只更新這台電腦的後端網址</button></div></details>' +
+    '</div></div>'), 'admin');
+
+  let info = null;
+  const showStatus = () => {
+    const el = $('#keyStatus'); if (!el) return;
+    if (!info) { el.innerHTML = '<p class="neg">讀不到金鑰狀態：後端程式可能還沒更新到含「存取金鑰」的版本。</p>'; return; }
+    const mine = !S.accessKey ? '<span class="neg">沒有內建金鑰</span>（這不是共用資料夾的正式檔案）'
+      : S.accessKey === info.key ? '<span class="pos">目前金鑰</span>' : '<span class="neg">舊金鑰</span>（請換成新檔案）';
+    el.innerHTML = info.enabled
+      ? '<p>狀態：<b class="pos">已啟用</b>　目前金鑰建立於 ' + esc(fmtTime(info.createdAt)) + '</p>' +
+        '<p>上一把金鑰：' + (info.prevUntil ? '還能用到 <b>' + esc(fmtTime(info.prevUntil)) + '</b>，之後作廢' : '已作廢') + '</p>' +
+        '<p>你現在開的這個檔案：' + mine + '</p>'
+      : '<p>狀態：<b class="neg">尚未啟用</b>　目前不檢查金鑰，任何拿到網站檔案的人都能用。</p>' +
+        '<p>第一次使用：照下方步驟按一次「更換金鑰並下載新版 HTML」，並把檔案放到共用資料夾，就會開始保護。</p>';
+    $('#pubExpireNow').hidden = !info.prevUntil;
+  };
+  const load = async () => { try { info = await apiPost('accessKey'); } catch (e) { info = null; } showStatus(); };
+  const save = key => { download(publishFileName(), buildPublishHtml(S.api, key), 'text/html'); };
+
+  $('#pubRotate').addEventListener('click', async () => {
+    const expire = $('#pubExpire').checked;
+    if (!window.confirm('確定要更換金鑰嗎？\n\n' + (expire ? '舊金鑰會「立即」作廢，同事開著的舊頁面會馬上被擋。' : '舊金鑰會在 24 小時後作廢。') +
+      '\n按下確定後會自動下載新版 HTML，請用它覆蓋共用資料夾裡的網站檔案。')) return;
+    try {
+      busy(true, '更換金鑰中…');
+      info = await apiPost('rotateKey', { expireOld: expire });
+      S.accessKey = info.key;   // 這個頁面改用新金鑰，避免自己被擋
+      busy(false);
+      save(info.key);
+      showStatus();
+      toast('已更換金鑰並下載新版 HTML，請到共用資料夾覆蓋原本的檔案', 'ok');
+    } catch (e) { busy(false); errToast(e); }
   });
+  $('#pubDl').addEventListener('click', async () => {
+    try {
+      busy(true, '準備檔案…');
+      info = await apiPost('accessKey');
+      busy(false);
+      save(info.key); showStatus();
+      toast('已下載目前版本', 'ok');
+    } catch (e) { busy(false); errToast(e); }
+  });
+  $('#pubExpireNow').addEventListener('click', async () => {
+    if (!window.confirm('確定要立即作廢上一把金鑰嗎？還在用舊檔案的人會馬上被擋。')) return;
+    try { busy(true); info = await apiPost('expireOldKey'); busy(false); showStatus(); toast('舊金鑰已作廢', 'ok'); }
+    catch (e) { busy(false); errToast(e); }
+  });
+  load();
   $('#pubSave').addEventListener('click', () => {
     const url = $('#pubApi').value.trim();
     if (!/^https:\/\/script\.google\.com\//.test(url) && url.indexOf('mock:') !== 0) { toast('網址格式不正確', 'err'); return; }
