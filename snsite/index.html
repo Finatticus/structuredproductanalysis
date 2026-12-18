@@ -288,7 +288,7 @@ body.adv-open { overflow: hidden; }
 .fig-scen h3 b { font-family: var(--serif); font-size: 26px; color: var(--brand-ink); }
 .fig-scen .rt { color: var(--ink-2); max-width: 52em; margin-bottom: 14px; }
 figure.fig { margin: 0; background: var(--tint-2); border: 1px solid var(--rule-2); padding: 14px; max-width: 780px; }
-figure.fig img { background: #fff; min-height: 40px; }
+figure.fig img { background: #fff; min-height: 40px; cursor: zoom-in; }
 figure.fig figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; }
 /* 內建圖表（取代圖片） */
 figure.fig.dgm { background: var(--sheet); }
@@ -6877,7 +6877,7 @@ function lbZoomBy(d) { LB.z = Math.max(0.2, Math.min(5, LB.z + d)); lbApply(); }
   window.addEventListener('pointermove', e => { if (!LB.drag) return; if (Math.abs(e.clientX - LB.drag.ox) + Math.abs(e.clientY - LB.drag.oy) > 4) LB.moved = true; LB.x = e.clientX - LB.drag.sx; LB.y = e.clientY - LB.drag.sy; lbApply(true); });
   window.addEventListener('pointerup', () => { if (LB.drag) { LB.drag = null; stage.classList.remove('grab'); setTimeout(() => { LB.moved = false; }, 0); } });
   dlg.addEventListener('close', syncModalLock);
-  document.addEventListener('click', e => { const im = e.target.closest('img[data-zoom]'); if (im && !e.target.closest('#lightbox')) { e.preventDefault(); openLightbox(im.src); } });
+  document.addEventListener('click', e => { const im = e.target.closest('img[data-zoom], figure.fig img'); if (im && im.src && !e.target.closest('#lightbox')) { e.preventDefault(); openLightbox(im.src); } });
 })();
 
 /* ---- 員工建議新增 QA（不需登入） ---- */
