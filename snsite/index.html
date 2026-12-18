@@ -672,6 +672,9 @@ tr.row-hidden td { background: #fffbf2; }
 .rfq-prods span { color: var(--on-brand-2); margin-right: 4px; }
 .rfq-prods a { padding: 2px 11px; border: 1px solid rgba(255,255,255,.45); color: #fff; font-weight: 600; }
 .rfq-prods a:hover { background: rgba(255,255,255,.14); border-color: #fff; }
+.rfq-prods + .rfq-prods { margin-top: 8px; }
+.rfq-prods button { padding: 2px 11px; border: 1px solid rgba(255,255,255,.45); background: none; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+.rfq-prods button:hover { background: rgba(255,255,255,.14); border-color: #fff; }
 .rfq-dl { border-top: 3px solid var(--gold-2); background: rgba(255,255,255,.1); padding: 16px 20px 18px; }
 .rfq-dl h2 { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-2); font-weight: 700; margin: 0 0 6px; }
 .rfq-dl p { margin: 0 0 12px; color: #f2f6fb; font-size: 15.5px; line-height: 1.7; }
@@ -5438,7 +5441,8 @@ function viewNotFound(msg) {
    ===================================================================== */
 function rfqNorm(q) {
   const o = Object.assign({ id: '', status: 'draft', title: '', eyebrow: '', lead: '', notes: '' }, q || {});
-  o.columns = (Array.isArray(o.columns) ? o.columns : []).map(c => Object.assign({ label: '', name: '', values: '', desc: '', merge: false }, c));
+  o.columns = (Array.isArray(o.columns) ? o.columns : []).map(c => Object.assign({ label: '', name: '', values: '', desc: '', merge: false, solve: false }, c));
+  o.columns.forEach(c => { c.solve = c.solve === true; });
   if (o.columns[0]) o.columns[0].merge = false;
   const n = o.columns.length;
   o.rows = (Array.isArray(o.rows) ? o.rows : []).map(r => { r = Array.isArray(r) ? r.slice(0, n).map(v => (v == null ? '' : String(v))) : []; while (r.length < n) r.push(''); return r; });
@@ -5474,6 +5478,7 @@ function rfqHTML(src, opt) {
   const q = rfqNorm(src), dl = q.download, groups = rfqGroups(q), n = q.columns.length;
   const list = opt.list || [];
   const prods = q.productIds.map(id => S.data.products.find(p => p.id === id)).filter(p => p && (isAdmin() || p.status !== 'draft'));
+  const solve = q.columns.map((c, i) => (c.solve ? i : -1)).filter(i => i >= 0);
   const dlBox = dl.mode === 'path'
     ? '<div class="rfq-dl"><h2>報價表檔案</h2><p>' + esc(dl.note || '此報價表請使用公司指定的檔案，不提供下載。') + '</p>' +
       (dl.path ? '<div class="rfq-path"><code>' + esc(dl.path) + '</code><button type="button" data-rfq-copy>複製路徑</button></div>' : '') + '</div>'
@@ -5507,6 +5512,7 @@ function rfqHTML(src, opt) {
     '<h1 class="display">' + esc(q.title || '（未命名報價表）') + (q.status === 'draft' ? ' <span class="status-pill">隱藏中</span>' : '') + '</h1>' +
     (q.lead ? '<p class="lead">' + esc(q.lead) + '</p>' : '') +
     (prods.length ? '<div class="rfq-prods"><span>適用商品</span>' + prods.map(p => '<a href="#/p/' + encodeURIComponent(p.id) + '">' + esc(p.name) + '</a>').join('') + '</div>' : '') +
+    (solve.length ? '<div class="rfq-prods rfq-solve"><span>可以反求的欄位</span>' + solve.map(i => '<button type="button" data-rfq-go="' + groups.findIndex(g => g.cols.indexOf(i) >= 0) + '" title="看「' + esc(rfqLabel(q.columns[i], i)) + '」的說明">' + esc(rfqLabel(q.columns[i], i)) + '</button>').join('') + '</div>' : '') +
     '</div>' + dlBox + '</div></div></section>' +
     '<div class="rfq-wrap"><div class="sheet">' +
     '<section class="sec">' + head(0) + '<p class="rfq-hint">共 ' + n + ' 個欄位。點表頭的欄位名稱，可直接跳到該欄的說明' + (n > 6 ? '；表格可左右捲動' : '') + '。</p>' +
@@ -7353,6 +7359,30 @@ function pickQa(existing) {
     onAction: (v, el) => { picked = $$('.pick-list input:checked', el).map(x => x.value); }
   }).then(() => picked);
 }
+/* 商品編輯器：直接比照另一個商品的常見 QA */
+function pickQaFrom(cur) {
+  let res = null;
+  const has = p => (p.qaIds || []).filter(x => qaById(x)).length;
+  const list = S.data.products.filter(p => p.id !== cur.id && has(p));
+  const mine = (cur.qaIds || []).length;
+  return dialog({
+    title: '比照其他商品的常見 QA', size: 'wide',
+    body: list.length
+      ? '<input class="inp" id="pfQ" placeholder="搜尋商品名稱…" style="margin-bottom:10px">' +
+        '<div class="pick-list">' + S.data.categories.map(c => { const l = list.filter(p => p.categoryId === c.id); return l.length ? '<div class="pick-h">' + esc(c.name) + '</div>' + l.map(p => '<label data-s="' + esc((p.name + ' ' + (p.code || '')).toLowerCase()) + '"><input type="radio" name="pfSrc" value="' + esc(p.id) + '"><span>' + esc(p.name) + (p.status === 'draft' ? '（隱藏中）' : '') + '<small>' + has(p) + ' 題：' + esc(p.qaIds.map(qaById).filter(Boolean).slice(0, 3).map(q => q.question).join('、')) + (has(p) > 3 ? '…' : '') + '</small></span></label>').join('') : ''; }).join('') + '</div>' +
+        (mine ? '<label class="chk" style="margin-top:12px"><input type="checkbox" id="pfKeep"> <span>保留目前已加入的 ' + mine + ' 題，只補上還沒有的（不勾＝整份換成對方的題目與順序）</span></label>' : '')
+      : '<p class="muted">目前沒有其他商品設定常見 QA。</p>',
+    actions: list.length ? [{ label: '取消', value: null }, { label: '比照這個商品', value: true }] : [{ label: '關閉', value: null }],
+    onOpen: el => { const qi = $('#pfQ', el); if (qi) qi.addEventListener('input', () => { const v = qi.value.trim().toLowerCase(); $$('.pick-list label', el).forEach(l => { l.hidden = !!v && l.dataset.s.indexOf(v) < 0; }); }); },
+    onAction: (v, el) => {
+      if (!v) return;
+      const r = $('.pick-list input:checked', el); if (!r) return;
+      const src = S.data.products.find(p => p.id === r.value); if (!src) return;
+      const k = $('#pfKeep', el);
+      res = { ids: (src.qaIds || []).slice(), name: src.name, keep: !!(k && k.checked) };
+    }
+  }).then(() => res);
+}
 
 /* ---- 備份與匯入：搬移舊版 SNQA ---- */
 function snqaPanelHTML() {
@@ -8144,7 +8174,7 @@ function viewProductEditor(id, catId) {
     const ids = P().qaIds, nums = qaNumbers();
     return '<div class="rows">' + ids.map((qid, i) => { const q = qaById(qid); return '<div class="rowx"><div class="rowx-main"><b>Q' + pad2(i + 1) + '　' + esc(q ? q.question : '（已刪除的題目，儲存時會自動移除）') + '</b>' +
       (q ? '<div class="muted" style="font-size:13px">' + esc(qaCatName(q.categoryId)) + ' #' + nums[q.id] + '・<a class="link-btn" href="#/admin/qa/' + encodeURIComponent(qid) + '">在 QA 題庫編輯</a></div>' : '') + '</div>' + ctlBtns('qaIds', i, ids.length) + '</div>'; }).join('') + '</div>' +
-      '<div class="add-row"><button type="button" class="btn sm ghost" data-qa-pick>＋ 從常見 QA 加入</button></div>' +
+      '<div class="add-row"><button type="button" class="btn sm ghost" data-qa-pick>＋ 從常見 QA 加入</button><button type="button" class="btn sm ghost" data-qa-copy>比照其他商品的 QA…</button></div>' +
       '<p class="muted" style="font-size:13px;margin:0">題目內容統一在「常見 QA」題庫維護，修改一次，所有商品頁同步更新。</p>';
   }
   const SECTIONS = [
@@ -8234,6 +8264,16 @@ function viewProductEditor(id, catId) {
     if (b.dataset.qaPick !== undefined) {
       const ids = await pickQa(p.qaIds);
       if (ids && ids.length) { ids.forEach(x => { if (p.qaIds.indexOf(x) < 0) p.qaIds.push(x); }); markDirty(true); renderForm(true); preview(); }
+      return;
+    }
+    if (b.dataset.qaCopy !== undefined) {
+      const r = await pickQaFrom(p);
+      if (r) {
+        const src = r.ids.filter(x => qaById(x));
+        if (r.keep) src.forEach(x => { if (p.qaIds.indexOf(x) < 0) p.qaIds.push(x); }); else p.qaIds = src.slice();
+        markDirty(true); renderForm(true); preview();
+        toast('已比照「' + r.name + '」的常見 QA（' + src.length + ' 題）', 'ok');
+      }
       return;
     }
   });
@@ -8491,7 +8531,7 @@ function rfqImport(cur) {
         if (std) Object.assign(sample, rfqDescLib(cur.id));
         const columns = grid[h].slice(c0, c1 + 1).map(label => {
           const k = rfqNormKey(label), m = (k && mine[k]) || (k && sample[k]);
-          return m ? { label: label, name: m.name || '', values: m.values || '', desc: m.desc || '', merge: !!m.merge } : { label: label, name: '', values: '', desc: '', merge: false };
+          return m ? { label: label, name: m.name || '', values: m.values || '', desc: m.desc || '', merge: !!m.merge, solve: !!m.solve } : { label: label, name: '', values: '', desc: '', merge: false };
         });
         const rows = grid.slice(h + 1, h + 1 + N).map(r => { const x = r.slice(c0, c1 + 1); while (x.length < columns.length) x.push(''); return x; });
         return { columns: columns, rows: rows };
@@ -8579,7 +8619,9 @@ function viewRfqEditor(id) {
       '<details class="box" open><summary>基本資料</summary><div class="box-body"><div class="f-grid"><label class="f"><span>報價表名稱 <em>*</em></span>' + inp('title', q.title, '例如：FCN / DRA 報價表') + '</label>' +
       '<label class="f"><span>頁首小標</span>' + inp('eyebrow', q.eyebrow, '例如：Quote Sheet · FCN / DRA') + '</label></div>' +
       '<label class="f"><span>一句話說明</span><textarea class="txt" data-bind="lead" rows="2" placeholder="例如：FCN 與 DRA 詢價時使用同一份表格">' + esc(q.lead) + '</textarea></label>' +
-      '<div class="f"><span>適用商品<small>勾選後，報價表頁會列出這些商品，商品頁也會出現連到這份報價表的連結</small></span>' + (prodPick || '<p class="muted">尚無商品。</p>') + '</div></div></details>' +
+      '<div class="f"><span>適用商品<small>勾選後，報價表頁會列出這些商品，商品頁也會出現連到這份報價表的連結</small></span>' + (prodPick || '<p class="muted">尚無商品。</p>') + '</div>' +
+      '<div class="f"><span>可以反求的欄位<small>勾選後，報價表頁會在「適用商品」下方列出這些欄位；欄位來自下方的報價表格</small></span>' +
+      (q.columns.length ? '<div class="rfq-prodpick">' + q.columns.map((c, i) => '<label><input type="checkbox" data-bind="columns.' + i + '.solve"' + (c.solve ? ' checked' : '') + '><span data-solve-label="' + i + '">' + esc(rfqLabel(c, i)) + '</span></label>').join('') + '</div>' : '<p class="muted">請先在下方「報價表格」新增欄位。</p>') + '</div></div></details>' +
       '<details class="box" open><summary>下載方式</summary><div class="box-body">' +
       '<div class="f"><span>一般使用者看到的是</span><div class="seg" data-rfq-mode><button type="button" data-m="file" class="' + (dl.mode !== 'path' ? 'on' : '') + '">開放下載 Excel</button><button type="button" data-m="path" class="' + (dl.mode === 'path' ? 'on' : '') + '">不開放下載，改寫檔案位置</button></div></div>' +
       (dl.mode === 'path'
@@ -8614,7 +8656,7 @@ function viewRfqEditor(id) {
   const blankCol = () => ({ label: '', name: '', values: '', desc: '', merge: false });
   bindForm(form, P, { templates: {}, rerender: () => renderForm(true), onChange: (path, structural) => {
     const m = path.match(/^columns\.(\d+)\.label$/);
-    if (m) { const el = $('[data-fe-label="' + m[1] + '"]', form); if (el) el.textContent = P().columns[+m[1]].label || '（未命名欄位）'; }
+    if (m) { const el = $('[data-fe-label="' + m[1] + '"]', form); if (el) el.textContent = P().columns[+m[1]].label || '（未命名欄位）'; const sl = $('[data-solve-label="' + m[1] + '"]', form); if (sl) sl.textContent = rfqLabel(P().columns[+m[1]], +m[1]); }
     if (path === 'title') $('#edTitle').textContent = (E.isNew ? '新增報價表：' : '編輯報價表：') + P().title;
     changed(structural && /\.merge$/.test(path));
   } });
