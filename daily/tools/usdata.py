@@ -261,6 +261,13 @@ def rowday(sym, name, cutoff, yld):
     wk = bars[-6] if len(bars) >= 6 else None
     if wk and wk["date"] != last["date"] - timedelta(days=7):
         note = (note + "；" if note else "") + f"週漲跌比較日 {wk['date']:%m/%d}（5 個交易日前）"
+    pday = last["date"] - timedelta(days=1)  # 日漲跌的比較日應該是前一個平日；Yahoo 偶爾缺一根日線，或把前一天的收盤重複成今天
+    while pday.weekday() >= 5 or (is_us(meta) and pday.isoformat() in US_HOLIDAYS):
+        pday -= timedelta(days=1)
+    if prev["date"] < pday:
+        note = (note + "；" if note else "") + f"**日漲跌比較日是 {prev['date']:%m/%d}，不是 {pday:%m/%d}**（Yahoo 缺日線或該市場休市），要確認後自己重算"
+    if last["close"] == prev["close"] or (len(bars) > 2 and prev["close"] == bars[-3]["close"]):
+        note = (note + "；" if note else "") + "**可能過期**：最近兩日或前兩日收盤完全相同，要用第二來源確認"
     yb = next((b for b in reversed(bars) if b["date"].year < last["date"].year), None)
     xtz = timezone(timedelta(seconds=meta.get("gmtoffset", 0)))
     exp, close_t = expected_date(meta, cutoff)

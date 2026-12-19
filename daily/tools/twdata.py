@@ -268,16 +268,17 @@ def market(d, cut):
             a, b = bars[i - 1], bars[i]
             if b["l"] > a["h"]:
                 lo_, hi_ = a["h"], b["l"]
-                filled = any(x["l"] <= lo_ for x in bars[i + 1:])
-                gaps.append(("向上", b["date"], lo_, hi_, filled))
+                rem = min([hi_] + [x["l"] for x in bars[i + 1:]])
+                gaps.append(("向上", b["date"], lo_, hi_, rem <= lo_, lo_, rem))
             elif b["h"] < a["l"]:
                 lo_, hi_ = b["h"], a["l"]
-                filled = any(x["h"] >= hi_ for x in bars[i + 1:])
-                gaps.append(("向下", b["date"], lo_, hi_, filled))
+                rem = max([lo_] + [x["h"] for x in bars[i + 1:]])
+                gaps.append(("向下", b["date"], lo_, hi_, rem >= hi_, rem, hi_))
         open_g = [g for g in gaps if not g[4] and g[1] != ds]
         emit("\n**還沒回補的缺口（最近 120 個交易日，AI 依官方開高低判斷）：**" + ("無" if not open_g else ""))
         for g in open_g:
-            emit(f"- {g[1]} {g[0]}缺口 {fmt(g[2])}–{fmt(g[3])}")
+            part = "" if (g[5], g[6]) == (g[2], g[3]) else f"（剩餘區間；原為 {fmt(g[2])}–{fmt(g[3])}，已部分回補）"
+            emit(f"- {g[1]} {g[0]}缺口 {fmt(g[5])}–{fmt(g[6])}{part}")
         new = [g for g in gaps if g[1] == ds]
         if new:
             emit(f"- **今天（{ds}）留下新的{new[0][0]}缺口 {fmt(new[0][2])}–{fmt(new[0][3])}**")
