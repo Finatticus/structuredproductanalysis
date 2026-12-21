@@ -214,7 +214,7 @@ git push origin main
 - 如果 `git add` 出現 sparse-checkout 錯誤，檢查 `.git/info/sparse-checkout` 內容是否為一行 `/daily/`。
 - **rebase 衝突：** 只可能出在 `reports.js`、`view-log.md` 或 `lessons.md`（另一份報告同時推送）。lessons.md 衝突時兩邊新增的條目都保留。兩邊的新項目都保留，依日期與早報、午報順序排好（最新在最上面），再 `git add` 並 `git rebase --continue`。其他檔案衝突時停止並回報，不要強制推送。
 - 推送後用 `curl -s -o /dev/null -w "%{http_code}" --retry 6 --retry-delay 60 --retry-all-errors https://finatticus.github.io/structuredproductanalysis/daily/reports/YYYY-MM-DD.html` 確認回應 200（不要用 sleep 等待）；還是不行就在回報裡寫明。
-- 最後執行 `python daily/tools/runlock.py release am` 解鎖。
+- 確認 200 後做語音導讀（第十節），做完（或照第十節略過）才執行 `python daily/tools/runlock.py release am` 解鎖。
 
 ### 步驟 7：回報
 
@@ -741,6 +741,43 @@ git push origin main
 - **和午報同時執行：** 用執行鎖（`daily/tools/runlock.py`）避免；萬一同時執行，照步驟 0 第 3 項檢查，commit 時只帶自己的檔案，rebase 衝突照步驟 6 處理。
 - 週一的報告要涵蓋整個週末：新聞窗口從上週五 07:00 起算，總覽要有「週末發生了什麼」，並加上本週展望。
 - 平日遇到台灣或其他市場休市照常產出，休市的市場行情標明為上一交易日（判斷方法見 4.7「休市判斷」）。
+
+---
+
+## 十、語音導讀（早報、午報、週報都做；使用者 2026-12-21 要求）
+
+把整份報告講成一集白話 podcast，刊頭有「🎧 語音導讀」按鈕，可以暫停、快轉、倒退、跳章。**報告先上線，語音後補：** 發布並確認 200 之後才做，不佔 45 分鐘；上線後 20 分鐘內完成，做完才解鎖。
+
+**1. 寫稿** `_research/D/podcast/ID.md`（ID＝報告檔名去掉 `.html`；週報放 `_research/D-wk/podcast/`）。主筆自己寫，不另開子代理。格式是「## 章節標題」加段落，標題 12 字以內。
+
+| 報告 | 字數（約略長度） | 章節順序 |
+|---|---|---|
+| 早報 | 4,000–5,200（15–20 分鐘） | 開場與今天重點 → 三個專題各一章 → 台股 → 美股 → 其他市場 → 總經 → 其他新聞 → 行事曆與收尾 |
+| 午報 | 3,000–4,200（11–16 分鐘） | 開場與今天重點 → 台股盤勢 → 籌碼 → 觀點有沒有變 → 台股個股 → 美股個股 → 其他市場與新聞 → 明天看什麼 |
+| 週報 | 5,000–6,500（19–25 分鐘） | 開場與一週重點 → 一週大事 → 台股 → 美股 → 其他市場與總經 → 深度主題 → 觀點 → 下週行事曆與收尾 |
+
+- **像人在講解，不是念報告：** 句子短、一句一件事；先講結論，再講為什麼、對台股美股代表什麼；專有名詞第一次出現用一句話解釋；段落之間有承接（「那為什麼會這樣？」「換到美股」）。每段最多 3–4 個數字，只留會影響判斷的。
+- **不可新增事實：** 只用這份已發布報告的內容。單一來源、未證實、「預計」、「AI 的主觀判斷」都要講出來；引述寫成轉述；百分比、價位可以取整，但意思不能變。
+- **寫給耳朵聽：** 日期寫「12月18號」、時刻寫「晚上9點半」、漲跌寫「漲」「跌」，不用斜線、冒號、正負號、括號、箭頭；S&P 500 寫「標普500」、Nasdaq 寫「那斯達克」、bp 寫「個基點」、CoWoS 寫「先進封裝」。講 AI 產業時寫「AI 產業」，避免和分析者「AI」混淆。
+- 開場講日期、是哪一份報告、資料截到幾點；結尾講「立場和機率都是 AI 的主觀判斷，不是投資建議」。週報不可提到隱藏區塊（AI 成績單、規則檢視）。
+
+**2. 檢查**
+- `python daily/tools/podcast.py check ID 稿子.md`：列出報告裡找不到的數字與難念的寫法，逐項修到 `OK`；確定沒錯的（例如換算過的說法）可以留。
+- 開 1 個獨立子代理（7 分鐘內交回），只給稿子和 `python daily/tools/podcast.py text ID` 的輸出，逐句對照：①31 以下的數字、日期、星期、台北／美東時間；②有沒有把預計、單一來源、AI 判斷講成事實，或把話安到別人頭上；③有沒有報告裡沒有的說法。主筆改完再跑一次 check，不開第 2 輪。
+
+**3. 產生與發布**
+
+```bash
+python daily/tools/podcast.py make ID 稿子.md     # 約 30 秒；產生 daily/audio/ID.mp3、ID.json，並把按鈕加進報告
+git add daily/audio/ID.mp3 daily/audio/ID.json daily/reports/ID.html
+git commit -m "daily: ID 語音導讀" -m "Co-Authored-By: Claude <noreply@anthropic.com>"
+git pull --rebase --autostash origin main && git push origin main
+curl -sf -o /dev/null -w "%{http_code}" --retry 8 --retry-delay 30 --retry-all-errors https://finatticus.github.io/structuredproductanalysis/daily/audio/ID.mp3
+```
+
+- 聲音固定用 `zh-TW-HsiaoChenNeural`。`make` 印出 FAIL 就再跑一次；仍失敗就略過語音，報告照常，回報寫一句原因，並寫進 lessons.md「待週報處理」。**不可以為了語音延後或撤下報告。**
+- 上線後發現報告有錯而更正時，稿子講到的地方要一起改，重跑 `make`。
+- 音檔保留 28 天：週報維護時跑 `python daily/tools/podcast.py prune`，會刪掉舊音檔並拿掉舊報告的按鈕。
 
 ---
 

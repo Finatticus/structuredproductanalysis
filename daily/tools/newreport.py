@@ -74,6 +74,9 @@ def main():
     # 頁尾日期
     s, c = re.subn(r"資料截至台北時間 \d{4}-\d{2}-\d{2} \d{2}:\d{2}", f"資料截至台北時間 {ds} {cut}", s)
     n["foot"] = c
+    # 語音導讀按鈕：範本的按鈕連到舊音檔，一律拿掉（podcast.py make 會加今天的）
+    s, c = re.subn(r'[ \t]*(?:<button class="mbtn pod-btn".*?</button>|<script src="\.\./assets/podcast\.js"></script>)\n', "", s)
+    n["拿掉舊語音按鈕"] = c
     with open(out, "w", encoding="utf-8", newline="\n") as f:
         f.write(s)
     print(f"已建立 {out}（範本：{tpl}，範本日期 {od}）")

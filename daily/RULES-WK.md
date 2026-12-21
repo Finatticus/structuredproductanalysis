@@ -55,7 +55,7 @@ until python daily/tools/waituntil.py 10:05; do :; done && python daily/tools/us
 3. 子代理交回後：整合片段（只改錯、統一數字口徑、寫摘要），寫總覽摘要。整合時跨片段搜尋同一事件、同一數字的寫法，矛盾先查原文。
 4. `reports.js` 最前面加一筆（第五節）、`view-log.md` 最上面加週報一節（第六節）。
 5. 查核：照 RULES.md 步驟 5，兩個查核員平行（數字、內容）。數字查核員第一步跑 `python daily/tools/crosscheck.py 報告.html "_research/D-wk/official-*.md" _research/D-wk/其他官方整理.md`。修正後複核 1 輪（規則同 RULES.md 步驟 5）。發布前 `residue.py`（和上一份週報比；第一份不用）、`grep -c '【待'` 為 0、`python daily/tools/mobilecheck.py 報告.html` 為 OK。查核發現的問題類型寫進 `lessons.md`。發布前不可修改規則檔與 `daily/tools/`（規則的修改在發布後照第八節做）。
-6. 發布：只 add `daily/reports/D-wk.html`、`daily/reports.js`、`daily/state/view-log.md`（與有更新的 `lessons.md`）；commit 訊息「daily: YYYY-MM-DD 週報」加 Co-Authored-By；pull --rebase、push、curl 確認 200（RULES.md 步驟 6）。接著做第八節（規則檢視的自行採用與維護），做完才 `release wk`。
+6. 發布：只 add `daily/reports/D-wk.html`、`daily/reports.js`、`daily/state/view-log.md`（與有更新的 `lessons.md`）；commit 訊息「daily: YYYY-MM-DD 週報」加 Co-Authored-By；pull --rebase、push、curl 確認 200（RULES.md 步驟 6）。接著做語音導讀（RULES.md 第十節，ID＝`YYYY-MM-DD-wk`），再做第八節（規則檢視的自行採用與維護），做完才 `release wk`。
 7. 回報 5 行以內：一句話結論、成績單統計、立場變化、報告連結、查核修正了幾處；規則檢視自行採用了哪幾項、不採用哪幾項（一句原因）、有沒有「需要使用者」的項目。
 
 ## 四、版面
@@ -134,5 +134,6 @@ until python daily/tools/waituntil.py 10:05; do :; done && python daily/tools/us
 6. **每週維護（省 token）：**
    - `lessons.md`（目標：一到五節合計 40 條、10,000 字元以內，字元數用上面同樣的 Python 方法計算）：每條只留最新一個例子，舊例子移到 `daily/state/lessons-archive.md`（排程不讀）；已寫進規則或腳本、而且兩週內沒有再犯的整條移過去；相近條目合併。一次做不完可以分幾週，不可以為了達標刪掉還有用的教訓。「待週報處理」處理完的刪除。
    - `view-log.md`：超過 21 天、而且不在最近 15 個交易日內的節移到 `daily/state/view-log-archive.md`（排程不讀，成績單需要時才查）。
+   - 舊音檔：跑 `python daily/tools/podcast.py prune`，刪除的音檔與改到的舊報告一起 commit（RULES.md 第十節）。
    - `usdata.py` 的美國假日表只到 2027 年底：每年 11 月的週報補下一年（只補確定的日期）。
 7. **commit：** 另開一個 commit「daily: 週報規則檢視 YYYY-MM-DD：採用 N 項（…）」，只 add `daily/` 裡改過的檔案；pull --rebase、push、curl 確認 200。週報已經發布，這一步失敗不影響週報：還原改動並寫進回報。最後才 `release wk`。

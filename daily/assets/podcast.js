@@ -4,6 +4,10 @@
   var btn = document.querySelector('.pod-btn');
   if (!btn) return;
   var base = btn.getAttribute('data-pod');
+  var id = document.body.getAttribute('data-report');
+  // 按鈕指到別天的音檔（複製範本的殘留）就不顯示
+  if (base.split('/').pop() !== id) { btn.hidden = true; btn.style.display = 'none'; return; }
+  var KEY = 'md-pod-' + id;   // 記住聽到哪裡
   var bar, audio, chapters = [], seeking = false;
 
   function fmt(t) {
@@ -64,8 +68,28 @@
     play.addEventListener('click', function () { if (audio.paused) audio.play(); else audio.pause(); });
     audio.addEventListener('play', function () { play.textContent = '❚❚'; play.setAttribute('aria-label', '暫停'); });
     audio.addEventListener('pause', function () { play.textContent = '▶'; play.setAttribute('aria-label', '播放'); });
-    audio.addEventListener('timeupdate', update);
-    audio.addEventListener('loadedmetadata', update);
+    audio.addEventListener('timeupdate', function () {
+      update();
+      try { localStorage.setItem(KEY, Math.floor(audio.currentTime)); } catch (e) {}
+    });
+    audio.addEventListener('loadedmetadata', function () {
+      var t = 0;
+      try { t = parseInt(localStorage.getItem(KEY), 10) || 0; } catch (e) {}
+      if (t > 10 && t < audio.duration - 10) audio.currentTime = t;   // 接著上次的地方
+      update();
+    });
+    audio.addEventListener('ended', function () { try { localStorage.removeItem(KEY); } catch (e) {} });
+    // 手機鎖定畫面、耳機的控制鍵
+    if ('mediaSession' in navigator && window.MediaMetadata) {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: document.title + ' 語音導讀', artist: '市場日報',
+        artwork: [{ src: '../assets/icons/icon-180.png', sizes: '180x180', type: 'image/png' }]
+      });
+      [['play', function () { audio.play(); }], ['pause', function () { audio.pause(); }],
+       ['seekbackward', function () { go(audio.currentTime - 15); }], ['seekforward', function () { go(audio.currentTime + 15); }],
+       ['previoustrack', function () { $('.pod-prev').click(); }], ['nexttrack', function () { $('.pod-next').click(); }]
+      ].forEach(function (h) { try { navigator.mediaSession.setActionHandler(h[0], h[1]); } catch (e) {} });
+    }
     audio.addEventListener('error', function () { chLabel.textContent = '音檔載入失敗'; });
     $('.pod-back').addEventListener('click', function () { go(audio.currentTime - 15); });
     $('.pod-fwd').addEventListener('click', function () { go(audio.currentTime + 15); });
