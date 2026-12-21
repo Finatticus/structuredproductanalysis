@@ -1,0 +1,46 @@
+{
+ "voice": "zh-TW-HsiaoChenNeural",
+ "duration": 1152.5,
+ "chapters": [
+  {
+   "title": "開場",
+   "start": 0.0
+  },
+  {
+   "title": "晶片管制走進國會",
+   "start": 78.26
+  },
+  {
+   "title": "油價站回90美元",
+   "start": 251.93
+  },
+  {
+   "title": "這週的PCE與升息",
+   "start": 378.43
+  },
+  {
+   "title": "台股回顧與AI看法",
+   "start": 493.32
+  },
+  {
+   "title": "美股回顧與AI看法",
+   "start": 645.43
+  },
+  {
+   "title": "日本、南韓與其他市場",
+   "start": 781.15
+  },
+  {
+   "title": "總經的大方向",
+   "start": 853.92
+  },
+  {
+   "title": "週末其他新聞",
+   "start": 948.89
+  },
+  {
+   "title": "本週行事曆與收尾",
+   "start": 1045.49
+  }
+ ]
+}

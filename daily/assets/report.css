@@ -613,3 +613,29 @@ details.more[open] > summary::before { content: "－ "; }
 details.more > summary + * { margin-top: 4px; }
 details.more > * + * { margin-top: 14px; }
 @media print { details.more > * { display: block; } }
+
+/* ---- 語音導讀播放器（assets/podcast.js） ---- */
+.pod-btn { cursor: pointer; font: inherit; }
+.pod-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; background: var(--navy); color: #fff;
+  box-shadow: 0 -4px 16px rgba(0,0,0,.18); padding-bottom: env(safe-area-inset-bottom); }
+.pod-bar[hidden] { display: none; }
+body.pod-open { padding-bottom: 150px; }
+.pod-in { max-width: 760px; margin: 0 auto; padding: 8px 14px 10px; }
+.pod-top { display: flex; align-items: center; gap: 10px; font-size: .85rem; min-width: 0; }
+.pod-title { font-weight: 700; white-space: nowrap; }
+.pod-ch { flex: 1; min-width: 0; color: #c9d6e6; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pod-ch.has-list { cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px; }
+.pod-x { background: none; border: 0; color: #c9d6e6; font-size: 1rem; cursor: pointer; padding: 2px 4px; }
+.pod-seek { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-family: var(--num); font-size: .78rem; color: #c9d6e6; }
+.pod-range { flex: 1; min-width: 0; accent-color: #e3c27a; height: 24px; }
+.pod-ctl { display: flex; justify-content: center; gap: 6px; margin-top: 2px; }
+.pod-b { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18); color: #fff; border-radius: 8px;
+  min-width: 44px; height: 38px; padding: 0 8px; font-family: var(--num); font-size: .9rem; cursor: pointer; }
+.pod-b:hover { background: rgba(255,255,255,.2); }
+.pod-play { min-width: 56px; background: #e3c27a; color: var(--navy); border-color: #e3c27a; font-weight: 700; }
+.pod-list { max-height: 40vh; overflow-y: auto; margin-top: 8px; border-top: 1px solid rgba(255,255,255,.15); padding-top: 6px; }
+.pod-chap { display: block; width: 100%; text-align: left; background: none; border: 0; color: #fff; padding: 7px 4px; font: inherit; font-size: .88rem; cursor: pointer; border-radius: 6px; }
+.pod-chap span { display: inline-block; width: 3.2em; font-family: var(--num); color: #c9d6e6; }
+.pod-chap.on { background: rgba(227,194,122,.18); color: #e3c27a; }
+@media (max-width: 420px) { .pod-b { min-width: 40px; padding: 0 6px; font-size: .85rem; } .pod-ctl { gap: 4px; } }
+@media print { .pod-bar, .pod-btn { display: none; } }
