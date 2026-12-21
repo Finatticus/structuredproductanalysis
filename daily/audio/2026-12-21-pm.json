@@ -1,0 +1,38 @@
+{
+ "voice": "zh-TW-HsiaoChenNeural",
+ "duration": 882.29,
+ "chapters": [
+  {
+   "title": "開場與今天重點",
+   "start": 0.0
+  },
+  {
+   "title": "台股盤勢",
+   "start": 83.88
+  },
+  {
+   "title": "籌碼面",
+   "start": 189.27
+  },
+  {
+   "title": "觀點有沒有變",
+   "start": 272.2
+  },
+  {
+   "title": "台股個股：台積電",
+   "start": 371.2
+  },
+  {
+   "title": "美股個股：AMD",
+   "start": 505.75
+  },
+  {
+   "title": "其他市場與新聞",
+   "start": 642.77
+  },
+  {
+   "title": "明天看什麼",
+   "start": 815.45
+  }
+ ]
+}
