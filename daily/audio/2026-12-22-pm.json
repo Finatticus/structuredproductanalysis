@@ -1,0 +1,38 @@
+{
+ "voice": "zh-TW-HsiaoChenNeural",
+ "duration": 716.72,
+ "chapters": [
+  {
+   "title": "開場與今天重點",
+   "start": 0.0
+  },
+  {
+   "title": "台股盤勢",
+   "start": 45.8
+  },
+  {
+   "title": "籌碼",
+   "start": 143.79
+  },
+  {
+   "title": "觀點有沒有變",
+   "start": 223.84
+  },
+  {
+   "title": "台股個股瑞昱",
+   "start": 386.85
+  },
+  {
+   "title": "美股個股美光",
+   "start": 491.76
+  },
+  {
+   "title": "其他市場與新聞",
+   "start": 574.25
+  },
+  {
+   "title": "明天看什麼",
+   "start": 667.23
+  }
+ ]
+}
