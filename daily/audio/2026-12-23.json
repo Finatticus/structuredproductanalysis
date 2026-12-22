@@ -1,0 +1,46 @@
+{
+ "voice": "zh-TW-HsiaoChenNeural",
+ "duration": 977.44,
+ "chapters": [
+  {
+   "title": "開場與今天重點",
+   "start": 0.0
+  },
+  {
+   "title": "晶片管制",
+   "start": 97.59
+  },
+  {
+   "title": "油價與中東",
+   "start": 227.29
+  },
+  {
+   "title": "今晚的美國通膨",
+   "start": 325.79
+  },
+  {
+   "title": "台股",
+   "start": 413.37
+  },
+  {
+   "title": "美股",
+   "start": 561.72
+  },
+  {
+   "title": "其他市場",
+   "start": 655.03
+  },
+  {
+   "title": "總經",
+   "start": 718.68
+  },
+  {
+   "title": "其他新聞",
+   "start": 783.22
+  },
+  {
+   "title": "行事曆與收尾",
+   "start": 902.94
+  }
+ ]
+}
