@@ -1,0 +1,38 @@
+{
+ "voice": "zh-TW-HsiaoChenNeural",
+ "duration": 695.6,
+ "chapters": [
+  {
+   "title": "開場與今天重點",
+   "start": 0.0
+  },
+  {
+   "title": "台股盤勢",
+   "start": 60.8
+  },
+  {
+   "title": "籌碼",
+   "start": 168.13
+  },
+  {
+   "title": "觀點有沒有變",
+   "start": 244.24
+  },
+  {
+   "title": "台股個股：藥華藥",
+   "start": 327.52
+  },
+  {
+   "title": "美股個股：英特爾",
+   "start": 435.5
+  },
+  {
+   "title": "其他市場與新聞",
+   "start": 542.71
+  },
+  {
+   "title": "明天看什麼",
+   "start": 632.38
+  }
+ ]
+}
