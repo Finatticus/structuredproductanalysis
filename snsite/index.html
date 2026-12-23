@@ -675,6 +675,7 @@ tr.row-hidden td { background: #fffbf2; }
 .rfq-prods + .rfq-prods { margin-top: 8px; }
 .rfq-prods button { padding: 2px 11px; border: 1px solid rgba(255,255,255,.45); background: none; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
 .rfq-prods button:hover { background: rgba(255,255,255,.14); border-color: #fff; }
+.rfq-prods b { padding: 2px 11px; border: 1px solid rgba(255,255,255,.45); color: #fff; font-weight: 600; }
 .rfq-dl { border-top: 3px solid var(--gold-2); background: rgba(255,255,255,.1); padding: 16px 20px 18px; }
 .rfq-dl h2 { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-2); font-weight: 700; margin: 0 0 6px; }
 .rfq-dl p { margin: 0 0 12px; color: #f2f6fb; font-size: 15.5px; line-height: 1.7; }
@@ -739,6 +740,11 @@ tr.row-hidden td { background: #fffbf2; }
 .rfq-pp > span { font-size: 12.5px; font-weight: 600; color: var(--muted); padding-top: 4px; }
 .rfq-prodpick { display: flex; flex-wrap: wrap; gap: 6px; }
 .rfq-prodpick label { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border: 1px solid var(--rule); background: #fff; font-size: 13.5px; cursor: pointer; }
+.rfq-iss-item { display: inline-flex; align-items: stretch; }
+.rfq-iss-item button { border: 1px solid var(--rule); border-left: 0; background: #fff; color: var(--muted); font-size: 12px; padding: 0 8px; cursor: pointer; }
+.rfq-iss-item button:hover { color: #b3261e; border-color: #b3261e; box-shadow: -1px 0 0 #b3261e; }
+.rfq-issadd { display: flex; gap: 8px; margin-top: 10px; max-width: 420px; }
+.rfq-issadd .inp { flex: 1; min-width: 0; }
 .rfq-prodpick label small { color: var(--muted); font-family: var(--mono); font-size: 11.5px; }
 .rfq-prodpick label:has(input:checked) { border-color: var(--brand); background: var(--brand-tint); color: var(--brand-ink); font-weight: 600; }
 .rfq-dl-opts { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin: 0 0 14px; }
@@ -5448,7 +5454,24 @@ function rfqNorm(q) {
   o.rows = (Array.isArray(o.rows) ? o.rows : []).map(r => { r = Array.isArray(r) ? r.slice(0, n).map(v => (v == null ? '' : String(v))) : []; while (r.length < n) r.push(''); return r; });
   o.download = Object.assign({ mode: 'file', fileName: '', note: '', path: '', sample: true, guide: true, dropdown: true }, o.download || {});
   o.productIds = Array.isArray(o.productIds) ? o.productIds.slice() : [];
+  o.issuers = (Array.isArray(o.issuers) ? o.issuers : []).filter(x => typeof x === 'string' && x.trim());
   return o;
+}
+/* 報價上手：發行機構名單存在網站設定（所有報價表共用），各報價表只記自己勾了哪幾家 */
+const rfqIssuerList = () => ((S.data && S.data.settings.issuers) || []).filter(x => typeof x === 'string' && x.trim());
+const rfqIssuers = q => { const mine = (q && q.issuers) || []; return rfqIssuerList().filter(x => mine.indexOf(x) >= 0); };
+async function rfqSaveIssuerList(list) {
+  const st = clone(S.data.settings); st.issuers = list;
+  busy(true, '儲存中…');
+  try {
+    const r = await apiPost('saveSettings', { settings: st, baseUpdatedAt: S.data.settingsUpdatedAt || null });
+    S.data.settings = r.settings; S.data.settingsUpdatedAt = r.updatedAt; busy(false);
+    return true;
+  } catch (e) {
+    busy(false);
+    if (e.code === 'CONFLICT') toast('網站設定剛被其他管理員更新，請重新整理後再試', 'err'); else errToast(e);
+    return false;
+  }
 }
 function rfqVisible() { return (S.data.rfqs || []).filter(x => isAdmin() || x.status !== 'draft'); }
 function rfqLabel(c, i) { return String((c && c.label) || '').trim() || '欄位 ' + (i + 1); }
@@ -5512,6 +5535,7 @@ function rfqHTML(src, opt) {
     '<h1 class="display">' + esc(q.title || '（未命名報價表）') + (q.status === 'draft' ? ' <span class="status-pill">隱藏中</span>' : '') + '</h1>' +
     (q.lead ? '<p class="lead">' + esc(q.lead) + '</p>' : '') +
     (prods.length ? '<div class="rfq-prods"><span>適用商品</span>' + prods.map(p => '<a href="#/p/' + encodeURIComponent(p.id) + '">' + esc(p.name) + '</a>').join('') + '</div>' : '') +
+    (rfqIssuers(q).length ? '<div class="rfq-prods rfq-iss"><span>報價上手</span>' + rfqIssuers(q).map(x => '<b>' + esc(x) + '</b>').join('') + '</div>' : '') +
     (solve.length ? '<div class="rfq-prods rfq-solve"><span>可以反求的欄位</span>' + solve.map(i => '<button type="button" data-rfq-go="' + groups.findIndex(g => g.cols.indexOf(i) >= 0) + '" title="看「' + esc(rfqLabel(q.columns[i], i)) + '」的說明">' + esc(rfqLabel(q.columns[i], i)) + '</button>').join('') + '</div>' : '') +
     '</div>' + dlBox + '</div></div></section>' +
     '<div class="rfq-wrap"><div class="sheet">' +
@@ -8620,6 +8644,9 @@ function viewRfqEditor(id) {
       '<label class="f"><span>頁首小標</span>' + inp('eyebrow', q.eyebrow, '例如：Quote Sheet · FCN / DRA') + '</label></div>' +
       '<label class="f"><span>一句話說明</span><textarea class="txt" data-bind="lead" rows="2" placeholder="例如：FCN 與 DRA 詢價時使用同一份表格">' + esc(q.lead) + '</textarea></label>' +
       '<div class="f"><span>適用商品<small>勾選後，報價表頁會列出這些商品，商品頁也會出現連到這份報價表的連結</small></span>' + (prodPick || '<p class="muted">尚無商品。</p>') + '</div>' +
+      '<div class="f"><span>報價上手<small>勾選這份報價表有哪些發行機構報價；名單所有報價表共用，新增一次之後其他報價表也能直接勾選</small></span>' +
+      (rfqIssuerList().length ? '<div class="rfq-prodpick">' + rfqIssuerList().map(x => '<span class="rfq-iss-item"><label><input type="checkbox" data-rfq-iss="' + esc(x) + '"' + (q.issuers.indexOf(x) >= 0 ? ' checked' : '') + '>' + esc(x) + '</label><button type="button" data-rfq-act="issdel" data-iss="' + esc(x) + '" title="從名單刪除「' + esc(x) + '」（所有報價表都會移除）">✕</button></span>').join('') + '</div>' : '<p class="muted">名單裡還沒有發行機構，請在下方新增。</p>') +
+      '<div class="rfq-issadd"><input class="inp" id="rfqIssNew" maxlength="40" placeholder="輸入發行機構名稱，例如：UBS" spellcheck="false"><button type="button" class="btn sm ghost" data-rfq-act="issadd">＋ 新增發行機構</button></div></div>' +
       '<div class="f"><span>可以反求的欄位<small>勾選後，報價表頁會在「適用商品」下方列出這些欄位；欄位來自下方的報價表格</small></span>' +
       (q.columns.length ? '<div class="rfq-prodpick">' + q.columns.map((c, i) => '<label><input type="checkbox" data-bind="columns.' + i + '.solve"' + (c.solve ? ' checked' : '') + '><span data-solve-label="' + i + '">' + esc(rfqLabel(c, i)) + '</span></label>').join('') + '</div>' : '<p class="muted">請先在下方「報價表格」新增欄位。</p>') + '</div></div></details>' +
       '<details class="box" open><summary>下載方式</summary><div class="box-body">' +
@@ -8664,6 +8691,11 @@ function viewRfqEditor(id) {
     const t = e.target;
     const lm = t.dataset.bind && t.dataset.bind.match(/^columns\.(\d+)\.label$/);
     if (lm && autoDescs(+lm[1])) { changed(true); return; }
+    if (t.dataset.rfqIss != null) {
+      const a = P().issuers, i = a.indexOf(t.dataset.rfqIss);
+      if (t.checked && i < 0) a.push(t.dataset.rfqIss); else if (!t.checked && i >= 0) a.splice(i, 1);
+      changed(false);
+    }
     if (t.dataset.rfqProd) {
       const ids = P().productIds, i = ids.indexOf(t.dataset.rfqProd);
       if (t.checked && i < 0) ids.push(t.dataset.rfqProd); else if (!t.checked && i >= 0) ids.splice(i, 1);
@@ -8672,6 +8704,7 @@ function viewRfqEditor(id) {
   });
   form.addEventListener('keydown', e => {
     const t = e.target;
+    if (e.key === 'Enter' && t.id === 'rfqIssNew' && !e.isComposing) { e.preventDefault(); const ab = $('[data-rfq-act="issadd"]', form); if (ab) ab.click(); return; }
     if (e.key !== 'Enter' || !t.classList.contains('cg-in')) return;
     e.preventDefault();
     const td = t.closest('td'), tr = td.parentElement, ci = Array.prototype.indexOf.call(tr.children, td);
@@ -8712,6 +8745,25 @@ function viewRfqEditor(id) {
     if (b.closest('[data-rfq-mode]')) { if (q.download.mode !== b.dataset.m) { q.download.mode = b.dataset.m; changed(true); } return; }
     const act = b.dataset.rfqAct, cop = b.dataset.cop, c = +b.dataset.c;
     if (act === 'testdl') return rfqDownload(q);
+    if (act === 'issadd') {
+      const el = $('#rfqIssNew', form), name = String(el.value || '').replace(/\s+/g, ' ').trim();
+      if (!name) { el.focus(); return toast('請先輸入發行機構名稱'); }
+      const list = rfqIssuerList(), hit = list.find(x => x.toLowerCase() === name.toLowerCase());
+      if (!hit && !(await rfqSaveIssuerList(list.concat(name)))) return;
+      const use = hit || name;
+      if (q.issuers.indexOf(use) < 0) q.issuers.push(use);
+      changed(true);
+      const again = $('#rfqIssNew', form); if (again) again.focus();
+      return toast(hit ? '「' + hit + '」已在名單裡，已幫這份報價表勾選' : '已新增「' + name + '」並勾選；其他報價表也可以直接勾選', 'ok');
+    }
+    if (act === 'issdel') {
+      const name = b.dataset.iss, used = S.data.rfqs.filter(x => x.id !== q.id && (x.issuers || []).indexOf(name) >= 0).length + (q.issuers.indexOf(name) >= 0 ? 1 : 0);
+      if (!(await confirmBox('刪除發行機構', '確定把「' + esc(name) + '」從名單刪除？' + (used ? '目前有 ' + used + ' 份報價表勾選了它，刪除後這些報價表都不再顯示。' : '目前沒有報價表勾選它。') + '<br>可在網站設定的版本紀錄還原名單。', '刪除', true))) return;
+      if (!(await rfqSaveIssuerList(rfqIssuerList().filter(x => x !== name)))) return;
+      const i = q.issuers.indexOf(name); if (i >= 0) q.issuers.splice(i, 1);
+      renderForm(true); preview();
+      return toast('已從名單刪除「' + name + '」', 'ok');
+    }
     if (act === 'import') {
       const r = await rfqImport(q); if (!r) return;
       pushHist(); q.columns = r.columns; q.rows = r.rows; E.item = rfqNorm(q); changed(true);
