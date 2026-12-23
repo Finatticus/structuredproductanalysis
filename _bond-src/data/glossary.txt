@@ -151,3 +151,10 @@ mbs | 不動產抵押貸款證券 | mortgage-backed security (MBS) | 以一池�
 bill | 國庫券 | Treasury bill | 美國財政部發行、期限一年以內、不付票息的短期債券，以貼現方式報價。 | -
 qe | 量化寬鬆 | quantitative easing (QE) | 中央銀行大量買進長天期債券，藉此壓低長期利率的政策。 | QE
 forward-guidance | 前瞻指引 | forward guidance | 中央銀行事先說明未來政策可能走向，藉此影響市場預期。 | -
+at1 | AT1 | Additional Tier 1 (AT1) | 銀行發行、計入第一類資本的次順位債。銀行出問題時，本金可能被註銷或轉換成股票。 | 額外第一類資本;AT1 債券;CoCo
+syndicated-loan | 聯貸 | syndicated loan | 由多家銀行或機構共同承作的貸款。 | 聯合貸款
+underwriter | 承銷商 | underwriter | 協助發行人訂價並把新債券賣給投資人的金融機構，收取承銷費。 | -
+security | 證券 | security | 代表某種財產權利、可以買賣轉讓的標準化憑證，例如股票與債券。法律上算不算證券，會影響適用哪些揭露與保護規定。 | 有價證券
+option | 選擇權 | option | 有權利但沒有義務，在約定期間以約定價格買進或賣出標的的契約。 | 期權
+write-down | 減記 | write-down | 把債券的本金降低，嚴重時降為零。投資人喪失被減記的部分。 | 註銷
+restructuring | 重整 | restructuring; reorganization | 發行人無法照原條款還款時，重新安排債務與資本的過程。 | 債務重整

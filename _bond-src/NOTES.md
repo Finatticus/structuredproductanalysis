@@ -21,3 +21,14 @@
 - T+1：美國 2024-05-28（17 CFR 240.15c6-1）；英國、歐盟、瑞士預定 2027-10-11
 - 英國公債：除息日在付息日前 7 個營業日
 - 財政部標售公式零頭期用單利，市場慣例用複利（31 CFR 356 附錄 B；treasury_price 已用官方算例驗證）
+- 穆迪《Ultimate Recovery Database》2007-04（moodys.com/sites/products/DefaultResearch/2006600000428092.pdf，原文已讀）：約 3,500 筆貸款與債券、逾 720 起美國非金融企業違約。折現後最終回收率 平均／中位數：銀行貸款 82/100、優先有擔保債 65/67、優先無擔保 38/30、優先次順位 29/18、次順位 27/14、末順位 15/2、全部債券 37/24（%）
+- 契約條款價值：Reisel 2014（JCF 27，251–268）限制投資或限制發行更高順位債務，降低舉債成本約 35–75 bp；Simpson–Grossmann 2017（JCF 46，307–319）危機前 negative pledge、售後租回限制約 50 bp，危機後消失且不顯著；投資等級的投資活動限制，危機後仍有效
+- 絕對優先順序：1980 年代常被打破；IIMB WP461（2000–2005 降到約 9%）、Morrison 等（至多 8–12%）為搜尋摘要，用前要讀原文
+
+## 流程備忘
+- 草稿預覽網址：http://localhost:8765/.preview/ch/<slug>/；捲動截圖用 behavior:'instant'
+- 內建瀏覽器開新網站需要使用者核准（sec.gov 已可用，ubs.com 不行）；無法核准時改用其他已開得了的來源
+- PDF：pdftotext 可用；看圖用 `python -P` 加 fitz
+- 奧地利 2120：ISIN AT0000A2HLC4，發行日 2020-06-30，每年付息一次，Actual/Actual（ICMA），無贖回權（Cbonds、TradingView，二手）
+- 德國公債：每年付息一次；最低面額 0.01 歐元；Actual/Actual ICMA（deutsche-finanzagentur.de/en/institutional-investors/federal-securities/federal-bonds/；Bundesbank 清單標示 "ann."，例：2.60% 2033，每年 8/15，305 億歐元）
+- 蘋果契約（0.3 可用）：利息逾期 30 天；違約其他約定須經受託人或 33% 持有人書面通知後 90 天；受託人或 33% 持有人可宣告加速到期；破產類事件自動到期；個別持有人提告須先通知、33% 請求、提供補償保證、受託人 60 天內不行動、過半數無相反指示；付款條款須每位受影響持有人同意才能改
