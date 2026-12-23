@@ -1,0 +1,42 @@
+{
+ "voice": "zh-TW-HsiaoChenNeural",
+ "duration": 948.82,
+ "chapters": [
+  {
+   "title": "開場與今天重點",
+   "start": 0.0
+  },
+  {
+   "title": "專題一：通膨與升息",
+   "start": 72.82
+  },
+  {
+   "title": "專題二：晶片管制",
+   "start": 217.76
+  },
+  {
+   "title": "專題三：台股急跌",
+   "start": 364.52
+  },
+  {
+   "title": "台股盤勢與觀點",
+   "start": 470.03
+  },
+  {
+   "title": "美股",
+   "start": 603.84
+  },
+  {
+   "title": "其他市場與總經",
+   "start": 694.68
+  },
+  {
+   "title": "其他新聞",
+   "start": 808.3
+  },
+  {
+   "title": "行事曆與收尾",
+   "start": 880.42
+  }
+ ]
+}
