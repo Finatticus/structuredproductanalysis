@@ -31,6 +31,11 @@ class T(unittest.TestCase):
         r=bond_dates(.05,.05,"2034-05-15","2024-05-15"); s.eq(r["clean"],100,9); s.eq(r["accrued"],0)
         r=bond_dates(.045,.047,"2034-05-15","2024-08-20"); s.eq(yield_dates(r["clean"],.045,"2034-05-15","2024-08-20"),.047,8)
         s.eq(accrued(.045,"2034-05-15","2024-08-20"), 2.25*97/184)
+    def test_treasury_reg(s):
+        # 31 CFR 356 附錄 B 官方算例 II.A 與 II.D
+        s.eq(treasury_price(.0875,.0884,"2020-05-15","1990-05-15"),99.057893,6)
+        s.eq(treasury_price(.095,.0954,"1995-11-15","1985-11-29"),99.730918,6)
+        s.eq(accrued(.095,"1995-11-15","1985-11-29"),.367403,6)
     def test_32(s): s.assertEqual(to32(99.515625),"99-16+"); s.eq(from32("99-16+"),99.515625); s.assertEqual(to32(100.25),"100-08"); s.eq(from32("101-046"),101+4/32+6/256)
     def test_curve(s):
         d=bootstrap([.03,.035,.04,.045]); s.eq(par_from_dfs(d),.045,10)

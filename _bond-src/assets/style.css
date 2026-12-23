@@ -34,7 +34,7 @@ main{padding:30px 48px 64px;min-width:0}.shell:not(.noside)>main>*{max-width:46r
 .side summary:hover{background:var(--bg2)}.side details[open]>summary{font-weight:700}
 .side i{font-style:normal;font-family:var(--num);font-variant-numeric:tabular-nums;color:var(--ink3);flex:none;min-width:1.5em;font-weight:400}
 .side ul{list-style:none;margin:0 0 10px;padding:0}.side li a,.side li>span{display:flex;gap:8px;padding:5px 8px;color:var(--ink2);text-decoration:none;border-radius:6px}.side li i{min-width:2.3em}
-.side li a:hover{background:var(--bg2);color:var(--ink)}.side li a[aria-current]{background:var(--ac2);color:var(--acl);font-weight:700}.side li.todo span{color:var(--ink3)}
+.side li a:hover{background:var(--bg2);color:var(--ink)}.side li a[aria-current]{background:var(--ac2);color:var(--acl);font-weight:700}.side li.todo span{color:var(--ink3)}.side .wip{padding:5px 8px;font-size:12.5px;color:var(--ink3)}
 small{font-size:.82em}.todo small{margin-left:6px;font-size:11.5px;color:var(--ink3);border:1px solid var(--line2);border-radius:4px;padding:0 5px;white-space:nowrap;align-self:center}
 .toc{position:sticky;top:60px;height:calc(100vh - 60px);overflow-y:auto;padding:38px 18px 40px 0;font-size:13.5px;line-height:1.55;scrollbar-width:thin}
 .toc p{font-weight:700;margin:0 0 8px;color:var(--ink3);font-size:13px}.toc ol{list-style:none;margin:0;padding:0}.toc a{display:block;padding:4px 0 4px 12px;color:var(--ink2);text-decoration:none;border-left:2px solid var(--line)}

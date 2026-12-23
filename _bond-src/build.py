@@ -57,7 +57,8 @@ def sidebar(site, root, cur=None, zone=None):
         op = " open" if z["id"] == zone else ""; items = ""
         for c in z["ch"]:
             if site.done(c["slug"]): items += f'<li><a href="{root}ch/{c["slug"]}/"{" aria-current=page" if c["slug"]==cur else ""}><i>{c["no"]}</i>{E(c["title"])}</a></li>'
-            else: items += f'<li class="todo"><span><i>{c["no"]}</i>{E(c["title"])}<small>撰寫中</small></span></li>'
+            else: items += f'<li class="todo"><span><i>{c["no"]}</i>{E(c["title"])}</span></li>'
+        if not all(site.done(c["slug"]) for c in z["ch"]): items += '<li class="wip">灰色章節撰寫中</li>'
         o.append(f'<details{op}><summary><i>{z["n"]}</i>{E(z["title"])}</summary><ul><li><a href="{root}{z["id"]}/"{" aria-current=page" if zone==z["id"] and not cur else ""}><i></i>本區導覽</a></li>{items}</ul></details>')
     return "".join(o)
 

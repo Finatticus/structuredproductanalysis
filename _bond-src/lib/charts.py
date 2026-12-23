@@ -24,7 +24,7 @@ DASH = ["", "7 4", "2 4", "9 3 2 3", "", "7 4", "2 4", "9 3 2 3"]
 class Fig:
     """kind: line / bar / stack / scatter；series: [(名稱, xs, ys)]。"""
     def __init__(s, kind, series, x="", y="", xlim=None, ylim=None, hlines=(), vlines=(), points=(), xticks=None, labels=True,
-                 source="本站計算", colors=None, area=False, xfmt=None, yfmt=None, notes=(), illustrative=False, table=True, zero=None):
+                 source="本站計算", colors=None, area=False, xfmt=None, yfmt=None, notes=(), illustrative=False, table=True, zero=None, xnames=None):
         s.__dict__.update(locals()); del s.__dict__["s"]
         s.cats = None
         if kind in ("bar", "stack", "hbar"): s.cats = list(series[0][1])
@@ -133,7 +133,7 @@ class Fig:
             same = all(list(q[1]) == list(ser[0][1]) for q in ser); 
             if same:
                 xx = list(ser[0][1]); n = len(xx); idx = range(n) if n <= 14 else sorted({round(i * (n - 1) / 11) for i in range(12)})
-                tab = '<details class="figdata"><summary>看資料表</summary><div class="tw"><table><thead><tr><th>' + E(s.x or "項目") + "</th>" + "".join(f"<th>{E(n or s.y)}</th>" for n, _, _ in ser) + "</tr></thead><tbody>" + "".join("<tr><td>" + (E(str(xx[i]).replace("|", "")) if isinstance(xx[i], str) else fnum(round(xx[i], 3))) + "</td>" + "".join(f'<td class="r">{"—" if q[2][i] is None else fnum(round(q[2][i], 4))}</td>' for q in ser) + "</tr>" for i in idx) + "</tbody></table></div></details>"
+                tab = '<details class="figdata"><summary>看資料表</summary><div class="tw"><table><thead><tr><th>' + E(s.x or "項目") + "</th>" + "".join(f"<th>{E(n or s.y)}</th>" for n, _, _ in ser) + "</tr></thead><tbody>" + "".join("<tr><td>" + (E(str(s.xnames[i])) if s.xnames else E(str(xx[i]).replace("|", "")) if isinstance(xx[i], str) else fnum(round(xx[i], 3))) + "</td>" + "".join(f'<td class="r">{"—" if q[2][i] is None else fnum(round(q[2][i], 4))}</td>' for q in ser) + "</tr>" for i in idx) + "</tbody></table></div></details>"
         src = ("示意資料。" if s.illustrative else "") + "來源：" + s.source
         return (f'<figure class="fig" id="{uid}"{data}><figcaption><b>{E(title)}</b>{("<span>"+desc+"</span>") if desc else ""}</figcaption>{leg}'
                 f'<div class="wide">{s.svg(700, 360, 13, uid+"w", title)}</div><div class="narrow">{s.svg(360, 280, 12, uid+"n", title)}</div>'

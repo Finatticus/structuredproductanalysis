@@ -68,3 +68,9 @@ def add_bdays(d, n, holidays=()):
         d += timedelta(days=s)
         if d.weekday() < 5 and d not in holidays: n -= s
     return d
+
+def treasury_price(c, y, maturity, settle, face=100.0):
+    """美國財政部標售公式（31 CFR 356 附錄 B）：零頭期以單利折現。回傳淨價"""
+    prev, fut = schedule(maturity, settle, 2); r, s = act(settle, fut[0]), act(prev, fut[0]); n = len(fut) - 1
+    k = face * c / 2; v = (1 + y / 2) ** -n; a = (1 - v) / (y / 2) if y else n
+    return (k + k * a + face * v) / (1 + r / s * y / 2) - (s - r) / s * k
