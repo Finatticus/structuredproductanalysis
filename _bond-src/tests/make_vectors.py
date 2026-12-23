@@ -1,0 +1,18 @@
+# -*- coding: utf-8 -*-
+"""產生 JS 與 Python 對照用的測試向量 tests/vectors.json"""
+import sys, os, json
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
+from finance import *
+V = []
+for c, y, T in [(.05,.06,10),(.0,.03,30),(.08,-.005,7),(.04,.04,2)]:
+    V += [["price",[c,y,T],price(c,y,T)],["modified",[c,y,T],modified(c,y,T)],["convexity",[c,y,T],convexity(c,y,T)],["priceFrac",[c,y,T-.3],price_frac(c,y,T-.3)]]
+for x in (-6,-2.5,-.3,0,1,3.9,4.5): V.append(["cdf",[x],norm_cdf(x)])
+for a in [(100,70,.04,.2,5),(100,120,.02,.4,1),(100,30,.04,.1,2)]:
+    m = merton(*a); V.append(["merton.spread",list(a),m["spread"]]); V.append(["merton.pd",list(a),m["pd"]])
+h = hpr(.05,.05,10,2,.06,.05); V.append(["hpr.ann",[.05,.05,10,2,.06,.05],h["ann"]]); V.append(["hpr.total",[.05,.05,10,2,.06,.05],h["total"]])
+d = [1.05 ** -i for i in range(1, 11)]; t = LogTree(d, .18)
+V.append(["tree",[d,.18,.05,10,None,3],t.value(.05,10)]); V.append(["tree",[d,.18,.05,10,100,3],t.value(.05,10,call={i:100 for i in range(3,10)})])
+for a in [(.0275,6,9),(.045,8,0),(.04,9,9),(.06,8,0)]: V.append(["cf",list(a),conversion_factor(*a)])
+S=32.0; F_=cip_forward(S,.016,.043,90); V.append(["hedgeCost",[.016,.043,0,90],hedge_cost(S,F_,90)])
+json.dump(V, open(os.path.join(os.path.dirname(__file__),"vectors.json"),"w"))
+print(len(V))
