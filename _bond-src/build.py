@@ -150,7 +150,7 @@ def write(site, dst):
     files = {}
     for f in os.listdir(os.path.join(HERE, "assets")): files[f] = open(os.path.join(HERE, "assets", f), "rb").read()
     cd = os.path.join(HERE, "code")
-    for f in sorted(os.listdir(cd)):
+    for f in sorted(os.listdir(cd)) if os.path.isdir(cd) else []:
         if f.endswith((".py", ".csv")): files["code/" + f] = open(os.path.join(cd, f), "rb").read()
     for p, h in site.out.items(): files[p + "index.html" if p.endswith("/") else p] = h.encode("utf-8")
     J = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
