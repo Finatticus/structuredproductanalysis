@@ -176,3 +176,4 @@ no-arbitrage | 無套利 | no-arbitrage | 市場上不存在「不用本錢、�
 chapter-11 | Chapter 11 | Chapter 11 reorganization | 美國破產法的重整程序。公司繼續營業，同時在法院監督下和債權人重新談債務。 | 第 11 章重整
 agency-problem | 代理問題 | agency problem | 做決定的人和承擔後果的人不是同一群，因此決定可能偏向前者。例如股東用債權人的錢冒險。 | -
 trade-claim | 一般無擔保債權人 | general unsecured creditors | 沒有擔保、也沒有約定次順位的債權人，例如供應商與房東。 | 一般債權人
+real-rate | 實質利率 | real interest rate | 扣除通膨之後的利率，衡量購買力實際增加多少。大約等於名目利率減去預期通膨。 | 實質折現率
