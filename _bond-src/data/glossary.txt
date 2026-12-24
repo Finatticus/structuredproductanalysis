@@ -177,3 +177,7 @@ chapter-11 | Chapter 11 | Chapter 11 reorganization | 美國破產法的重整�
 agency-problem | 代理問題 | agency problem | 做決定的人和承擔後果的人不是同一群，因此決定可能偏向前者。例如股東用債權人的錢冒險。 | -
 trade-claim | 一般無擔保債權人 | general unsecured creditors | 沒有擔保、也沒有約定次順位的債權人，例如供應商與房東。 | 一般債權人
 real-rate | 實質利率 | real interest rate | 扣除通膨之後的利率，衡量購買力實際增加多少。大約等於名目利率減去預期通膨。 | 實質折現率
+sofr | SOFR | Secured Overnight Financing Rate | 以美國公債作擔保、只借一天的美元借款利率，由紐約聯邦準備銀行每天公布。是許多美元浮動利率商品的基準。 | 擔保隔夜融資利率
+simple-interest | 單利 | simple interest | 利息只用原始本金計算，利息本身不再生利息。 | -
+apy | APY | annual percentage yield | 美國存款常用的標示，已計入複利效果的年報酬率，和有效年利率是同一個概念。 | -
+forward-rate | 遠期利率 | forward rate | 現在就約定、從未來某一天開始計算的一段期間的利率。 | -
