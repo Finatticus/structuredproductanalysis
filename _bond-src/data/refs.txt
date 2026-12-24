@@ -97,3 +97,9 @@ gottschalk-2018 | Gottschalk 2018 | A closed-form formula for pricing bonds betw
 sifma-distressed | SIFMA 問題債券交易準則 | Practice Guidelines for Trading in Distressed Bonds | 美國證券業與金融市場協會（SIFMA），自願性準則 | https://www.sifma.org/wp-content/uploads/2024/03/Practice_Guidelines_for_Trading_in_Distressed_Bonds.pdf | 官方 | 進階 | 信用分析 | 2026-12-24
 dmo-glossary | 英國債務管理局詞彙表 | Glossary（ex-dividend period、rebate interest） | 英國債務管理局（DMO） | https://www.dmo.gov.uk/help/glossary/ | 官方 | 入門 | 交易與交割 | 2026-12-24
 msrb-g33 | 美國市政債規則 G-33 | MSRB Rule G-33 — Calculations | 美國市政證券規則制定委員會（MSRB） | https://www.msrb.org/Rules-and-Interpretations/MSRB-Rules/General/Rule-G-33 | 官方 | 進階 | 交易與交割 | 2026-12-24
+isda-1998 | ISDA 歐元市場慣例備忘錄 1998 | EMU and Market Conventions: Recent Developments | 國際交換交易協會（ISDA），1998 | https://www.isda.org/c_and_a/pdf/mktc1198.pdf | 官方 | 進階 | 交易與交割 | 2026-12-24
+efc-2020 | 歐盟公債市場慣例表 | Table T.V — Market conventions（2019 年各國回覆） | 歐盟經濟與金融委員會，公債與國庫券市場小組 | https://economic-financial-committee.europa.eu/system/files/2020-01/5%20-%20Market%20conventions.pdf | 資料 | 進階 | 公開資料 | 2026-12-24
+kreisler-2011 | Kreisler v. National City Bank 2011 | Kreisler & Kreisler, LLC v. National City Bank, No. 11-1772 | 美國聯邦第八巡迴上訴法院，2011 年 10 月 6 日 | https://ecf.ca8.uscourts.gov/opndir/11/10/111772P.pdf | 官方 | 進階 | 交易與交割 | 2026-12-24
+nyfed-refrates | 紐約聯邦準備銀行參考利率說明 | Additional Information about Reference Rates | 紐約聯邦準備銀行 | https://www.newyorkfed.org/markets/reference-rates/additional-information-about-reference-rates | 官方 | 入門 | 殖利率與曲線 | 2026-12-24
+ms-days360 | 微軟 DAYS360 說明 | DAYS360 function | Microsoft Support | https://support.microsoft.com/en-us/office/days360-function-b9a509fd-49ef-407e-94df-0cbda5718c2a | 網站 | 入門 | 交易與交割 | 2026-12-24
+ms-yearfrac | 微軟 YEARFRAC 說明 | YEARFRAC function | Microsoft Support | https://support.microsoft.com/en-us/office/yearfrac-function-3844141e-c76d-4143-82b6-208454ddc6a8 | 網站 | 入門 | 交易與交割 | 2026-12-24
