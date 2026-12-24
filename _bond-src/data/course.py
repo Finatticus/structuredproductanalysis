@@ -19,7 +19,7 @@ ZONES = [
   ("accrued-interest","應計利息、淨價與全價、除息","報價和實際付的錢為什麼不同，以及交割當天到底要付多少。",["premium-discount"]),
   ("day-count","日數計算慣例","30/360、Actual/Actual、Actual/360：同樣的日期為何算出不同的利息。",["accrued-interest"]),
   ("math-calculus","所需數學一：微分與泰勒展開","用切線與拋物線近似價格曲線，為存續期間與凸性鋪路。",["price-yield-inverse"]),
-  ("math-statistics","所需數學二：機率與統計","平均、波動度、相關係數、常態與厚尾，以及交易檯怎麼用。",["compounding"]),
+  ("math-statistics","所需數學二：機率與統計","平均、波動度、相關係數、常態與厚尾，以及交易檯怎麼用。",["compounding","math-calculus"]),
   ("math-regression","所需數學三：迴歸","迴歸係數代表什麼、什麼時候不能相信它。",["math-statistics"]),
   ("types-by-issuer","債券種類一：依發行人分類","公債、機構債、超國家、主權債、市政債、公司債、金融債與擔保債券。",["seniority-covenants","yield-measures"]),
   ("types-by-cashflow","債券種類二：依現金流分類","零息、浮動、通膨連結、永續、攤還與伊斯蘭債券。",["types-by-issuer"]),

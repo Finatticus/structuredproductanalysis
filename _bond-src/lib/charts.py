@@ -24,7 +24,7 @@ DASH = ["", "7 4", "2 4", "9 3 2 3", "", "7 4", "2 4", "9 3 2 3"]
 class Fig:
     """kind: line / bar / stack / scatter；series: [(名稱, xs, ys)]。"""
     def __init__(s, kind, series, x="", y="", xlim=None, ylim=None, hlines=(), vlines=(), points=(), xticks=None, labels=True,
-                 source="本站計算", colors=None, area=False, xfmt=None, yfmt=None, notes=(), illustrative=False, table=True, zero=None, xnames=None):
+                 source="本站計算", colors=None, area=False, xfmt=None, yfmt=None, notes=(), illustrative=False, table=True, zero=None, xnames=None, fits=(), r=4):
         s.__dict__.update(locals()); del s.__dict__["s"]
         s.cats = None
         if kind in ("bar", "stack", "hbar"): s.cats = list(series[0][1])
@@ -93,7 +93,9 @@ class Fig:
                 for y0, n, i, y1 in ends: o.append(f'<text class="lab" x="{X1+8:.1f}" y="{y1+fs*.35:.1f}" font-size="{fs}">{E(n)}</text>')
         elif k == "scatter":
             for i, (n, xx, yy) in enumerate(ser):
-                for p, q in zip(xx, yy): o.append(f'<circle class="dot c{col(i)}" cx="{fx(p):.1f}" cy="{fy(q):.1f}" r="4"/>')
+                for p, q in zip(xx, yy): o.append(f'<circle class="dot c{col(i)}" cx="{fx(p):.1f}" cy="{fy(q):.1f}" r="{s.r}"' + (' opacity=".55"' if s.r < 4 else "") + "/>")
+            for j, (n, p0, q0, p1, q1) in enumerate(s.fits):
+                o.append(f'<line class="ln c{len(ser)+j+1}" x1="{fx(p0):.1f}" y1="{fy(q0):.1f}" x2="{fx(p1):.1f}" y2="{fy(q1):.1f}"' + (f' stroke-dasharray="{DASH[j%8]}"' if DASH[j % 8] else "") + "/>")
         else:
             n = len(s.cats); band = (X1 - X0) / n; g = 1 if k == "stack" else len(ser); bw = min(24 if W > 500 else 18, (band * .78 - 2 * (g - 1)) / g)
             for c, cat in enumerate(s.cats):
@@ -122,8 +124,8 @@ class Fig:
         o.append('<g class="hover"></g></svg>'); return "".join(o)
     def html(s, uid, title, desc=""):
         ser = s.series; leg = ""
-        if len(ser) > 1:
-            leg = '<div class="legend">' + "".join(f'<span><svg width="26" height="10" aria-hidden="true">' + (f'<rect class="bar c{(s.colors[i] if s.colors else i%8+1)}" x="7" width="12" height="10" rx="2"/>' if s.kind in ("bar","stack") else f'<circle class="dot c{i%8+1}" cx="13" cy="5" r="4"/>' if s.kind=="scatter" else f'<line class="ln c{(s.colors[i] if s.colors else i%8+1)}" x1="1" x2="25" y1="5" y2="5" stroke-dasharray="{DASH[i%8]}"/>') + f'</svg>{E(n)}</span>' for i, (n, _, _) in enumerate(ser)) + "</div>"
+        if len(ser) > 1 or s.fits:
+            leg = '<div class="legend">' + "".join(f'<span><svg width="26" height="10" aria-hidden="true">' + (f'<rect class="bar c{(s.colors[i] if s.colors else i%8+1)}" x="7" width="12" height="10" rx="2"/>' if s.kind in ("bar","stack") else f'<circle class="dot c{i%8+1}" cx="13" cy="5" r="4"/>' if s.kind=="scatter" else f'<line class="ln c{(s.colors[i] if s.colors else i%8+1)}" x1="1" x2="25" y1="5" y2="5" stroke-dasharray="{DASH[i%8]}"/>') + f'</svg>{E(n)}</span>' for i, (n, _, _) in enumerate(ser)) + "".join(f'<span><svg width="26" height="10" aria-hidden="true"><line class="ln c{len(ser)+j+1}" x1="1" x2="25" y1="5" y2="5" stroke-dasharray="{DASH[j%8]}"/></svg>{E(q[0])}</span>' for j, q in enumerate(s.fits)) + "</div>"
         data = ""
         if s.kind == "line":
             xs = [v for _, xx, _ in ser for v in xx]; a, b = s.xlim or (min(xs), max(xs))

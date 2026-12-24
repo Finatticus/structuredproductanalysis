@@ -189,3 +189,5 @@ amortized-cost | 攤銷後成本 | amortized cost | 從買進價格出發，逐�
 rebate-interest | 返還利息 | rebate interest | 除息期內交割時，賣方補給買方的利息，金額等於買方從交割日到付息日應得的部分。 | -
 trade-flat | 不計息交易 | trade flat | 價格是多少就付多少，不另外加計應計利息的交易方式，常見於違約債。 | -
 day-count-fraction | 年化比例 | day count fraction | 依日數計算慣例，把一段期間換算成幾分之幾年的數字。 | -
+volatility-clustering | 波動群聚 | volatility clustering | 大變動之後容易接著大變動，平靜之後容易繼續平靜的現象。 | -
+ewma | 指數加權 | exponentially weighted moving average (EWMA) | 計算平均或波動度時，越近的資料給越高的權重，越久以前的權重越低。 | 指數加權移動平均

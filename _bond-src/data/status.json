@@ -9,5 +9,6 @@
  "premium-discount": {"state": "done", "date": "2026-12-24"},
  "accrued-interest": {"state": "done", "date": "2026-12-24"},
  "day-count": {"state": "done", "date": "2026-12-24"},
- "math-calculus": {"state": "done", "date": "2026-12-24"}
+ "math-calculus": {"state": "done", "date": "2026-12-24"},
+ "math-statistics": {"state": "done", "date": "2026-12-24"}
 }
