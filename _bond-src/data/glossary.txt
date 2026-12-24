@@ -242,3 +242,11 @@ mid-swap | mid-swap | mid-swap rate | 同天期利率交換買賣報價的中間
 spot-rate | 即期利率 | spot rate (zero rate) | 從今天到未來某一天、中間不付息的利率；把每個年期連起來就是即期利率曲線。 | 零息利率
 treasury-futures | 公債期貨 | Treasury futures | 約定在未來某段時間，用現在談好的價格買賣公債的標準化合約，常用來避險。 | -
 fed-funds-futures | 聯邦基金期貨 | federal funds futures | 依某個月份平均聯邦基金利率結算的合約，價格反映市場預期的政策利率。 | -
+bund | 德國公債 | Bund | 德國聯邦政府發行的公債，是歐元債券市場最常用的比較基準。 | Bund
+redenomination-risk | 重新計價風險 | redenomination risk | 一國離開歐元，把原本的歐元債務改用貶值的新貨幣償還的風險。 | -
+eu-bond | 歐盟共同債 | EU-Bond | 歐盟執委會代表歐盟發行、由歐盟預算擔保的債券。 | EU-Bond
+euro-periphery | 周邊國家 | euro area periphery | 市場對歐元區裡利差較高國家的習慣稱呼，過去多指希臘、葡萄牙、愛爾蘭、西班牙與義大利。 | -
+tpi | TPI | Transmission Protection Instrument | 歐洲央行 2022 年設立的工具，可在一定條件下買進利差不合理擴大的國家債券。 | 傳導保護工具
+omt | OMT | Outright Monetary Transactions | 歐洲央行 2012 年宣布的購債工具，前提是該國接受歐洲穩定機制的援助計畫。 | 直接貨幣交易
+cac | 集體行動條款 | collective action clause (CAC) | 債券契約裡的規定：達到約定比例的持有人同意，就能修改付款條件，並約束其他持有人。 | CAC
+cds | 信用違約交換 | credit default swap (CDS) | 一方定期付費，另一方在約定的發行人發生信用事件時賠償損失的合約。 | CDS
