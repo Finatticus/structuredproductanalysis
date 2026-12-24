@@ -47,7 +47,7 @@ class Site:
 
 def text_of(h):
     h = re.sub(r"<(script|style|svg|noscript|button)\b.*?</\1>", " ", h, flags=re.S)
-    h = re.sub(r"<math[^>]*alttext=\"(.*?)\"[^>]*>.*?</math>", lambda m: " " + H.unescape(m.group(1)) + " ", h, flags=re.S)
+    h = re.sub(r"<math[^>]*alttext=\"(.*?)\"[^>]*>.*?</math>", lambda m: " " + m.group(1).replace("<", "&lt;").replace(">", "&gt;") + " ", h, flags=re.S)
     h = re.sub(r"</(p|h\d|li|tr|div|figcaption|summary|pre|table|section|blockquote)>|<br>", "\n", h); h = re.sub(r"</t[dh]>", " │ ", h)
     t = H.unescape(re.sub(r"<[^>]+>", "", h)); return re.sub(r"\n\s*\n+", "\n", re.sub(r"[ \t]+", " ", t)).strip()
 

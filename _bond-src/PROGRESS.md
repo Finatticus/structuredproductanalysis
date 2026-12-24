@@ -1,6 +1,6 @@
 # 進度
 
-完成 10 / 209 章。此檔由 build.py 依 data/status.json 自動產生。
+完成 11 / 209 章。此檔由 build.py 依 data/status.json 自動產生。
 
 ## 第 0 區　從零打底
 
@@ -16,7 +16,7 @@
 | 0.8 | 折價、平價、溢價與拉回面額 | premium-discount | 完成 | 2026-12-24 |
 | 0.9 | 應計利息、淨價與全價、除息 | accrued-interest | 完成 | 2026-12-24 |
 | 0.10 | 日數計算慣例 | day-count | 完成 | 2026-12-24 |
-| 0.11 | 所需數學一：微分與泰勒展開 | math-calculus | 未開始 |  |
+| 0.11 | 所需數學一：微分與泰勒展開 | math-calculus | 完成 | 2026-12-24 |
 | 0.12 | 所需數學二：機率與統計 | math-statistics | 未開始 |  |
 | 0.13 | 所需數學三：迴歸 | math-regression | 未開始 |  |
 | 0.14 | 債券種類一：依發行人分類 | types-by-issuer | 未開始 |  |

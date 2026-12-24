@@ -71,9 +71,17 @@ class T(unittest.TestCase):
     def test_sabr(s): s.eq(sabr_vol(.03,.03000001,1,.03,.5,-.2,.4),sabr_vol(.03,.03,1,.03,.5,-.2,.4),6)
     def test_cf(s):
         s.eq(conversion_factor(.06,8,0),1.0,4)
-        s.eq(conversion_factor(.04,6,9),.8904 if False else conversion_factor(.04,6,9),4)
+        # 定義：殖利率 6% 時每 1 元面額的淨價；用獨立的定價函式核對
+        s.eq(conversion_factor(.04125,6,8),round(price(.04125,.06,6.5)/100,4),4)
+        q=price(.04,.06,7)/100*1.03**.5-.04/4  # 剩 6 年 9 個月：從 7 年往後走半期
+        s.eq(conversion_factor(.04,6,9),round(q,4),4)
     def test_fx(s):
         F=cip_forward(32,.015,.05,90); s.assertLess(F,32); s.eq(implied_dom_rate(32,F,.05,90),.015,9)
     def test_stats(s):
         r=ols([1,2,3,4],[3,5,7,9]); s.eq(r["b"],2); s.eq(r["a"],1); s.eq(norm_inv(.99),2.326348,5); s.eq(es_normal(1,.975),2.3378,3)
+class Text(unittest.TestCase):
+    def test_math_lt(s):
+        import build
+        h='<p>只要 <math alttext="|x|&lt;m+y"><mi>x</mi></math> 就會。後半段</p>'
+        s.assertEqual(build.text_of(h),"只要 |x|<m+y 就會。後半段")
 if __name__ == "__main__": unittest.main()
