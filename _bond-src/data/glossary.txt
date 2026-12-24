@@ -302,3 +302,10 @@ nondiscretionary-trust | 特定金錢信託 | non-discretionary money trust | �
 tlac | TLAC | total loss-absorbing capacity | 總損失吸收能力。大型銀行必須備妥、可以吸收損失的資本和特定債券。銀行倒閉時，股東和資本債先賠；不夠時，這些債券會被減記或轉成股票，盡量不用政府出錢。 | 具損失吸收能力債券;TLAC 債券
 professional-investor | 專業投資人 | professional investor | 符合財力、知識經驗等條件，並書面同意業者可以免除部分責任的投資人。可以買的商品較多，受到的保護較少。 | -
 small-lot-foreign-bond | 小額外國債券 | small-lot foreign bond | 證券商先買進外國債券，再用低於原本最小交易面額的金額賣給客戶。台灣從 2025 年 8 月開始實施。 | -
+when-issued | 發行前交易 | when-issued (WI) | 新債公告之後、交割之前的買賣。成交時債券還沒發行，到交割日才付錢拿券。 | WI;when-issued
+winners-curse | 贏家的詛咒 | winner's curse | 拍賣中出價最高的人得標，往往正是因為他比別人更樂觀，所以容易買貴。 | -
+short-squeeze | 軋空 | short squeeze | 先賣出、還沒買回的人，被迫在供給很少時搶著買回，價格因此被推得很高。 | -
+sharpe-ratio | 夏普比率 | Sharpe ratio | 平均超額報酬除以報酬的波動。用來看每承擔一單位波動，賺到多少超過無風險利率的報酬。 | Sharpe
+tracking-error | 追蹤誤差 | tracking error | 投資組合和指數的報酬差距，上下起伏有多大。數字小，表示貼著指數走。 | -
+bid-to-cover | 投標倍數 | bid-to-cover ratio | 投標總額除以得標總額。數字高，表示排隊的錢多；但美國的投標有一大部分來自本來就會參加的主要交易商。 | -
+auction-tail | 標售尾差 | auction tail | 美國指得標殖利率高於截止時 WI 的幅度，越大表示需求越弱。日本指平均價格減最低得標價格，單位不同。 | tail

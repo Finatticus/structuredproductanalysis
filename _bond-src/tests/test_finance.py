@@ -77,6 +77,11 @@ class T(unittest.TestCase):
         s.eq(conversion_factor(.04,6,9),round(q,4),4)
     def test_updated_nav(s): s.eq(updated_nav(30,8,.001,.005),30*.992*1.005,9); s.eq(updated_nav(26.79,15.1,0,0),26.79,9)
     def test_access(s): s.eq(net_access_yield(.05,3,0,0,0),.05,12); s.eq(net_access_yield(.05,1,.025,.0018,.01),1.05*.9982*.99/1.025-1,12)
+    def test_auction(s):
+        h,a,w=auction_clear(39,.1,[(4.96,9),(4.965,8),(4.97,10),(4.975,9),(4.98,12),(4.985,14)])
+        s.eq(h,4.98,12); s.eq(a,.2417,12); s.eq(sum(w),38.9,10); s.eq(w[-1],0,12)
+        s.eq(auction_clear(10,0,[(5,4),(5.1,6),(5.2,1)])[0],5.1,12)
+        for y,c in ((5.02,5),(4.977,4.875),(.119,.125),(2.997,2.875),(4.625,4.625)): s.eq(auction_coupon(y),c,12)
     def test_fx(s):
         F=cip_forward(32,.015,.05,90); s.assertLess(F,32); s.eq(implied_dom_rate(32,F,.05,90),.015,9)
     def test_stats(s):

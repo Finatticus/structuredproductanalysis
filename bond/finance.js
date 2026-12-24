@@ -14,6 +14,8 @@ F.merton=function(V,D,r,s,T){var v=s*Math.sqrt(T),d1=(Math.log(V/D)+(r+s*s/2)*T)
 F.tree=function(dfs,vol){var rs=[],Q=[1];dfs.forEach(function(d,i){var u=Math.exp(2*vol),sm=Q.reduce(function(a,b){return a+b},0),b=d<sm?F.solve(function(b){var s=0;for(var j=0;j<Q.length;j++)s+=Q[j]/(1+b*Math.pow(u,j));return s-d},0,10):0,r=[],N=[];for(var j=0;j<=i;j++)r.push(b*Math.pow(u,j));for(j=0;j<i+2;j++)N.push(0);Q.forEach(function(q,j){var x=q/(1+r[j])/2;N[j]+=x;N[j+1]+=x});rs.push(r);Q=N});return rs};
 F.treeValue=function(rs,c,n,call,first){var k=100*c,V=[];for(var j=0;j<=n;j++)V.push(100);for(var i=n-1;i>=0;i--){var W=[];for(j=0;j<=i;j++){var v=((V[j]+V[j+1])/2+k)/(1+rs[i][j]);if(call!=null&&i>=first&&i>0)v=Math.min(v,call);W.push(v)}V=W}return V[0]};
 F.netAccessYield=function(y,h,u,m,x){return(1+y)*(1-m)*Math.pow((1-x)/(1+u),1/h)-1};
+F.auctionClear=function(Q,nc,b){var L=Q-nc,o=b.map(function(_,i){return i}).sort(function(i,j){return b[i][0]-b[j][0]}),w=b.map(function(){return 0}),h=null,s=1;o.forEach(function(i){var q=b[i][1];if(L<=1e-12||q<=0)return;w[i]=Math.min(q,L);h=b[i][0];s=Math.min(1,Math.ceil(+(w[i]/q*1e4).toFixed(6))/1e4);L-=w[i]});return{high:h,share:s,won:w,short:Math.max(0,L)}};
+F.auctionCoupon=function(y){return Math.max(.125,Math.floor(y*8+1e-9)/8)};
 F.updatedNav=function(n,d,dy,x){return n*(1-d*dy)*(1+x)};
 F.hedgeCost=function(rd,rf,basis,days){var t=days/360,f=(1+rd*t)/(1+rf*t);return(1-f)/t+basis};
 F.cf=function(c,yr,mo){var z=Math.floor(mo/3)*3,v=z<7?z:3,a=1/Math.pow(1.03,v/6),b=c/2*(6-v)/6,n=z<7?2*yr:2*yr+1,C=1/Math.pow(1.03,n),d=c/.06*(1-C);return Math.round((a*(c/2+C+d)-b)*1e4)/1e4};

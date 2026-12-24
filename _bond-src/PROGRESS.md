@@ -1,6 +1,6 @@
 # 進度
 
-完成 30 / 209 章。此檔由 build.py 依 data/status.json 自動產生。
+完成 31 / 209 章。此檔由 build.py 依 data/status.json 自動產生。
 
 ## 第 0 區　從零打底
 
@@ -46,7 +46,7 @@
 
 | 章 | 標題 | slug | 狀態 | 日期 |
 |---|---|---|---|---|
-| 2.1 | 公債標售的運作：when-issued 與單一價格標售 | treasury-auction | 未開始 |  |
+| 2.1 | 公債標售的運作：when-issued 與單一價格標售 | treasury-auction | 完成 | 2026-12-24 |
 | 2.2 | 如何解讀標售結果：tail、bid-to-cover 與投標者結構 | reading-auctions | 未開始 |  |
 | 2.3 | 公司債發行：簿記建檔與價格指引 | bookbuilding | 未開始 |  |
 | 2.4 | 新發行溢價與配券 | new-issue-premium | 未開始 |  |

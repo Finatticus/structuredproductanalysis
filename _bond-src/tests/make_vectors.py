@@ -24,5 +24,8 @@ for r in [[8,9,8],[10,9,9],[10,9,None],[None,12,None],[12,9,11],[10,8,7],[6,7,No
 for s in ["02079KAY","U3455LAC","55302TAD","A*@#1Z90"]: V.append(["cusipDigit",[s],cusip_digit(s)])
 for a in [(26.79,15.1,0,-.026),(30,8,.001,.005)]: V.append(["updatedNav",list(a),updated_nav(*a)])
 for a in [(.05,5,.025,.0018,0),(.045,1,.01,.004,.01)]: V.append(["netAccessYield",list(a),net_access_yield(*a)])
+for a in [(39,.1,[[4.96,9],[4.965,8],[4.97,10],[4.975,9],[4.98,12],[4.985,14]]),(20,.2,[[4.5,7],[4.51,6],[4.52,8],[4.53,9]])]:
+    h,sh,_=auction_clear(*a); V.append(["auctionClear.high",list(a),h]); V.append(["auctionClear.share",list(a),sh])
+for y in (5.02,.119,2.997): V.append(["auctionCoupon",[y],auction_coupon(y)])
 json.dump(V, open(os.path.join(os.path.dirname(__file__),"vectors.json"),"w"))
 print(len(V))

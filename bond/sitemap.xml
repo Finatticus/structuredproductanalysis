@@ -30,6 +30,7 @@
 <url><loc>https://finatticus.github.io/structuredproductanalysis/bond/ch/bond-indices/</loc></url>
 <url><loc>https://finatticus.github.io/structuredproductanalysis/bond/ch/bond-etf/</loc></url>
 <url><loc>https://finatticus.github.io/structuredproductanalysis/bond/ch/taiwan-access/</loc></url>
+<url><loc>https://finatticus.github.io/structuredproductanalysis/bond/ch/treasury-auction/</loc></url>
 <url><loc>https://finatticus.github.io/structuredproductanalysis/bond/factors/</loc></url>
 <url><loc>https://finatticus.github.io/structuredproductanalysis/bond/factors/rates/</loc></url>
 <url><loc>https://finatticus.github.io/structuredproductanalysis/bond/factors/credit/</loc></url>
@@ -75,6 +76,8 @@
 <url><loc>https://finatticus.github.io/structuredproductanalysis/bond/tools/total-return/</loc></url>
 <url><loc>https://finatticus.github.io/structuredproductanalysis/bond/tools/hedged-yield/</loc></url>
 <url><loc>https://finatticus.github.io/structuredproductanalysis/bond/tools/etf-fair/</loc></url>
+<url><loc>https://finatticus.github.io/structuredproductanalysis/bond/tools/auction-read/</loc></url>
+<url><loc>https://finatticus.github.io/structuredproductanalysis/bond/tools/auction-clear/</loc></url>
 <url><loc>https://finatticus.github.io/structuredproductanalysis/bond/tools/access-cost/</loc></url>
 <url><loc>https://finatticus.github.io/structuredproductanalysis/bond/tools/merton-spread/</loc></url>
 <url><loc>https://finatticus.github.io/structuredproductanalysis/bond/tools/callable-convexity/</loc></url>
