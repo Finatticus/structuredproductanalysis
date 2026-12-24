@@ -61,4 +61,6 @@ QUESTIONS = [
 ("制度與台灣","美國公司債的票息會被扣稅嗎？","多數情況適用投資組合利息免稅，但要備妥正確的稅務文件，也有例外情形。",False,["withholding-tax","taiwan-tax"]),
 ("制度與台灣","壽險公司為什麼那麼在意外匯價格變動準備金？","它能緩衝匯率損益對當期盈餘的影響，因此會改變避險比率的選擇。",False,["fx-reserve","lifer-hedging"]),
 ]
+_SKIP = ("同一檔債，兩個系統", "損益兩平通膨是不是", "用公債期貨替公司債", "凸性是好東西", "TGA 餘額", "G-spread、Z-spread", "CDS 利差比債券", "交換利差為什麼", "公債期貨的 CTD", "做陡峭化交易", "損益歸因的殘差", "同一檔債，為什麼有的同事", "MBS 投資人為什麼會讓", "殖利率可以上升多少")
+QUESTIONS = [q for q in QUESTIONS if not q[1].startswith(_SKIP)]
 assert len(QUESTIONS) >= 40

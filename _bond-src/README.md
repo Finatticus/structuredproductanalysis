@@ -3,7 +3,7 @@
 網站：https://finatticus.github.io/structuredproductanalysis/bond/
 
 ## 需要什麼
-Python 3.12 以上。網站產生器只用標準函式庫；第 19 區的程式範例另外需要 numpy。
+Python 3.12 以上。網站產生器只用標準函式庫。
 
 ## 常用指令（在 `_bond-src/` 執行）
 - 測試：`python -m unittest discover -s tests`

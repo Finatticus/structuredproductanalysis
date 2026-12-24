@@ -12,7 +12,7 @@ from toolinfo import TOOLS
 from factors import FPAGES, GROUPS, WHO, SPEED, SCOPE, FACTORS
 E = H.escape
 SITE = "海外債券知識庫"; BASE = "https://finatticus.github.io/structuredproductanalysis/bond/"
-DESC = "給台灣債券交易員的海外債券學習網站：從現金流與殖利率，到信用、匯率避險、含權債、衍生品與相對價值。"
+DESC = "用白話講海外債券。每篇三分鐘，只留重點：殖利率、信用、匯率、可贖回債，還有債券價格為什麼會動。"
 
 def rd(p):
     with open(os.path.join(HERE, p), encoding="utf-8") as f: return f.read()
@@ -59,7 +59,7 @@ def sidebar(site, root, cur=None, zone=None):
         for c in z["ch"]:
             if site.done(c["slug"]): items += f'<li><a href="{root}ch/{c["slug"]}/"{" aria-current=page" if c["slug"]==cur else ""}><i>{c["no"]}</i>{E(c["title"])}</a></li>'
             else: items += f'<li class="todo"><span><i>{c["no"]}</i>{E(c["title"])}</span></li>'
-        if not all(site.done(c["slug"]) for c in z["ch"]): items += '<li class="wip">灰色章節撰寫中</li>'
+        if not all(site.done(c["slug"]) for c in z["ch"]): items += '<li class="wip">灰色的還在寫</li>'
         o.append(f'<details{op}><summary><i>{z["n"]}</i>{E(z["title"])}</summary><ul><li><a href="{root}{z["id"]}/"{" aria-current=page" if zone==z["id"] and not cur else ""}><i></i>本區導覽</a></li>{items}</ul></details>')
     return "".join(o)
 
@@ -86,12 +86,12 @@ def factorcards(site):
         return h
     return f
 
-NAV = [("", "首頁"), ("factors/", "影響因子"), ("tools/", "互動工具"), ("questions/", "實務問題"), ("glossary/", "名詞庫"), ("formulas/", "公式庫"), ("theories/", "理論對照"), ("timeline/", "事件時間軸"), ("reading/", "延伸閱讀")]
+NAV = [("", "首頁"), ("factors/", "影響因子"), ("tools/", "互動工具"), ("questions/", "實務問題"), ("glossary/", "名詞庫"), ("timeline/", "歷史大事"), ("reading/", "資料來源")]
 
 def page(site, path, title, body, desc=None, cls="", toc=None, crumbs=(), cur=None, zone=None, side=True, scripts=()):
     depth = path.count("/"); root = "../" * depth or "./"
     if path == "404.html": root = BASE.split("github.io")[1]
-    ft = f"{title}｜{SITE}" if title != SITE else f"{SITE}：從零到交易檯"
+    ft = f"{title}｜{SITE}" if title != SITE else f"{SITE}：白話講債券"
     nav = "".join(f'<a href="{root}{u}"{" aria-current=page" if u.rstrip("/") == path.rstrip("/") else ""}>{n}</a>' for u, n in NAV)
     cr = ""
     if crumbs: cr = '<nav class="crumbs" aria-label="麵包屑"><ol>' + "".join(f'<li>{"<a href=%s>%s</a>" % (root + u, E(n)) if u is not None else "<span aria-current=page>" + E(n) + "</span>"}</li>' for u, n in crumbs) + "</ol></nav>"
@@ -112,7 +112,7 @@ def page(site, path, title, body, desc=None, cls="", toc=None, crumbs=(), cur=No
 <nav class="side" aria-label="章節">{'<div class="sidenav">'+nav+'</div>'}{factorside(site, root, path)}<p class="sh">課程</p>{sidebar(site, root, cur, zone)}</nav>
 <main id="main">{cr}{body}</main>{tocs}</div>
 <footer class="foot"><p><b>教育用途，非投資建議。</b>範例與示意數據不代表任何實際商品的報價或績效；法規、稅率與市場數據請以標示日期的官方來源為準。</p><p>{SITE}</p></footer>
-<div class="veil" hidden></div><dialog class="sdlg" aria-label="搜尋"><form method="dialog"><input type="search" placeholder="搜尋章節、名詞或公式" aria-label="搜尋關鍵字" autocomplete="off"><button value="x" aria-label="關閉搜尋">關閉</button></form><div class="sres" aria-live="polite"></div></dialog>
+<div class="veil" hidden></div><dialog class="sdlg" aria-label="搜尋"><form method="dialog"><input type="search" placeholder="搜尋文章或名詞" aria-label="搜尋關鍵字" autocomplete="off"><button value="x" aria-label="關閉搜尋">關閉</button></form><div class="sres" aria-live="polite"></div></dialog>
 <div class="pop" role="tooltip" hidden></div><script src="{root}app.js?v={VER}" defer></script>{"".join(f'<script src="{root}{x}?v={VER}" defer></script>' for x in scripts)}</body></html>
 '''
     site.out[path] = out
@@ -122,24 +122,24 @@ def build(drafts=False):
     global VER
     import hashlib
     VER = hashlib.md5("".join(rd("assets/" + f) for f in sorted(os.listdir(os.path.join(HERE, "assets"))) if f.endswith((".css", ".js"))).encode()).hexdigest()[:8]
-    site = Site(drafts); site.out = {}; site.docs = {}; site.search = []
+    site = Site(drafts); site.out = {}; site.moved = {}; site.docs = {}; site.search = []
     live = [x for x in site.ORDER if site.done(x)]
     for slug in live:
         d = md.Doc(rd(f"content/{slug}.bk"), site, slug, "../../"); d.html = d.render(); d.text = text_of(d.html); site.docs[slug] = d
         for k in d.terms: site.gloss[k]["ch"].append(slug)
     for i, slug in enumerate(live):
         d = site.docs[slug]; c = site.CH[slug]; z = c["zone"]; root = "../../"; st = site.status.get(slug, {})
-        mins = max(5, round(len(re.sub(r"\s", "", d.text)) / 420))
-        pre = "".join(f'<li>{d.ref("ch:"+p, None)}</li>' for p in c["pre"])
-        head = (f'<header class="ch"><p class="no">第 {c["no"]} 章</p><h1>{E(c["title"])}</h1><p class="lead">{E(c["desc"])}</p>'
+        mins = max(1, round(len(re.sub(r"\s", "", d.text)) / 420))
+        head = (f'<header class="ch"><p class="no">{c["no"]}</p><h1>{E(c["title"])}</h1><p class="lead">{E(c["desc"])}</p>'
                 f'<div class="meta"><span>約 {mins} 分鐘</span>{"<span>更新於 "+st["date"]+"</span>" if st.get("date") else ""}{"<span class=draft>草稿</span>" if site.state(slug)!="done" else ""}</div>'
-                + (f'<div class="pre"><b>先備章節</b><ul>{pre}</ul></div>' if pre else '<div class="pre"><b>先備章節</b><ul><li>無，從這裡開始即可</li></ul></div>') + "</header>")
+                + "</header>")
         refs = ""
-        if d.cites: refs = '<section class="refs"><h2 id="refs">本章引用</h2><ol>' + "".join(f'<li id="ref-{k}">{E(b["by"])}：{("<a class=ext href=%s rel=noopener target=_blank>%s</a>" % (json.dumps(b["url"]), E(b["title"]))) if b["url"] else E(b["title"])}<small>{E(b["type"])}・查證日 {b["checked"]}</small></li>' for k in d.cites for b in [site.refs[k]]) + "</ol></section>"
-        pn = '<nav class="pn" aria-label="上一章與下一章">'
-        pn += (f'<a class="p" href="{root}ch/{live[i-1]}/"><small>上一章</small>{site.CH[live[i-1]]["no"]} {E(site.CH[live[i-1]]["title"])}</a>' if i else f'<a class="p" href="{root}"><small>回到</small>首頁</a>')
-        pn += (f'<a class="n" href="{root}ch/{live[i+1]}/"><small>下一章</small>{site.CH[live[i+1]]["no"]} {E(site.CH[live[i+1]]["title"])}</a>' if i + 1 < len(live) else f'<a class="n" href="{root}{z["id"]}/"><small>回到</small>{E(z["title"])}</a>') + "</nav>"
-        toc = d.heads + ([(2, "本章引用", "refs")] if d.cites else [])
+        if d.cites: refs = '<details class="refs"><summary>資料來源</summary><ol>' + "".join(f'<li id="ref-{k}">{E(b["by"])}：{("<a class=ext href=%s rel=noopener target=_blank>%s</a>" % (json.dumps(b["url"]), E(b["title"]))) if b["url"] else E(b["title"])}<small>{E(b["type"])}・查證日 {b["checked"]}</small></li>' for k in d.cites for b in [site.refs[k]]) + "</ol></section>"
+        refs = refs.replace("</section>", "</details>")
+        pn = '<nav class="pn" aria-label="上一篇與下一篇">'
+        pn += (f'<a class="p" href="{root}ch/{live[i-1]}/"><small>上一篇</small>{site.CH[live[i-1]]["no"]} {E(site.CH[live[i-1]]["title"])}</a>' if i else f'<a class="p" href="{root}"><small>回到</small>首頁</a>')
+        pn += (f'<a class="n" href="{root}ch/{live[i+1]}/"><small>下一篇</small>{site.CH[live[i+1]]["no"]} {E(site.CH[live[i+1]]["title"])}</a>' if i + 1 < len(live) else f'<a class="n" href="{root}{z["id"]}/"><small>回到</small>{E(z["title"])}</a>') + "</nav>"
+        toc = None
         page(site, f"ch/{slug}/", c["title"], f'<article class="prose">{head}{d.html}{refs}</article>{pn}', c["desc"], "chapter", toc,
              [("", "首頁"), (z["id"] + "/", f'第 {z["n"]} 區　{z["title"]}'), (None, c["title"])], slug, z["id"], scripts=("finance.js", "tools.js") if d.tools else ())
         parts = re.split(r'(?=<h2 id=)', d.html)
@@ -162,6 +162,9 @@ def build(drafts=False):
             m = re.match(r'<h2 id="([\w-]+)">(.*?)</h2>', p, re.S); tx = re.sub(r"\s+", " ", text_of(p[m.end():] if m else p))
             site.search.append([d.path + (f"#{m.group(1)}" if m else ""), "影響因子　" + t, text_of(m.group(2)) if m else "", tx])
     PAGES(site, page, md, E)
+    for a in ("compounding", "day-count", "math-calculus", "math-statistics", "math-regression"):  # 併掉的舊網址轉到新文章
+        b = course.now(a)
+        if site.done(b): site.moved[f"ch/{a}/"] = f'<!DOCTYPE html><html lang="zh-Hant-TW"><head><meta charset="utf-8"><title>已移動</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=../{b}/"></head><body><p><a href="../{b}/">這篇已經併到新的文章</a></p></body></html>\n'
     if site.missing_terms: print("缺少名詞：", {k: sorted(v) for k, v in site.missing_terms.items()})
     return site
 
@@ -191,7 +194,7 @@ def write(site, dst):
     cd = os.path.join(HERE, "code")
     for f in sorted(os.listdir(cd)) if os.path.isdir(cd) else []:
         if f.endswith((".py", ".csv")): files["code/" + f] = open(os.path.join(cd, f), "rb").read()
-    for p, h in site.out.items(): files[p + "index.html" if p.endswith("/") else p] = h.encode("utf-8")
+    for p, h in {**site.out, **site.moved}.items(): files[p + "index.html" if p.endswith("/") else p] = h.encode("utf-8")
     J = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     files["search.json"] = J(site.search); files["terms.json"] = J({g["key"]: [g["zh"], g["en"], g["d"]] for g in site.gloss.values()})
     urls = [BASE + (p if p != "index.html" else "") for p in site.out if p != "404.html"]
@@ -216,7 +219,7 @@ def write(site, dst):
 
 def progress(site):
     nm = {"todo": "未開始", "draft": "草稿", "reviewed": "已審查", "done": "完成"}; n = sum(site.state(x) == "done" for x in site.ORDER)
-    o = [f"# 進度\n\n完成 {n} / {len(site.ORDER)} 章。此檔由 build.py 依 data/status.json 自動產生。\n"]
+    o = [f"# 進度\n\n完成 {n} / {len(site.ORDER)} 篇。此檔由 build.py 依 data/status.json 自動產生。\n"]
     for z in site.ZONES:
         o.append(f"\n## 第 {z['n']} 區　{z['title']}\n\n| 章 | 標題 | slug | 狀態 | 日期 |\n|---|---|---|---|---|\n")
         for c in z["ch"]: o.append(f"| {c['no']} | {c['title']} | {c['slug']} | {nm[site.state(c['slug'])]} | {site.status.get(c['slug'],{}).get('date','')} |\n")

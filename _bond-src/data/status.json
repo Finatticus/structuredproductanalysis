@@ -3,15 +3,10 @@
  "bond-anatomy": {"state": "done", "date": "2026-12-24"},
  "seniority-covenants": {"state": "done", "date": "2026-12-24"},
  "time-value": {"state": "done", "date": "2026-12-24"},
- "compounding": {"state": "done", "date": "2026-12-24"},
  "yield-measures": {"state": "done", "date": "2026-12-24"},
  "price-yield-inverse": {"state": "done", "date": "2026-12-24"},
  "premium-discount": {"state": "done", "date": "2026-12-24"},
  "accrued-interest": {"state": "done", "date": "2026-12-24"},
- "day-count": {"state": "done", "date": "2026-12-24"},
- "math-calculus": {"state": "done", "date": "2026-12-24"},
- "math-statistics": {"state": "done", "date": "2026-12-24"},
- "math-regression": {"state": "done", "date": "2026-12-24"},
  "types-by-issuer": {"state": "done", "date": "2026-12-24"},
  "types-by-cashflow": {"state": "done", "date": "2026-12-24"},
  "participants": {"state": "done", "date": "2026-12-24"},
@@ -29,5 +24,6 @@
  "bond-indices": {"state": "done", "date": "2026-12-24"},
  "bond-etf": {"state": "done", "date": "2026-12-24"},
  "taiwan-access": {"state": "done", "date": "2026-12-24"},
- "treasury-auction": {"state": "done", "date": "2026-12-24"}
+ "treasury-auction": {"state": "done", "date": "2026-12-24"},
+ "reading-auctions": {"state": "done", "date": "2026-12-24"}
 }

@@ -4,6 +4,7 @@ import re, io, contextlib, traceback
 from html import escape as E
 from mathml import tex
 import charts
+from course import now
 
 BLOCKS = {  # 名稱: (標籤, 預設標題)
  "key": "重點", "intuition": "直覺", "def": "定義", "assume": "假設", "derive": "推導", "example": "範例", "practice": "交易檯實務",
@@ -73,7 +74,7 @@ class Doc:
     def ref(s, k, text):
         site = s.site
         if k.startswith("ch:"):
-            c = site.CH.get(k[3:])
+            c = site.CH.get(now(k[3:]))
             if not c: raise RuntimeError(f"{s.slug}: 章節連結 {k} 不存在")
             s.links.append(c["slug"]); lab = text or f'{c["no"]} {c["title"]}'
             if site.done(c["slug"]): return f'<a href="{s.root}ch/{c["slug"]}/">{E(lab)}</a>'
