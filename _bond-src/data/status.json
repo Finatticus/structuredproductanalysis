@@ -15,5 +15,6 @@
  "types-by-issuer": {"state": "done", "date": "2026-12-24"},
  "types-by-cashflow": {"state": "done", "date": "2026-12-24"},
  "participants": {"state": "done", "date": "2026-12-24"},
- "quoting-settlement": {"state": "done", "date": "2026-12-24"}
+ "quoting-settlement": {"state": "done", "date": "2026-12-24"},
+ "read-quote-screen": {"state": "done", "date": "2026-12-24"}
 }

@@ -230,3 +230,5 @@ settlement-fail | 交割失敗 | settlement fail | 到了約定的交割日，�
 central-clearing | 集中結算 | central clearing | 成交後由結算機構成為買賣雙方各自的對手，並向雙方收取保證金。 | -
 principal-risk | 本金風險 | principal risk | 已經付款卻拿不到證券，或已經交券卻拿不到款項的風險。 | -
 replacement-cost-risk | 重置成本風險 | replacement cost risk | 對手在交割前倒閉，必須用新的市價重新買進或賣出的風險。 | -
+composite-price | 綜合報價 | composite price | 資料商把多家造市商的報價整理成一個參考值，沒有任何一家承諾照這個價格成交。 | -
+evaluated-price | 估價 | evaluated price | 估價公司根據相近債券、成交與模型推算的價格，主要用於計算淨值與部位評價。 | -
