@@ -233,3 +233,8 @@
 - 稅：2025-08-08 起新發國債、地方債、金融債利息恢復增值稅，舊券免到到期（財政部、稅務總局 2025 年第 4 號）；境外機構免稅延到 2027-12-31（https://english.www.gov.cn/news/202601/15/content_WS6968dee9c6d00ca5f9a08979.html）。
 - 點心債：HKEX Insight 2026（https://www.hkexgroup.com/Media-Centre/Insight/Insight/2026/HKEX-Insight/Hong-Kongs-Growing-Dim-Sum-Bond-Market-in-Charts?sc_lang=en），各來源口徑不同。
 - 隱性擔保：Geng–Pan（NBER w26575，國企溢價 2018Q2 後 22→104 bp）；Li–Zhang 2024 永煤事件。
+- 1.4 補充（已讀原文）：人行 2026-11（證券日報 12-24 轉載）：政府債淨融資 12,976.8 億、企業債 −314.1 億；現券成交 45.7 兆（年增 33.4%）；銀行間換手率 20.0%；10 年國債活躍券買賣價差 0.43 bp；11 月末 10 年 1.58%、10−1 年 41 bp；3 年 AAA 中票減 3 年國債 50 bp（未剔除稅收因素）；熊貓債前 11 月 2,902.1 億；DR001 1.29%；FR007 1 年互換 1.35%。
+- 境外（財聯社 12-15）：國債 2.12 兆 64.6%、政策性金融債 0.72 兆 22.0%、存單 0.28 兆 8.5%；債券通 853 家、結算代理 645 家、兩者 283 家。
+- ADB 2026-11（https://asianbondsonline.adb.org/china/market_summary/cn_market_summary_202611.pdf）：Q3 本幣債 188.8 兆（不含同業存單，口徑與人行不同）；商業銀行持國債 70.6%；人行 11-02 起每日隔夜逆回購 1.25%。
+- 永煤：2020-11-10 超短融 20永煤SCP003 違約 10 億；10-20 剛發 AAA 中票；次日評級 AAA→BB；10–23 日 675.8 億取消或延期（澎湃、鳳凰）。Geng–Pan 摘要 https://ideas.repec.org/p/nbr/nberwo/26575.html。
+- HKEX Insight 2026-09：上市離岸人民幣債 2,669 億（到 9/24，年增 13.8%），占 38% 首次超過美元 31%。

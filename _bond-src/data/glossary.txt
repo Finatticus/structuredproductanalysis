@@ -250,3 +250,9 @@ tpi | TPI | Transmission Protection Instrument | 歐洲央行 2022 年設立的�
 omt | OMT | Outright Monetary Transactions | 歐洲央行 2012 年宣布的購債工具，前提是該國接受歐洲穩定機制的援助計畫。 | 直接貨幣交易
 cac | 集體行動條款 | collective action clause (CAC) | 債券契約裡的規定：達到約定比例的持有人同意，就能修改付款條件，並約束其他持有人。 | CAC
 cds | 信用違約交換 | credit default swap (CDS) | 一方定期付費，另一方在約定的發行人發生信用事件時賠償損失的合約。 | CDS
+gilt | 英國公債 | gilt | 英國政府發行的英鎊公債。 | Gilt
+jgb | 日本公債 | Japanese government bond (JGB) | 日本政府發行的日圓公債。 | JGB
+ldi | 負債驅動投資 | liability-driven investment (LDI) | 讓資產的價值跟著未來要付的退休金一起變動的投資方法，常用借款或衍生性商品放大長債部位。 | LDI
+ycc | 殖利率曲線控制 | yield curve control (YCC) | 央行直接設定某個年期的殖利率目標，並願意買進債券來守住它。 | YCC
+rpi | 零售物價指數 | Retail Prices Index (RPI) | 英國較舊的物價指數，英國通膨連結公債依它調整。 | RPI
+term-premium | 期限溢酬 | term premium | 投資人因為持有長天期債券、承擔利率風險，而多要求的報酬；無法直接看到，只能用模型估計。 | 期限溢價
