@@ -17,5 +17,6 @@
  "participants": {"state": "done", "date": "2026-12-24"},
  "quoting-settlement": {"state": "done", "date": "2026-12-24"},
  "read-quote-screen": {"state": "done", "date": "2026-12-24"},
- "read-prospectus": {"state": "done", "date": "2026-12-24"}
+ "read-prospectus": {"state": "done", "date": "2026-12-24"},
+ "market-us": {"state": "done", "date": "2026-12-24"}
 }

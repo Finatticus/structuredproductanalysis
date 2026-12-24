@@ -235,3 +235,10 @@ evaluated-price | 估價 | evaluated price | 估價公司根據相近債券、�
 term-sheet | 定價單 | pricing term sheet | 新債定價當天發出的一兩頁摘要，列出金額、利率、價格、評等與交割日。 | -
 basket | 例外額度 | basket | 契約限制條款裡允許發行人在一定金額內不受限制的例外。 | -
 change-of-control | 控制權變動 | change of control | 公司被其他人取得過半表決權等情況；契約可約定此時投資人能要求買回債券。 | -
+tba | TBA | to-be-announced | 機構房貸證券的遠期交易，成交時只約定機構、年限、票面利率、價格、面額與交割日，之後才指定交付哪一批。 | 待公布交易
+convenience-yield | 便利收益 | convenience yield | 投資人因為某資產安全、好賣或可作擔保品，而願意少拿的那段殖利率。 | -
+adv | 平均每日成交金額 | average daily volume (ADV) | 一段期間內，每個交易日平均成交的金額。 | -
+mid-swap | mid-swap | mid-swap rate | 同天期利率交換買賣報價的中間值，歐元公司債常用它當利差的基準。 | MS
+spot-rate | 即期利率 | spot rate (zero rate) | 從今天到未來某一天、中間不付息的利率；把每個年期連起來就是即期利率曲線。 | 零息利率
+treasury-futures | 公債期貨 | Treasury futures | 約定在未來某段時間，用現在談好的價格買賣公債的標準化合約，常用來避險。 | -
+fed-funds-futures | 聯邦基金期貨 | federal funds futures | 依某個月份平均聯邦基金利率結算的合約，價格反映市場預期的政策利率。 | -
