@@ -50,7 +50,7 @@ header.ch{margin-bottom:34px}.ch .no{margin:0 0 4px;color:var(--acl);font-weight
 strong{font-weight:700}em{font-style:normal;background:linear-gradient(transparent 62%,var(--mark) 62%)}
 code{font:.88em Consolas,"SF Mono",Menlo,monospace;background:var(--code);border-radius:4px;padding:.12em .36em}
 blockquote{margin:1.4em 0;padding:2px 0 2px 20px;border-left:3px solid var(--line2);color:var(--ink2)}
-math{font-family:"Cambria Math","STIX Two Math","Latin Modern Math",math;font-size:1.08em}math[display=block]{font-size:1.16em}
+math{font-family:"Cambria Math","STIX Two Math","Latin Modern Math",math;font-size:1.08em}math[display=block]{font-size:1.16em}.nw{white-space:nowrap}
 math .aligned mtd{text-align:left;padding:.35em 0}math .aligned mtd:nth-child(odd){text-align:right}math .cases mtd{text-align:left;padding:.15em .6em .15em .1em}math .boxed{border:1px solid var(--line2);padding:.35em .6em}
 mtext{font-family:var(--sans);font-size:.86em}
 .eq{overflow-x:auto;overflow-y:hidden;padding:8px 2px;margin:.6em 0 1.2em;scrollbar-width:thin}

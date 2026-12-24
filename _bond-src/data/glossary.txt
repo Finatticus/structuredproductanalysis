@@ -68,7 +68,7 @@ continuous-compounding | 連續複利 | continuous compounding | 複利頻率趨
 bond-equivalent-yield | 債券約當殖利率 | bond-equivalent yield (BEY) | 換算成半年複利的年化殖利率，是美國市場的慣用基準。 | 半年複利殖利率
 simple-yield | 單利殖利率 | simple yield | 把拉回面額的損益平均分攤到每年，不計複利的殖利率，傳統上用於日本公債。 | -
 opportunity-cost | 機會成本 | opportunity cost | 選擇一個方案時，放棄的次佳方案所能帶來的報酬。 | -
-internal-rate-of-return | 內部報酬率 | internal rate of return (IRR) | 讓一串現金流淨現值等於零的折現率。到期殖利率就是債券的內部報酬率。 | IRR
+internal-rate-of-return | 內部報酬率 | internal rate of return (IRR) | 讓一串現金流淨現值等於零的折現率。到期殖利率就是債券的內部報酬率。 | -
 pull-to-par | 拉回面額 | pull to par | 隨著到期日接近，債券價格逐漸朝面額靠攏的現象。 | -
 total-return | 總報酬 | total return | 票息、再投資收益與價格變動合計的報酬。 | -
 carry | Carry | carry | 市場價格條件不變時，持有部位一段時間能得到的淨收益。 | -
@@ -181,3 +181,6 @@ sofr | SOFR | Secured Overnight Financing Rate | 以美國公債作擔保、只�
 simple-interest | 單利 | simple interest | 利息只用原始本金計算，利息本身不再生利息。 | -
 apy | APY | annual percentage yield | 美國存款常用的標示，已計入複利效果的年報酬率，和有效年利率是同一個概念。 | -
 forward-rate | 遠期利率 | forward rate | 現在就約定、從未來某一天開始計算的一段期間的利率。 | -
+interpolation | 線性內插 | linear interpolation | 已知兩個點，假設中間是直線，用比例估計中間的數值。 | 內插
+realized-yield | 實現複利報酬 | realized compound yield | 把期間收到的票息依實際利率再投資，算出期末總金額後，換算成的年複利報酬。 | -
+reopening | 增額發行 | reopening | 發行人用相同的票面利率、到期日與代碼，再多賣一批既有的債券。 | -

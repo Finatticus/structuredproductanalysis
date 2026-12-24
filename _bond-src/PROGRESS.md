@@ -1,6 +1,6 @@
 # 進度
 
-完成 6 / 209 章。此檔由 build.py 依 data/status.json 自動產生。
+完成 7 / 209 章。此檔由 build.py 依 data/status.json 自動產生。
 
 ## 第 0 區　從零打底
 
@@ -11,7 +11,7 @@
 | 0.3 | 受償順位、擔保與契約條款 | seniority-covenants | 完成 | 2026-12-24 |
 | 0.4 | 貨幣的時間價值與折現 | time-value | 完成 | 2026-12-24 |
 | 0.5 | 複利頻率、對數與連續複利 | compounding | 完成 | 2026-12-24 |
-| 0.6 | 四個利率：票面利率、當期殖利率、到期殖利率與價格 | yield-measures | 未開始 |  |
+| 0.6 | 四個利率：票面利率、當期殖利率、到期殖利率與價格 | yield-measures | 完成 | 2026-12-24 |
 | 0.7 | 價格與殖利率為何反向 | price-yield-inverse | 完成 | 2026-12-24 |
 | 0.8 | 折價、平價、溢價與拉回面額 | premium-discount | 未開始 |  |
 | 0.9 | 應計利息、淨價與全價、除息 | accrued-interest | 未開始 |  |

@@ -52,6 +52,8 @@ class Doc:
     def inline(s, t):
         t = re.sub(r"`([^`]+)`", lambda m: s.st(f"<code>{E(m.group(1))}</code>"), t)
         t = t.replace("\\$", s.st("$"))
+        # 公式後的標點不可掉到下一行開頭：短公式與緊接的標點綁在一起
+        t = re.sub(r"\$([^$\n]{1,40})\$([，。；：、）」！？])", lambda m: s.st(f'<span class="nw">{s.math(m.group(1))}{m.group(2)}</span>'), t)
         t = re.sub(r"\$([^$\n]+)\$", lambda m: s.st(s.math(m.group(1))), t)
         t = re.sub(r"\[!(\w+)\]", lambda m: s.st(f'<span class="tag t-{m.group(1)}" title="{TAGS[m.group(1)][1]}">{TAGS[m.group(1)][0]}</span>'), t)
         t = re.sub(r"\[@([\w\-]+)\]", lambda m: s.st(s.cite(m.group(1))), t)
