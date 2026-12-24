@@ -122,6 +122,11 @@ class Doc:
                 if k not in s.site.tools: raise RuntimeError(f"{s.slug}: 工具 {k} 不存在")
                 s.tools.append(k); tl = s.site.tools[k]
                 out.append(f'<section class="tool" data-tool="{k}" aria-label="互動工具：{E(tl["title"])}"><h4>互動工具：{E(tl["title"])}</h4><p class="tlead">{E(tl["lead"])}</p><noscript>這個工具需要啟用 JavaScript。</noscript><p class="tmore"><a href="{s.root}tools/{k}/">開啟完整頁面與說明</a></p></section>'); i += 1; continue
+            m = re.match(r"^@ftool ([\w\-]+) (.+)$", q)
+            if m:
+                s.tools.append("f:" + m.group(1)); out.append(f'<section class="tool" data-ftool="{m.group(1)}" aria-label="互動工具：{E(m.group(2))}"><noscript>這個工具需要啟用 JavaScript。</noscript></section>'); i += 1; continue
+            m = re.match(r"^@part (\w+)$", q)
+            if m: out.append(s.site.parts[m.group(1)](s)); i += 1; continue
             if q == "@legend":
                 out.append('<p class="taglegend">' + "".join(f'<span class="tag t-{k}">{a}</span>{b}　' for k, (a, b) in TAGS.items()) + "</p>"); i += 1; continue
             if q.startswith("@"): raise RuntimeError(f"{s.slug}: 不認得 {q}")

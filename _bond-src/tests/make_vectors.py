@@ -14,5 +14,10 @@ d = [1.05 ** -i for i in range(1, 11)]; t = LogTree(d, .18)
 V.append(["tree",[d,.18,.05,10,None,3],t.value(.05,10)]); V.append(["tree",[d,.18,.05,10,100,3],t.value(.05,10,call={i:100 for i in range(3,10)})])
 for a in [(.0275,6,9),(.045,8,0),(.04,9,9),(.06,8,0)]: V.append(["cf",list(a),conversion_factor(*a)])
 S=32.0; F_=cip_forward(S,.016,.043,90); V.append(["hedgeCost",[.016,.043,0,90],hedge_cost(S,F_,90)])
+# 影響因子工具：任意年期的價格、殖利率、漲跌拆解
+for c,y,T,q in [(.05,.05096,7.66,2),(.0275,.066,25,2),(.0625,-.005,1.3,1),(.12,.18,.3,4)]:
+    V.append(["pv",[c,y,T,q],price_frac(c,y,T,q)]); V.append(["ytm",[price_frac(c,y,T,q),c,T,q],y])
+V.append(["pv",[.075,.053,1,2,102],price_frac(.075,.053,1)+2/(1+.053/2)**2])
+V.append(["move.total",[.0625,.062,10,.5,[.005,.003,0,0]],price_frac(.0625,.07,9.5)-price_frac(.0625,.062,10)+3.125])
 json.dump(V, open(os.path.join(os.path.dirname(__file__),"vectors.json"),"w"))
 print(len(V))

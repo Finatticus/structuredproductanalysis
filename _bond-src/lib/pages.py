@@ -6,6 +6,7 @@ from questions import QUESTIONS
 from theories import THEORIES
 from events import EVENTS
 from toolinfo import TOOLS
+from factors import FPAGES
 TIERS = [("打地基", "先弄懂一檔債券與它所在的市場", ["z0", "z1", "z2"]), ("算價格與風險", "所有交易判斷的共同語言", ["z3", "z4", "z5"]),
  ("找出驅動力", "利率、信用、匯率與主權，價格為什麼會動", ["z6", "z7", "z8", "z9", "z10"]), ("會變形的現金流與工具", "選擇權、模型與衍生品", ["z11", "z12", "z13"]),
  ("進場交易", "成交、相對價值與組合風險", ["z14", "z15", "z16"]), ("規則", "監管、會計、稅務與台灣實務", ["z17", "z18"]), ("動手與驗證", "寫程式、讀歷史、完整分析", ["z19", "z20", "z21"])]
@@ -32,6 +33,10 @@ def PAGES(site, page, md, E):
 <article><h3>從零開始</h3><p>照順序讀。每一章只用到前面已經解釋過的觀念，不需要先懂任何債券知識。</p><ol class="mini">{"".join(f"<li>{link(s,'')}</li>" for s in site.ORDER[:7])}</ol><p><a href="z0/">看第 0 區的完整順序</a></p></article>
 <article><h3>已懂基礎</h3><p>直接讀這幾章。遇到不熟的地方，再從章首的「先備章節」往回補。</p><ol class="mini">{known}</ol></article>
 <article><h3>依實務問題查詢</h3><p>帶著交易檯上的問題來，直接連到能回答的章節。</p><ul class="mini q">{qs}</ul><p><a href="questions/">看全部 {len(QUESTIONS)} 個問題</a></p></article></div></section>
+<section class="routes fhome" aria-labelledby="fh"><h2 id="fh">影響因子：價格為什麼會動</h2><div>
+<article><h3>白話看原因</h3><p>不用公式，說明什麼東西會讓已發行的債券漲或跌。</p><ul class="mini"><li><a href="factors/">總覽與因子查詢</a></li>{"".join(f'<li><a href="factors/{u}/">{E(m)}</a></li>' for u,m,t,d,g in FPAGES if g=="看懂原因")}</ul></article>
+<article><h3>動手算</h3><p>模擬漲跌、拆解原因，再檢查一個報價合不合理。</p><ul class="mini">{"".join(f'<li><a href="factors/{u}/">{E(m)}</a></li>' for u,m,t,d,g in FPAGES if g!="看懂原因")}</ul></article>
+<article><h3>先記住這件事</h3><p>看到一檔債券下跌，先問：是大家一起跌，還是只有它跌？大家一起跌，多半是公債殖利率或市場氣氛；只有它跌，才去查這家公司。</p></article></div></section>
 <section id="map" class="map"><h2>學習地圖</h2><p class="sub">由上往下，後面的區會用到前面的觀念。共 {len(site.ORDER)} 章{"" if nd==len(site.ORDER) else f"，已完成 {nd} 章，其餘標示「撰寫中」"}。</p>{tiers}</section>
 <section class="how"><h2>每一章怎麼讀</h2><ol><li><b>先看重點與直覺</b><span>一分鐘知道這章在解決什麼問題。</span></li><li><b>再看推導與數字</b><span>推導可以收合。每個範例都由同一套經過測試的程式計算。</span></li><li><b>最後看失效條件</b><span>知道理論何時不成立，比記住公式更重要。</span></li></ol>
 <p class="taglegend">{"".join(f'<span class="tag t-{k}">{a}</span>{b}　' for k,(a,b) in md.TAGS.items())}</p></section></div>'''
@@ -87,7 +92,7 @@ def PAGES(site, page, md, E):
     for q in rs:
         chs = list(dict.fromkeys(s for s, _ in site.reading.get(q["key"], []))) or [s for s, d in site.docs.items() if q["key"] in d.cites]
         t = f'<a class="ext" href="{E(q["url"],quote=True)}" rel="noopener" target="_blank">{E(q["title"])}</a>' if q["url"] else E(q["title"])
-        b += f'<li data-f data-topic="{E(q["topic"])}" data-level="{E(q["level"])}" data-type="{E(q["type"])}"><p class="rt">{t}</p><p class="ra">{E(q["by"])}</p><p class="rm"><span>{E(q["topic"])}</span><span>{E(q["level"])}</span><span>{E(q["type"])}</span><span>查證日 {q["checked"]}</span></p>{("<p class=rel>用於："+"、".join(link(s,r) for s in chs[:4])+"</p>") if chs else ""}</li>'
+        b += f'<li data-f data-topic="{E(q["topic"])}" data-level="{E(q["level"])}" data-type="{E(q["type"])}"><p class="rt">{t}</p><p class="ra">{E(q["by"])}</p><p class="rm"><span>{E(q["topic"])}</span><span>{E(q["level"])}</span><span>{E(q["type"])}</span><span>查證日 {q["checked"]}</span></p>{("<p class=rel>用於："+"、".join([link(s,r) for s in chs[:4]] or [f'<a href="{r}{d.path}">影響因子　{E(d.title)}</a>' for d in site.fdocs.values() if q["key"] in d.cites][:4])+"</p>") if chs or any(q["key"] in d.cites for d in site.fdocs.values()) else ""}</li>'
     simple("reading/", "延伸閱讀總表", "全站引用與推薦的書籍、論文與官方網站。每一筆都實際查證過，並標示查證日期。", b + "</ul>")
     # ---- 工具 ----
     cards = ""

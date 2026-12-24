@@ -9,6 +9,7 @@ for p in ("lib", "data", ""): sys.path.insert(0, os.path.join(HERE, p))
 import finance, course, md
 from pages import PAGES, TIERS
 from toolinfo import TOOLS
+from factors import FPAGES, GROUPS, WHO, SPEED, SCOPE, FACTORS
 E = H.escape
 SITE = "海外債券知識庫"; BASE = "https://finatticus.github.io/structuredproductanalysis/bond/"
 DESC = "給台灣債券交易員的海外債券學習網站：從現金流與殖利率，到信用、匯率避險、含權債、衍生品與相對價值。"
@@ -62,7 +63,30 @@ def sidebar(site, root, cur=None, zone=None):
         o.append(f'<details{op}><summary><i>{z["n"]}</i>{E(z["title"])}</summary><ul><li><a href="{root}{z["id"]}/"{" aria-current=page" if zone==z["id"] and not cur else ""}><i></i>本區導覽</a></li>{items}</ul></details>')
     return "".join(o)
 
-NAV = [("", "首頁"), ("tools/", "互動工具"), ("questions/", "實務問題"), ("glossary/", "名詞庫"), ("formulas/", "公式庫"), ("theories/", "理論對照"), ("timeline/", "事件時間軸"), ("reading/", "延伸閱讀")]
+def factorside(site, root, path):
+    """左側選單最上方的「影響因子」專區"""
+    a = lambda u, n: f'<li><a href="{root}factors/{u}"{" aria-current=page" if path == "factors/" + u else ""}>{E(n)}</a></li>'
+    o = a("", "總覽與因子查詢"); last = None
+    for u, m, t, d, g in FPAGES:
+        if g != last: o += f'<li class="fh">{g}</li>'; last = g
+        o += a(u + "/", m)
+    return f'<div class="fz"><p class="sh">影響因子：價格為什麼會動</p><ul>{o}</ul></div>' if path.startswith("factors/") else f'<div class="fz"><details><summary>影響因子：價格為什麼會動</summary><ul>{o}</ul></details></div>'
+
+def factorcards(site):
+    """因子查詢表：可依持有的債券、影響範圍、速度篩選"""
+    def f(d):
+        sel = lambda k, n, op: f'<label>{n}<select data-sel="{k}"><option value="">全部</option>' + "".join(f'<option value="{E(a)}">{E(b)}</option>' for a, b in op) + "</select></label>"
+        w = dict(WHO); h = f'<div class="filter multi">{sel("who","我持有",WHO)}{sel("scope","影響範圍",[(x,x) for x in SCOPE])}{sel("speed","多快反應",[(x,x) for x in SPEED])}<input type="search" data-filter placeholder="輸入關鍵字，例如：降評、贖回、台幣" aria-label="搜尋影響因子"><output aria-live="polite"></output></div>'
+        for g, gn in GROUPS:
+            pg = next(p for p in FPAGES if p[0] == g); h += f'<section class="fgrp" data-g><h2 id="g-{g}">{gn}</h2><p>{E(pg[3])}<a href="{g}/">看完整說明</a></p>'
+            for (gg, nm, dr, why, hurt, sp, sc, tags, look, exc) in FACTORS:
+                if gg != g: continue
+                h += (f'<details class="fcard" data-f data-who="{tags}" data-scope="{sc}" data-speed="{sp}"><summary><b>{E(nm)}</b><span>{E(dr)}</span><em>展開</em></summary><dl><dt>為什麼</dt><dd>{E(why)}</dd><dt>誰最有感</dt><dd>{E(hurt)}</dd><dt>多快反應</dt><dd>{sp}</dd><dt>影響範圍</dt><dd>{sc}</dd><dt>去哪裡看</dt><dd>{E(look)}</dd><dt>什麼時候例外</dt><dd>{E(exc)}</dd></dl></details>')
+            h += "</section>"
+        return h
+    return f
+
+NAV = [("", "首頁"), ("factors/", "影響因子"), ("tools/", "互動工具"), ("questions/", "實務問題"), ("glossary/", "名詞庫"), ("formulas/", "公式庫"), ("theories/", "理論對照"), ("timeline/", "事件時間軸"), ("reading/", "延伸閱讀")]
 
 def page(site, path, title, body, desc=None, cls="", toc=None, crumbs=(), cur=None, zone=None, side=True, scripts=()):
     depth = path.count("/"); root = "../" * depth or "./"
@@ -85,7 +109,7 @@ def page(site, path, title, body, desc=None, cls="", toc=None, crumbs=(), cur=No
 <button type="button" class="searchb" aria-label="搜尋全站"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>搜尋</span><kbd>/</kbd></button>
 <button type="button" class="ib theme" aria-label="切換深淺色"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></button></header>
 <div class="shell{'' if side else ' noside'}{' hastoc' if toc else ''}">
-<nav class="side" aria-label="章節">{'<div class="sidenav">'+nav+'</div>'}<p class="sh">課程</p>{sidebar(site, root, cur, zone)}</nav>
+<nav class="side" aria-label="章節">{'<div class="sidenav">'+nav+'</div>'}{factorside(site, root, path)}<p class="sh">課程</p>{sidebar(site, root, cur, zone)}</nav>
 <main id="main">{cr}{body}</main>{tocs}</div>
 <footer class="foot"><p><b>教育用途，非投資建議。</b>範例與示意數據不代表任何實際商品的報價或績效；法規、稅率與市場數據請以標示日期的官方來源為準。</p><p>{SITE}</p></footer>
 <div class="veil" hidden></div><dialog class="sdlg" aria-label="搜尋"><form method="dialog"><input type="search" placeholder="搜尋章節、名詞或公式" aria-label="搜尋關鍵字" autocomplete="off"><button value="x" aria-label="關閉搜尋">關閉</button></form><div class="sres" aria-live="polite"></div></dialog>
@@ -123,6 +147,20 @@ def build(drafts=False):
             m = re.match(r'<h2 id="(\w+)">(.*?)</h2>', p, re.S); tx = re.sub(r"\s+", " ", text_of(p[m.end():] if m else p))
             site.search.append([f"ch/{slug}/" + (f"#{m.group(1)}" if m else ""), f'{c["no"]} {c["title"]}', text_of(m.group(2)) if m else "", tx])
     for g in site.gloss.values(): site.search.append([f"glossary/#{g['key']}", g["zh"], g["en"], g["d"]])
+    # ---- 影響因子專區 ----
+    site.fdocs = {}; site.parts = {"factors": factorcards(site)}; seq = [("", "總覽與因子查詢", "價格為什麼會動", f"一檔已經發行的債券，價格每天在動。這裡用白話整理 {len(FACTORS)} 個原因，並附上可以動手算的工具。", "")] + FPAGES
+    for i, (u, menu, t, lead, g) in enumerate(seq):
+        nm = "f-" + (u or "index"); root = "../../" if u else "../"; d = md.Doc(rd(f"content/{nm}.bk"), site, nm, root); h = d.render(); site.fdocs[nm] = d; d.path = "factors/" + (u + "/" if u else ""); d.title = t
+        refs = ""
+        if d.cites: refs = '<section class="refs"><h2 id="refs">資料來源</h2><ol>' + "".join(f'<li id="ref-{k}">{E(b["by"])}：<a class="ext" href="{E(b["url"], quote=True)}" rel="noopener" target="_blank">{E(b["title"])}</a><small>{E(b["type"])}・查證日 {b["checked"]}</small></li>' for k in d.cites for b in [site.refs[k]]) + "</ol></section>"
+        head = f'<header class="ch"><p class="no">影響因子</p><h1>{E(t)}</h1><p class="lead">{E(lead)}</p></header>'
+        lk = lambda j, c, w: f'<a class="{c}" href="{root}factors/{seq[j][0] + "/" if seq[j][0] else ""}"><small>{w}</small>{E(seq[j][1])}</a>'
+        pn = '<nav class="pn" aria-label="上一頁與下一頁">' + (lk(i - 1, "p", "上一頁") if i else "") + (lk(i + 1, "n", "下一頁") if i + 1 < len(seq) else "") + "</nav>"
+        page(site, d.path, t, f'<article class="prose">{head}{h}{refs}</article>{pn}', lead, "factor", d.heads + ([(2, "資料來源", "refs")] if d.cites else []) if u else None,
+             [("", "首頁")] + ([("factors/", "影響因子"), (None, t)] if u else [(None, "影響因子")]), scripts=("finance.js", "tools.js", "factors.js") if d.tools else ())
+        for p in re.split(r'(?=<h2 id=)', h):
+            m = re.match(r'<h2 id="([\w-]+)">(.*?)</h2>', p, re.S); tx = re.sub(r"\s+", " ", text_of(p[m.end():] if m else p))
+            site.search.append([d.path + (f"#{m.group(1)}" if m else ""), "影響因子　" + t, text_of(m.group(2)) if m else "", tx])
     PAGES(site, page, md, E)
     if site.missing_terms: print("缺少名詞：", {k: sorted(v) for k, v in site.missing_terms.items()})
     return site
@@ -188,7 +226,9 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     if "--text" in a:
         site = build(True)
-        for s in a[a.index("--text") + 1:]: print(f"# {site.CH[s]['no']} {site.CH[s]['title']}\n" + site.docs[s].text + "\n")
+        for s in a[a.index("--text") + 1:]:
+            if s in site.fdocs: print(f"# {site.fdocs[s].title}\n" + text_of(re.search(r"<main.*?</main>", site.out[site.fdocs[s].path], re.S).group(0)) + "\n"); continue
+            print(f"# {site.CH[s]['no']} {site.CH[s]['title']}\n" + site.docs[s].text + "\n")
     else:
         dr = "--drafts" in a; site = build(dr); n = write(site, os.path.join(HERE, "..", ".preview" if dr else "bond"))
         if not dr: progress(site)

@@ -77,5 +77,5 @@ w.addEventListener("input",function(e){var k=e.target.dataset.k;if(!k)return;var
 w.addEventListener("change",function(e){var k=e.target.dataset.k;if(k)e.target.value=v[k]});
 w.querySelector(".treset").addEventListener("click",function(){d.i.forEach(function(a){v[a[0]]=a[6];w.querySelectorAll('[data-k="'+a[0]+'"]').forEach(function(i){i.value=a[6]})});draw()});
 draw();var lw=el.clientWidth,tm;addEventListener("resize",function(){if(Math.abs(el.clientWidth-lw)>8){lw=el.clientWidth;clearTimeout(tm);tm=setTimeout(draw,120)}})}
-window.bondTools=T;document.querySelectorAll(".tool[data-tool]").forEach(mount);
+window.bondTools=T;window.bondUI={chart:chart,n:n,sg:sg,esc:esc};document.querySelectorAll(".tool[data-tool]").forEach(mount);
 })();

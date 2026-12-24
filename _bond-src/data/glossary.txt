@@ -268,3 +268,10 @@ implied-tax-rate | 隱含稅率 | implied tax rate | 由免稅債與應稅債的
 ncd | 同業存單 | negotiable certificate of deposit (NCD) | 銀行在市場上發行、可以買賣的定期存款憑證，期限多在一年以內。 | 
 interbank-bond-market | 銀行間債券市場 | interbank bond market | 中國以銀行、保險、基金等機構為主的債券市場，一對一議價成交，是中國債券交易的主要場所。 | 銀行間市場
 implied-rating | 市場隱含評級 | market-implied rating | 從債券的市場價格與公開資訊反推出來的評級，會比評等公司的評等變動得更快。 | 隱含評級
+etf | ETF | exchange-traded fund (ETF) | 在交易所掛牌、整天都能買賣的基金。債券 ETF 持有一籃子債券，市價可能高於或低於淨值。 | 指數股票型基金
+standby-lc | 備用信用狀 | standby letter of credit (SBLC) | 銀行開立的付款承諾。債務人沒有依約付款，而且符合約定條件時，由銀行付款。 | 
+hard-currency-bond | 強勢貨幣債 | hard-currency bond | 新興市場發行人用美元、歐元等主要貨幣發行的債券。發行人要用本國的錢去換外幣來還。 | 強勢貨幣債券
+local-currency-bond | 本地貨幣債 | local-currency bond | 用發行國自己的貨幣計價與還款的債券。外國投資人承擔該國貨幣的匯率風險。 | 本地貨幣債券
+gbi-em | GBI-EM 指數 | Government Bond Index–Emerging Markets (GBI-EM) | 摩根大通編製的新興市場本地貨幣政府公債指數，是許多本地債基金的比較基準。 | GBI-EM
+embi | EMBI 指數 | Emerging Markets Bond Index (EMBI) | 摩根大通編製的新興市場外幣主權債指數，以美元計價的債券為主。 | EMBI
+ndf | 無本金交割遠期 | non-deliverable forward (NDF) | 到期時不交換兩種貨幣的本金，只用美元結清約定匯率和實際匯率差額的遠期合約。常用在外國人不能自由換匯的貨幣。 | NDF
