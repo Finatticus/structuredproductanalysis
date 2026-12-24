@@ -56,3 +56,11 @@
   - 91282CBL4 十年期，2021-02-16 發行，票面 1.125%、1.155%、99.717501（低票息舊券，現在大幅折價，當期殖利率與到期殖利率差很多）
   - 912810SN9 三十年期，2020-05-15 發行，票面 1.250%、1.342%、97.734134
   - 可引用：OpenStax Principles of Finance 10.2、FINRA Bond Yield and Return（45 元息、103 元價 → 當期 4.37%）、TreasuryDirect Understanding Pricing
+- 0.8 素材（TreasuryDirect，2026-12-24 查）：912828Z94 十年期，票面 1.500%、2030-02-15 到期：2020-02-18 發行 1.622%／98.878738；2020-03-16 增額 0.849%／106.179092；2020-04-15 增額 0.782%／106.783664 → 折價變溢價，現在剩約 3.1 年又是折價
+- 0.8 爭議素材：Coupon Effects on Corporate Bonds（Journal of Fixed Income，2015；CFA Digest 45(4) 摘要已讀）：折價公司債利差較低，違約時回收以面額計、保護較好；多折價空溢價每月多 3.5 bp、波動 12 bp，作者提醒未確定扣除交易成本後仍有
+- 0.8 稅務：26 CFR 1.171-1（溢價攤銷用固定殖利率法）、IRS Pub 1212
+- 0.9 素材（2026-12-24 查）：
+  - 英國公債除息：DMO 公式第 4 版註 5「目前所有公債的除息日是付息日前七個營業日」；除息期內應計利息為負（t/s − 1）× 下次票息，買方收到 rebate interest。2022-09-19 國葬假日那次縮成六個工作天是單次例外（DMO Market Notice 2022-09-12），不是規則改變
+  - 91282CRX1 以 5.03% 計：2026-12-24 淨 99.7632、應計 0.5387、全 100.3019；2027-05-14 淨 99.7754、應計 2.4862；2027-05-15 淨 99.7756、應計 0
+  - 論文：Gottschalk 2018，A closed-form formula for pricing bonds between coupon payments（arXiv 1801.06028），比較 Treasury 與 Street 兩種算法
+  - FINRA Rule 11620（2024-05-28 起版本，原文已讀，https://www.finra.org/rules-guidance/rulebooks/finra-rules/11620）：(a) 利息算到交易日後第一個營業日「不含」為止（T+1）；(b) 30/360；(c) "and interest" 交易若在 record date 與付息日之間交割，要扣掉整筆利息；(d)(e) "flat" 交易不另計利息，收益債原則上 flat；沒有直接寫「違約債一律 flat」，那部分要標市場慣例

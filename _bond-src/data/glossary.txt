@@ -184,3 +184,5 @@ forward-rate | 遠期利率 | forward rate | 現在就約定、從未來某一�
 interpolation | 線性內插 | linear interpolation | 已知兩個點，假設中間是直線，用比例估計中間的數值。 | 內插
 realized-yield | 實現複利報酬 | realized compound yield | 把期間收到的票息依實際利率再投資，算出期末總金額後，換算成的年複利報酬。 | -
 reopening | 增額發行 | reopening | 發行人用相同的票面利率、到期日與代碼，再多賣一批既有的債券。 | -
+effective-interest | 有效利息法 | effective interest method | 用買進時的殖利率計算每期利息收入，再把它和實際票息的差額，逐期調整到帳面金額的會計方法。 | -
+amortized-cost | 攤銷後成本 | amortized cost | 從買進價格出發，逐期把溢價攤掉或把折價加回之後的帳面金額，到期時等於面額。 | -
