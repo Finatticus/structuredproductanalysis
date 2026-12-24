@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>%NAME%｜投資與稅務資訊站</title>
+<meta name="description" content="%NAME%專區準備中，先看相關的稅務說明。">
+<link rel="icon" href="../tax/assets/icon.svg" type="image/svg+xml">
+<style>
+
+:root{--bg:#fff;--ink:#17231f;--ink2:#50605a;--line:#d5dedb;--ac:#0b6650;--on:#fff;--off:#eef3f1;--offm:#a9beb6;--f:"Noto Sans TC","PingFang TC","Microsoft JhengHei UI","Microsoft JhengHei",system-ui,sans-serif;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101715;--ink:#e6eeeb;--ink2:#a2b3ad;--line:#2f3d38;--ac:#6fcdb1;--on:#0c1a16;--off:#18211e;--offm:#4a5f57;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#101715;--ink:#e6eeeb;--ink2:#a2b3ad;--line:#2f3d38;--ac:#6fcdb1;--on:#0c1a16;--off:#18211e;--offm:#4a5f57;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 var(--f)}
+main{max-width:760px;margin:0 auto;padding:clamp(24px,6vh,64px) 20px 48px}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+a{color:var(--ac);text-underline-offset:3px}
+.row{display:flex;justify-content:space-between;align-items:center}
+#theme{width:44px;height:44px;border:0;background:none;border-radius:8px;cursor:pointer;display:grid;place-items:center}
+#theme i{width:18px;height:18px;border-radius:50%;border:2px solid var(--ink);background:linear-gradient(90deg,var(--ink) 50%,transparent 50%)}
+h1{font-size:clamp(2rem,1.4rem + 2.4vw,3rem);line-height:1.2;margin:1.2rem 0 .6rem}
+.lead{font-size:1.12rem;color:var(--ink2);margin:0}
+h2{font-size:1.25rem;margin:2.6rem 0 .4rem}
+ul{list-style:none;margin:0;padding:0}
+li a{display:block;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:650}
+li a:hover{text-decoration:underline}
+li span{display:block;color:var(--ink2);font-weight:400;font-size:.95rem}
+</style>
+<script>try{var t=localStorage.getItem('tax-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body><main>
+<div class="row"><a href="../">回主頁</a><button id="theme" aria-label="切換深淺色"><i></i></button></div>
+<h1>%NAME%</h1>
+<p class="lead">這一區還在準備中。和%NAME%有關的稅務說明已經寫好，可以先看。</p>
+<h2>先看這些</h2>
+<ul>%LINKS%</ul>
+</main>
+<script>document.getElementById("theme").onclick=function(){var r=document.documentElement,k=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=k?"light":"dark";try{localStorage.setItem("tax-theme",r.dataset.theme)}catch(e){}}</script>
+</body></html>

@@ -1,0 +1,55 @@
+綜合所得總額|一戶全年各類所得加總，還沒減免稅額和扣除額。|income/howto
+綜合所得淨額|所得總額減掉免稅額、扣除額後，真正拿來乘稅率的金額。|income/howto
+免稅額|依家中人數先扣掉的金額。|income/howto
+標準扣除額|不用單據就能扣的固定金額。|income/deductions
+列舉扣除額|用捐款、保費、醫藥費等實際支出扣除，要有憑證。|income/deductions
+特別扣除額|薪資、幼兒、長照等，在標準或列舉之外再扣。|income/deductions
+累進差額|用速算法計稅時要減掉的數字，避免前面級距多算稅。|income/howto
+基本生活費|每人維持基本生活、不該被課稅的金額。|income/living
+分離課稅|付款時扣一次稅，之後不用再申報。|invest/rules
+扣繳|付款的人先替你把稅扣下來交給國稅局，報稅時多退少補。|invest/rules
+停徵|法律暫時不收這種稅，未來仍可能恢復。|invest/stock
+最低稅負制|所得多但繳稅少的人，至少要繳到一定水準。|overseas/amt
+基本所得額|計算最低稅負的所得，包含海外所得等項目。|overseas/amt
+海外所得|台灣以外的所得，含港澳，不含大陸。|overseas/amt
+稅務居民|稅法認定住在這裡的人，不一定等於國籍。|overseas/residency
+CFC|受控外國企業。設在低稅負地區、由你控制的公司。|overseas/cfc
+OBU|國際金融業務分行，常服務境外公司和境外個人。|invest/structured
+DBU|銀行一般國內業務部門，常服務台灣個人和公司。|invest/structured
+QI|和美國國稅局簽約、負責確認客戶與扣稅的合格中介機構。|us/broker
+W-8BEN|向美國付款人說明你不是美國稅務居民的表格。|us/products
+複委託|透過台灣券商去買海外股票、債券。|us/broker
+Probate|美國法院確認遺囑和繼承人的程序。|us/probate
+USRPHC|資產多半是美國不動產的公司，賣股票可能要在美國課稅。|us/products
+要保人|買保單、付保費，並擁有保單權利的人。|insurance/basics
+被保險人|以他的生命、健康為保險對象的人。|insurance/basics
+受益人|領取保險理賠的人。|insurance/basics
+保單價值準備金|保單累積、可以用來計算解約或移轉價值的金額。|insurance/owner
+實質課稅|不只看契約名稱，還看真正的經濟結果來課稅。|insurance/risk
+房地合一稅|房子和土地一起計算獲利的所得稅。|property/hl
+土地漲價總數額|稅法計算的土地漲價金額，可從房地合一獲利扣掉。|property/hl
+公告土地現值|政府每年公告，用於土增稅、贈與稅和遺產稅。|legacy/scope
+公告地價|政府公告，用來計算地價稅，和公告土地現值不同。|property/landtax
+房屋評定現值|稅捐處估的房屋價值，用於房屋稅、契稅和傳承稅。|property/housetax
+囤房稅|房屋稅差別稅率的俗稱，非自住越多稅率越高。|property/housetax
+權利變換|都更中依更新前價值，分配更新後房地的制度。|property/renewal
+共同負擔|都更重建所需的費用，通常由地主用部分新房抵付。|property/renewal
+危老重建|老舊危險房屋的重建制度，手續和都更不同。|property/renewal
+重購退稅|2 年內賣舊買新或先買後賣自住房，符合條件退回部分或全部稅。|property/selfuse
+應繼分|沒有遺囑時，法律規定每人可以繼承的比例。|legacy/heirs
+特留分|法律保留給特定家人的最低比例。|legacy/heirs
+代位繼承|子女先過世，由孫子女代替他的位置繼承。|legacy/heirs
+視同贈與|外表不是送禮，但稅法當成贈與處理。|legacy/gift
+自益信託|自己交付財產，最後利益也歸自己的信託。|legacy/trust
+他益信託|把信託利益給別人的信託，通常牽涉贈與稅。|legacy/trust
+未分配盈餘稅|公司賺錢但沒有分給股東，加徵的 5%。|family/holding
+閉鎖性公司|股東最多 50 人，可以限制股份轉讓的股份有限公司。|family/company
+複數表決權|一股可以投多票的特別股安排。|family/company
+家族憲法|家人約定價值、任職、分紅和解決爭議方式的文件。|family/start
+核課期間|國稅局可以補徵稅款的期限，多為 5 年或 7 年。|cases/penalty
+復查|不服稅額時，先請原稽徵機關重新審查。|cases/penalty
+滯納金|太晚繳稅加收的金額，每 3 天 1%，最多算 30 天。|cases/penalty
+實物抵繳|現金不夠，用土地、股票等財產抵稅。|cases/cashshort
+公共設施保留地|都市計畫留作公園、道路等，但政府還沒取得的土地。|cases/reserveland
+剩餘財產差額|夫妻婚後財產扣債後的差距，較少的一方可請求一半。|cases/divorce
+補充保費|健保對股利、獎金、兼職等收入另外收的 2.11%。|income/nhi

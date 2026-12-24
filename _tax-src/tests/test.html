@@ -1,0 +1,2 @@
+<!DOCTYPE html><meta charset=utf-8><title>calc test</title><pre id=o></pre><script src="../assets/calc.js"></script><script>
+fetch("expected.json").then(r=>r.json()).then(L=>{let bad=[];L.forEach((c,i)=>{let v=TAX[c.fn](...c.args);if(c.path)v=v[c.path];if(Math.abs(+v-+c.exp)>1e-6)bad.push([i,c.fn,JSON.stringify(c.args),v,c.exp])});window.R={n:L.length,bad:bad.length,ex:bad.slice(0,6)};o.textContent=JSON.stringify(R,null,1)})</script>
