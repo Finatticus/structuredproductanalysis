@@ -225,3 +225,8 @@ mmf | 貨幣市場基金 | money market fund | 只投資很短期、高品質工
 haircut | 折扣率 | haircut | 用債券抵押借錢時，借到的金額比債券市價少的比例，等於自己要墊的資金。 | -
 primary-dealer | 主要交易商 | primary dealer | 獲紐約聯邦準備銀行指定的交易對手，並參與公債標售的券商或銀行。 | -
 fallen-angel | 墮落天使 | fallen angel | 原本是投資等級、後來被降到非投資等級的債券或發行人。 | -
+custodian | 保管機構 | custodian | 替投資人保管證券、收付款項並處理付息的銀行或機構。 | 保管銀行
+settlement-fail | 交割失敗 | settlement fail | 到了約定的交割日，賣方沒有交出證券。通常是延後完成，不等於違約。 | -
+central-clearing | 集中結算 | central clearing | 成交後由結算機構成為買賣雙方各自的對手，並向雙方收取保證金。 | -
+principal-risk | 本金風險 | principal risk | 已經付款卻拿不到證券，或已經交券卻拿不到款項的風險。 | -
+replacement-cost-risk | 重置成本風險 | replacement cost risk | 對手在交割前倒閉，必須用新的市價重新買進或賣出的風險。 | -

@@ -1,6 +1,6 @@
 # 進度
 
-完成 16 / 209 章。此檔由 build.py 依 data/status.json 自動產生。
+完成 17 / 209 章。此檔由 build.py 依 data/status.json 自動產生。
 
 ## 第 0 區　從零打底
 
@@ -22,7 +22,7 @@
 | 0.14 | 債券種類一：依發行人分類 | types-by-issuer | 完成 | 2026-12-24 |
 | 0.15 | 債券種類二：依現金流分類 | types-by-cashflow | 完成 | 2026-12-24 |
 | 0.16 | 市場參與者：誰在買、誰在賣、為什麼 | participants | 完成 | 2026-12-24 |
-| 0.17 | 報價方式、交易與交割流程 | quoting-settlement | 未開始 |  |
+| 0.17 | 報價方式、交易與交割流程 | quoting-settlement | 完成 | 2026-12-24 |
 | 0.18 | 如何讀懂一頁債券報價 | read-quote-screen | 未開始 |  |
 | 0.19 | 如何讀公開說明書 | read-prospectus | 未開始 |  |
 
