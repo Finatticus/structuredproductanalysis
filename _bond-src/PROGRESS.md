@@ -1,6 +1,6 @@
 # 進度
 
-完成 12 / 209 章。此檔由 build.py 依 data/status.json 自動產生。
+完成 13 / 209 章。此檔由 build.py 依 data/status.json 自動產生。
 
 ## 第 0 區　從零打底
 
@@ -18,7 +18,7 @@
 | 0.10 | 日數計算慣例 | day-count | 完成 | 2026-12-24 |
 | 0.11 | 所需數學一：微分與泰勒展開 | math-calculus | 完成 | 2026-12-24 |
 | 0.12 | 所需數學二：機率與統計 | math-statistics | 完成 | 2026-12-24 |
-| 0.13 | 所需數學三：迴歸 | math-regression | 未開始 |  |
+| 0.13 | 所需數學三：迴歸 | math-regression | 完成 | 2026-12-24 |
 | 0.14 | 債券種類一：依發行人分類 | types-by-issuer | 未開始 |  |
 | 0.15 | 債券種類二：依現金流分類 | types-by-cashflow | 未開始 |  |
 | 0.16 | 市場參與者：誰在買、誰在賣、為什麼 | participants | 未開始 |  |

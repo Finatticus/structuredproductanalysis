@@ -191,3 +191,7 @@ trade-flat | 不計息交易 | trade flat | 價格是多少就付多少，不另
 day-count-fraction | 年化比例 | day count fraction | 依日數計算慣例，把一段期間換算成幾分之幾年的數字。 | -
 volatility-clustering | 波動群聚 | volatility clustering | 大變動之後容易接著大變動，平靜之後容易繼續平靜的現象。 | -
 ewma | 指數加權 | exponentially weighted moving average (EWMA) | 計算平均或波動度時，越近的資料給越高的權重，越久以前的權重越低。 | 指數加權移動平均
+spurious-regression | 假性迴歸 | spurious regression | 兩個無關的變數，因為各自持續漂移，在迴歸中顯得關係密切。 | -
+cointegration | 共整合 | cointegration | 兩個變數各自漂移，但某種組合的差距長期會回到平均的關係。 | -
+multicollinearity | 共線性 | multicollinearity | 解釋變數之間高度相關，使個別係數不穩定、難以解讀。 | -
+min-variance-hedge | 最小變異數避險比率 | minimum-variance hedge ratio | 讓避險後損益波動最小的比率，等於迴歸斜率。 | -

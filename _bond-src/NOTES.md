@@ -115,3 +115,17 @@
 - 世銀 IBRD FY25 資訊聲明（pdf/ibrd25.txt；thedocs.worldbank.org …340022025/original/IBRD-Information-Statement-FY25.pdf）：2025-06-30 認繳 3,268 億、實繳 229 億（搜尋摘要，寫之前要在原文核對）；可催繳資本只能用來償付債權人；世銀 Treasury FAQ 說從未催繳
 - Fannie／Freddie：公司自述非美國政府保證；2008 起由 FHFA 監管接管；Ginnie Mae 有美國完全信用保證。CBO 2026-12 報告 62885（curl 403，用瀏覽器讀）；原文要找 FHFA 或公司年報
 - 市政債：Moody's 1970–2022 共 115 件評等違約（二手摘要，要找原文）；紐約 Fed Liberty Street 指出評等資料低估未評等市場的違約
+- 兩房：FHFA https://www.fhfa.gov/conservatorship（2008-09-06 接管；2008-09-07 財政部優先股購買協議 SPSPA）。CBO 62885（2026-12-09，https://www.cbo.gov/publication/62885）寫「自 2008 起在 explicit backing 下營運」，兩家資產約 8 兆美元；結束接管後持續保證償付能力的年成本估 20–60 億美元。對照公司自己的免責聲明「非美國政府保證」（要找 SEC 10-K 原文）→ 爭議段：有支持 ≠ 有保證
+- 市政債違約：紐約 Fed Liberty Street 2012-08-15 https://libertystreeteconomics.newyorkfed.org/2012/08/the-untold-story-of-municipal-bond-defaults/ ：Moody's 1970–2011 記 71 件；合併未評等後 2,521 件。GO 靠徵稅權，收益債靠特定收入；作者說無法算違約率
+- 世銀 FAQ（treasury.worldbank.org …/debt-products-faqs）：實繳 240 億、可催繳 3,090 億、認繳 3,330 億；80 年從未催繳；可催繳只能用來償付世銀債權人或履行保證義務
+- 還缺：CRR 129 條超額擔保 5%、KfW 德國政府明確保證、TVA 無政府保證、Ginnie 完全信用——寫之前要找到原文
+- 已核對原句（0.14）：KfW 法第 1a 條「聯邦共和國保證 KfW 發行的債務證券…全部義務」（kfw.de …/Law-Concerning-KfW/KfW-Gesetz-DE-EN.pdf）；CRR 129(3a) 超額擔保最低 5%，會員國可設較低水準（EBA Single Rulebook 16053）；12 USC 1721(g) Ginnie「full faith and credit … pledged」（govinfo.gov/link/uscode/12/1721）；世銀 FY25：認繳 3,268 億、實繳 229 億（原文表 31）
+- 12 USC 1719(b)（Fannie）、1455（Freddie）、16 USC 831n-4（TVA）見 pdf/usc_*.txt
+
+## 0.15 types-by-cashflow 素材（原句已核對）
+- TIPS（treasurydirect.gov/marketable-securities/tips/）：5／10／30 年；票面利率不低於 0.125%；本金隨 CPI 調整；到期取調整後或原始本金較大者
+- 美國 FRN（…/floating-rate-notes/）：指數＝最近一次 13 週國庫券最高得標貼現率，每週重設；利差標售時決定、終身不變；每天計息
+- STRIPS（…/strips/）：本金與每期利息拆成獨立零息券；國庫券與 FRN 不能拆，TIPS 可以
+- 英國永續公債：2015-07-05 以面額贖回最後四檔（gov.uk 2015-03-27 新聞稿，26 億英鎊）；可追溯到 1720 南海公司 → 「永續」仍可能被贖回
+- 伊斯蘭債券：AAOIFI 標準 17（2003-05 發布、2004-01-01 生效，原文要會員，只有二手 Mondaq 707700）；資產擔保 vs 資產基礎；世銀 WPS7133 待讀；市場規模要找 IIFM 報告；AAOIFI 62 號標準發展中（Baker McKenzie、ACCA 2026-07）
+- 世銀 WPS7133（Kusuma、Silva 2014，documents1.worldbank.org/curated/en/637041468320946094/pdf/WPS7133.pdf）：資產基礎 sukuk 違約時對資產無追索、只能追發起人；資產擔保才有資產的法律所有權；多數 sukuk 的風險報酬很像一般債券，主要風險是最終債務人的信用
