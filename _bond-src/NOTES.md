@@ -150,3 +150,21 @@
   - Ellul、Jotikasthira、Lundblad（工作論文 2009 初稿已讀摘要與前言；JFE 2011）：保險公司 2001–2005 交易資料，受監理限制較嚴者較可能賣出被降評債券，之後價格反轉
   - He、Nagel、Song 2021（JFE 143(1)，PMC9759744 全文已讀前言）：2020Q1 外國投資人賣約 2,700 億美元美債、共同基金約 2,400 億、避險基金逾 300 億、財政部淨發行約 2,400 億；券商直接持有增約 500 億、對槓桿投資人附買回融資增約 4,000 億；聯準會買 7,000 億；3 月 9–23 日長債價格大跌
   - OFR 2026-08-19 全文已讀：避險基金現貨 2 兆（2025 年底，推估）、占 7%；共同基金、代操帳戶、保險偏好用期貨取得存續期間，避險基金站在另一邊；主要交易商受資本規定限制
+  - Ambrose、Cai、Helwege（2010-09-09 工作論文摘要已讀，紐約聯準會議檔；後刊 J. Fixed Income 2012，只由書目網站得知）：保險公司在監理壓力下明顯加速賣出跌落非投資等級的債券，但股價對降評沒有反應的公司，債券價格壓力可忽略；樣本小（無資訊組 28 檔股票）
+  - Z.1 F.3.2.s 2023 年底→2026Q3（十億美元）：央行 4,403.1→3,995.5（國庫券 214.4→555.8；其他 4,188.7→3,439.7）；貨幣市場基金 2,269.5→3,484.0；國外 7,940.0→9,193.3；存款機構 1,329.2→1,837.4；共同基金 1,389.7→1,732.4；ETF 502.3→840.1；資產合計 24,193.9→28,930.7。表列避險基金只有 127.3，和 OFR 2 兆估計口徑不同
+  - TIC 表 5：中國 2025-12 684.4→2026-10 558.7；日本 1,185.5→1,094.0；總計 9,270.5→9,326.0
+  - FSR 2026-11：避險基金槓桿 2013 年以來最高，但基差交易活動下降；最大壽險槓桿歷史高位；券商槓桿低
+## 0.17 quoting-settlement 素材（2026-12-24 已讀原文）
+- CME 課程（https://www.cmegroup.com/education/courses/introduction-to-treasuries/calculating-us-treasury-pricing.html）：現貨第三碼 2＝¼、+＝½、6＝¾ 個 1/32；例 99-032/99-03+ 10/20 → 99.1015625／99.109375，10 百萬買、20 百萬賣
+- TMPG 公債交割失敗費用慣例（2018-07-27 版，現行，https://www.newyorkfed.org/medialibrary/microsites/tmpg/files/TMPG-UST-fails-charge-trading-practice-FINAL-07-27-18.pdf）：C＝1/360×0.01×max(3−R, F)×P，R＝聯邦基金目標（區間取下限），自願採用、FICC 對會員有類似費用；同一對手每月合計 500 美元以下不收。F 下限 1%（2018 FAQ 提案、現行文件要確認）
+- Garbade 等 2010（EPR 16(2)）：2009-05 前失敗只是延後、金額不變；雷曼後失敗金額每日平均 3,790 億（2008-10-16～22）；失敗原因：溝通錯誤、作業問題、庫存不足；32 分之一報價是慣例不是法規
+- FINRA RN 25-17（2025-12）：TRACE 15 分鐘上限維持，不採一分鐘
+- 歐盟 T+1：2027-10-11（執委會 2025-07-03），SFT 豁免；英國同日，草案 2025-11-20，未查到正式簽署。英 FCA 頁 fca-t1
+- SEC 美債強制集中清算：現貨 2026-12-31、附買回 2027-06-30（SEC Uyeda 2026-08-07 說明，https://www.sec.gov/newsroom/speeches-statements/uyeda-statement-update-secs-work-toward-treasury-clearing-implementation-080726-update-secs-work-toward-treasury-clearing-implementation-august-2026）
+- BIS CPSS 1992 DvP 報告（https://www.bis.org/cpmi/publ/d06.htm）
+- 紐約聯準 API：https://markets.newyorkfed.org/api/pd/get/PDFTD-USTET.json（主要交易商公債交割失敗，每週累計，百萬美元）
+- 0.17 追加：F 下限＝1（TMPG 2018-07-27 原文確認）。紐約聯準 PDFTD-USTET（交付失敗，百萬美元，每週）：2026 平均約 1,016 億、2026-12-09 924 億；高點 2016-03-09 4,563 億；2020-03-18 2,569 億。數值是「報告週累計」，寫前確認定義
+  - 17 CFR 240.15c6-1（康乃爾）：券商原則上不得訂立晚於 T+1 的契約，除非雙方成交時明示同意；政府證券、市政債、商業本票等不在此條；下午 4:30 後定價的包銷新發行可 T+2。FINRA 投資人頁（2026-12-07 更新）說 T+1 適用股票、債券、市政債、公債；15c6-2：分配、確認、認可要在交易日當天完成（as soon as technologically practicable）
+  - FINRA 6730：TRACE 申報越快越好、不超過成交後 15 分鐘
+  - BIS CPSS 1992 原文：本金風險定義、三種 DvP 模式（逐筆券款同時；券逐筆、款淨額；券款都淨額）、DvP 後仍有重置成本風險與流動性風險（https://www.bis.org/publications/delivery-versus-payment-securities-settlement-systems.pdf）
+  - ICMA：歐洲債券在歐盟改 T+1 前維持 T+2（ICMA Q1 2025 文章，搜尋摘要，寫前讀原文 https://icmagroup.org/assets/documents/Regulatory/Quarterly_Reports/Articles/ICMA-Quarterly-Report-article-Q1-2025-Shortening-of-the-settlement-cycle-primary-market-aspects-210125.pdf）

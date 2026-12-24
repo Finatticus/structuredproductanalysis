@@ -17,7 +17,7 @@ def fmt_num(v, spec):
 class Doc:
     def __init__(s, src, site, slug, root):
         s.site, s.slug, s.root = site, slug, root
-        s.ns = dict(site.finance_ns); s.ns.update(line=charts.line, bars=charts.bars, stack=charts.stack, scatter=charts.scatter, cash=charts.cash, flow=charts.flow)
+        s.ns = dict(site.finance_ns); s.ns.update(line=charts.line, bars=charts.bars, stack=charts.stack, scatter=charts.scatter, cash=charts.cash, flow=charts.flow, hbars=charts.hbars)
         s.cites, s.terms, s.links, s.heads, s.formulas, s.tools, s.urls = [], [], [], [], [], [], []
         s.nfig = 0; s.src = src; s.warn = []
     def render(s):

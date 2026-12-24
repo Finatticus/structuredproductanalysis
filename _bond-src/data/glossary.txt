@@ -219,3 +219,9 @@ real-yield | 實質殖利率 | real yield | 抗通膨公債報價用的殖利率
 reference-cpi | 參考物價指數 | reference CPI | 抗通膨公債計算指數比率用的消費者物價指數，大約落後三個月。 | -
 spv | 特殊目的公司 | special purpose vehicle | 只為一筆交易或一池資產設立的公司，用來持有資產與發行證券。 | SPV
 reference-rate | 指標利率 | reference rate | 契約指定、由市場決定的利率，浮動票息依它計算，例如 SOFR。 | -
+fx-reserves | 外匯存底 | foreign exchange reserves | 一國官方持有的外幣資產，用來支付進口、償還外債與穩定匯率。 | 外匯準備
+mutual-fund | 共同基金 | mutual fund | 集合投資人的錢去投資，投資人可以依基金淨值申購與贖回。 | -
+mmf | 貨幣市場基金 | money market fund | 只投資很短期、高品質工具的基金，常被當成現金的替代品。 | -
+haircut | 折扣率 | haircut | 用債券抵押借錢時，借到的金額比債券市價少的比例，等於自己要墊的資金。 | -
+primary-dealer | 主要交易商 | primary dealer | 獲紐約聯邦準備銀行指定的交易對手，並參與公債標售的券商或銀行。 | -
+fallen-angel | 墮落天使 | fallen angel | 原本是投資等級、後來被降到非投資等級的債券或發行人。 | -

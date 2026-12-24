@@ -148,6 +148,26 @@ def bars(cats, series, **k):
 def stack(cats, series, **k): return Fig("stack", [(n, cats, v) for n, v in series.items()], **k)
 def scatter(series, **k): return Fig("scatter", series, **k)
 
+class HBars:
+    """橫條圖：items [(名稱, 數值)]；適合名稱較長的類別。數值可正可負。"""
+    def __init__(s, items, x="", source="", fmt="{:,.0f}", illustrative=False): s.it, s.x, s.source, s.fmt, s.illustrative = items, x, source, fmt, illustrative
+    def _f(s, v): return s.fmt.format(v).replace("-", "−")
+    def svg(s, W, fs, uid, title):
+        rh = fs * 2.15; H = rh * len(s.it) + fs * 2.4; L = max(tw(n, fs) for n, _ in s.it) + 12; vw = max(tw(s._f(v), fs) for _, v in s.it) + 8
+        lo = min(0, min(v for _, v in s.it)); hi = max(0, max(v for _, v in s.it)); X0 = L + (vw if lo < 0 else 0); X1 = W - vw - 4; k = (X1 - X0) / ((hi - lo) or 1); z = X0 - lo * k
+        o = [f'<svg viewBox="0 0 {W} {H:.0f}" role="img" aria-labelledby="{uid}t" class="plot"><title id="{uid}t">{E(title)}</title>']
+        for i, (n, v) in enumerate(s.it):
+            y = 4 + i * rh; h = fs * 1.35; w = max(abs(v) * k, .8); x = z if v >= 0 else z - w; ty = y + h * .5 + fs * .35
+            o.append(f'<text class="tick" x="{L-6:.1f}" y="{ty:.1f}" text-anchor="end" font-size="{fs}">{E(n)}</text><rect class="bar c{1 if v >= 0 else 2}" x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="2"><title>{E(n)}：{s._f(v)}</title></rect>'
+                     f'<text class="lab" x="{(x+w+5 if v >= 0 else x-5):.1f}" y="{ty:.1f}" text-anchor="{"start" if v >= 0 else "end"}" font-size="{fs}">{s._f(v)}</text>')
+        yb = 4 + len(s.it) * rh - fs * .4
+        o.append(f'<line class="base" x1="{z:.1f}" x2="{z:.1f}" y1="0" y2="{yb:.1f}"/><text class="axis" x="{W-4}" y="{H-fs*.5:.1f}" text-anchor="end" font-size="{fs}">{E(s.x)}</text></svg>'); return "".join(o)
+    def html(s, uid, title, desc=""):
+        src = ("示意資料。" if s.illustrative else "") + "來源：" + s.source
+        return (f'<figure class="fig" id="{uid}"><figcaption><b>{E(title)}</b>{("<span>"+desc+"</span>") if desc else ""}</figcaption>'
+                f'<div class="wide">{s.svg(700, 13, uid+"w", title)}</div><div class="narrow">{s.svg(360, 12, uid+"n", title)}</div><div class="figfoot"><span class="src">{E(src)}</span></div></figure>')
+hbars = HBars
+
 class Cash:
     """現金流時間軸：flows [(標籤, 金額, 註)]；正數向上（收）、負數向下（付）"""
     def __init__(s, flows, x="時間", unit="", source="本站繪製"): s.f, s.x, s.unit, s.source = flows, x, unit, source
