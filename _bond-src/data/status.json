@@ -25,5 +25,6 @@
  "market-em": {"state": "done", "date": "2026-12-24"},
  "cross-border-issuance": {"state": "done", "date": "2026-12-24"},
  "identifiers-custody": {"state": "done", "date": "2026-12-24"},
- "rating-agencies": {"state": "done", "date": "2026-12-24"}
+ "rating-agencies": {"state": "done", "date": "2026-12-24"},
+ "bond-indices": {"state": "done", "date": "2026-12-24"}
 }

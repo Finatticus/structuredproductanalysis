@@ -186,7 +186,9 @@ class Doc:
     def box(s, kind, title, L):
         if kind == "formula":  # 標題：id | 名稱 | 適用條件
             fid, name, cond = [q.strip() for q in title.split("|")]
-            body = s.blocks(L); s.formulas.append(dict(id=fid, name=name, cond=cond, html=body, slug=s.slug))
+            body = s.blocks(L)
+            if any(q.strip() == "where" for q in L): raise ValueError(f"{s.slug}：公式 {fid} 的符號說明要寫成表格，不支援 where")
+            s.formulas.append(dict(id=fid, name=name, cond=cond, html=body, slug=s.slug))
             return f'<div class="box b-formula" id="f-{fid}"><p class="bt"><span>公式</span>{E(name)}</p>{body}<p class="cond"><b>適用條件</b>{s.inline(cond)}</p></div>'
         if kind == "reading":
             h = {}

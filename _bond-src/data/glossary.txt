@@ -295,3 +295,6 @@ mv-weighted | 市值加權 | market value weighted | 依每檔證券的市值決
 determination-date | 指數決定日 | determination date | 指數公司確認下個月成分的日子，之後的評等變動或新債不再影響下個月的名單。 | -
 index-extension | 存續期間拉長 | duration extension | 指數在月底換成分時，存續期間一次跳升的幅度。 | -
 sampling | 抽樣複製 | sampling replication | 只持有指數的一部分債券，讓主要風險特徵和指數接近的追蹤方法。 | -
+authorized-participant | 參與券商 | authorized participant (AP) | 可以直接向投信申購或贖回 ETF 的券商。他們在市價和淨值差距夠大時動手，讓兩者靠近，但沒有義務一定要做。 | 參與證券商;AP
+inav | 即時估計淨值 | indicative net asset value (iNAV) | 盤中用持股、最新價格和匯率估算的 ETF 淨值。債券沒有新成交時，估計值可能還是舊的。 | 即時預估淨值;iNAV
+income-equalization | 收益平準金 | income equalization reserve | 新申購的錢裡，相當於基金已累積收益的那一部分。用來避免新申購稀釋原投資人的配息，不是額外的報酬。 | -
