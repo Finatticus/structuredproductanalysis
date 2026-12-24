@@ -195,3 +195,14 @@ spurious-regression | 假性迴歸 | spurious regression | 兩個無關的變數
 cointegration | 共整合 | cointegration | 兩個變數各自漂移，但某種組合的差距長期會回到平均的關係。 | -
 multicollinearity | 共線性 | multicollinearity | 解釋變數之間高度相關，使個別係數不穩定、難以解讀。 | -
 min-variance-hedge | 最小變異數避險比率 | minimum-variance hedge ratio | 讓避險後損益波動最小的比率，等於迴歸斜率。 | -
+ssa | SSA | sovereigns, supranationals and agencies (SSA) | 主權、超國家機構與政府機構債券的合稱，常由同一個交易檯報價。 | -
+gse | 政府贊助企業 | government-sponsored enterprise (GSE) | 由國會特許成立、支持特定政策目的的金融公司，例如 Fannie Mae 與 Freddie Mac。它們的債務原則上沒有政府保證。 | -
+ginnie-mae | Ginnie Mae | Government National Mortgage Association (GNMA) | 美國政府機構，保證特定房貸證券的本息，由美國政府的完全信用支持。 | -
+callable-capital | 可催繳資本 | callable capital | 國際機構的會員國已承諾、但尚未繳納的資本，必要時可以要求繳納。 | -
+dual-recourse | 雙重追索 | dual recourse | 擔保債券持有人既能向銀行求償，也對指定的資產池有優先權。 | -
+implicit-support | 隱性支持 | implicit support | 市場相信政府會出手幫忙，但沒有法律或契約上的義務。 | 隱性保證
+quasi-sovereign | 準主權債 | quasi-sovereign bond | 由政府持股或控制的企業發行的債券，不一定有政府保證。 | -
+general-obligation | 一般責任債 | general obligation bond (GO) | 以地方政府的整體信用與徵稅權支持的市政債。 | -
+revenue-bond | 收益債 | revenue bond | 只用特定設施或業務的收入償還的市政債。 | -
+asset-encumbrance | 資產設押 | asset encumbrance | 銀行把部分資產指定給特定債權人作擔保，其他債權人因此分不到那部分。 | -
+abs | 資產擔保證券 | asset-backed security (ABS) | 以一池資產的現金流償付的證券，通常不能再向原始放款機構追討。 | -

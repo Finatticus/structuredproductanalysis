@@ -42,7 +42,7 @@ class Fig:
         else: yt = [t for t in yt if lo - 1e-9 <= t <= hi + 1e-9]
         st = yt[1] - yt[0] if len(yt) > 1 else 1
         yl = [(s.yfmt.format(t).replace("-", "−") if s.yfmt else fnum(t, st)) for t in yt]
-        L = max(tw(t, fs) for t in yl) + 14; T = fs * (3.1 if k == "bar" and s.labels else 1.9); B = fs * 3.4; R = 14
+        L = max(tw(t, fs) for t in yl) + 14; T = fs * (3.1 if k == "bar" and s.labels else 1.9); B = fs * (4.6 if s.cats and any("|" in str(c) for c in s.cats) else 3.4); R = 14
         endlab = s.labels and k == "line" and len(ser) > 1 and W > 500
         if endlab: R = max(tw(n, fs) for n, _, _ in ser) + 16
         X0, X1, Y0, Y1 = L, W - R, H - B, T
