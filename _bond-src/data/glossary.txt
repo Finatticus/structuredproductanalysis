@@ -96,7 +96,7 @@ sovereign | 主權債 | sovereign bond | 國家以自己的信用發行的債券
 municipal | 市政債 | municipal bond | 美國州、地方政府及其機構發行的債券，利息常享有聯邦所得稅優惠。 | -
 financial-bond | 金融債 | financial bond | 由銀行或其他金融機構發行的債券。 | 銀行債
 covered-bond | 擔保債券 | covered bond | 由銀行發行，並以留在資產負債表上的一池資產作為擔保。投資人對銀行與資產池都有請求權。 | 資產擔保債券
-linker | 通膨連結債 | inflation-linked bond | 本金或票息依物價指數調整的債券。 | 通膨連結債券;TIPS
+linker | 通膨連結債 | inflation-linked bond | 本金或票息依物價指數調整的債券。 | 通膨連結債券
 perpetual | 永續債 | perpetual bond | 沒有固定到期日的債券，通常附有發行人可贖回的權利。 | 永續債券
 sukuk | 伊斯蘭債券 | sukuk | 符合伊斯蘭教法、以資產或租賃收益取代利息的憑證。 | -
 investment-grade | 投資等級 | investment grade (IG) | 信用評等在 BBB−／Baa3 以上的債券。 | 投資等級債
@@ -206,3 +206,16 @@ general-obligation | 一般責任債 | general obligation bond (GO) | 以地方�
 revenue-bond | 收益債 | revenue bond | 只用特定設施或業務的收入償還的市政債。 | -
 asset-encumbrance | 資產設押 | asset encumbrance | 銀行把部分資產指定給特定債權人作擔保，其他債權人因此分不到那部分。 | -
 abs | 資產擔保證券 | asset-backed security (ABS) | 以一池資產的現金流償付的證券，通常不能再向原始放款機構追討。 | -
+strips | STRIPS | Separate Trading of Registered Interest and Principal of Securities | 美國財政部的制度，可以把公債的本金與每期利息拆成獨立的零息債交易。 | 本息分離債券
+tips | TIPS | Treasury Inflation-Protected Securities | 美國的抗通膨公債，本金隨消費者物價指數調整，票面利率固定。 | 抗通膨公債
+index-ratio | 指數比率 | index ratio | 抗通膨公債目前的參考物價指數，除以起息日的參考物價指數。用來調整本金與票息。 | -
+quoted-margin | 約定利差 | quoted margin | 浮動利率債契約寫明、加在指標利率上的固定幅度。 | -
+discount-margin | 折扣幅度 | discount margin | 讓浮動利率債未來付款的現值等於市價的利差，代表市場現在要求的加碼。 | -
+reset-spread | 重設利差 | reset spread | 永續債或次順位債重設票息時，加在當時基準利率上的固定幅度，發行時就寫死。 | -
+extension-risk | 延長風險 | extension risk | 發行人不贖回或借款人晚還，使投資人收回本金的時間比預期更晚的風險。 | -
+breakeven-inflation | 損益兩平通膨率 | breakeven inflation rate | 同年期一般公債與抗通膨公債殖利率的差距。未來平均通膨等於它時，兩者結果大致相同。 | 損益兩平通膨
+auction | 標售 | auction | 發行人公開招標，由投標人出價，再依規則決定得標者與價格的發行方式。 | -
+real-yield | 實質殖利率 | real yield | 抗通膨公債報價用的殖利率，已經扣除契約指定的物價漲幅。 | -
+reference-cpi | 參考物價指數 | reference CPI | 抗通膨公債計算指數比率用的消費者物價指數，大約落後三個月。 | -
+spv | 特殊目的公司 | special purpose vehicle | 只為一筆交易或一池資產設立的公司，用來持有資產與發行證券。 | SPV
+reference-rate | 指標利率 | reference rate | 契約指定、由市場決定的利率，浮動票息依它計算，例如 SOFR。 | -

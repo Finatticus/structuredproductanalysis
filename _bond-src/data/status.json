@@ -12,5 +12,6 @@
  "math-calculus": {"state": "done", "date": "2026-12-24"},
  "math-statistics": {"state": "done", "date": "2026-12-24"},
  "math-regression": {"state": "done", "date": "2026-12-24"},
- "types-by-issuer": {"state": "done", "date": "2026-12-24"}
+ "types-by-issuer": {"state": "done", "date": "2026-12-24"},
+ "types-by-cashflow": {"state": "done", "date": "2026-12-24"}
 }
