@@ -20,7 +20,7 @@ h1{font-size:clamp(2rem,1.3rem + 3vw,3.4rem);line-height:1.2;font-weight:800;mar
 header p{color:var(--ink2);font-size:1.12rem;margin:.8rem 0 0;max-width:34em}
 #theme{width:44px;height:44px;border:0;background:none;border-radius:8px;cursor:pointer;display:grid;place-items:center;flex:none}
 #theme:hover{background:var(--off)}#theme i{width:18px;height:18px;border-radius:50%;border:2px solid var(--ink);background:linear-gradient(90deg,var(--ink) 50%,transparent 50%)}
-.doors{list-style:none;margin:clamp(26px,5vh,48px) auto 0;display:grid;grid-template-columns:1fr 1fr 1fr 1.5fr 1fr;gap:10px}
+.doors{list-style:none;margin:clamp(26px,5vh,48px) auto 0;display:grid;grid-template-columns:1fr 1fr 1.35fr 1.35fr 1fr;gap:10px}
 .door{display:flex;flex-direction:column;height:100%;min-height:430px;padding:24px 20px 22px;border-radius:14px;background:var(--off);color:var(--ink);text-decoration:none}
 .door h2{font-size:clamp(1.35rem,1rem + .9vw,1.8rem);line-height:1.3;margin:0;font-weight:800}
 .door p{margin:.5rem 0 0;font-size:.97rem;line-height:1.7;color:var(--ink2)}
@@ -35,8 +35,8 @@ header p{color:var(--ink2);font-size:1.12rem;margin:.8rem 0 0;max-width:34em}
 .quick ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 26px}
 .quick a{color:var(--ac);text-underline-offset:3px;display:inline-block;padding:4px 0}
 footer.wrap{margin-top:auto;padding-top:44px;padding-bottom:26px;font-size:.88rem;color:var(--ink2)}
-@media(max-width:1000px){.doors{grid-template-columns:1fr 1fr}.doors li:nth-child(4){grid-column:1/-1;order:-1}.door{min-height:290px}.door svg{max-width:210px;margin-left:0}.on svg{max-width:300px}}
-@media(max-width:560px){.doors{grid-template-columns:1fr}.door{min-height:0;display:grid;grid-template-columns:1fr 96px;gap:0 16px;padding:18px}.door svg,.on svg{grid-column:2;grid-row:1/4;margin:0;max-width:none;align-self:center}.door .st{margin-top:10px}.quick{grid-template-columns:1fr}}
+@media(max-width:1000px){.doors{grid-template-columns:repeat(6,1fr)}.doors li{grid-column:span 2}.doors li.open{grid-column:span 3;order:-1}.door{min-height:270px}.door svg{max-width:210px;margin-left:0}}
+@media(max-width:560px){.doors{grid-template-columns:1fr}.doors li,.doors li.open{grid-column:auto}.door{min-height:0;display:grid;grid-template-columns:1fr 96px;gap:0 16px;padding:18px}.door svg,.on svg{grid-column:2;grid-row:1/4;margin:0;max-width:none;align-self:center}.door .st{margin-top:10px}.quick{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.door{transition:none}.door:hover{transform:none}}
 </style>
 <script>try{var t=localStorage.getItem('tax-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
@@ -52,14 +52,16 @@ footer.wrap{margin-top:auto;padding-top:44px;padding-bottom:26px;font-size:.88re
 <svg viewBox="0 0 160 110" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" aria-hidden="true"><path d="M8 100h144M24 100V82M52 100V82M80 100V82M108 100V82M136 100V20"/></svg><span class="st">準備中</span></a></li>
 <li><a class="door" href="sn/"><h2>結構型商品</h2><p>票息從哪裡來，什麼情況會賠到本金。</p>
 <svg viewBox="0 0 160 110" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 100h144"/><path d="M14 92 66 40h80"/><path d="M66 40v56" stroke-width="2.5" stroke-dasharray="2 8"/></svg><span class="st">準備中</span></a></li>
-<li><a class="door" href="insurance/"><h2>保險</h2><p>保障、儲蓄、投資型保單，差在哪裡。</p>
-<svg viewBox="0 0 160 110" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 62a62 50 0 0 1 124 0q-15-12-31 0-15-12-31 0-15-12-31 0-15-12-31 0zM80 62v32a9 9 0 0 1-18 0M80 12V5"/></svg><span class="st">準備中</span></a></li>
-<li><a class="door on" href="tax/"><h2>稅務</h2><p>2027 年適用。所得、投資、海外、不動產、贈與繼承到家族傳承，共 75 篇說明和 21 個試算工具。</p>
-<svg viewBox="0 0 240 110" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 100h224"/><path d="M16 88h40V72h42V54h42V34h42V12h42"/></svg><span class="st">進入稅務</span></a></li>
+<li class="open"><a class="door on" href="insurance/"><h2>保險</h2><p>保障、儲蓄、投資型和外幣保單，投保到理賠，以及保險公司的運作。共 77 篇說明和 13 個試算工具。</p>
+<svg viewBox="0 0 160 110" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 62a62 50 0 0 1 124 0q-15-12-31 0-15-12-31 0-15-12-31 0-15-12-31 0zM80 62v32a9 9 0 0 1-18 0M80 12V5"/></svg><span class="st">進入保險</span></a></li>
+<li class="open"><a class="door on" href="tax/"><h2>稅務</h2><p>所得、投資、海外、不動產、贈與繼承到家族傳承，2027 年適用。共 75 篇說明和 21 個試算工具。</p>
+<svg viewBox="0 0 160 110" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 100h144"/><path d="M14 88h26V72h27V54h27V34h27V12h25"/></svg><span class="st">進入稅務</span></a></li>
 <li><a class="door" href="fund/"><h2>基金</h2><p>基金和 ETF 怎麼挑，費用吃掉多少報酬。</p>
 <svg viewBox="0 0 160 110" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="80" cy="56" r="46"/><path d="M80 56V10M80 56l40 23M80 56 44 85"/></svg><span class="st">準備中</span></a></li>
 </ul>
-<section class="quick wrap"><h2>稅務常用</h2><ul>
+<section class="quick wrap"><h2>保險常用</h2><ul>
+<li><a href="insurance/basics/need/">該買哪些、買多少</a></li><li><a href="insurance/tools/irr/">儲蓄險報酬率試算</a></li><li><a href="insurance/health/reimburse/">實支實付</a></li><li><a href="insurance/policy/switch/">舊保單要不要換</a></li><li><a href="insurance/policy/claim/">理賠怎麼申請</a></li><li><a href="insurance/cases/checkup/">保單健檢</a></li><li><a href="insurance/insurer/hedge/">避險與避險成本</a></li></ul>
+<h2>稅務常用</h2><ul>
 <li><a href="tax/new/numbers/">2027 年關鍵金額</a></li><li><a href="tax/tools/income/">綜所稅試算</a></li><li><a href="tax/overseas/amt/">海外所得怎麼課</a></li><li><a href="tax/property/hl/">房地合一稅</a></li><li><a href="tax/legacy/gift/">贈與稅</a></li><li><a href="tax/legacy/estate/">遺產稅</a></li><li><a href="tax/cases/death/">親人過世的稅務流程</a></li></ul></section>
 </main>
 <footer class="wrap">內容是一般資訊，不是投資、稅務或法律建議。</footer>

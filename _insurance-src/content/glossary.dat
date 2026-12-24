@@ -1,0 +1,67 @@
+要保人|向保險公司投保、付保費的人，也是保單的主人。|basics/roles
+被保險人|以他的生命、身體或財產作為保障對象的人。|basics/roles
+受益人|事故發生時領保險金的人。|basics/roles
+保險利益|投保人和被保險人、財產之間要有合理的利害關係，保單才有效。|basics/roles
+保險金額（保額）|事故發生時約定給付的金額。|basics/value
+保單價值準備金|多繳的保費累積起來的錢，借款、墊繳、繳清都用它計算。|basics/value
+解約金|終止保單時拿回的錢，等於保單價值扣掉解約費用。|basics/value
+預定利率|計算保費用的利率，簽約後固定。|basics/rates
+宣告利率|保險公司定期公布的利率，不保證，用來計算回饋金或累積價值。|basics/rates
+增值回饋分享金|利變保單在宣告利率高於預定利率時多給的錢。|life/ivr
+內部報酬率（IRR）|把繳費和領回的時間都算進去的年化報酬率。|life/irr
+死差、利差、費差|理賠、投資、費用三種實際結果和預估之間的差距，是保險公司的利潤來源。|insurer/profit
+純保費|保費扣掉附加費用後，真正用於保障和累積的部分。|basics/premium
+附加費用|保費中用於佣金、行政和利潤的部分。|basics/premium
+自然保費|每年依年齡重算的保費，年輕便宜、年老貴。|basics/premium
+平準保費|繳費期間每年相同的保費。|basics/premium
+主約、附約|主約可以單獨投保，附約要跟著主約。|basics/types
+躉繳|一次把保費繳清。|basics/premium
+定期壽險|只保障一段期間的壽險。|life/term
+終身壽險|保障到終老的壽險。|life/whole
+分紅保單|公司經營結果好時，可能分配紅利的保單。|life/par
+紅利實現率|實際分配的紅利占當初中分紅假設的比例。|life/par
+實支實付|依實際自費金額，在限額內理賠。|health/reimburse
+雜費限額|實支實付中，病房和手術以外自費項目的賠償上限。|health/reimburse
+損害填補|賠償不能超過實際損失的原則。|health/reimburse
+等待期|投保後一段時間內發生的疾病不賠，常見 30 天或 90 天。|health/waiting
+既往症|投保前已經有的疾病。|health/waiting
+告知義務|投保時要據實回答保險公司的書面詢問。|policy/disclose
+核保|保險公司審查要不要承保、要不要加費。|health/waiting
+批註除外|約定某個部位或疾病不賠。|health/waiting
+保證續保|公司不能因為健康狀況拒絕續保，但費率可能調整。|health/renewal
+重大傷病證明|健保署核發的證明，相關就醫免部分負擔。|health/critical
+巴氏量表|評估日常生活自理能力的量表。|health/ltc
+CDR|臨床失智評分量表，2 分以上為中度。|health/ltc
+失能等級|依身體功能喪失程度分的等級，1 級最嚴重。|health/disability
+契約撤銷權|收到保單隔天起 10 天內，可以退保並拿回全部保費。|policy/apply
+寬限期|沒繳保費後仍有保障的期間，至少 30 天。|policy/lapse
+停效|保單暫時失去效力，期間發生事故不賠。|policy/lapse
+復效|停效後補繳保費，讓保單恢復效力。|policy/lapse
+自動墊繳|用保單價值先付沒繳的保費。|policy/lapse
+減額繳清|停止繳費，保障期間不變、保額降低。|policy/reduce
+展期定期|停止繳費，保額不變、保障期間縮短。|policy/reduce
+豁免保費|符合約定條件後，之後的保費不用繳，保障繼續。|policy/claim
+除外責任|條款中列明不賠的情況。|policy/claim
+評議|由金融消費評議中心處理金融消費爭議的程序。|policy/dispute
+介入權|保單被強制執行時，家人付出解約金額，接手成為要保人。|policy/execution
+第三人責任險|賠償被你撞傷的人或撞壞的財物。|property/carliab
+自負額|每次理賠先由你自己付的金額。|property/liability
+重置成本|重新蓋一間同樣房子的費用，不含土地。|property/fire
+不足額保險|保額低於標的價值，理賠可能按比例減少。|property/fire
+保證期間|年金在這段期間內，不論生死都會給付。|annuity/immediate
+累積期、給付期|遞延年金先累積、後領取的兩個階段。|annuity/deferred
+專設帳簿|投資型保單的投資資產，和保險公司自己的資產分開。|invest/how
+保險成本|投資型保單每月扣的保障費用，隨年齡增加。|invest/vul
+前置費用|繳保費時先扣掉的費用。|invest/fees
+類全委|委託投信代為操作的投資型保單帳戶。|invest/discretionary
+撥回|從投資帳戶提出一部分給保戶，可能來自本金。|invest/discretionary
+避險成本|鎖住匯率要付的錢，約等於兩國短期利差。|insurer/hedge
+換匯（CS）|先交換兩種貨幣，約好日後以固定匯率換回。|insurer/hedge
+NDF|無本金交割遠期外匯，只結算匯率差額。|insurer/hedge
+外匯價格變動準備金|壽險公司用來吸收匯率損益的準備。|insurer/fxrule
+IFRS 17|保險合約的國際會計準則，台灣 2026 年起適用。|insurer/ifrs17
+合約服務邊際（CSM）|保單未來預期、還沒認列的利潤。|insurer/ifrs17
+資本適足率|自有資本除以風險資本，新制 100% 以上為適足。|insurer/solvency
+TW-ICS|台灣 2026 年起的新一代清償能力制度。|insurer/solvency
+存續期間|價格對利率變動的敏感程度。|insurer/rates
+安定基金|保險公司經營失敗時，協助承接或在限額內墊付的基金。|insurer/fail
