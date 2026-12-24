@@ -158,3 +158,7 @@ security | 證券 | security | 代表某種財產權利、可以買賣轉讓的�
 option | 選擇權 | option | 有權利但沒有義務，在約定期間以約定價格買進或賣出標的的契約。 | 期權
 write-down | 減記 | write-down | 把債券的本金降低，嚴重時降為零。投資人喪失被減記的部分。 | 註銷
 restructuring | 重整 | restructuring; reorganization | 發行人無法照原條款還款時，重新安排債務與資本的過程。 | 債務重整
+wal | 加權平均年限 | weighted average life (WAL) | 每一筆還本的時間，以還本金額加權平均後的年數。分期還本的債券，這個數字比到期年限短。 | WAL
+pool-factor | 本金因子 | factor | 剩餘本金占原始面額的比例。1 代表尚未還本，0.4 代表還剩四成。 | 因子
+step-up | 票息遞增 | step-up coupon | 票面利率依事先約定的時間表或事件調高的設計。 | 階梯式票息
+stub | 零頭票息期 | stub period; odd coupon | 長度和正常票息期不同的付息期間，常出現在第一期。 | -

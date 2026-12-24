@@ -54,7 +54,7 @@ me = 2_000_000; pay = me*px/100; semi = me*cpn/2; tot = semi*20
 3. **付多少利息、何時付**：[[票息]]。
 4. **何時還本**：[[到期日]]。
 
-這四個零件會在[[ch:bond-anatomy|下一章]]逐一拆開。
+後三項會在[[ch:bond-anatomy|下一章]]拆成可以計算的零件，「誰借錢」留到[[ch:seniority-covenants]]。
 :::
 
 ### 債券、貸款、股票差在哪裡
