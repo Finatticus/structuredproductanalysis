@@ -74,6 +74,23 @@ def main():
     # 頁尾日期
     s, c = re.subn(r"資料截至台北時間 \d{4}-\d{2}-\d{2} \d{2}:\d{2}", f"資料截至台北時間 {ds} {cut}", s)
     n["foot"] = c
+    # AI 主觀機率（2026-12-24 起不寫，RULES.md 4.3）：刪機率條與表格最後的機率欄，換頁尾
+    s, c = re.subn(r'\n?[ \t]*<div class="prob">.*?</div>', "", s)
+    n["刪機率條"] = c
+
+    def drop(m):
+        t = m.group(0)
+        head = re.search(r"<thead>.*?</thead>", t, flags=re.S)
+        ths = re.findall(r"<th[^>]*>.*?</th>", head.group(0), flags=re.S) if head else []
+        if not ths or "機率" not in ths[-1]:
+            return t
+        n["刪機率欄"] = n.get("刪機率欄", 0) + 1
+        t = re.sub(r"<th[^>]*>(?:(?!</?th).)*</th>(\s*</tr>)", r"\1", t, flags=re.S)
+        return re.sub(r"<td[^>]*>(?:(?!</?td).)*</td>(\s*</tr>)", r"\1", t, flags=re.S)
+
+    s = re.sub(r"<table.*?</table>", drop, s, flags=re.S)
+    s = s.replace("立場與機率為主觀判斷，", "立場為 AI 的主觀判斷，")
+    old = [i for i, l in enumerate(s.split("\n"), 1) if re.search(r"主觀機率|（主觀|，主觀）|情境再?[上下]調|最高機率|加總 100", l)]
     # 語音導讀按鈕：範本的按鈕連到舊音檔，一律拿掉（podcast.py make 會加今天的）
     s, c = re.subn(r'[ \t]*(?:<button class="mbtn pod-btn".*?</button>|<script src="\.\./assets/podcast\.js"></script>)\n', "", s)
     n["拿掉舊語音按鈕"] = c
@@ -81,6 +98,8 @@ def main():
         f.write(s)
     print(f"已建立 {out}（範本：{tpl}，範本日期 {od}）")
     print("自動換好：" + "、".join(f"{k} {v} 處" for k, v in n.items()))
+    if old:
+        print(f"舊範本還有 {len(old)} 行 AI 主觀機率的寫法，改寫時要刪掉（RULES.md 4.3）：第 {'、'.join(map(str, old))} 行")
     print(f"全文【待填】【待確認】共 {s.count('【待')} 處；內文還是 {od} 的內容，要逐段改寫。發布前：")
     print(f"  python daily/tools/residue.py {out.replace(os.sep, '/')} {tpl.replace(os.sep, '/')}")
     print(f"  grep -c '【待' {out.replace(os.sep, '/')}    # 必須是 0")
