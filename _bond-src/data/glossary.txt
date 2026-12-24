@@ -232,3 +232,6 @@ principal-risk | 本金風險 | principal risk | 已經付款卻拿不到證券�
 replacement-cost-risk | 重置成本風險 | replacement cost risk | 對手在交割前倒閉，必須用新的市價重新買進或賣出的風險。 | -
 composite-price | 綜合報價 | composite price | 資料商把多家造市商的報價整理成一個參考值，沒有任何一家承諾照這個價格成交。 | -
 evaluated-price | 估價 | evaluated price | 估價公司根據相近債券、成交與模型推算的價格，主要用於計算淨值與部位評價。 | -
+term-sheet | 定價單 | pricing term sheet | 新債定價當天發出的一兩頁摘要，列出金額、利率、價格、評等與交割日。 | -
+basket | 例外額度 | basket | 契約限制條款裡允許發行人在一定金額內不受限制的例外。 | -
+change-of-control | 控制權變動 | change of control | 公司被其他人取得過半表決權等情況；契約可約定此時投資人能要求買回債券。 | -
