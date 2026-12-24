@@ -21,5 +21,9 @@ F.ytm=function(P,c,T,q,red){q=q||2;return F.solve(function(y){return F.pv(c,y,T,
 F.move=function(c,y0,T,h,parts,q){var p0=F.pv(c,y0,T,q),T1=T-h,pt=T1>1e-6?F.pv(c,y0,T1,q):100,s=parts.reduce(function(a,b){return a+b},0),p1=T1>1e-6?F.pv(c,y0+s,T1,q):100,k=T1<=1e-6?0:Math.abs(s)>1e-7?(p1-pt)/s:(F.pv(c,y0+1e-6,T1,q)-F.pv(c,y0-1e-6,T1,q))/2e-6;return{p0:p0,pt:pt,p1:p1,coupon:100*c*h,roll:pt-p0,parts:parts.map(function(x){return x*k}),y1:y0+s,total:p1-p0+100*c*h}};
 F.breakeven=function(c,y,T,h,q){var p0=F.pv(c,y,T,q);return F.solve(function(d){return F.pv(c,y+d,T-h,q)-p0+100*c*h},-.5,5)};
 F.fit=function(pts,x){var m=pts.length;if(!m)return null;var ts=pts.map(function(p){return p[0]}),lo=Math.min.apply(0,ts),hi=Math.max.apply(0,ts),my=pts.reduce(function(a,p){return a+p[1]},0)/m,mx=ts.reduce(function(a,b){return a+b},0)/m,b=0;if(m>=2&&hi-lo>=1){var a=0,d=0;pts.forEach(function(p){a+=(p[0]-mx)*(p[1]-my);d+=(p[0]-mx)*(p[0]-mx)});b=a/d}var f=function(t){return my+b*(Math.min(hi,Math.max(lo,t))-mx)},r=pts.map(function(p){return p[1]-f(p[0])}),sd=m>2?Math.sqrt(r.reduce(function(a,b){return a+b*b},0)/(m-(hi-lo>=1?2:1))):0;return{at:f(x),f:f,lo:lo,hi:hi,sd:sd,slope:b,res:r}};
+/* 證券代碼檢查碼 */
+var CS="0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ*@#";
+F.isinDigit=function(b){var d=b.split("").map(function(c){return CS.indexOf(c)}).join("").split("").reverse(),s=0;d.forEach(function(x,i){x=+x;if(i%2===0)x*=2;s+=Math.floor(x/10)+x%10});return(10-s%10)%10};
+F.cusipDigit=function(b){var s=0;b.split("").forEach(function(c,i){var v=CS.indexOf(c)*(1+i%2);s+=Math.floor(v/10)+v%10});return(10-s%10)%10};
 g.BondFin=F;if(typeof module!=="undefined")module.exports=F;
 })(typeof window!=="undefined"?window:globalThis);

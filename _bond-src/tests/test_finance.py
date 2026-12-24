@@ -79,6 +79,13 @@ class T(unittest.TestCase):
         F=cip_forward(32,.015,.05,90); s.assertLess(F,32); s.eq(implied_dom_rate(32,F,.05,90),.015,9)
     def test_stats(s):
         r=ols([1,2,3,4],[3,5,7,9]); s.eq(r["b"],2); s.eq(r["a"],1); s.eq(norm_inv(.99),2.326348,5); s.eq(es_normal(1,.975),2.3378,3)
+    def test_ids(s):
+        # 公開文件上的真實代碼
+        for x in ["US02079KAY38","XS3224609373","US55302TAD72","XS1577965004","USU3455LAC82","US346232AF83"]: s.assertTrue(isin_ok(x),x)
+        for x in ["02079KAY3","55302TAD7","U3455LAC8","346232AF8","02079KBD8"]: s.assertTrue(cusip_ok(x),x)
+        s.assertFalse(isin_ok("US02079KAY39")); s.assertFalse(isin_ok("US02709KAY38"))
+        # ISIN 檢查碼抓不到這個對調，內含的 CUSIP 檢查碼抓得到
+        s.assertTrue(isin_ok("US02079AKY38")); s.assertFalse(cusip_ok("02079AKY3"))
 class Text(unittest.TestCase):
     def test_math_lt(s):
         import build

@@ -51,4 +51,9 @@ TOOLS = {
   example="持有 1,000 萬美元、7 年期、票面 5.5% 的公司債一個月：公債殖利率升 25 個基點，利差縮 10 個基點，台幣升值 1%。",
   assume=["殖利率等於公債殖利率加利差。","匯率損益以未避險部位計算，折成台幣。"],
   limits=["不同的拆解順序會得到略為不同的結果，差異會落在殘差。","未計入融資與避險部位。"], ch=["pnl-attribution","carry-rolldown","code-attribution"]),
+"id-check": dict(title="證券代碼檢查器", lead="輸入 ISIN 或 CUSIP，檢查有沒有打錯，並拆開每一段的意思。",
+  how=["先點上面的例子，看美元債、歐元債與 Reg S 債券的代碼差在哪裡。","把任何一碼改掉，看檢查碼能不能抓到。","貼上你自己的代碼。輸入的內容只在你的瀏覽器裡計算，不會送出去。"],
+  example="US02079KAY38 是 Alphabet 2025 年 11 月發行的一檔美元債。中間九碼 02079KAY3 就是它的 CUSIP，兩個代碼各有自己的檢查碼。",
+  assume=["ISIN 依 ISO 6166：12 碼，字母換成 10 到 35，由右往左隔位乘 2。","CUSIP 依官方的檢查碼算法：9 碼，偶數位乘 2。"],
+  limits=["只檢查格式與檢查碼，不查證券是否存在。","部分錯誤查不出來，例如 ISIN 裡相鄰的 0 和 9 對調。","不認得共同代碼、SEDOL、WKN 等其他代碼。"], ch=["identifiers-custody","cross-border-issuance","read-quote-screen"]),
 }

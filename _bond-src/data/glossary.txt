@@ -275,3 +275,6 @@ local-currency-bond | 本地貨幣債 | local-currency bond | 用發行國自己
 gbi-em | GBI-EM 指數 | Government Bond Index–Emerging Markets (GBI-EM) | 摩根大通編製的新興市場本地貨幣政府公債指數，是許多本地債基金的比較基準。 | GBI-EM
 embi | EMBI 指數 | Emerging Markets Bond Index (EMBI) | 摩根大通編製的新興市場外幣主權債指數，以美元計價的債券為主。 | EMBI
 ndf | 無本金交割遠期 | non-deliverable forward (NDF) | 到期時不交換兩種貨幣的本金，只用美元結清約定匯率和實際匯率差額的遠期合約。常用在外國人不能自由換匯的貨幣。 | NDF
+eurobond | 歐洲債券 | Eurobond | 在計價貨幣的母國以外發行、賣給各國投資人的債券。和歐洲、歐元沒有必然關係。 | 
+global-bond | 全球債券 | global bond | 同一檔債同時在幾個市場發行，各地都能交割，而且可以互相流通。 | 
+qib | 合格機構買家 | qualified institutional buyer, QIB | 美國 144A 規則允許買進未註冊證券的大型機構，一般機構的門檻是擁有並自行決定投資至少 1 億美元的證券。 | QIB
