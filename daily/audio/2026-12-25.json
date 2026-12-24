@@ -1,0 +1,46 @@
+{
+ "voice": "zh-TW-HsiaoChenNeural",
+ "duration": 628.16,
+ "chapters": [
+  {
+   "title": "開場與今天重點",
+   "start": 0.0
+  },
+  {
+   "title": "晶片法案倒數",
+   "start": 61.61
+  },
+  {
+   "title": "波斯灣的油輪",
+   "start": 167.17
+  },
+  {
+   "title": "日銀與日圓",
+   "start": 236.63
+  },
+  {
+   "title": "台股",
+   "start": 287.25
+  },
+  {
+   "title": "美股",
+   "start": 378.67
+  },
+  {
+   "title": "其他市場",
+   "start": 438.72
+  },
+  {
+   "title": "總經",
+   "start": 463.8
+  },
+  {
+   "title": "其他新聞",
+   "start": 519.03
+  },
+  {
+   "title": "行事曆與收尾",
+   "start": 571.38
+  }
+ ]
+}
