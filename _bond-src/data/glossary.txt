@@ -49,7 +49,7 @@ senior | 優先順位 | senior | 在受償次序中排在次順位債務之前�
 subordinated | 次順位 | subordinated; junior | 在受償次序中排在優先順位債務之後，因此通常要求較高的殖利率。 | 次順位債;次順位債券
 secured | 有擔保 | secured | 以特定資產作為抵押。違約時，債權人可優先從這些資產受償。 | 有擔保債;擔保債
 unsecured | 無擔保 | unsecured | 沒有特定資產抵押，只依靠發行人的整體還款能力。 | 無擔保債
-collateral | 擔保品 | collateral | 借款人提供、在違約時可供處分的資產。 | 抵押品
+collateral | 擔保品 | collateral | 借款人提供、在違約時可供處分的資產。 | 抵押品;擔保
 recovery-rate | 回收率 | recovery rate | 違約後，債權人最終能拿回的比例，通常以面額的百分比表示。 | -
 event-of-default | 違約事件 | event of default | 契約列舉、一旦發生就讓債權人可以採取行動的情況，例如逾期未付息。 | -
 cross-default | 交叉違約 | cross-default | 發行人在其他債務上違約時，也視為本債券違約的條款。 | -
@@ -162,3 +162,17 @@ wal | 加權平均年限 | weighted average life (WAL) | 每一筆還本的時�
 pool-factor | 本金因子 | factor | 剩餘本金占原始面額的比例。1 代表尚未還本，0.4 代表還剩四成。 | 因子
 step-up | 票息遞增 | step-up coupon | 票面利率依事先約定的時間表或事件調高的設計。 | 階梯式票息
 stub | 零頭票息期 | stub period; odd coupon | 長度和正常票息期不同的付息期間，常出現在第一期。 | -
+apr | 絕對優先順序 | absolute priority rule (APR) | 前一順位的債權人全額受償之前，後一順位不得分到任何東西的分配原則。 | 絕對優先原則
+structural-subordination | 結構性次順位 | structural subordination | 母公司的債權人只能分到子公司還完自己債務之後剩下的價值，因此實質上排在子公司債權人之後。 | -
+guarantee | 保證 | guarantee | 另一個主體承諾，在發行人付不出來時代為付款。 | 擔保人保證
+lgd | 違約損失率 | loss given default (LGD) | 違約後損失的比例，等於 1 減回收率。 | LGD
+pd | 違約機率 | probability of default (PD) | 在一定期間內發生違約的機率。 | PD
+restricted-subsidiary | 受限子公司 | restricted subsidiary | 受債務契約條款約束的子公司。被指定為「非受限」的子公司不受約束。 | 非受限子公司
+incurrence-covenant | 發生測試 | incurrence covenant | 只有在公司要做某個動作（例如增加負債）時才檢查的條款。 | -
+maintenance-covenant | 維持測試 | maintenance covenant | 定期檢查財務比率，不管公司有沒有採取行動的條款。 | -
+fulcrum | 關鍵券 | fulcrum security | 重整時價值剛好分到一部分、分不完的那一層債務，常會轉換成新公司的股權。 | -
+senior-unsecured | 優先無擔保 | senior unsecured | 沒有特定資產抵押、排在次順位債務之前的債務。大型公司債最常見的形式。 | 優先無擔保債;優先無擔保債券
+no-arbitrage | 無套利 | no-arbitrage | 市場上不存在「不用本錢、沒有風險就能賺錢」的機會。以此推得合理價格的方法，稱為無套利定價。 | 無套利原則
+chapter-11 | Chapter 11 | Chapter 11 reorganization | 美國破產法的重整程序。公司繼續營業，同時在法院監督下和債權人重新談債務。 | 第 11 章重整
+agency-problem | 代理問題 | agency problem | 做決定的人和承擔後果的人不是同一群，因此決定可能偏向前者。例如股東用債權人的錢冒險。 | -
+trade-claim | 一般無擔保債權人 | general unsecured creditors | 沒有擔保、也沒有約定次順位的債權人，例如供應商與房東。 | 一般債權人
