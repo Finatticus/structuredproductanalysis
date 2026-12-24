@@ -1,6 +1,6 @@
 # 進度
 
-完成 23 / 209 章。此檔由 build.py 依 data/status.json 自動產生。
+完成 24 / 209 章。此檔由 build.py 依 data/status.json 自動產生。
 
 ## 第 0 區　從零打底
 
@@ -34,7 +34,7 @@
 | 1.2 | 歐元區：一種貨幣，二十一個財政部 | market-euro | 完成 | 2026-12-24 |
 | 1.3 | 英國與日本：退休金與央行主導的市場 | market-uk-japan | 完成 | 2026-12-24 |
 | 1.4 | 中國：在岸、離岸與點心債 | market-china | 完成 | 2026-12-24 |
-| 1.5 | 新興市場：強勢貨幣與本地貨幣 | market-em | 未開始 |  |
+| 1.5 | 新興市場：強勢貨幣與本地貨幣 | market-em | 完成 | 2026-12-24 |
 | 1.6 | Eurobond、Yankee、Global bond 與 144A／Reg S | cross-border-issuance | 未開始 |  |
 | 1.7 | ISIN、CUSIP 與集保體系 | identifiers-custody | 未開始 |  |
 | 1.8 | 信用評等與評等機構 | rating-agencies | 未開始 |  |
