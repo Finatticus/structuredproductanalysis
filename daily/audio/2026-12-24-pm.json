@@ -1,0 +1,38 @@
+{
+ "voice": "zh-TW-HsiaoChenNeural",
+ "duration": 597.84,
+ "chapters": [
+  {
+   "title": "開場與今天重點",
+   "start": 0.0
+  },
+  {
+   "title": "台股盤勢",
+   "start": 55.64
+  },
+  {
+   "title": "籌碼",
+   "start": 144.46
+  },
+  {
+   "title": "觀點有沒有變",
+   "start": 202.57
+  },
+  {
+   "title": "台股個股：緯穎",
+   "start": 271.82
+  },
+  {
+   "title": "美股個股：亞馬遜",
+   "start": 373.46
+  },
+  {
+   "title": "其他市場與新聞",
+   "start": 450.55
+  },
+  {
+   "title": "接下來看什麼",
+   "start": 549.58
+  }
+ ]
+}
