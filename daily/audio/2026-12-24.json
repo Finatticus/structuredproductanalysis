@@ -1,6 +1,6 @@
 {
  "voice": "zh-TW-HsiaoChenNeural",
- "duration": 653.0,
+ "duration": 652.45,
  "chapters": [
   {
    "title": "開場與今天重點",
@@ -28,15 +28,15 @@
   },
   {
    "title": "其他市場與總經",
-   "start": 476.66
+   "start": 476.11
   },
   {
    "title": "其他新聞",
-   "start": 544.52
+   "start": 543.96
   },
   {
    "title": "行事曆與收尾",
-   "start": 587.05
+   "start": 586.5
   }
  ]
 }

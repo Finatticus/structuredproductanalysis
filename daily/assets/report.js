@@ -1,11 +1,5 @@
 /* 市場日報 共用腳本：主分頁／子分頁（可用網址 #id 直接開啟）、新聞篩選、上一篇／下一篇、首頁清單、隱藏區塊 */
 (function () {
-  var STANCE = {
-    bull: ['偏多', 'st-bull'], lbull: ['中性偏多', 'st-lbull'], neutral: ['中性', 'st-neutral'],
-    lbear: ['中性偏空', 'st-lbear'], bear: ['偏空', 'st-bear']
-  };
-  var MKTS = [['tw', '台灣'], ['us', '美國']];
-  function chip(k) { var s = STANCE[k] || STANCE.neutral; return '<span class="st ' + s[1] + '">' + s[0] + '</span>'; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function $all(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
 
@@ -223,18 +217,6 @@
   }
 
   // ---- 首頁 ----
-  function line(v) {
-    v = v || {};
-    var h = '';
-    MKTS.forEach(function (m) {
-      var x = v[m[0]]; if (!x) return;
-      h += '<div class="vline"><b>' + m[1] + '</b>' +
-        (x.s ? '<span>短 ' + chip(x.s) + '</span>' : '') +
-        (x.m ? '<span>中 ' + chip(x.m) + '</span>' : '') +
-        (x.l ? '<span>長 ' + chip(x.l) + '</span>' : '') + '</div>';
-    });
-    return h;
-  }
   function card(r, label, kind) {
     var tag = '<div class="hc-tag"><span class="hc-badge">' + label + '</span>' + (r ? '<span class="hc-date">' + esc(r.date.slice(5).replace('-', '/')) + '（' + esc(r.weekday) + '）</span><span class="hc-year">' + esc(r.date.slice(0, 4)) + '</span>' : '') + '</div>';
     if (!r) return '<div class="hcard ' + kind + '">' + tag + '<p class="muted">尚無報告。</p></div>';
@@ -244,20 +226,13 @@
     return '<div class="hcard ' + kind + '">' + tag +
       '<h2><a href="' + href + '">' + esc(r.headline) + '</a></h2>' +
       (keys ? '<ul class="keys-s">' + keys + '</ul>' : '') +
-      '<div class="vlines">' + line(r.views) + '</div>' +
       '<a class="cta" href="' + href + '">閱讀' + label + '</a></div>';
   }
   function list(arr) {
     if (!arr.length) return '<p class="muted small">尚無報告。</p>';
     return arr.map(function (x) {
-      var v = x.views || {}, tags = '';
-      var S = { bull: '偏多', lbull: '中性偏多', neutral: '中性', lbear: '中性偏空', bear: '偏空' };
-      var cls = { bull: 'up', lbull: 'up', neutral: 'flat', lbear: 'dn', bear: 'dn' };
-      function t(lbl, k) { return k ? '<span class="hs-i">' + lbl + '短期 <b class="' + cls[k] + '">' + S[k] + '</b></span>' : ''; }
-      if (v.tw) tags += t('台股', v.tw.s);
-      if (v.us) tags += t('美股', v.us.s);
       return '<a class="row-link" href="reports/' + x.id + '.html" title="' + esc(x.headline) + '"><span class="d">' + esc(x.date) + '<small>' + esc(x.weekday) + '</small></span>' +
-        '<span class="h"><span class="ht">' + esc(x.headline) + '</span><span class="hs">' + tags + '</span></span></a>';
+        '<span class="h"><span class="ht">' + esc(x.headline) + '</span></span></a>';
     }).join('');
   }
   function buildHome(reports) {

@@ -5,10 +5,11 @@
   python daily/tools/newreport.py am YYYY-MM-DD     # 早報：複製最近一份早報 → daily/reports/YYYY-MM-DD.html
   python daily/tools/newreport.py pm YYYY-MM-DD     # 午報：複製最近一份午報 → daily/reports/YYYY-MM-DD-pm.html
 
-自動處理：<title>、body 的 data-report、刊頭 kicker 的日期與英文星期、「資料截至台北時間 MM/DD（X）HH:MM」、頁尾日期。
+自動處理：<title>、body 的 data-report、刊頭 kicker 的日期與英文星期、「資料截至台北時間 MM/DD（X）HH:MM」、頁尾日期；
+刪掉舊範本的機率條、機率欄、觀點頁標題列的立場標籤與舊語音按鈕，並列出內文還有機率或立場寫法的行號。
 標成【待填】：<meta name="description">、刊頭標題 h1。
 標成【待確認】：刊頭其他資料日期（例如「美股：MM/DD 收盤」）、每個分頁標題列的 .asof。
-內文完全沒動：主筆照 RULES.md 5.9 改寫，發布前跑 residue.py 檢查殘留，並確認全文已經沒有「【待」。
+其他內文沒動：主筆照 RULES.md 5.9 改寫，發布前跑 residue.py 檢查殘留，並確認全文已經沒有「【待」。
 目標檔已存在就停止，不會覆寫。
 """
 import glob
@@ -89,17 +90,20 @@ def main():
         return re.sub(r"<td[^>]*>(?:(?!</?td).)*</td>(\s*</tr>)", r"\1", t, flags=re.S)
 
     s = re.sub(r"<table.*?</table>", drop, s, flags=re.S)
-    s = s.replace("立場與機率為主觀判斷，", "立場為 AI 的主觀判斷，")
-    old = [i for i, l in enumerate(s.split("\n"), 1) if re.search(r"主觀機率|（主觀|，主觀）|情境再?[上下]調|最高機率|加總 100", l)]
+    s = re.sub(r"立場(?:與機率)?為(?: AI 的)?主觀判斷，", "AI 判斷為主觀分析，", s)
+    # 立場標籤（同日起不寫）：標題列只留期間
+    s, c = re.subn(r'(<div class="vhead">(?:(?!</div>).)*?)(?:\s*<span class="(?:st [^"]*|tag)">[^<]*</span>)+(\s*</div>)', r"\1\2", s, flags=re.S)
+    n["標題列去立場"] = c
     # 語音導讀按鈕：範本的按鈕連到舊音檔，一律拿掉（podcast.py make 會加今天的）
     s, c = re.subn(r'[ \t]*(?:<button class="mbtn pod-btn".*?</button>|<script src="\.\./assets/podcast\.js"></script>)\n', "", s)
     n["拿掉舊語音按鈕"] = c
+    old = [i for i, l in enumerate(s.split("\n"), 1) if re.search(r"主觀機率|（主觀|，主觀）|情境再?[上下]調|最高機率|加總 100|class=.st |信心[：中低高]|中性偏|偏多|偏空|[回到為]中性|翻轉條件|短期立場|→ ?(?:<[^>]*>)* ?(?:中性|上修|下修)|[上下]修[回到為]", l)]
     with open(out, "w", encoding="utf-8", newline="\n") as f:
         f.write(s)
     print(f"已建立 {out}（範本：{tpl}，範本日期 {od}）")
     print("自動換好：" + "、".join(f"{k} {v} 處" for k, v in n.items()))
     if old:
-        print(f"舊範本還有 {len(old)} 行 AI 主觀機率的寫法，改寫時要刪掉（RULES.md 4.3）：第 {'、'.join(map(str, old))} 行")
+        print(f"舊範本還有 {len(old)} 行主觀機率或立場的寫法，改寫時要刪掉（RULES.md 4.3）：第 {'、'.join(map(str, old))} 行")
     print(f"全文【待填】【待確認】共 {s.count('【待')} 處；內文還是 {od} 的內容，要逐段改寫。發布前：")
     print(f"  python daily/tools/residue.py {out.replace(os.sep, '/')} {tpl.replace(os.sep, '/')}")
     print(f"  grep -c '【待' {out.replace(os.sep, '/')}    # 必須是 0")
