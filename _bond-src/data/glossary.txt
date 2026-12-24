@@ -186,3 +186,5 @@ realized-yield | 實現複利報酬 | realized compound yield | 把期間收到�
 reopening | 增額發行 | reopening | 發行人用相同的票面利率、到期日與代碼，再多賣一批既有的債券。 | -
 effective-interest | 有效利息法 | effective interest method | 用買進時的殖利率計算每期利息收入，再把它和實際票息的差額，逐期調整到帳面金額的會計方法。 | -
 amortized-cost | 攤銷後成本 | amortized cost | 從買進價格出發，逐期把溢價攤掉或把折價加回之後的帳面金額，到期時等於面額。 | -
+rebate-interest | 返還利息 | rebate interest | 除息期內交割時，賣方補給買方的利息，金額等於買方從交割日到付息日應得的部分。 | -
+trade-flat | 不計息交易 | trade flat | 價格是多少就付多少，不另外加計應計利息的交易方式，常見於違約債。 | -

@@ -64,3 +64,19 @@
   - 91282CRX1 以 5.03% 計：2026-12-24 淨 99.7632、應計 0.5387、全 100.3019；2027-05-14 淨 99.7754、應計 2.4862；2027-05-15 淨 99.7756、應計 0
   - 論文：Gottschalk 2018，A closed-form formula for pricing bonds between coupon payments（arXiv 1801.06028），比較 Treasury 與 Street 兩種算法
   - FINRA Rule 11620（2024-05-28 起版本，原文已讀，https://www.finra.org/rules-guidance/rulebooks/finra-rules/11620）：(a) 利息算到交易日後第一個營業日「不含」為止（T+1）；(b) 30/360；(c) "and interest" 交易若在 record date 與付息日之間交割，要扣掉整筆利息；(d)(e) "flat" 交易不另計利息，收益債原則上 flat；沒有直接寫「違約債一律 flat」，那部分要標市場慣例
+- 0.10 素材（2026-12-24 查）：
+  - ICMA 附錄 A5（2022-03，原文已讀）：非美元固定利率債慣用 ICMA Actual/Actual；期間天數 ÷（該付息期天數 × 每年期數）；長短期票息要把期間拆到各「決定期間」分別計算；除 HKD、RMB 債等例外，付息日遇假日只順延付款、利息不調整（unadjusted）
+  - FINRA 11620(b)：30/360，附日數表（2/23→3/3 算 10 天；5/15→6/6 算 21 天；1 日→31 日算 30 天）
+  - SOFR 與美元貨幣市場 ACT/360（ARRC 指南）；英國公債與美國公債 ACT/ACT（DMO 公式 1998-11-01 起）
+  - 可用函式：days_30360、days_30e360、yearfrac（30/360、30E/360、ACT/360、ACT/365）、accrued
+  - ISDA 1998-11「EMU and Market Conventions: Recent Developments」（https://www.isda.org/c_and_a/pdf/mktc1198.pdf，第 1～5 頁原文已讀）：
+    - 1997-07-16 多個業界協會發表聯合聲明，建議歐元債券用 Actual/actual、小數報價、TARGET 營業日；各國慣例不同「多半出於歷史，而不是市場上的理由」（轉述）
+    - 首批 11 個歐元國都打算把既有公債改成 actual/actual（當時是意向，不是事後結果）
+    - 三種 Actual/Actual：本金 10,000、10%、2003-11-01～2004-05-01 共 182 天：ISDA 法 497.72（61/365＋121/366）；ISMA 法 500.00（182/(182×2)）；AFB 法 497.27（182/366）
+    - 建議成交時寫明用哪一種
+    - 原文說 ISMA 法「也是美國公債的慣例」
+  - EFC 2020-01 市場慣例表（https://economic-financial-committee.europa.eu/system/files/2020-01/5%20-%20Market%20conventions.pdf）：歐元區國庫券 ACT/360、公債 ACT/ACT；多數國家每年付息，義大利與馬爾他半年付息。PDF 轉文字後列位錯開，引用個別國家前要看圖確認
+  - 本站函式驗算：FINRA 兩例相符（2/23→3/3＝10 天；5/15→6/6＝21 天）。30/360 與 30E/360 的差別：1/1→1/31 為 30 與 29 天
+  - 本站 days_30360 不含二月底特例；試算表的 basis 0 可能含，寫練習前要用實際規則核對，不可直接說兩者相同
+  - 搜尋摘要曾說美國公債用 30/360，與財政部、ISDA 原文不符，不採用
+  - EFC 表已看圖確認（資料為 2019 年各國回覆）：德、法、荷、西 公債 ACT/ACT 每年付息；義大利 ACT/ACT 半年付息；瑞典公債 30E/360；英國國庫券 ACT/365、公債 ACT/ACT 半年付息；斯洛維尼亞歐元公債 ACT/ACT 每年付息、美元公債 30/360 半年付息
