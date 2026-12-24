@@ -26,6 +26,7 @@
 <url><loc>https://finatticus.github.io/structuredproductanalysis/bond/ch/market-em/</loc></url>
 <url><loc>https://finatticus.github.io/structuredproductanalysis/bond/ch/cross-border-issuance/</loc></url>
 <url><loc>https://finatticus.github.io/structuredproductanalysis/bond/ch/identifiers-custody/</loc></url>
+<url><loc>https://finatticus.github.io/structuredproductanalysis/bond/ch/rating-agencies/</loc></url>
 <url><loc>https://finatticus.github.io/structuredproductanalysis/bond/factors/</loc></url>
 <url><loc>https://finatticus.github.io/structuredproductanalysis/bond/factors/rates/</loc></url>
 <url><loc>https://finatticus.github.io/structuredproductanalysis/bond/factors/credit/</loc></url>
@@ -76,5 +77,6 @@
 <url><loc>https://finatticus.github.io/structuredproductanalysis/bond/tools/ctd-basis/</loc></url>
 <url><loc>https://finatticus.github.io/structuredproductanalysis/bond/tools/pnl-attribution/</loc></url>
 <url><loc>https://finatticus.github.io/structuredproductanalysis/bond/tools/id-check/</loc></url>
+<url><loc>https://finatticus.github.io/structuredproductanalysis/bond/tools/rating-class/</loc></url>
 <url><loc>https://finatticus.github.io/structuredproductanalysis/bond/tools/</loc></url>
 </urlset>

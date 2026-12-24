@@ -20,6 +20,7 @@ for c,y,T,q in [(.05,.05096,7.66,2),(.0275,.066,25,2),(.0625,-.005,1.3,1),(.12,.
 V.append(["pv",[.075,.053,1,2,102],price_frac(.075,.053,1)+2/(1+.053/2)**2])
 V.append(["move.total",[.0625,.062,10,.5,[.005,.003,0,0]],price_frac(.0625,.07,9.5)-price_frac(.0625,.062,10)+3.125])
 for s in ["US02079KAY3","XS322460937","USU3455LAC8","US912828Z9","DE000BU2Z06"]: V.append(["isinDigit",[s],isin_digit(s)])
+for r in [[8,9,8],[10,9,9],[10,9,None],[None,12,None],[12,9,11],[10,8,7],[6,7,None]]: V.append(["indexRating",[r],index_rating(r)]); V.append(["averageRating",[r],average_rating(r)])
 for s in ["02079KAY","U3455LAC","55302TAD","A*@#1Z90"]: V.append(["cusipDigit",[s],cusip_digit(s)])
 json.dump(V, open(os.path.join(os.path.dirname(__file__),"vectors.json"),"w"))
 print(len(V))

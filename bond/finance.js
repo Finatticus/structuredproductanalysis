@@ -25,5 +25,7 @@ F.fit=function(pts,x){var m=pts.length;if(!m)return null;var ts=pts.map(function
 var CS="0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ*@#";
 F.isinDigit=function(b){var d=b.split("").map(function(c){return CS.indexOf(c)}).join("").split("").reverse(),s=0;d.forEach(function(x,i){x=+x;if(i%2===0)x*=2;s+=Math.floor(x/10)+x%10});return(10-s%10)%10};
 F.cusipDigit=function(b){var s=0;b.split("").forEach(function(c,i){var v=CS.indexOf(c)*(1+i%2);s+=Math.floor(v/10)+v%10});return(10-s%10)%10};
+F.averageRating=function(r){var v=r.filter(function(x){return x!=null});return v.length?Math.floor(v.reduce(function(a,b){return a+b},0)/v.length+.5):null};
+F.indexRating=function(r){var v=r.filter(function(x){return x!=null}).sort(function(a,b){return a-b});return v.length?v.length>1?v[1]:v[0]:null};
 g.BondFin=F;if(typeof module!=="undefined")module.exports=F;
 })(typeof window!=="undefined"?window:globalThis);

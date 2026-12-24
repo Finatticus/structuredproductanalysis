@@ -103,6 +103,33 @@ el.insertBefore(w,more);var q=w.querySelector("input"),B=w.querySelectorAll("but
 function draw(){var r=idcheck(q.value),d=w.querySelector(".tstat");w.querySelector(".verdict").textContent=r.v;d.hidden=!r.st.length;d.innerHTML=r.st.map(function(s){return"<div><dt>"+s[0]+"</dt><dd>"+esc(s[1])+(s[2]?"<small>"+s[2]+"</small>":"")+"</dd></div>"}).join("");
 w.querySelector(".chk").innerHTML=r.L.map(function(x){return'<li class="'+x[0]+'"><b>'+{ok:"沒問題",warn:"要注意",info:"說明"}[x[0]]+"</b><span>"+esc(x[1])+"</span></li>"}).join("");B.forEach(function(b){b.setAttribute("aria-pressed",b.dataset.c===q.value)})}
 q.addEventListener("input",draw);B.forEach(function(b){b.addEventListener("click",function(){q.value=b.dataset.c;draw()})});draw()}};
+/* 三家評等合成：選單輸入 */
+var SPR="AAA AA+ AA AA− A+ A A− BBB+ BBB BBB− BB+ BB BB− B+ B B− CCC+ CCC CCC− CC C".split(" "),MDR="Aaa Aa1 Aa2 Aa3 A1 A2 A3 Baa1 Baa2 Baa3 Ba1 Ba2 Ba3 B1 B2 B3 Caa1 Caa2 Caa3 Ca C".split(" "),
+PD=[[0,.34,.67],[0,.13,.37],[.02,.33,.83],[.02,.27,.59],[.04,.35,.83],[.05,.39,1.13],[.05,.42,1.07],[.09,.79,1.83],[.13,1.09,2.5],[.21,2.4,4.5],[.27,2.9,5.51],[.44,5.05,9.33],[.87,8.28,14.67],[1.83,12.88,19.62],[2.69,14.69,21.04],[5.16,22.03,27.9]],
+AG=["穆迪","標普","惠譽"],REX=[["甲骨文（2026 年 11 月）",8,9,8],["兩家在線上、一家在線下",10,9,9],["兩家評等，剛好分歧",10,9,-1],["戴爾（2026 年 6 月）",8,7,7],["只有一家評等",-1,10,-1]];
+function rclass(a,ice){var N=function(i){return SPR[i]+"／"+MDR[i]},f=function(x){return(ice?F.averageRating:F.indexRating)(x.map(function(i){return i<0?null:i}))},q=f(a),L=[],n=a.filter(function(i){return i>=0}).length;
+if(q===null)return{v:"三家都沒有評等，無法合成。",st:[],L:[["info","沒有任何公開評等的債券，多數以評等分類的指數不會收。"]]};
+var ig=q<10,d1=[],d2=[],gone=[],up=[];
+a.forEach(function(i,k){if(i<0)return;var t=function(v){var b=a.slice();b[k]=v;return f(b)},z;
+if(ig){if(t(Math.min(20,i+1))>9)d1.push(AG[k]);else if(t(Math.min(20,i+2))>9)d2.push(AG[k]);z=t(-1);if(z!==null&&z>9)gone.push(AG[k])}else if(i>0&&t(i-1)<10)up.push(AG[k])});
+L.push(["info",ice?(n===1?"只有一家評等，直接採用。":n+" 家評等換成數字後取平均，四捨五入。"):n===3?"三家都有評等，取中間那一個。":n===2?"只有兩家評等，取較低的那一個。":"只有一家評等，直接採用。"]);
+if(d1.length)L.push(["warn","只要"+(d1.length===3?"任何一家":d1.join("或"))+"單獨再降一級，就會掉到高收益。"]);
+if(d2.length)L.push(["warn",(d2.length===3?"任何一家":d2.join("或"))+"單獨一次降兩級，就會掉到高收益。標普歷史上每次降評平均是 1.7 級。"]);
+if(gone.length)L.push(["warn","如果"+gone.join("或")+"撤銷評等，剩下的合成後會變成高收益。"]);
+if(ig&&n===1)L.push(["warn","只有一家評等。它一撤銷，就完全沒有評等。"]);
+if(ig&&!d1.length&&!d2.length&&!gone.length&&n>1)L.push(q===9?["info",ice?"已經在投資等級最後一級。任何一家單獨降一到兩級都還在線上，再多就可能跨線。":"已經在投資等級最後一級，但要兩家以上變動，才會跨線。"]:["ok","任何一家單獨降一到兩級，或撤銷評等，都還是投資等級。"]);
+if(up.length)L.push(["info","只要"+up.join("或")+"單獨升一級，就會回到投資等級。"]);
+if(!ig&&a.some(function(i){return i>=0&&i<10}))L.push(["info","雖然有機構給投資等級，合成後仍然算高收益。"]);
+var st=[[ig?"離高收益":"離投資等級",ig?10-q:q-9,"級"]],d=PD[q]||(q<19?[26.12,46.53,50.43]:null);
+if(d){st.push(["1 年違約率",n1(d[0]),"%"],["5 年違約率",n1(d[1]),"%"],["10 年違約率",n1(d[2]),"%"]);L.push(["info","違約率是標普 1981 到 2024 年全球**發行人**評等的平均，不是這一檔債的預測，也不適合套用在次順位債。".replace(/\*\*/g,"")+(q>15?"CCC+ 以下合併計算。":q<7?"高評等的違約很少，相鄰等級的順序可能顛倒。":"")])}else L.push(["info","CC 與 C 代表違約已經很接近，或已經發生，標普沒有單獨列出這兩級的長期違約率。"]);
+return{v:"合成評等是 "+N(q)+"，屬於"+(ig?"投資等級":"高收益")+"。",st:st,L:L}}
+function n1(x){return x.toFixed(2)}
+T["rating-class"]={m:function(el,more){var w=document.createElement("div"),id="t"+Math.random().toString(36).slice(2,7),op=function(S){return'<option value="-1">沒有評等</option>'+S.map(function(x,i){return'<option value="'+i+'">'+x+"</option>"}).join("")};
+w.innerHTML='<div class="chips" role="group" aria-label="試試這些情況"><span>試試這些情況</span>'+REX.map(function(p,i){return'<button type="button" aria-pressed="false" data-i="'+i+'">'+p[0]+"</button>"}).join("")+'</div><div class="rsel">'+AG.map(function(x,k){return'<label for="'+id+k+'">'+x+'<select id="'+id+k+'">'+op(k?SPR:MDR)+"</select></label>"}).join("")+'<label for="'+id+'r">合成規則<select id="'+id+'r"><option value="0">彭博：取中間</option><option value="1">ICE：取平均</option></select></label></div><div class="tout"><p class="verdict" aria-live="polite"></p><dl class="tstat"></dl><ul class="chk"></ul></div>';
+el.insertBefore(w,more);var A4=w.querySelectorAll("select"),S=[A4[0],A4[1],A4[2]],R4=A4[3],B=w.querySelectorAll("button"),set=function(p){for(var k=0;k<3;k++)S[k].value=p[k+1]};
+function draw(){var a=[].map.call(S,function(s){return+s.value}),r=rclass(a,R4.value==='1'),d=w.querySelector(".tstat");w.querySelector(".verdict").textContent=r.v;d.hidden=!r.st.length;d.innerHTML=r.st.map(function(s){return"<div><dt>"+s[0]+"</dt><dd>"+s[1]+"<small>"+s[2]+"</small></dd></div>"}).join("");
+w.querySelector(".chk").innerHTML=r.L.map(function(x){return'<li class="'+x[0]+'"><b>'+{ok:"沒問題",warn:"要注意",info:"說明"}[x[0]]+"</b><span>"+x[1]+"</span></li>"}).join("");B.forEach(function(b){var p=REX[b.dataset.i];b.setAttribute("aria-pressed",a.every(function(x,k){return x===p[k+1]}))})}
+A4.forEach(function(s){s.addEventListener("change",draw)});B.forEach(function(b){b.addEventListener("click",function(){set(REX[b.dataset.i]);draw()})});set(REX[0]);draw()}};
 function mount(el){var d=T[el.dataset.tool];if(!d)return;if(d.m){d.m(el,el.querySelector(".tmore"));return}var id="t"+Math.random().toString(36).slice(2,7),more=el.querySelector(".tmore"),v={},w=document.createElement("div");
 w.innerHTML='<div class="tin">'+d.i.map(function(a){return'<label for="'+id+a[0]+'"><span class="row"><span>'+a[1]+'</span><span class="num"><input type="number" id="'+id+a[0]+'" data-k="'+a[0]+'" min="'+a[3]+'" max="'+a[4]+'" step="'+a[5]+'" value="'+a[6]+'"> '+a[2]+'</span></span><input type="range" aria-label="'+a[1]+'" data-k="'+a[0]+'" min="'+a[3]+'" max="'+a[4]+'" step="'+a[5]+'" value="'+a[6]+'"></label>'}).join("")+'</div><dl class="tstat" aria-live="polite"></dl><div class="tch"></div><div class="ttb"></div><p class="tnote"></p><button type="button" class="treset">回到預設範例</button>';
 el.insertBefore(w,more);var st=w.querySelector(".tstat"),ch=w.querySelector(".tch"),nt=w.querySelector(".tnote"),tb=w.querySelector(".ttb");d.i.forEach(function(a){v[a[0]]=a[6]});

@@ -285,3 +285,13 @@ sub-brokerage | 複委託 | sub-brokerage | 你委託本地證券商，證券商
 common-depositary | 共同存管機構 | common depositary | 替 Euroclear 和 Clearstream 兩家共同保管總憑證的銀行。 | -
 nominee | 代名人 | nominee | 名義上登記為持有人、實際上替別人持有證券的機構。 | -
 beneficial-owner | 實益持有人 | beneficial owner | 實際享有債券利息、本金並承擔風險的人，不一定是登記在名冊上的人。 | -
+rating-outlook | 評等展望 | rating outlook | 評等機構對未來一到兩年評等可能走向的看法，分成正向、穩定、負向等。 | -
+credit-watch | 觀察名單 | CreditWatch, rating review | 評等機構因特定事件或短期變化，宣布某個評等可能很快調整。 | 信用觀察
+split-rating | 評等分歧 | split rating | 同一檔債券，不同評等機構給了不同的等級。 | 分歧評等
+rating-transition | 評等移轉 | rating transition, rating migration | 發行人的評等在一段期間內升級、降級、不變或撤銷的情形。 | 信用轉移;評等變動
+cumulative-default-rate | 累積違約率 | cumulative default rate | 從某一年初開始，若干年內曾經違約的比例。 | -
+issuer-pays | 發行人付費 | issuer-pays model | 由被評等的公司付錢給評等機構的收費方式。 | -
+mv-weighted | 市值加權 | market value weighted | 依每檔證券的市值決定權重，市值越大占比越高。 | -
+determination-date | 指數決定日 | determination date | 指數公司確認下個月成分的日子，之後的評等變動或新債不再影響下個月的名單。 | -
+index-extension | 存續期間拉長 | duration extension | 指數在月底換成分時，存續期間一次跳升的幅度。 | -
+sampling | 抽樣複製 | sampling replication | 只持有指數的一部分債券，讓主要風險特徵和指數接近的追蹤方法。 | -

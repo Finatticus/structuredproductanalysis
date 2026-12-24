@@ -9,3 +9,4 @@ from .credit import *
 from .options import *
 from .fx import *
 from .ids import *
+from .ratings import *

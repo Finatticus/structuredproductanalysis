@@ -79,6 +79,19 @@ class T(unittest.TestCase):
         F=cip_forward(32,.015,.05,90); s.assertLess(F,32); s.eq(implied_dom_rate(32,F,.05,90),.015,9)
     def test_stats(s):
         r=ols([1,2,3,4],[3,5,7,9]); s.eq(r["b"],2); s.eq(r["a"],1); s.eq(norm_inv(.99),2.326348,5); s.eq(es_normal(1,.975),2.3378,3)
+    def test_ratings(s):
+        # 彭博固定收益指數方法（2026-01-08）第 22 頁的三個例子
+        x = lambda m, p, f: index_rating([None if m is None else MDY_SCALE.index(m), None if p is None else SP_SCALE.index(p), None if f is None else SP_SCALE.index(f)])
+        s.assertEqual(SP_SCALE[x("Ba3", "BBB−", "BB")], "BB")
+        s.assertEqual(SP_SCALE[x("Ba1", "BBB", "BBB+")], "BBB")
+        s.assertEqual(MDY_SCALE[x("A3", "BBB+", None)], "Baa1")
+        s.assertIsNone(index_rating([None, None, None]))
+        s.assertEqual(len(SP_SCALE), len(MDY_SCALE))
+        # ICE 方法文件（2025-04-30）第 45 頁的兩個例子
+        s.assertEqual(average_rating([10, 8, 9]), 9); s.assertEqual(average_rating([10, 9, 10]), 10); s.assertEqual(average_rating([9, 9, 12]), 10)
+        h = conditional_default([.1, .19]); s.assertAlmostEqual(h[0], .1); s.assertAlmostEqual(h[1], .1)
+        s.assertAlmostEqual(migration_loss([.1, .8, .1], [.01, .02, .04], 1, 5), .1*5*.01 - .1*5*.02)
+
     def test_ids(s):
         # 公開文件上的真實代碼
         for x in ["US02079KAY38","XS3224609373","US55302TAD72","XS1577965004","USU3455LAC82","US346232AF83"]: s.assertTrue(isin_ok(x),x)
