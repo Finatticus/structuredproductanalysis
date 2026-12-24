@@ -20,5 +20,6 @@
  "read-prospectus": {"state": "done", "date": "2026-12-24"},
  "market-us": {"state": "done", "date": "2026-12-24"},
  "market-euro": {"state": "done", "date": "2026-12-24"},
- "market-uk-japan": {"state": "done", "date": "2026-12-24"}
+ "market-uk-japan": {"state": "done", "date": "2026-12-24"},
+ "market-china": {"state": "done", "date": "2026-12-24"}
 }

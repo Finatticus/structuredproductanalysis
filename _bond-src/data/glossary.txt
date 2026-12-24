@@ -256,3 +256,15 @@ ldi | 負債驅動投資 | liability-driven investment (LDI) | 讓資產的價�
 ycc | 殖利率曲線控制 | yield curve control (YCC) | 央行直接設定某個年期的殖利率目標，並願意買進債券來守住它。 | YCC
 rpi | 零售物價指數 | Retail Prices Index (RPI) | 英國較舊的物價指數，英國通膨連結公債依它調整。 | RPI
 term-premium | 期限溢酬 | term premium | 投資人因為持有長天期債券、承擔利率風險，而多要求的報酬；無法直接看到，只能用模型估計。 | 期限溢價
+cnh | 離岸人民幣 | offshore renminbi (CNH) | 在中國大陸以外交易與交割的人民幣，價格和利率可能和在岸的 CNY 不同。 | CNH
+cny | 在岸人民幣 | onshore renminbi (CNY) | 在中國大陸境內交易與交割的人民幣。 | CNY
+dim-sum | 點心債 | dim sum bond | 在中國大陸以外（多半在香港）發行的人民幣債券。 | 
+panda-bond | 熊貓債 | panda bond | 境外機構到中國大陸境內發行的人民幣債券。 | 
+bond-connect | 債券通 | Bond Connect | 連接香港與中國大陸債券市場的交易與結算管道；北向是境外投資人買大陸債券，南向是大陸投資人買香港託管的債券。 | 北向通;南向通
+policy-bank-bond | 政策性金融債 | policy bank bond | 中國三家政策性銀行（國家開發、進出口、農業發展）發行的債券，由國家擁有，但契約上沒有明文擔保。 | 政金債;國開債
+lgfv | 地方政府融資平台 | local government financing vehicle (LGFV) | 地方政府出資設立、替基礎建設借錢的公司；它的債在法律上不等於地方政府的債。 | 城投
+keepwell | 維好協議 | keepwell deed | 母公司承諾讓子公司維持償債能力的契約；它不是保證，債權人不能直接當成母公司欠自己的錢。 | keepwell
+implied-tax-rate | 隱含稅率 | implied tax rate | 由免稅債與應稅債的殖利率差距反推出來的稅率，代表決定價格的投資人大約適用多少稅。 | 
+ncd | 同業存單 | negotiable certificate of deposit (NCD) | 銀行在市場上發行、可以買賣的定期存款憑證，期限多在一年以內。 | 
+interbank-bond-market | 銀行間債券市場 | interbank bond market | 中國以銀行、保險、基金等機構為主的債券市場，一對一議價成交，是中國債券交易的主要場所。 | 銀行間市場
+implied-rating | 市場隱含評級 | market-implied rating | 從債券的市場價格與公開資訊反推出來的評級，會比評等公司的評等變動得更快。 | 隱含評級
