@@ -278,3 +278,10 @@ ndf | 無本金交割遠期 | non-deliverable forward (NDF) | 到期時不交換
 eurobond | 歐洲債券 | Eurobond | 在計價貨幣的母國以外發行、賣給各國投資人的債券。和歐洲、歐元沒有必然關係。 | 
 global-bond | 全球債券 | global bond | 同一檔債同時在幾個市場發行，各地都能交割，而且可以互相流通。 | 
 qib | 合格機構買家 | qualified institutional buyer, QIB | 美國 144A 規則允許買進未註冊證券的大型機構，一般機構的門檻是擁有並自行決定投資至少 1 億美元的證券。 | QIB
+common-code | 共同代碼 | Common Code | Euroclear 與 Clearstream 共用的 9 位數字證券代碼，也是 XS 開頭 ISIN 的中間九碼。 | -
+lei | LEI | Legal Entity Identifier | 法人識別碼，20 碼，用來辨認公司或機構，不是某一檔證券。 | 法人識別碼
+corporate-action | 公司行動 | corporate action | 發行人做出、需要持有人知道或回應的事，例如收購、提前贖回、交換和表決。 | -
+sub-brokerage | 複委託 | sub-brokerage | 你委託本地證券商，證券商再委託國外證券商，替你買賣外國有價證券。 | -
+common-depositary | 共同存管機構 | common depositary | 替 Euroclear 和 Clearstream 兩家共同保管總憑證的銀行。 | -
+nominee | 代名人 | nominee | 名義上登記為持有人、實際上替別人持有證券的機構。 | -
+beneficial-owner | 實益持有人 | beneficial owner | 實際享有債券利息、本金並承擔風險的人，不一定是登記在名冊上的人。 | -

@@ -72,28 +72,30 @@ var T={
 /* 代碼檢查器：文字輸入，不用滑桿 */
 var CC={US:"美國",CA:"加拿大",GB:"英國",DE:"德國",FR:"法國",IT:"義大利",ES:"西班牙",NL:"荷蘭",BE:"比利時",AT:"奧地利",CH:"瑞士",LU:"盧森堡",IE:"愛爾蘭",SE:"瑞典",NO:"挪威",DK:"丹麥",FI:"芬蘭",JP:"日本",TW:"台灣",HK:"香港",CN:"中國",KR:"南韓",SG:"新加坡",AU:"澳洲",NZ:"紐西蘭",IN:"印度",ID:"印尼",MX:"墨西哥",BR:"巴西",ZA:"南非",KY:"開曼群島",BM:"百慕達",VG:"英屬維京群島",EU:"歐盟"};
 var IDS=[["Alphabet 美元債","US02079KAY38"],["Alphabet 歐元債","XS3224609373"],["Reg S，放在美國","USU3455LAC82"],["只有 CUSIP","55302TAD7"],["打錯一碼","US02079KAV38"],["把 0 打成 O","US02O79KAY38"],["兩個字母對調","US02079AKY38"]];
-function idcheck(raw){var s=raw.toUpperCase().replace(/[\s\-]/g,""),L=[],st=[],v,ok=function(x){return x.length===12?/^[A-Z]{2}[A-Z0-9]{9}\d$/.test(x)&&F.isinDigit(x.slice(0,11))===+x[11]:/^[A-Z0-9*@#]{8}\d$/.test(x)&&F.cusipDigit(x.slice(0,8))===+x[8]};
+function idcheck(raw){var s=raw.normalize("NFKC").toUpperCase().replace(/[\s\-\u200b-\u200f\u2060\ufeff]/g,""),L=[],st=[],v,ok=function(x){return x.length===12?/^[A-Z]{2}[A-Z0-9]{9}\d$/.test(x)&&F.isinDigit(x.slice(0,11))===+x[11]:/^[A-Z0-9*@#]{8}\d$/.test(x)&&F.cusipDigit(x.slice(0,8))===+x[8]};
 if(!s)return{v:"請輸入代碼。",st:st,L:L};
-if(s.length!==12&&s.length!==9)return{v:"這是 "+s.length+" 碼。ISIN 應該是 12 碼，CUSIP 應該是 9 碼。",st:st,L:[["info","如果是 8 或 9 位的純數字，也可能是歐洲集保用的共同代碼（Common Code）。它不是 ISIN。"]]};
+if(s.length!==12&&s.length!==9)return{v:"這是 "+s.length+" 碼。ISIN 應該是 12 碼，CUSIP 應該是 9 碼。",st:st,L:s.length!==8?[]:/^\d+$/.test(s)?[["info","8 位純數字可能是歐洲集保用的共同代碼（Common Code），前面補 0 就是九碼。它不是 ISIN。"]]:[["info","少了一碼。有些系統顯示 CUSIP 時會省略最後的檢查碼。"]]};
 var I=s.length===12,good=ok(s),cu;
 if(I&&!/^[A-Z]{2}/.test(s))return{v:"ISIN 的前兩碼一定是英文字母。",st:st,L:L};
 if(!/\d$/.test(s))return{v:"最後一碼是檢查碼，一定是數字。",st:st,L:L};
 if(!(I?/^[A-Z0-9]+$/:/^[A-Z0-9*@#]+$/).test(s))return{v:"含有不該出現的符號，請檢查。",st:st,L:L};
 var want=I?F.isinDigit(s.slice(0,11)):F.cusipDigit(s.slice(0,8));
+var num=!I&&/^\d+$/.test(s);
+if(num&&!good)return{v:"如果這是 CUSIP，檢查碼不對；如果是共同代碼，這裡無法檢查。",st:[["CUSIP 檢查碼",s[8],"應為 "+want]],L:[["info","9 位純數字有兩種可能：美國的 CUSIP，或歐洲集保用的共同代碼（Common Code）。共同代碼不用 CUSIP 的規則。"],["warn","請回到定價單，看它標的是 CUSIP 還是 Common Code。不要自己把共同代碼換成 ISIN：放在歐洲的批次，ISIN 才會是 XS 開頭；放在美國集保的批次也可能有共同代碼，ISIN 卻是 US 開頭。"]]};
 v=good?"檢查碼正確，格式像一個"+(I?" ISIN。":" CUSIP。"):"檢查碼不對，這個代碼至少有一個地方錯了。";
 if(I){var cc=s.slice(0,2);st=[["開頭兩碼",cc,CC[cc]||(cc==="XS"?"國際證券":"")],["中間九碼",s.slice(2,11),""],["檢查碼",s[11],good?"":"應為 "+want]];
 if(cc==="US"||cc==="CA")cu=s.slice(2,11);if(good){
 if(cc==="XS")L.push(["info","XS 由 Euroclear 和 Clearstream 編配，代表這一批放在它們共同的存管機構。它不表示發行人在歐洲，也不表示用歐元計價。"]);
 else if(cu&&F.cusipDigit(cu.slice(0,8))===+cu[8])L.push(["ok","中間九碼本身就是一個 CUSIP："+cu+"，它的檢查碼也正確。"]);
 else if(cu){v="ISIN 的檢查碼通過，但裡面的 CUSIP 檢查碼不對。這個代碼很可能打錯了。";L.push(["warn","美國和加拿大的 ISIN，中間九碼就是 CUSIP，有自己的檢查碼。"+cu+" 的最後一碼應該是 "+F.cusipDigit(cu.slice(0,8))+"，不是 "+cu[8]+"。兩道檢查只過一道，請回到定價單重抄。"]);return{v:v,st:st,L:L}}
-else L.push(["info","中間九碼是當地的證券代碼。長度不到九碼時，前面會補 0。"])}}
-else{cu=s;st=[["發行人",s.slice(0,6),""],["哪一檔",s.slice(6,8),""],["檢查碼",s[8],good?"":"應為 "+want]];if(good)L.push(["info",/^\d/.test(s)?"換成 ISIN：美國證券是 US"+s+F.isinDigit("US"+s)+"。加拿大證券則以 CA 開頭，檢查碼也會不同。":"這是國際版的 CUSIP，轉成 ISIN 時開頭兩碼不一定是 US，請查說明書。"]);else if(/^\d+$/.test(s))L.push(["info","9 位純數字也可能是歐洲集保用的共同代碼（Common Code），那就不能用 CUSIP 的規則檢查。"])}
+else L.push(["info","中間九碼是當地的證券代碼。長度不到九碼時，前面會補 0。"]);if(cc!=="US"&&cc!=="CA"&&cc!=="XS"&&/^[A-Z][A-Z0-9]{7}\d$/.test(s.slice(2,11))&&F.cusipDigit(s.slice(2,10))===+s[10])L.push(["ok","中間九碼也符合國際版 CUSIP（CINS）的檢查規則："+s.slice(2,11)+"。"])}}
+else{cu=s;st=[["發行人",s.slice(0,6),""],["哪一檔",s.slice(6,8),""],["檢查碼",s[8],good?"":"應為 "+want]];if(good)L.push(["info",/^\d/.test(s)?"換成 ISIN：美國證券是 US"+s+F.isinDigit("US"+s)+"。加拿大證券則以 CA 開頭，檢查碼也會不同。":"這是國際版的 CUSIP，轉成 ISIN 時開頭兩碼不一定是 US，請查說明書。"]);if(good&&num)L.push(["info","純數字的九碼，也可能是歐洲集保的共同代碼（Common Code），只是剛好符合 CUSIP 的規則。請看定價單標的是哪一種。"])}
 if(good&&cu&&/^[A-Z]/.test(cu)){L.push(["info","九碼的第一碼是字母 "+cu[0]+"，屬於國際版的 CUSIP（CINS）。"+(cu[0]==="U"?"U 代表美國發行人，常見於放在美國集保的 Reg S 債券。":"")])}
 if(good)L.push(["warn","檢查碼正確，只代表沒有常見的打字錯誤，不代表這檔證券存在，也不代表就是你要的那一檔。請再核對發行人、票面利率和到期日。"]);
 else{var c=[],add=function(x,w){if(x!==s&&ok(x)&&!c.some(function(q){return q[0]===x}))c.push([x,w])},o=I?2:0;
 add(s.slice(0,o)+s.slice(o).replace(/O/g,"0").replace(/I/g,"1"),"把字母 O、I 改成數字 0、1");
 for(var i=0;i<s.length-1;i++)add(s.slice(0,i)+s[i+1]+s[i]+s.slice(i+2),"第 "+(i+1)+" 和第 "+(i+2)+" 碼對調");
-c.slice(0,4).forEach(function(q){L.push(["info","會不會是 "+q[0]+"？（"+q[1]+"）"])});L.push(["warn","上面只是猜測。不要直接把檢查碼改成 "+want+"，錯的通常是前面某一碼，請回到定價單重抄。"]);if(!c.length)L[0][1]="不要直接把檢查碼改成 "+want+"。錯的通常是前面某一碼，請回到定價單重抄。"}
+c.slice(0,4).forEach(function(q){L.push(["info","會不會是 "+q[0]+"？（"+q[1]+"）"])});L.push(["warn",(c.length?"上面只是猜測。":"")+"不要直接把檢查碼改成 "+want+"，錯的通常是前面某一碼。請回到定價單重抄。"])}
 return{v:v,st:st,L:L}}
 T["id-check"]={m:function(el,more){var w=document.createElement("div"),id="t"+Math.random().toString(36).slice(2,7);
 w.innerHTML='<div class="chips" role="group" aria-label="試試這些代碼"><span>試試這些代碼</span>'+IDS.map(function(p){return'<button type="button" aria-pressed="false" data-c="'+p[1]+'">'+p[0]+"</button>"}).join("")+'</div><label class="idin" for="'+id+'">ISIN 或 CUSIP<input id="'+id+'" type="text" maxlength="20" autocomplete="off" autocapitalize="characters" spellcheck="false" value="'+IDS[0][1]+'"></label><div class="tout"><p class="verdict" aria-live="polite"></p><dl class="tstat"></dl><ul class="chk"></ul></div>';
