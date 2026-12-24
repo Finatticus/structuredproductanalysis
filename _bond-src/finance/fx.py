@@ -20,3 +20,7 @@ def unhedged_return(local_ret, S0, S1):
 def updated_nav(nav, dur, dy, fx):
     """把舊淨值更新到現在：dy 是殖利率變動、fx 是外幣對本幣漲跌（都用小數）。不計凸性與費用"""
     return nav * (1 - dur * dy) * (1 + fx)
+
+def net_access_yield(y, hold, entry, annual, exit_):
+    """扣掉管道費用後的年化報酬。假設殖利率不變、利息以同一殖利率再投資、每年複利一次"""
+    return (1 + y) * (1 - annual) * ((1 - exit_) / (1 + entry)) ** (1 / hold) - 1

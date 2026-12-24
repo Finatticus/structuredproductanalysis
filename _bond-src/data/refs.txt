@@ -483,3 +483,27 @@ cnyes-etf-2025 | 鉅亨網 2025 年 5 月債券 ETF | 〈台幣強升〉債券 E
 udn-etf-tax-2026 | 債券 ETF 證交稅停徵延長十年 | 債券 ETF 證交稅停徵延長十年 主動式債券 ETF 同步納入 | 經濟日報，王奐敏，2026 年 12 月 23 日 | https://money.udn.com/money/story/5618/9958276 | 網站 | 入門 | 市場結構 | 2026-12-24
 investmentnews-2020 | InvestmentNews 2020 年 3 月 | Fixed-income ETFs caught in bond market’s liquidity trap | InvestmentNews，2020 年 3 月 | https://www.investmentnews.com/mutual-funds/fixed-income-etfs-caught-in-bond-markets-liquidity-trap/190067 | 網站 | 入門 | 歷史案例 | 2026-12-24
 blackrock-inav | 貝萊德即時預估淨值說明 | iShares 安碩 ETF 即時預估淨值 | 貝萊德投信，每日更新 | https://www.blackrock.com/tw/ishares/inav | 網站 | 入門 | 市場結構 | 2026-12-24
+ltn-fx-2025 | 自由財經 2025 年 5 月 3 日匯市 | 路透：美元停損賣壓不斷 新台幣匯率測 30.5 元關卡 | 自由時報財經頻道，2025 年 5 月 3 日 | https://ec.ltn.com.tw/amp/article/breakingnews/5030815 | 網站 | 入門 | 歷史案例 | 2026-12-24
+tpex-etf-rule | 櫃買中心 ETF 買賣辦法 | 指數股票型基金及主動式交易所交易基金受益憑證買賣辦法（第 7 條漲跌幅、第 13 條申購後何時能賣；2025 年 9 月 30 日版本） | 證券櫃檯買賣中心，植根法律網收錄 | https://www.rootlaw.com.tw/LawArticle.aspx?LawID=A040390050032200-1140930 | 官方 | 專業 | 市場結構 | 2026-12-24
+fsc-order-2024 | 金管會 2024 年外國債券令 | 有關證券商受託買賣外國有價證券管理規則第 5 條第 1 項及第 6 條第 1 項規定之令（金管證券字第 1130353825 號） | 金融監督管理委員會，2024 年 10 月 1 日 | https://www.sfb.gov.tw/ch/home.jsp?id=88&parentpath=0%2C3&mcustomize=lawnews_view.jsp&dataserno=202410010001 | 官方 | 進階 | 市場結構 | 2026-12-24
+trust-rule | 信託業受託投資辦法 | 信託業營運範圍受益權轉讓限制風險揭露及行銷訂約管理辦法（民國 114 年 4 月 11 日修正） | 全國法規資料庫 | https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380204 | 官方 | 進階 | 市場結構 | 2026-12-24
+structured-rule | 境外結構型商品管理規則 | 境外結構型商品管理規則（第 3 條定義專業投資人） | 全國法規資料庫 | https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380212 | 官方 | 進階 | 市場結構 | 2026-12-24
+trust-act | 信託法 | 信託法（第 9 到 14 條，信託財產的獨立性） | 全國法規資料庫 | https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0020024 | 官方 | 進階 | 市場結構 | 2026-12-24
+fx-rule | 外匯收支或交易申報辦法 | 外匯收支或交易申報辦法（民國 111 年 12 月 26 日修正） | 全國法規資料庫 | https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0450009 | 官方 | 進階 | 市場結構 | 2026-12-24
+etax-amt | 國稅局：最低稅負制 | 國稅節稅手冊：綜合所得稅，拾壹、最低稅負制 | 財政部稅務入口網，2026 年 4 月 15 日更新 | https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-saving-manual/national/individual-income-tax/6xKrvGR | 官方 | 入門 | 市場結構 | 2026-12-24
+tpex-foreign | 櫃買中心外國債券專區 | 經登錄外國債券專區：重要聲明 | 證券櫃檯買賣中心 | https://www.tpex.org.tw/zh-tw/bond/issue/foreign.html | 官方 | 進階 | 市場結構 | 2026-12-24
+tpex-intl | 櫃買中心國際債券簡介 | 國際債券簡介 | 證券櫃檯買賣中心 | https://www.tpex.org.tw/zh-tw/bond/service/introduction/int-bond.html | 官方 | 入門 | 市場結構 | 2026-12-24
+fubon-bond | 台北富邦銀行海外債券 | 認識海外債券：相關費用說明 | 台北富邦銀行 | https://www.fubon.com/banking/personal/fund_trust/Straight_bond/Straight_bond.htm | 網站 | 入門 | 市場結構 | 2026-12-24
+udn-loan-2026 | 經濟日報 2026 年 4 月：外國債券擔保 | 券商大利多！金管會准海外債抵押借錢 融資規模上看千億元 | 經濟日報，廖珮君，2026 年 4 月 14 日 | https://udn.com/news/story/7239/9441822 | 網站 | 入門 | 市場結構 | 2026-12-24
+cna-fxmargin-2026 | 中央社 2026 年 8 月：複委託外幣融資 | 金管會開放券商複委託可做外幣融資 最快明年第 2 季上路 | 中央社，蘇思云，2026 年 8 月 25 日 | https://money.udn.com/money/story/5607/9713741 | 網站 | 入門 | 市場結構 | 2026-12-24
+udn-esun-2026 | 經濟日報 2026 年 1 月：小額債券 | 玉山證券推出「小額債券」平台 | 經濟日報，林勁傑，2026 年 1 月 15 日 | https://money.udn.com/money/story/5613/9266967 | 網站 | 入門 | 市場結構 | 2026-12-24
+udn-tpex-2026 | 經濟日報 2026 年 11 月：國際債券 | 櫃買中心董事長簡立忠談打造亞洲債市新核心 | 經濟日報，王奐敏，2026 年 11 月 5 日 | https://money.udn.com/money/story/5613/9859220 | 網站 | 入門 | 市場結構 | 2026-12-24
+udn-ilp-2026 | 中央社 2026 年 4 月：投資型保單 | 金管會修正投資型保單投資標的規定，禁止連結 TLAC 債券 | 中央社，蘇思云，2026 年 4 月 28 日 | https://money.udn.com/money/story/5613/9470282 | 網站 | 入門 | 市場結構 | 2026-12-24
+egan-2019 | Egan 2019 | Brokers versus Retail Investors: Conflicting Interests and Dominated Products | Mark Egan，Journal of Finance 74(3)，1217–1260 | https://doi.org/10.1111/jofi.12763 | 論文 | 專業 | 市場結構 | 2026-12-24
+cnbc-yields-2025 | CNBC 2025 年 4 月 9 日債市 | 10-year Treasury yield spikes higher as Trump tariffs continue to rattle markets | CNBC，NBC Chicago 轉載，2025 年 4 月 9 日 | https://www.nbcchicago.com/news/business/money-report/10-year-treasury-yield-spikes-higher-as-trump-tariffs-continue-to-rattle-markets/3717637/ | 網站 | 入門 | 歷史案例 | 2026-12-24
+fsc-small-2025 | 金管會 2025 年小額外國債券令 | 有關證券商管理規則第 19 條之 1 第 1 項及第 31 條之 1 規定之令（金管證券字第 1140383475 號，含評等附表） | 金融監督管理委員會，2025 年 8 月 7 日 | https://www.sfb.gov.tw/ch/home.jsp?id=88&parentpath=0%2C3&mcustomize=lawnews_view.jsp&dataserno=202508070003 | 官方 | 進階 | 市場結構 | 2026-12-24
+tpex-small-rule | 櫃買中心小額外國債券辦法 | 證券商經營自行買賣特定外國債券業務管理辦法（2026 年 3 月 20 日版本） | 證券櫃檯買賣中心，植根法律網收錄 | https://www.rootlaw.com.tw/LawArticle.aspx?LawID=A040390050060500-1150320 | 官方 | 專業 | 市場結構 | 2026-12-24
+setn-small-2025 | 三立新聞網 2025 年 8 月：小額外國債券 | 用小錢鎖高息！幾萬就能收國外債息 小額債新制讓你多一條被動收入 | 三立新聞網，師瑞德，2025 年 8 月 10 日 | https://www.setn.com/news/1701835 | 網站 | 入門 | 市場結構 | 2026-12-24
+fcpa | 金融消費者保護法 | 金融消費者保護法（第 4 條定義金融消費者） | 全國法規資料庫 | https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380226 | 官方 | 進階 | 市場結構 | 2026-12-24
+fcpa-order | 金保法第 4 條授權規定對照表 | 金融消費者保護法第四條第二項授權規定修正對照表（2025 年） | 金融監督管理委員會，信託業商業同業公會收錄 | https://acc.trust.org.tw/upload/1140194101102.pdf | 官方 | 專業 | 市場結構 | 2026-12-24
+esun-bond | 玉山證券外國債券平台說明 | 玉山證券外國債券平台活動頁（常見問答：申購資格） | 玉山證券 | https://www.esunsec.com.tw/foreign-bond-market/mkt/ | 網站 | 入門 | 市場結構 | 2026-12-24

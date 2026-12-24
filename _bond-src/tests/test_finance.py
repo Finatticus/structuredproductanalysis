@@ -76,6 +76,7 @@ class T(unittest.TestCase):
         q=price(.04,.06,7)/100*1.03**.5-.04/4  # 剩 6 年 9 個月：從 7 年往後走半期
         s.eq(conversion_factor(.04,6,9),round(q,4),4)
     def test_updated_nav(s): s.eq(updated_nav(30,8,.001,.005),30*.992*1.005,9); s.eq(updated_nav(26.79,15.1,0,0),26.79,9)
+    def test_access(s): s.eq(net_access_yield(.05,3,0,0,0),.05,12); s.eq(net_access_yield(.05,1,.025,.0018,.01),1.05*.9982*.99/1.025-1,12)
     def test_fx(s):
         F=cip_forward(32,.015,.05,90); s.assertLess(F,32); s.eq(implied_dom_rate(32,F,.05,90),.015,9)
     def test_stats(s):

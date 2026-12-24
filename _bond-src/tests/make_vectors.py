@@ -23,5 +23,6 @@ for s in ["US02079KAY3","XS322460937","USU3455LAC8","US912828Z9","DE000BU2Z06"]:
 for r in [[8,9,8],[10,9,9],[10,9,None],[None,12,None],[12,9,11],[10,8,7],[6,7,None]]: V.append(["indexRating",[r],index_rating(r)]); V.append(["averageRating",[r],average_rating(r)])
 for s in ["02079KAY","U3455LAC","55302TAD","A*@#1Z90"]: V.append(["cusipDigit",[s],cusip_digit(s)])
 for a in [(26.79,15.1,0,-.026),(30,8,.001,.005)]: V.append(["updatedNav",list(a),updated_nav(*a)])
+for a in [(.05,5,.025,.0018,0),(.045,1,.01,.004,.01)]: V.append(["netAccessYield",list(a),net_access_yield(*a)])
 json.dump(V, open(os.path.join(os.path.dirname(__file__),"vectors.json"),"w"))
 print(len(V))

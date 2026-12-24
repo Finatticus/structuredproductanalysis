@@ -26,5 +26,7 @@
  "cross-border-issuance": {"state": "done", "date": "2026-12-24"},
  "identifiers-custody": {"state": "done", "date": "2026-12-24"},
  "rating-agencies": {"state": "done", "date": "2026-12-24"},
- "bond-indices": {"state": "done", "date": "2026-12-24"}
+ "bond-indices": {"state": "done", "date": "2026-12-24"},
+ "bond-etf": {"state": "done", "date": "2026-12-24"},
+ "taiwan-access": {"state": "done", "date": "2026-12-24"}
 }

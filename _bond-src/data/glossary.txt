@@ -298,3 +298,7 @@ sampling | 抽樣複製 | sampling replication | 只持有指數的一部分債�
 authorized-participant | 參與券商 | authorized participant (AP) | 可以直接向投信申購或贖回 ETF 的券商。他們在市價和淨值差距夠大時動手，讓兩者靠近，但沒有義務一定要做。 | 參與證券商;AP
 inav | 即時估計淨值 | indicative net asset value (iNAV) | 盤中用持股、最新價格和匯率估算的 ETF 淨值。債券沒有新成交時，估計值可能還是舊的。 | 即時預估淨值;iNAV
 income-equalization | 收益平準金 | income equalization reserve | 新申購的錢裡，相當於基金已累積收益的那一部分。用來避免新申購稀釋原投資人的配息，不是額外的報酬。 | -
+nondiscretionary-trust | 特定金錢信託 | non-discretionary money trust | 你把錢交給銀行，並指定要買什麼，銀行以受託人的名義替你買進和保管。盈虧由你承擔，不是存款。 | 特金
+tlac | TLAC | total loss-absorbing capacity | 總損失吸收能力。大型銀行必須備妥、可以吸收損失的資本和特定債券。銀行倒閉時，股東和資本債先賠；不夠時，這些債券會被減記或轉成股票，盡量不用政府出錢。 | 具損失吸收能力債券;TLAC 債券
+professional-investor | 專業投資人 | professional investor | 符合財力、知識經驗等條件，並書面同意業者可以免除部分責任的投資人。可以買的商品較多，受到的保護較少。 | -
+small-lot-foreign-bond | 小額外國債券 | small-lot foreign bond | 證券商先買進外國債券，再用低於原本最小交易面額的金額賣給客戶。台灣從 2025 年 8 月開始實施。 | -

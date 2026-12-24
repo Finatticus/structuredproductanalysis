@@ -1,6 +1,6 @@
 # 進度
 
-完成 28 / 209 章。此檔由 build.py 依 data/status.json 自動產生。
+完成 30 / 209 章。此檔由 build.py 依 data/status.json 自動產生。
 
 ## 第 0 區　從零打底
 
@@ -39,8 +39,8 @@
 | 1.7 | ISIN、CUSIP 與集保體系 | identifiers-custody | 完成 | 2026-12-24 |
 | 1.8 | 信用評等與評等機構 | rating-agencies | 完成 | 2026-12-24 |
 | 1.9 | 債券指數與指數調整 | bond-indices | 完成 | 2026-12-24 |
-| 1.10 | 債券 ETF | bond-etf | 未開始 |  |
-| 1.11 | 台灣投資海外債的管道 | taiwan-access | 未開始 |  |
+| 1.10 | 債券 ETF | bond-etf | 完成 | 2026-12-24 |
+| 1.11 | 台灣投資海外債的管道 | taiwan-access | 完成 | 2026-12-24 |
 
 ## 第 2 區　初級市場
 
