@@ -1,6 +1,6 @@
 """地址轉座標：用 OpenStreetMap 的門牌資料（Overpass）。已查過的存在 data/geocode.json，不重查。
-用法：python -X utf8 _food-src/tools/geocode.py"""
-import json,re,os,glob,urllib.request,urllib.parse,time
+用法：python -X utf8 _food-src/tools/geocode.py [城市 id…]"""
+import sys,json,re,os,glob,urllib.request,urllib.parse,time
 H=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); F=os.path.join(H,'data','geocode.json')
 gc=json.load(open(F,encoding='utf8')) if os.path.exists(F) else {}
 CN='零一二三四五六七八九十'
@@ -21,10 +21,11 @@ def ins(p,ring):
         if (y1>y)!=(y2>y) and x<(x2-x1)*(y-y1)/(y2-y1)+x1: c=not c
     return c
 indist=lambda p,c,d:any(ins(p,r) for r in RG[(c,d)])
-want={}
+want={}; new={}; only=sys.argv[1:]
 for f in glob.glob(os.path.join(H,'data','*','*.json')):
     for r in json.load(open(f,encoding='utf8'))['items']:
         if r.get('status','open')!='open': continue
+        if only and os.path.basename(os.path.dirname(f)) not in only: continue
         g=gc.get(r['id'])
         if g and g['addr']==r['addr']: continue
         p=parse(r['addr'])
@@ -55,7 +56,8 @@ for i in range(0,len(ids),25):
             ll=(e.get('lat') or e['center']['lat'],e.get('lon') or e['center']['lon'])
             if not indist(ll,city[k],d): continue
             c.append((0 if n==no else 1,0,*ll))
-        if c: c.sort(); b=c[0]; gc[k]={'addr':a,'ll':[round(b[2],6),round(b[3],6)],'q':'門牌' if b[0]==0 else '同號'}
+        if c: c.sort(); b=c[0]; new[k]={'addr':a,'ll':[round(b[2],6),round(b[3],6)],'q':'門牌' if b[0]==0 else '同號'}
         else: print('查無',k,a,st,no)
     time.sleep(1)
+gc=json.load(open(F,encoding='utf8')) if os.path.exists(F) else {}; gc.update(new)  # 寫回前重讀，免得蓋掉別的工具剛寫的
 json.dump(gc,open(F,'w',encoding='utf8'),ensure_ascii=False,indent=0); print('共',len(gc),'筆座標')

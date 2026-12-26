@@ -205,7 +205,9 @@
    11.5
   ],
   "area": "中部",
-  "sh": 2
+  "sh": 2,
+  "ready": true,
+  "checked": "2026-12-27"
  },
  {
   "id": "yunlin",
@@ -281,7 +283,9 @@
   ],
   "area": "南部",
   "my": 2022,
-  "sh": 2
+  "sh": 2,
+  "ready": true,
+  "checked": "2026-12-27"
  },
  {
   "id": "kaohsiung",

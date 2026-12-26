@@ -3118,5 +3118,101 @@
 "n": 1117,
 "id": "63f8bb2201ba33561f686efa",
 "name": "The BBQ House"
+},
+"kamikochi-yakiniku": {
+"g": 4.8,
+"n": 1208,
+"id": "66f0c3f17be9c3066993cbbc",
+"name": "上高地精品燒肉 Kamikochi Yakiniku"
+},
+"jun-ge-drink": {
+"g": 4.4,
+"n": 211,
+"id": "591b3f512756dd547fad8fd1",
+"name": "郡閣Drink"
+},
+"mountain-kitchen-puli": {
+"g": 4.4,
+"n": 461,
+"id": "609008087cc7fc5e7c965250",
+"name": "山中小廚房"
+},
+"honooya-caotun": {
+"g": 4.6,
+"n": 659,
+"id": "62c7838882828709374ef9f9",
+"name": "焰屋燒肉"
+},
+"senboard-manor": {
+"g": 4.9,
+"n": 590,
+"id": "69382211927f80534c8d26d8",
+"name": "森堡萊夫莊園 Senboard Manor"
+},
+"the-shao": {
+"g": 5,
+"n": 226,
+"id": "68288cf5927f8058f7b01b72",
+"name": "邵 中餐廳 The SHAO"
+},
+"rainbow-cloud": {
+"g": 4.5,
+"n": 1472,
+"id": "5b9fb8d52756dd1c27a8f669",
+"name": "彩雲軒"
+},
+"sky-lounge-fleur-de-chine": {
+"g": 4.4,
+"n": 1117,
+"id": "5ff7dcf202935e2f1c50be11",
+"name": "雲月舫"
+},
+"proq-196": {
+"g": 5,
+"n": 231,
+"id": "64da44ec3185371cb0f20f05",
+"name": "Proq 196"
+},
+"missfood": {
+"g": 4.7,
+"n": 338,
+"id": "65940dcb927f80d6387b845a",
+"name": "秘食-私廚"
+},
+"moonsun-coast": {
+"g": 5,
+"n": 162,
+"id": "65d5bf0eeb74c4c6a2d8a90c",
+"name": "沐森海岸 MoonSun Coast"
+},
+"moms-soup": {
+"g": 5,
+"n": 395,
+"id": "6960ffe3927f8034f0817e03",
+"name": "母湯Mom's Soup（需預約）"
+},
+"sen-keelung": {
+"g": 4.6,
+"n": 111,
+"id": "6948f875927f80795feca6d6",
+"name": "SEN"
+},
+"kagawa-teppanyaki": {
+"g": 4.5,
+"n": 257,
+"id": "581789cf2756dd73d2966f7d",
+"name": "香川精緻鐵板燒"
+},
+"shang-yi": {
+"g": 4.8,
+"n": 532,
+"id": "5eda55042756dd28bbf071de",
+"name": "賞鮨手作料理店"
+},
+"the-render": {
+"g": 4.8,
+"n": 104,
+"id": "65fbf7f17be9c3fa49db1d68",
+"name": "The Render 福醺湯包 餐酒館（詳細用餐時間和資訊請參考FB或IG）"
 }
 }
