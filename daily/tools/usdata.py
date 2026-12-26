@@ -6,7 +6,8 @@
       --cutoff 是台北時間的截止時間（早報 07:00、午報 15:30）。
       - 有固定收盤時間的市場（股票、指數）：只列「截止前已經收盤」的最後一個交易日；截止時還在盤中或截止後才收盤的那一天會排除。
       - 24 小時交易的商品（期貨、匯率、比特幣、美元指數）：列「截止時的價格」（15 分鐘線，取截止前最後一根），
-        日漲跌是和 24 小時前比，週漲跌是和約 7 天前比。
+        日漲跌是和 24 小時前比，週漲跌是和 7 天前比（15 分鐘線；原油、天然氣、黃金、銅用同一合約）。
+      - 週六截止（週報）：股票、指數、美債的週漲跌一律和上週五比。
   python daily/tools/usdata.py fund 代號 --cutoff "YYYY-MM-DD HH:MM" [--out 資料夾]
       SEC 官方資料：近 8 季 GAAP 財報（營收、毛利率、營益率、淨利、稀釋 EPS；第四季＝全年減前三季推算），
       以及近 90 天、截止前已收件的 Form 4（申報人、交易代碼、股數、自算加權平均價、是否 10b5-1）。存成 fund-us-代號.md。
@@ -16,13 +17,16 @@
 輸出：Markdown 印到螢幕，並存成 out 資料夾裡的 official-us-YYYYMMDD.md（或 stock-us-代號.md）。每一節完成就寫一次檔。
 """
 import argparse
+import concurrent.futures
 import csv
+import glob
 import json
 import os
 import re
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -145,6 +149,10 @@ def fetch(url, headers=UA):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=25) as r:
                 return json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code == 404:  # 沒有這個代號，不用重試
+                return None
+            time.sleep(2 + 2 * k)
         except Exception:  # noqa
             time.sleep(2 + 2 * k)
     return None
@@ -211,21 +219,88 @@ def sg(v, d=2, unit="%"):
     return "—" if v is None else ("+" if v > 0 else "") + f2(v, d) + unit
 
 
+PRIOR = None
+
+
+def prior_closes(cutoff):
+    """先前各次輸出（截止時間更早）的收盤 {(代號, 日期): 收盤}，用來補 Yahoo 偶爾缺的日線。收盤重複或和 CNBC 不一致的列不收。"""
+    global PRIOR
+    if PRIOR is None:
+        PRIOR = {}
+        for f in sorted(glob.glob("_research/*/earlier/official-us-*.md")) + sorted(glob.glob("_research/*/official-us-*.md")):
+            if f.endswith("-fix.md"):
+                continue
+            with open(f, encoding="utf-8") as h:
+                t = h.read()
+            m = re.search(r"截止 (\d{4}-\d\d-\d\d \d\d:\d\d) 台北", t)
+            if not m or datetime.strptime(m.group(1), "%Y-%m-%d %H:%M").replace(tzinfo=TPE) >= cutoff:
+                continue
+            for x in re.findall(r"^\| [^|]+ \| ([^|]+) \| (\d{4}-\d\d-\d\d) 收盤 \| ([\d,.]+) \|[^|]*\|[^|]*\|[^|]*\|([^|\n]*)\|", t, flags=re.M):
+                if "完全相同" not in x[3] and "要確認" not in x[3].replace("要確認後自己重算", ""):
+                    PRIOR[(x[0].strip(), x[1])] = float(x[2].replace(",", ""))
+    return PRIOR
+
+
+def last_friday(cutoff):
+    """週六截止（週報）時，一週一律和上週五比；平日回傳 None。"""
+    return cutoff.date() - timedelta(days=8) if cutoff.weekday() == 5 else None
+
+
+FUT = {"CL=F": ("CL", "NYM", "FGHJKMNQUVXZ"), "BZ=F": ("BZ", "NYM", "FGHJKMNQUVXZ"), "NG=F": ("NG", "NYM", "FGHJKMNQUVXZ"),
+       "GC=F": ("GC", "CMX", "GJMQVZ"), "HG=F": ("HG", "CMX", "HKNUZ")}
+
+
+def same_contract(sym, last, cutoff):
+    """Yahoo 連續合約會換月：找出和最後一筆同價的實際合約，回傳 (合約代號, 15 分鐘線)；找不到回傳 (None, None)。"""
+    best = (None, None, 0.001)
+    for c in contracts(sym, cutoff):
+        try:
+            b = CON[c].result()[1] or []
+        except Exception:  # noqa
+            continue
+        x = next((k for k in reversed(b) if k["ts"] <= last["ts"]), None)
+        if x and abs(x["close"] / last["close"] - 1) < best[2]:
+            best = (c, b, abs(x["close"] / last["close"] - 1))
+    return best[:2]
+
+
+CON = {}
+
+
+def contracts(sym, cutoff):
+    """下個月起最近 3 個合約月份的代號（布蘭特提早約兩個月換月，要抓到第 3 個）。"""
+    root, ex, months = FUT[sym]
+    ym = [((cutoff.month - 1 + i) % 12, cutoff.year + (cutoff.month - 1 + i) // 12) for i in range(1, 13)]
+    return [f"{root}{'FGHJKMNQUVXZ'[m]}{y % 100}.{ex}" for m, y in ym if "FGHJKMNQUVXZ"[m] in months][:3]
+
+
+def load_contracts(cutoff):
+    """在背景平行抓各合約的 15 分鐘線，不拖慢其他行情。"""
+    pool = concurrent.futures.ThreadPoolExecutor(4)
+    for c in [c for sym in FUT for c in contracts(sym, cutoff)]:
+        CON[c] = pool.submit(chart, c, "10d", "15m")
+
+
 def row24(sym, name, cutoff):
-    meta, m15 = chart(sym, "5d", "15m")
+    meta, m15 = chart(sym, "10d", "15m")
     _, daily = chart(sym, "1y", "1d")
     ct = cutoff.timestamp()
     m15 = [b for b in (m15 or []) if b["ts"] + 900 <= ct]
     if not m15:
         return f"| {name} | {sym} | 查無 | | | | | 15 分鐘線抓取失敗 |"
     last = m15[-1]
-    ago = next((b for b in reversed(m15) if b["ts"] + 900 <= ct - 86400), None)
     daily = [b for b in (daily or []) if b["ts"] < ct]
-    wk = next((b for b in reversed(daily) if b["ts"] <= ct - 7 * 86400), None)
+    con, src = same_contract(sym, last, cutoff) if sym in FUT else (None, m15)
+    ago = next((b for b in reversed(src or m15) if b["ts"] + 900 <= ct - 86400), None)  # 換月日也和同一合約比
+    wk = next((b for b in reversed(src or []) if b["ts"] + 900 <= ct - 7 * 86400), None)
     yb = next((b for b in reversed(daily) if b["date"].year < cutoff.year), None)
     tstr = datetime.fromtimestamp(last["ts"] + 900, TPE).strftime("%m/%d %H:%M")
     d = 4 if last["close"] < 10 else 2
     note = "截止時價格；日漲跌＝和 24 小時前比"
+    if wk:
+        note += f"；週漲跌＝和 {datetime.fromtimestamp(wk['ts'] + 900, TPE):%m/%d %H:%M} 比" + (f"（同一合約 {con}）" if con else "")
+    elif sym in FUT:
+        note += "；週漲跌：找不到同一合約，可能跨合約，不列"
     gap = (ct - (last["ts"] + 900)) / 3600
     u = cutoff.astimezone(timezone.utc)
     l_u = datetime.fromtimestamp(last["ts"] + 900, timezone.utc)
@@ -257,9 +332,20 @@ def rowday(sym, name, cutoff, yld):
         bars = [b for b in bars if b["date"].isoformat() not in US_HOLIDAYS] or bars
         if len(bars) < 2:
             return f"| {name} | {sym} | 查無 | | | | | 資料不足 |"
+    have, k = {b["date"] for b in bars}, bars[-1]["date"] - timedelta(days=12)
+    while not yld and k < bars[-1]["date"]:  # Yahoo 缺日線：用先前輸出的收盤補
+        c = prior_closes(cutoff).get((sym, k.isoformat()))
+        if c and k not in have and k.weekday() < 5 and not (is_us(meta) and k.isoformat() in US_HOLIDAYS):
+            bars.append({"ts": 0, "date": k, "open": c, "high": c, "low": c, "close": c, "volume": 0})
+            note = (note + "；" if note else "") + f"缺 {k:%m/%d} 日線，用先前輸出的收盤 {f2(c)} 補"
+        k += timedelta(days=1)
+    bars.sort(key=lambda b: b["date"])
     last, prev = bars[-1], bars[-2]
-    wk = bars[-6] if len(bars) >= 6 else None
-    if wk and wk["date"] != last["date"] - timedelta(days=7):
+    fri = last_friday(cutoff)
+    wk = next((b for b in reversed(bars) if b["date"] <= fri), None) if fri else (bars[-6] if len(bars) >= 6 else None)
+    if fri and wk:
+        note = (note + "；" if note else "") + f"週漲跌比較日 {wk['date']:%m/%d}"
+    elif wk and wk["date"] != last["date"] - timedelta(days=7):
         note = (note + "；" if note else "") + f"週漲跌比較日 {wk['date']:%m/%d}（5 個交易日前）"
     pday = last["date"] - timedelta(days=1)  # 日漲跌的比較日應該是前一個平日；Yahoo 偶爾缺一根日線，或把前一天的收盤重複成今天
     while pday.weekday() >= 5 or (is_us(meta) and pday.isoformat() in US_HOLIDAYS):
@@ -325,7 +411,7 @@ def yield_rows(cutoff):
                 emit(f"| {name} | {sym} | 查無 | | | | | CNBC 日線抓取失敗 |")
             continue
         (d0, last), prev = hist[-1], hist[-2][1]
-        base = next((c for d, c in reversed(hist) if d <= d0 - timedelta(days=7)), None)
+        base = next((c for d, c in reversed(hist) if d <= (last_friday(cutoff) or d0 - timedelta(days=7))), None)
         yb = next((c for d, c in reversed(hist) if d.year < d0.year), None)
         label = "CNBC 日線收盤（美東約 15:00）"
         if d0 < expd:
@@ -348,6 +434,7 @@ def quotes(cutoff, extra):
     groups = list(GROUPS)
     if extra:
         groups.append(("其他", [tuple(x.split("=", 1)) for x in extra.split(",") if "=" in x]))
+    load_contracts(cutoff)
     cnbc_load([cnbc_sym(sym) for _, items in groups if isinstance(items, list) for sym, _ in items])
     for title, items in groups:
         yld = "殖利率" in title
@@ -536,6 +623,14 @@ def main():
     os.makedirs(out, exist_ok=True)
     if a.cmd == "quotes":
         FN[0] = os.path.join(out, f"official-us-{cut:%Y%m%d}.md")
+        if os.path.exists(FN[0]):  # 同一天較早截止的輸出（早報）移到 earlier/，不要被午報蓋掉
+            with open(FN[0], encoding="utf-8") as h:
+                m = re.search(r"截止 \d{4}-\d\d-\d\d (\d\d):(\d\d) 台北", h.read(400))
+            if m and m.group(1) + m.group(2) > f"{cut:%H%M}":
+                sys.exit(f"{FN[0]} 是較晚截止（{m.group(1)}:{m.group(2)}）的輸出，不覆蓋；重跑較早的截止時間請用 --out 指定其他資料夾。")
+            if m and m.group(1) + m.group(2) < f"{cut:%H%M}":
+                os.makedirs(os.path.join(out, "earlier"), exist_ok=True)
+                os.replace(FN[0], os.path.join(out, "earlier", f"official-us-{cut:%Y%m%d}-{m.group(1)}{m.group(2)}.md"))
         quotes(cut, a.extra)
     elif a.cmd == "fund":
         FN[0] = os.path.join(out, f"fund-us-{a.sym}.md")

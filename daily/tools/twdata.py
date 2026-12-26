@@ -16,6 +16,7 @@
 """
 import argparse
 import csv
+import glob
 import json
 import os
 import re
@@ -316,10 +317,14 @@ def market(d, cut):
         for t in j.get("tables", []):
             if (t.get("title") or "").endswith("價格指數(臺灣證券交易所)"):
                 for r in t["data"]:
-                    if num(r[3]) is None or num(r[4]) is None:
+                    if num(r[1]) is None:
                         continue
                     sign = -1 if "green" in r[2] or "-" in re.sub("<[^>]+>", "", r[2]) else 1
-                    items.append((r[0], num(r[1]), sign * abs(num(r[3])), sign * abs(num(r[4]))))
+                    p_, q_ = (0.0 if num(x) is None and "--" in str(x) else num(x) for x in (r[3], r[4]))  # 「--」是幾乎沒漲跌，不可漏列
+                    if p_ is None or q_ is None:
+                        emit(f"（{r[0]} 的漲跌欄無法解析，沒有列入，要手動補）\n")
+                        continue
+                    items.append((r[0], num(r[1]), sign * abs(p_) or 0.0, sign * abs(q_) or 0.0))
         items = [x for x in items if (x[0] == "發行量加權股價指數" or x[0].startswith("未含") or "類指數" in x[0])
                  and not any(k in x[0] for k in ("反向", "兩倍", "槓桿"))]
         items.sort(key=lambda x: -x[3])
@@ -511,6 +516,16 @@ def market(d, cut):
             emit(f"| {roc2iso(r[0])} | {fmt(c)} | {sgn(ch)} | {sgn(ch / (c - ch) * 100)}% | {fmt(num(r[2]) / 1e5)} |")
         emit(f"\n來源：https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingIndex?date={d:%Y/%m/%d}&response=json\n")
 
+    def oa(ep, day):
+        """期交所官方開放資料（網頁被擋時的備援）；日期不符就回傳 []，不可拿別天代替。"""
+        t = get("https://openapi.taifex.com.tw/v1/" + ep, name=f"oa-{ep}.json")
+        try:
+            return [x for x in json.loads(t or "[]") if x.get("Date") == f"{day:%Y%m%d}"]
+        except (ValueError, AttributeError):
+            return []
+
+    OA_NOTE = "\n**期交所網頁失敗，改用期交所 OpenAPI（openapi.taifex.com.tw/v1，只有最新一個交易日）。**\n"
+
     def s8():
         emit("期交所把夜盤（盤後）標在**下一個交易日**：例如標 11/16 的盤後列，是 11/13 15:00 到 11/14 05:00 的夜盤。"
              "早報要用標為報告日（今天）的盤後列。每個交易日列出最近的兩個未到期月份。\n")
@@ -519,7 +534,18 @@ def market(d, cut):
                 {"down_type": "1", "commodity_id": "TX", "commodity_id2": "",
                  "queryStartDate": f"{st_:%Y/%m/%d}", "queryEndDate": f"{en:%Y/%m/%d}"}, enc="big5", name=f"TX_{ymd(d)}.csv")
         if not t or "交易日期" not in t:
-            return miss("fail", ds)
+            o = [x for x in oa("DailyMarketReportFut", d) if x.get("Contract") == "TX" and "/" not in x["ContractMonth(Week)"]]
+            if not any(x["TradingSession"] == "一般" for x in o):
+                return miss("fail", ds)
+            STATS["ok"] += 1
+            emit(OA_NOTE + "\n| 交易日期 | 月份 | 時段 | 收盤 | 漲跌 | 結算價 | 未沖銷 | 成交量 |\n|---|---|---|---|---|---|---|---|")
+            months = sorted({x["ContractMonth(Week)"].strip() for x in o})[:2]
+            for x in o:
+                if x["ContractMonth(Week)"].strip() in months:
+                    v = [x[k].replace("NULL", "-") for k in ("Last", "Change", "SettlementPrice", "OpenInterest", "Volume")]
+                    emit(f"| {ds.replace('-', '/')} | {x['ContractMonth(Week)'].strip()} | {x['TradingSession']} | " + " | ".join(v) + " |")
+            emit("\n來源：https://openapi.taifex.com.tw/v1/DailyMarketReportFut（盤後列是前一晚的夜盤；今晨結束的夜盤不在這裡，要另查）\n")
+            return
         rd = [r for r in csv.reader(t.strip().splitlines())][1:]
         rr = []
         for r in rd:
@@ -553,6 +579,14 @@ def market(d, cut):
             t = get("https://www.taifex.com.tw/cht/3/futContractsDate",
                     {"queryType": "1", "goDay": "", "doQuery": "1", "dateaddcnt": "", "queryDate": q, "commodityId": "TXF"},
                     name=f"futContracts_{td}.html")
+            if not t and td == ds:
+                res = {("外資" if "外資" in x["Item"] else x["Item"]): (num(x["OpenInterest(Net)"]), num(x["TradingVolume(Net)"]))
+                       for x in oa("MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate", d) if x.get("ContractCode") == "臺股期貨"}
+                if "外資" in res:
+                    emit(f"| {td} | {sgn(res['外資'][0], ',.0f')} | {sgn(res.get('投信', (None,))[0], ',.0f')} | "
+                         f"{sgn(res.get('自營商', (None,))[0], ',.0f')} | {sgn(res['外資'][1], ',.0f')} |")
+                    last_state = "oa"
+                    continue
             if not t:
                 emit(f"| {td} | 抓取失敗 | | | |")
                 last_state = "fail"
@@ -575,7 +609,9 @@ def market(d, cut):
                 raise ValueError("期交所表格格式改變，找不到外資列")
             emit(f"| {td} | {sgn(res['外資'][0], ',.0f')} | {sgn(res.get('投信', (None,))[0], ',.0f')} | "
                  f"{sgn(res.get('自營商', (None,))[0], ',.0f')} | {sgn(res['外資'][1], ',.0f')} |")
-        if last_state == "ok":
+        if last_state == "oa":
+            emit(OA_NOTE.rstrip("\n"))
+        if last_state in ("ok", "oa"):
             STATS["ok"] += 1
         else:
             STATS[last_state] += 1
@@ -584,7 +620,13 @@ def market(d, cut):
     def s10():
         t = get("https://www.taifex.com.tw/cht/3/pcRatio", name=f"pcRatio_{ymd(d)}.html")
         if not t:
-            return miss("fail", ds)
+            o = oa("PutCallRatio", d)
+            if not o:
+                return miss("fail", ds)
+            STATS["ok"] += 1
+            emit(OA_NOTE + f"\n| 日期 | 成交量比率 | 未平倉量比率 |\n|---|---|---|\n| {ds.replace('-', '/')} | {o[0]['PutCallVolumeRatio%']}% | {o[0]['PutCallOIRatio%']}% |")
+            emit("\n來源：https://openapi.taifex.com.tw/v1/PutCallRatio\n")
+            return
         s = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<script.*?</script>", "", t, flags=re.S)))
         rows_pc = [r for r in re.findall(r"(\d{4}/\d{1,2}/\d{1,2}) ([\d,]+) ([\d,]+) ([\d.]+) ([\d,]+) ([\d,]+) ([\d.]+)", s)
                    if datetime.strptime(r[0], "%Y/%m/%d").date() <= d]
@@ -599,8 +641,14 @@ def market(d, cut):
 
     def s11():
         t = get("https://www.taifex.com.tw/cht/9/futuresQADetail", name=f"weights_{ymd(d)}.html")
-        if not t:
-            return miss("fail", ds)
+        if not t:  # 權重每月底才更新，網頁失敗時用最近一次存下的
+            old = sorted(glob.glob("_research/*/raw-tools/weights_*.html") + glob.glob("_research/*/pm/raw-tools/weights_*.html"), key=lambda f: f[-13:-5])
+            old = [f for f in old if f[-13:-5] <= ymd(d) and f[-13:-7] >= ymd(d - timedelta(days=31))[:6]]
+            if not old:
+                return miss("fail", ds)
+            with open(old[-1], encoding="utf-8") as f:
+                t = f.read()
+            emit(f"**期交所權重頁失敗，改用 {old[-1][-13:-5]} 存下的權重。**\n")
         tx = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<script.*?</script>", "", t, flags=re.S)))
         w = [(m.group(1), m.group(2), m.group(3), float(m.group(4))) for m in re.finditer(r" (\d{1,3}) (\d{4}) (\S+) ([\d.]+)%", tx)]
         w = sorted({x[1]: x for x in w}.values(), key=lambda x: -x[3])[:20]
@@ -608,7 +656,8 @@ def market(d, cut):
             return miss("fail" if not w else "none", ds, "（權重或個股價格缺資料）")
         STATS["ok"] += 1
         base = rows[-1]["close"] - rows[-1]["chg"]
-        emit(f"前一日加權指數 {fmt(base)}。貢獻點數＝前一日指數 × 市值權重 × 個股漲跌幅（AI 估算，權重用期交所公布的最新市值比重，和當天實際權重略有差異）。\n")
+        wd = re.search(r"(\d{4}/\d{1,2}/\d{1,2})", tx)
+        emit(f"權重資料日期：{wd.group(1) if wd else '頁面沒有寫'}。前一日加權指數 {fmt(base)}。貢獻點數＝前一日指數 × 市值權重 × 個股漲跌幅（AI 估算，權重用期交所公布的最新市值比重，和當天實際權重略有差異）。\n")
         emit("| 個股 | 權重 | 收盤 | 漲跌幅 | 貢獻點數 |\n|---|---|---|---|---|")
         tot = 0
         for _, code, name, wt in w:

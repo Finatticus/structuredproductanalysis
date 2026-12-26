@@ -176,12 +176,13 @@ def pm_kpis(a):
         kpi("三大法人", "【待確認】", ("15:30 時尚未公布", "flat"), "")
     if len(t9) >= 2 and t9[-1].get("日期") == D and "尚未公布" not in t9[-1]["外資淨未平倉"] and "抓取失敗" not in t9[-1]["外資淨未平倉"]:
         a_, b_ = num(t9[-1]["外資淨未平倉"]), num(t9[-2]["外資淨未平倉"])
+        nop, b_ = b_ is None, a_ if b_ is None else b_
         ch = a_ - b_
         word = "減" if (a_ < 0 and ch > 0) or (a_ > 0 and ch < 0) else "增"
         prevd = t9[-2]["日期"]
         good = (a_ - b_) > 0  # 淨部位往多方移動＝偏多（紅）
         kpi("外資台指期淨空" if a_ < 0 else "外資台指期淨多", f"{abs(a_):,.0f} 口",
-            (f"較 {int(prevd[5:7])}/{int(prevd[8:10])} {word} {abs(ch):,.0f} 口", "flat" if ch == 0 else ("up" if good else "dn")),
+            ("【待確認】前一日查無，用前一份報告的口數算增減", "flat") if nop else (f"較 {int(prevd[5:7])}/{int(prevd[8:10])} {word} {abs(ch):,.0f} 口", "flat" if ch == 0 else ("up" if good else "dn")),
             f"投信淨{'多' if num(t9[-1]['投信淨未平倉']) > 0 else '空'} {abs(num(t9[-1]['投信淨未平倉'])):,.0f} 口")
     else:
         kpi("外資台指期淨空", "【待確認】", ("期交所尚未公布", "flat"), "")
