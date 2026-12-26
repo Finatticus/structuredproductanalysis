@@ -3214,5 +3214,269 @@
 "n": 104,
 "id": "65fbf7f17be9c3fa49db1d68",
 "name": "The Render 福醺湯包 餐酒館（詳細用餐時間和資訊請參考FB或IG）"
+},
+"dazhou-yuliao": {
+"g": 4.1,
+"n": 2293,
+"id": "5594c2e3c03a10074185c343",
+"name": "大洲魚寮"
+},
+"feast-teppanyaki": {
+"g": 4.3,
+"n": 4559,
+"id": "59611ec22756dd123b5beefa",
+"name": "饗宴鐵板燒"
+},
+"loherb": {
+"g": 4.7,
+"n": 1551,
+"id": "55dcb2622756dd6eac5c5214",
+"name": "日光私廚 LOHERB"
+},
+"dama-bear": {
+"g": 5,
+"n": 638,
+"id": "6964f4b0927f8034f1864434",
+"name": "大魔遇見熊"
+},
+"yefu-chuiyan": {
+"g": 4,
+"n": 899,
+"id": "5594c556c03a10074185c487",
+"name": "野夫炊煙"
+},
+"ishikawa-yilan": {
+"g": 4.5,
+"n": 1061,
+"id": "5dba789e226139119f8dc4eb",
+"name": "石川手作料理"
+},
+"formosa-pearl": {
+"g": 4.2,
+"n": 3083,
+"id": "5594c93ec03a10074185c684",
+"name": "掌上明珠會館"
+},
+"songwu": {
+"g": 4.9,
+"n": 105,
+"id": "6613ef46927f8045ab2ae765",
+"name": "嵩屋會館"
+},
+"red-lantern-yilan": {
+"g": 4.2,
+"n": 7271,
+"id": "5594c138c03a10074185c24f",
+"name": "紅樓中餐廳"
+},
+"dana-restaurant": {
+"g": 4.8,
+"n": 304,
+"id": "68288cfd927f8058f7b01b94",
+"name": "DANA Restaurant"
+},
+"duxiaoyue-yilan": {
+"g": 4.1,
+"n": 2821,
+"id": "5594bf61c03a10074185c136",
+"name": "渡小月餐廳"
+},
+"hatsumono": {
+"g": 4.6,
+"n": 511,
+"id": "5e324be68c906d1fce93376c",
+"name": "初物 輕懷石料理"
+},
+"xin-er-san": {
+"g": 4.7,
+"n": 373,
+"id": "5c70139bf524683bbf3bc657",
+"name": "信二三"
+},
+"i-france": {
+"g": 4.8,
+"n": 748,
+"id": "5bfac72823679c0dbb005f17",
+"name": "愛法餐廳 iFrance"
+},
+"yakiniku-haoshi": {
+"g": 4.8,
+"n": 290,
+"id": "6a2ab593927f801eb052fcb7",
+"name": "燒肉好室"
+},
+"zhan-teppanyaki": {
+"g": 4.7,
+"n": 1321,
+"id": "6509a9ca8065a1f79d32ac7d",
+"name": "綻鐵板燒"
+},
+"shun-huei": {
+"g": 5,
+"n": 237,
+"id": "653d0bd70fbeb1e8e11218c5",
+"name": "順惠日海料理店"
+},
+"jocha": {
+"g": 4.9,
+"n": 52,
+"id": "61824547781cc009848b123f",
+"name": "Jocha吼呷-熟成廚房"
+},
+"chu-shi-xuan": {
+"g": 4.5,
+"n": 4737,
+"id": "5bcb39fd2756dd1e415ae9e1",
+"name": "初食軒廣式餐廳"
+},
+"east-red-teppanyaki": {
+"g": 4.6,
+"n": 3709,
+"id": "5594c188c03a10074185c28b",
+"name": "東方紅鐵板創意料理"
+},
+"minsuizenraku-jiaoxi": {
+"g": 4.8,
+"n": 1700,
+"id": "662f4a45eb74c481a9a2d040",
+"name": "明水然·樂 宜蘭礁溪店"
+},
+"jiaoxin-teppanyaki": {
+"g": 4.9,
+"n": 411,
+"id": "6926fe60927f80534d850dc0",
+"name": "礁心Teppanyaki 鐵板燒 無菜單料理恕不接受當天訂位"
+},
+"east-23": {
+"g": 4.5,
+"n": 308,
+"id": "5ae609c92756dd5d801d8282",
+"name": "East23"
+},
+"jyudan": {
+"g": 4.7,
+"n": 915,
+"id": "55a6058ac03a102ec1415f9a",
+"name": "菊丹料理亭"
+},
+"encore-table": {
+"g": 4.8,
+"n": 737,
+"id": "6a68abe0927f80a83911c5a3",
+"name": "EncoreTable 安口餐桌"
+},
+"shigang-chunfan": {
+"g": 4.9,
+"n": 5856,
+"id": "61b204777cc7fc38f7f76288",
+"name": "石港春帆精緻海鮮餐廳"
+},
+"luhe-itamae": {
+"g": 4.8,
+"n": 299,
+"id": "5a13928522613957983270fc",
+"name": "鷺鶴（水木町）"
+},
+"kanpai-classic-chiayi": {
+"g": 4.6,
+"n": 825,
+"id": "62dde84282828735f2a0cbbe",
+"name": "老乾杯 嘉義耐斯王子店"
+},
+"hatumono": {
+"g": 4.9,
+"n": 231,
+"id": "66896d28eb74c47fee369fe7",
+"name": "初物鐵板燒 鍋物"
+},
+"yakiniku-guanzhi": {
+"g": 4.4,
+"n": 2797,
+"id": "59611e4b2756dd123b5beea7",
+"name": "燒肉觀止"
+},
+"guandong-yakiniku": {
+"g": 4.4,
+"n": 1490,
+"id": "592fc3d1f5246837f86e0449",
+"name": "官東燒肉"
+},
+"yixin-yakiniku": {
+"g": 4.8,
+"n": 2349,
+"id": "5b5618b92756dd1ee71ab2d9",
+"name": "壹心燒肉"
+},
+"eureka-home": {
+"g": 4.7,
+"n": 157,
+"id": "6478b19977b9e9373af4fa78",
+"name": "Eureka Home"
+},
+"roof-chiayi": {
+"g": 4.6,
+"n": 485,
+"id": "6708a6597be9c3fa9c361f54",
+"name": "ROOF"
+},
+"mu-gloria-manor": {
+"g": 4.7,
+"n": 83,
+"id": "55a3753cc03a10143715bd03",
+"name": "沐餐廳 MU"
+},
+"akame": {
+"g": 4.7,
+"n": 931,
+"id": "55e345c92756dd1fd2ba399b",
+"name": "AKAME"
+},
+"lang-yakiniku": {
+"g": 4.8,
+"n": 29,
+"id": "6afc5436a3212daddb6e1990",
+"name": "廊.燒肉"
+},
+"the-kinfolk": {
+"g": 4.8,
+"n": 342,
+"id": "635beffba3662f4e69812e37",
+"name": "THE KINFOLK 餐桌"
+},
+"akadama": {
+"g": 4,
+"n": 442,
+"id": "67e4d309eb74c4ea6baf8007",
+"name": "赤玉直火料理"
+},
+"gassho": {
+"g": 3.7,
+"n": 1541,
+"id": "59a9a13b2756dd6731de324a",
+"name": "合掌喫茶食事處"
+},
+"ishiiya": {
+"g": 4.5,
+"n": 1485,
+"id": "5594eb23c03a1010d835a139",
+"name": "石井屋日本料理"
+},
+"kitaichi-beidou": {
+"g": 4.3,
+"n": 787,
+"id": "635b8657b4478b54f4c0886c",
+"name": "喔一喜日本料理"
+},
+"zhiben-yknk-changhua": {
+"g": 5,
+"n": 2496,
+"id": "6768114d7be9c341878a8a93",
+"name": "脂本燒肉 ZHIBEN YKNK 彰化店"
+},
+"chaliu-lukang": {
+"g": 5,
+"n": 8084,
+"id": "67918fb57be9c333f1e91bb2",
+"name": "茶六燒肉堂 鹿港店"
 }
 }

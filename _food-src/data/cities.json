@@ -188,7 +188,9 @@
    12
   ],
   "area": "中部",
-  "sh": 0
+  "sh": 0,
+  "ready": true,
+  "checked": "2026-12-27"
  },
  {
   "id": "nantou",
