@@ -218,7 +218,9 @@
    12
   ],
   "area": "中部",
-  "sh": 1
+  "sh": 1,
+  "ready": true,
+  "checked": "2026-12-27"
  },
  {
   "id": "chiayi",

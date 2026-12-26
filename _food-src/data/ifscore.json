@@ -3040,5 +3040,35 @@
 "n": 3048,
 "id": "5639a6c22756dd5d6810fae5",
 "name": "土城海產店"
+},
+"badouzi-seafood": {
+"g": 4.5,
+"n": 3892,
+"id": "6073c904781cc07663c1daa5",
+"name": "八斗子海鮮餐廳"
+},
+"hajime-yakiniku": {
+"g": 4.8,
+"n": 230,
+"id": "600e486f8c906d5e7301ade5",
+"name": "初次燒肉Hajime"
+},
+"wei-fang": {
+"g": 4.4,
+"n": 468,
+"id": "55a4bfafc03a1002ad8af3e0",
+"name": "味坊中餐廳"
+},
+"uchi-teppanyaki": {
+"g": 4.5,
+"n": 425,
+"id": "62a8ae69baf6d3561a989287",
+"name": "吾七鐵板燒"
+},
+"yinmi-teppanyaki-yuanhua": {
+"g": 4.5,
+"n": 711,
+"id": "659b3c437be9c3639faadd40",
+"name": "隱覓鉄板燒 中壢元化"
 }
 }
