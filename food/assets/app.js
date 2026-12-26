@@ -12,7 +12,7 @@ const MICH=[['3','三星'],['2','二星'],['1','一星'],['sel','入選'],['bib'
 const FORMS=['無菜單','套餐','板前','可單點'];
 const BOOKS=[['web','可線上訂位'],['tel','可電話訂位'],['room','有包廂']];
 const GROUPS={dist:'行政區',type:'料理',price:'價位',none:'不分組'}, SORTS={mich:'米其林',low:'價格低',high:'價格高',name:'店名'};
-let ALL=[], ABOUT='', PACK={}, RAILS={}, CITY=null, DATA=[], GEO=null, BYID={}, MAP=null, lastFocus=null;
+let DUP=new Set(), ALL=[], ABOUT='', PACK={}, RAILS={}, CITY=null, DATA=[], GEO=null, BYID={}, MAP=null, lastFocus=null;
 let saved=new Set(); try{saved=new Set(JSON.parse(localStorage.getItem('seat.saved')||'[]'))}catch(e){}
 
 /* ---------- 狀態與網址 ---------- */
@@ -80,7 +80,7 @@ const active=s=>ARR.some(k=>s[k].length)||s.st||s.day!==''||s.meal||s.q;
 const short=(a,n,all,f=x=>x)=>!a.length?all:a.length<=n?a.map(f).join('、'):f(a[0])+'等 '+a.length+' 種';
 function words(s){
   const w={};
-  w.d=s.st?s.st.replace(/站$/,'')+'站附近':s.d.length>2?s.d.length+' 個行政區':s.d.length?s.d.join('、'):CITY.name+'各區';
+  w.d=s.st?s.st.replace(/站$/,'')+'站附近':s.d.length>2?s.d.length+' 個行政區':s.d.length?s.d.map(DN).join('、'):CITY.name+'各區';
   w.c=CITY.name;
   w.t=short(s.t,2,'各種料理');
   w.p=!s.p.length?'預算不限':s.p.length===1?PRICES.find(x=>x[0]===s.p[0])[1]:s.p.length+' 個價位';
@@ -101,12 +101,17 @@ function sentence(){
 }
 const cnt=(skip,mod)=>{const s=Object.assign({},S,mod);return DATA.filter(r=>pass(r,s,skip)).length};
 function opt(k,v,label,on,n,mark){return `<button class="o${on?' on':''}" data-k="${k}" data-x="${esc(v)}" aria-pressed="${!!on}"${n===0&&!on?' data-zero':''}>${mark?`<b class="mk">${mark}</b>`:''}<span>${esc(label)}</span>${n==null?'':`<small>${n}</small>`}</button>`;}
-const cityOpts=()=>`<h2>城市，可以選多個</h2><div class="opts c3">${ALL.map(c=>c.ready?opt('c',c.id,c.name,S.c.includes(c.id),c.n):`<span class="o soon"><span>${c.name}</span><small>準備中</small></span>`).join('')}</div>`;
+/* 城市依地區排列，點地區名可一次選整區 */
+const AREAS=()=>[...new Set(ALL.map(c=>c.area))], ready=a=>ALL.filter(c=>c.ready&&(!a||c.area===a)).map(c=>c.id), allOn=ids=>ids.length>0&&ids.every(i=>S.c.includes(i));
+const areaBtn=(a,l)=>{const ids=ready(a);return ids.length?`<button class="o ar${allOn(ids)?' on':''}" data-area="${a}" aria-pressed="${allOn(ids)}"><span>${l}</span></button>`:`<span class="o ar soon"><span>${l}</span></span>`};
+const cityOpts=()=>`<div class="ch"><h2>城市，可以選多個</h2>${areaBtn('','全部')}</div>${AREAS().map(a=>`<div class="reg">${areaBtn(a,a)}<div class="opts c3">${ALL.filter(c=>c.area===a).map(c=>c.ready?opt('c',c.id,c.name,S.c.includes(c.id),c.n):`<span class="o soon"><span>${c.name}</span><small>準備中</small></span>`).join('')}</div></div>`).join('')}`;
+const cityFold=()=>`<details class="cf"${cfOpen?' open':''}><summary>城市：<b>${esc(CITY.name)}</b><span>更換</span></summary>${cityOpts()}</details>`;
+let cfOpen=false;
 function popBody(k){
   if(k==='c') return cityOpts();
   if(k==='d'){
     const ln=GEO.mrt, near={}; DATA.forEach(r=>r.near.forEach(x=>{if(x[2]<=1000)near[x[0]]=(near[x[0]]||0)+1}));
-    return `${S.v?cityOpts():''}${CITY.on.map(c=>`<h2>${CITY.on.length>1?c.name:''}行政區</h2><div class="opts c3">${PACK[c.id].geo.districts.filter(d=>DATA.some(r=>r.d===d.name)).map(d=>opt('d',d.name,d.name,S.d.includes(d.name),DATA.filter(r=>pass(r,S,'d')&&r.d===d.name).length)).join('')}</div>`).join('')}
+    return `${S.v?cityFold():''}${CITY.on.map(c=>`<h2>${CITY.on.length>1?c.name:''}行政區</h2><div class="opts c3">${PACK[c.id].geo.districts.filter(d=>DATA.some(r=>r.d===d.name)).map(d=>opt('d',d.name,d.n,S.d.includes(d.name),DATA.filter(r=>pass(r,S,'d')&&r.d===d.name).length)).join('')}</div>`).join('')}
     <h2>捷運與台鐵站，步行約 1 公里內</h2><div class="lines">${ln.map(l=>{const st=GEO.stations.filter(s=>s.lines.includes(l.id)&&near[s.name]);return st.length?`<div class="mline" style="--lc:${l.color}"><b>${l.name}</b><p>${st.map(s=>opt('st',s.name,s.name,S.st===s.name)).join('')}</p></div>`:''}).join('')}</div>`;
   }
   if(k==='t') return `<h2>料理</h2><div class="opts c3">${TYPES.map(([m,n])=>{const c=DATA.filter(r=>pass(r,S,'t')&&r.t===n).length;return DATA.some(r=>r.t===n)?opt('t',n,n,S.t.includes(n),c,m):''}).join('')}</div>`;
@@ -119,7 +124,7 @@ function popBody(k){
 }
 const pop=$('#pop'); let popK='';
 function openPop(k,btn){
-  popK=k; drawPop(); pop.hidden=false; pop.setAttribute('role','dialog'); pop.setAttribute('aria-label','選擇條件');
+  popK=k; cfOpen=false; drawPop(); pop.hidden=false; pop.setAttribute('role','dialog'); pop.setAttribute('aria-label','選擇條件');
   placePop(btn); const f=$('button.o',pop); f&&f.focus({preventScroll:true});
 }
 function placePop(btn){
@@ -137,18 +142,23 @@ function closePop(back){ if(pop.hidden) return; pop.hidden=true; if(back){const 
 pop.addEventListener('click',e=>{
   const b=e.target.closest('button'); if(!b) return;
   if('close' in b.dataset) return closePop(true);
-  const o={};
-  if('clear' in b.dataset) Object.assign(o,{d:{d:[],st:''},t:{t:[]},p:{p:[]},w:{day:'',meal:''},o:{m:[],f:[],b:[]}}[popK]);
+  const o={}; cfOpen=!!$('.cf[open]',pop);
+  if('area' in b.dataset){
+    /* 再點一次取消；全部取消時留下該區第一個城市 */
+    const ids=ready(b.dataset.area), on=allOn(ids), rest=S.c.filter(i=>!ids.includes(i));
+    o.c=on?(rest.length?rest:[ids[0]]):ready('').filter(i=>S.c.includes(i)||ids.includes(i)); o.d=[]; o.st='';
+  }
+  else if('clear' in b.dataset) Object.assign(o,{d:{d:[],st:''},t:{t:[]},p:{p:[]},w:{day:'',meal:''},o:{m:[],f:[],b:[]}}[popK]);
   else{
     const k=b.dataset.k,x=b.dataset.x;
     if(ARR.includes(k)) o[k]=S[k].includes(x)?S[k].filter(y=>y!==x):[...S[k],x]; else o[k]=S[k]===x&&k!=='g'&&k!=='s'?'':x;
     if(k==='d') o.st=''; if(k==='st') o.d=[];
     if(k==='c'){ if(!o.c.length) return; o.d=[]; o.st=''; }
   }
-  const top=$('.pb',pop).scrollTop, id=b.dataset.k+'|'+b.dataset.x;
+  const top=$('.pb',pop).scrollTop, id=b.dataset.k+'|'+b.dataset.x+'|'+b.dataset.area;
   go(o,true);
   if(b.dataset.k==='g'||b.dataset.k==='s') return closePop(true);
-  drawPop(); $('.pb',pop).scrollTop=top; const nb=$$('button.o',pop).find(y=>y.dataset.k+'|'+y.dataset.x===id); nb&&nb.focus({preventScroll:true});
+  drawPop(); $('.pb',pop).scrollTop=top; const nb=$$('button.o',pop).find(y=>y.dataset.k+'|'+y.dataset.x+'|'+y.dataset.area===id); nb&&nb.focus({preventScroll:true});
 });
 document.addEventListener('click',e=>{
   const b=e.target.closest('[data-pop]'); if(b){e.preventDefault(); if(!pop.hidden&&popK===b.dataset.pop) closePop(); else openPop(b.dataset.pop,b); return;}
@@ -197,32 +207,40 @@ function silhouette(name){
 const LAB={'北投區':[25.117,121.505],'士林區':[25.105,121.548],'內湖區':[25.085,121.597],'文山區':[24.989,121.567],'南港區':[25.036,121.617],'中山區':[25.0735,121.5415],'大同區':[25.0645,121.5115],'松山區':[25.0585,121.5585],'信義區':[25.0285,121.5725],'大安區':[25.0245,121.5445],'中正區':[25.0285,121.5185],'萬華區':[25.0265,121.4985]};
 function artMap(){
   const only=S.c.join()==='taipei'; let vb='60 700 1540 1840', k=1;
-  if(!only){ const P=GEO.districts.flatMap(d=>d.rings.flatMap(r=>r.map(p=>px(p[0],p[1])))), xs=P.map(p=>p[0]), ys=P.map(p=>p[1]), x=Math.min(...xs), y=Math.min(...ys), w=Math.max(...xs)-x, h=Math.max(...ys)-y; vb=[x-60,y-60,w+120,h+120].map(Math.round).join(' '); k=Math.max(w/1540,h/1840)*.8; }
-  return `<svg class="art${only?'':' wide'}" style="--k:${k.toFixed(2)}" viewBox="${vb}" role="group" aria-label="${CITY.name}行政區地圖，可點選行政區">
+  const many=CITY.on.length>1&&!CITY.on.every(c=>c.rail===CITY.on[0].rail), whole=CITY.on.length>3;
+  if(!only){
+    /* 有 art 範圍的城市只畫主要地帶，深山與外島不佔版面 */
+    const P=CITY.on.flatMap(c=>c.art?[px(c.art[0],c.art[1]),px(c.art[2],c.art[3])]:PACK[c.id].geo.districts.flatMap(d=>d.rings.flatMap(r=>r.map(p=>px(p[0],p[1]))))), xs=P.map(p=>p[0]), ys=P.map(p=>p[1]), x=Math.min(...xs), y=Math.min(...ys), w=Math.max(...xs)-x, h=Math.max(...ys)-y;
+    vb=[x-60,y-60,w+120+(whole?h*.22:0),h+120].map(Math.round).join(' '); k=Math.max(w/1540,h/1840)*.8;
+  }
+  return `<svg class="art${only?'':' wide'}${!many&&CITY.on.some(c=>c.art)?' crop':''}" style="--k:${k.toFixed(2)}" viewBox="${vb}" role="group" aria-label="${CITY.name}行政區地圖，可點選行政區">
   <g class="ar">${GEO.around.map(d=>`<path d="${d.rings.map(r=>pathD(r,1)).join('')}"/>`).join('')}</g>
-  <g class="di">${GEO.districts.map((d,i)=>`<path class="s${i%2}" data-d="${d.name}" tabindex="0" role="button" aria-label="${d.name}" d="${d.rings.map(r=>pathD(r,1)).join('')}"/>`).join('')}</g>
+  <g class="di${whole?' ct':''}">${whole?CITY.on.map(c=>`<path class="s${c.sh}" data-ct="${c.id}" tabindex="0" role="button" aria-label="只看${c.name}" d="${PACK[c.id].geo.districts.map(d=>d.rings.map(r=>pathD(r,1)).join('')).join('')}"/>`).join(''):GEO.districts.map((d,i)=>`<path class="s${i%2}" data-d="${d.name}" tabindex="0" role="button" aria-label="${DN(d.name)}" d="${d.rings.map(r=>pathD(r,1)).join('')}"/>`).join('')}</g>
   <g class="pk">${GEO.parks.map(r=>`<path d="${pathD(r,1)}"/>`).join('')}</g>
   <g class="wa">${GEO.water.map(r=>`<path d="${pathD(r,1)}"/>`).join('')}</g>
-  <g class="rd">${['a','b'].map(k=>`<path class="r${k}" d="${GEO.roads[k].map(r=>pathD(r)).join('')}"/>`).join('')}</g>
+  <g class="rd">${(whole?[]:['a','b']).map(k=>`<path class="r${k}" d="${GEO.roads[k].map(r=>pathD(r)).join('')}"/>`).join('')}</g>
   <g class="mr">${GEO.mrt.map(l=>`<path style="stroke:${l.color}" d="${l.path.map(r=>pathD(r)).join('')}"/>`).join('')}${GEO.stations.map(s=>{const q=px(...s.p);return `<circle cx="${q[0].toFixed(0)}" cy="${q[1].toFixed(0)}" r="${s.lines.filter(x=>x!=='R2'&&x!=='G2').length>1?6.500*k*.8:4*k*.8}"/>`}).join('')}</g>
-  <g class="lb">${GEO.districts.map(d=>{const q=px(...(LAB[d.name]||d.c));return `<text class="${only?'':SMALL.has(d.name)?'xs':'sm'}" x="${q[0].toFixed(0)}" y="${q[1].toFixed(0)}" data-l="${d.name}">${d.name.slice(0,-1)}</text>`}).join('')}</g>
+  <g class="lb">${many?CITY.on.map(c=>{const D=PACK[c.id].geo.districts,q=px(...(c.at||D[0].c));return `<text class="sm" x="${q[0].toFixed(0)}" y="${q[1].toFixed(0)}" data-l="${c.id}">${c.name}</text>`}).join(''):GEO.districts.map(d=>{const q=px(...(d.cn==='台北'&&LAB[d.n]||d.at||d.c));const t=d.n.length>2?d.n.slice(0,-1):d.n; return `<text class="${only?'':small(d,k,t)?'xs':'sm'}" x="${q[0].toFixed(0)}" y="${q[1].toFixed(0)}" data-l="${d.name}">${t}</text>`}).join('')}</g>
   <g class="dt">${DATA.filter(r=>r.ll).map(r=>{const q=px(...r.ll);return `<circle data-r="${r.id}" cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" r="${((r.m>0?10+r.m*2.500:8)*(only?1:k*.72)).toFixed(1)}"><title>${esc(r.n)}</title></circle>`}).join('')}</g></svg>`;
 }
 const SMALL=new Set('板橋區 三重區 中和區 永和區 新莊區 蘆洲區 泰山區 五股區 土城區 樹林區 鶯歌區 深坑區 中正區 大同區 中山區 松山區 大安區 萬華區 信義區 南港區'.split(' '));
-function readout(name){
-  const a=DATA.filter(r=>pass(r,S,name?'d':'')&&(!name||r.d===name)), c={}; a.forEach(r=>c[r.t]=(c[r.t]||0)+1);
+/* 行政區太小放不下字時用小字 */
+function small(d,k,t){ if(d.cn==='台北'||d.cn==='新北') return SMALL.has(d.n); const P=d.rings[0].map(p=>px(p[0],p[1])),xs=P.map(p=>p[0]),ys=P.map(p=>p[1]); return Math.min(Math.max(...xs)-Math.min(...xs),(Math.max(...ys)-Math.min(...ys))*1.6)<50*k*t.length*1.25; }
+function readout(name,list,title){
+  const a=list||DATA.filter(r=>pass(r,S,name?'d':'')&&(!name||r.d===name)), c={}; a.forEach(r=>c[r.t]=(c[r.t]||0)+1);
   const top=Object.entries(c).sort((x,y)=>y[1]-x[1]).slice(0,5), stars=a.filter(r=>r.m>0).length;
-  return `<b>${esc(name||(S.st?S.st+'附近':S.d.length?S.d.join('、'):CITY.name))}</b><span>${a.length} 間${stars?`，米其林星級 ${stars} 間`:''}</span><span class="tp">${top.map(([t,n])=>`<i><b class="mk">${MARK[t]}</b>${n}</i>`).join('')}</span>`;
+  return `<b>${esc(title?title:name?DN(name):S.st?S.st+'附近':S.d.length?S.d.map(DN).join('、'):CITY.name)}</b><span>${a.length} 間${stars?`，米其林星級 ${stars} 間`:''}</span><span class="tp">${top.map(([t,n])=>`<i><b class="mk">${MARK[t]}</b>${n}</i>`).join('')}</span>`;
 }
 function home(m){
   if(!$('.home',m)||$('.home',m).dataset.c!==S.c.join()){
     m.innerHTML=`<section class="home" data-c="${S.c.join()}"><div class="hl"><h1 class="ask"><span class="vh">${CITY.name}高級餐廳：</span>選好條件，再按查詢</h1><div id="say"></div><div class="act" id="act"></div></div><div class="hr">${artMap()}<div class="read" id="read" aria-live="polite"></div></div></section>`;
     const art=$('.art',m), read=$('#read',m);
-    art.addEventListener('pointerover',e=>{const d=e.target.dataset.d; if(d){read.innerHTML=readout(d);$$('[data-l]',art).forEach(t=>t.classList.toggle('hv',t.dataset.l===d));} else if(e.target.dataset.r){const r=BYID[e.target.dataset.r];read.innerHTML=`<b>${esc(r.n)}</b><span>${esc(r.cu)}${r.pd?`，晚餐 ${rng(r.pd)} 元`:''}</span>`;}});
+    art.addEventListener('pointerover',e=>{const d=e.target.dataset.d, ct=e.target.dataset.ct; if(ct){read.innerHTML=readout('',DATA.filter(r=>r.c===ct&&pass(r,S,'')),PACK[ct].city.name);$$('[data-l]',art).forEach(t=>t.classList.toggle('hv',t.dataset.l===ct));} else if(d){read.innerHTML=readout(d);$$('[data-l]',art).forEach(t=>t.classList.toggle('hv',t.dataset.l===d));} else if(e.target.dataset.r){const r=BYID[e.target.dataset.r];read.innerHTML=`<b>${esc(r.n)}</b><span>${esc(r.cu)}${r.pd?`，晚餐 ${rng(r.pd)} 元`:''}</span>`;}});
     art.addEventListener('pointerleave',()=>{read.innerHTML=readout();$$('.hv',art).forEach(t=>t.classList.remove('hv'))});
     const pick=d=>go({d:S.d.includes(d)?S.d.filter(x=>x!==d):[...S.d,d],st:''},true);
-    art.addEventListener('click',e=>{if(e.target.dataset.d) pick(e.target.dataset.d)});
-    art.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.dataset.d){e.preventDefault();pick(e.target.dataset.d)}});
+    const only1=c=>go({c:[c],d:[],st:''}); /* 看多個城市時，點地圖就只看那個城市 */
+    art.addEventListener('click',e=>{if(e.target.dataset.d) pick(e.target.dataset.d); else if(e.target.dataset.ct) only1(e.target.dataset.ct)});
+    art.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&(e.target.dataset.d||e.target.dataset.ct)){e.preventDefault();e.target.dataset.d?pick(e.target.dataset.d):only1(e.target.dataset.ct)}});
   }
   const a=new Set(found().map(r=>r.id));
   $('#say',m).innerHTML=picks();
@@ -243,7 +261,7 @@ function groups(a){
 function list(m,only){
   const a=sorted(only?DATA.filter(r=>saved.has(r.id)):found(),S), g=only?[['',a]]:groups(a), hid=(S.day!==''||S.meal)?DATA.filter(r=>!r.h&&pass(r,S,'w')).length:0;
   const head=only?`<div class="bar"><h1>收藏</h1><p>${a.length?a.length+' 間，只存在這台裝置的瀏覽器。':''}</p></div>`:`<div class="bar" id="bar">${sentence()}<div class="ctl"><span class="n">${a.length} 間</span><button class="lk" data-pop="g">依${GROUPS[S.g]}</button><button class="lk" data-pop="s">${SORTS[S.s]}在前</button><a class="lk" href="${link({v:'map'})}">看地圖</a>${active(S)?'<button class="lk" data-reset>清除條件</button>':''}</div></div>`;
-  m.innerHTML=`<h1 class="vh">${only?'':'餐廳名單'}</h1>${head}<div class="led g-${S.g}">${a.length?g.map(([n,x],i)=>`<section class="grp"${n?` aria-label="${esc(n)}"`:''}>${n?`<h2 class="sign c${i%3}"><span>${S.g==='type'?`<b>${MARK[n]}</b>`:''}${esc(n)}</span><small>${CITY.on.length>1&&S.g==='dist'?CN(x[0])+' ':''}${x.length} 間</small></h2>`:''}<div class="gb">${S.g==='dist'?silhouette(n):''}<ol>${x.map(row).join('')}</ol></div></section>`).join(''):only?'<div class="empty"><p>還沒有收藏。在名單或餐廳頁按書籤圖示，就會出現在這裡。</p><a class="cta" href="#/list">看名單</a></div>':'<div class="empty"><p>沒有符合所有條件的餐廳，試著放寬其中一項。</p><button class="cta" data-reset>清除條件</button></div>'}</div>${hid?`<p class="foot">另有 ${hid} 間查不到固定營業時間，沒有列入。</p>`:''}${only?'':foot()}`;
+  m.innerHTML=`<h1 class="vh">${only?'':'餐廳名單'}</h1>${head}<div class="led g-${S.g}">${a.length?g.map(([n,x],i)=>`<section class="grp"${n?` aria-label="${esc(S.g==='dist'?DN(n):n)}"`:''}>${n?`<h2 class="sign c${i%3}"><span>${S.g==='type'?`<b>${MARK[n]}</b>`:''}${esc(S.g==='dist'?x[0].dn:n)}</span><small>${CITY.on.length>1&&S.g==='dist'?CN(x[0])+' ':''}${x.length} 間</small></h2>`:''}<div class="gb">${S.g==='dist'?silhouette(n):''}<ol>${x.map(row).join('')}</ol></div></section>`).join(''):only?'<div class="empty"><p>還沒有收藏。在名單或餐廳頁按書籤圖示，就會出現在這裡。</p><a class="cta" href="#/list">看名單</a></div>':'<div class="empty"><p>沒有符合所有條件的餐廳，試著放寬其中一項。</p><button class="cta" data-reset>清除條件</button></div>'}</div>${hid?`<p class="foot">另有 ${hid} 間查不到固定營業時間，沒有列入。</p>`:''}${only?'':foot()}`;
 }
 const foot=()=>`<p class="foot">資料查核：${esc(CITY.checked)}。Google 與愛食記的評分算法不同，不要直接比高低。價格、營業時間會變動，訂位前請以店家公告為準。<a href="#/about">收錄標準與資料來源</a></p>`;
 
@@ -291,7 +309,7 @@ function mapView(m){
     const off=spread(a);
     a.slice().sort((x,y)=>rank(y)-rank(x)).forEach(r=>{const o=off[r.id];const k=L.marker(r.ll,{icon:L.divIcon({className:'pin'+(r.m>0?' star':''),html:`<span style="--ox:${o[0]}px;--oy:${o[1]}px">${svgPin(r)}<em>${esc(r.n)}</em></span>`,iconSize:[0,0]}),title:r.n,alt:r.n,riseOnHover:true,zIndexOffset:r.m>0?500:0});k.on('click',()=>{lastFocus=r.id;go({r:r.id})});k.on('mouseover',()=>hot(r.id,1));k.on('mouseout',()=>hot(r.id,0));k.addTo(MAP._pins);MAP._m[r.id]=k;});
     let b;
-    if(S.d.length){const w=[[24,120.5],[26,120.5],[26,122.5],[24,122.5]],sel=GEO.districts.filter(d=>S.d.includes(d.name));L.polygon([w,...sel.flatMap(d=>d.rings)],{pane:'mask',className:'msk',interactive:false}).addTo(MAP._mask);b=L.latLngBounds((a.length?a.map(r=>r.ll):sel.flatMap(d=>d.rings[0])));}
+    if(S.d.length){const w=[[21.5,119],[26,119],[26,123],[21.5,123]],sel=GEO.districts.filter(d=>S.d.includes(d.name));L.polygon([w,...sel.flatMap(d=>d.rings)],{pane:'mask',className:'msk',interactive:false}).addTo(MAP._mask);b=L.latLngBounds((a.length?a.map(r=>r.ll):sel.flatMap(d=>d.rings[0])));}
     else if(S.st){const s=GEO.stations.find(x=>x.name===S.st);if(s){L.circle(s.p,{radius:1000,pane:'mask',className:'rad',interactive:false}).addTo(MAP._mask);b=L.latLng(s.p).toBounds(2000);}}
     else if(active(S)&&a.length) b=L.latLngBounds(a.map(r=>r.ll));
     if(b) MAP.fitBounds(b,{padding:[50,50],maxZoom:16.5,animate:false}); else if(S.c.length===1&&CITY.on[0].view){const v=CITY.on[0].view;MAP.setView([v[0],v[1]],innerWidth<720?v[2]-1:v[2],{animate:false});} else MAP.fitBounds(L.latLngBounds(a.length?a.map(r=>r.ll):GEO.districts.flatMap(d=>d.rings[0])),{padding:[40,40],animate:false});
@@ -301,7 +319,7 @@ function mapView(m){
 function railList(){
   if(!MAP||!$('#rl')) return; const b=MAP.getBounds(), a=sorted(found().filter(r=>r.ll&&b.contains(r.ll)),S);
   $('#rn').textContent='畫面內 '+a.length+' 間';
-  $('#rl').innerHTML=a.map(r=>`<li><a href="${link({r:r.id})}" data-r="${r.id}" data-h="${r.id}"><b class="mk">${MARK[r.t]}</b><span><strong>${esc(r.n)}</strong>${mich(r)}<em>${esc(r.cu)}${r.near[0]&&!far(r.near[0])?'，'+esc(r.near[0][0])+'約 '+walk(r.near[0][2])+' 分':'，'+esc(r.d)}</em></span><span class="pr">${priceOf(r,S.meal)?rng(priceOf(r,S.meal)):''}</span></a></li>`).join('')||'<li class="none">這個範圍沒有符合的餐廳，移動或縮小地圖看看。</li>';
+  $('#rl').innerHTML=a.map(r=>`<li><a href="${link({r:r.id})}" data-r="${r.id}" data-h="${r.id}"><b class="mk">${MARK[r.t]}</b><span><strong>${esc(r.n)}</strong>${mich(r)}<em>${esc(r.cu)}${r.near[0]&&!far(r.near[0])?'，'+esc(r.near[0][0])+'約 '+walk(r.near[0][2])+' 分':'，'+esc(r.dn)}</em></span><span class="pr">${priceOf(r,S.meal)?rng(priceOf(r,S.meal)):''}</span></a></li>`).join('')||'<li class="none">這個範圍沒有符合的餐廳，移動或縮小地圖看看。</li>';
 }
 function hot(id,on){const k=MAP&&MAP._m&&MAP._m[id];if(k&&k._icon)k._icon.classList.toggle('hot',!!on);const l=$(`[data-h="${CSS.escape(id)}"]`);l&&l.classList.toggle('hot',!!on);if(on&&MAP&&BYID[id])route2(MAP,BYID[id],MAP._way);else if(MAP&&MAP._way)MAP._way.clearLayers();}
 document.addEventListener('pointerover',e=>{const h=e.target.closest&&e.target.closest('[data-h]');if(h&&!h.classList.contains('hot'))hot(h.dataset.h,1)});
@@ -324,11 +342,11 @@ const HOW={'線上':'線上訂位','電話':'電話','LINE':'LINE','IG':'Instagr
 const ext=(u,t,c='')=>`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer"${c?` class="${c}"`:''}>${t}</a>`;
 function sheet(r){
   const cur=sorted(found(),S), i=cur.findIndex(x=>x.id===r.id), pv=cur[i-1], nx=i>=0?cur[i+1]:null;
-  const adr=PACK[r.c].city.full+r.a, nav=`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(r.n+' '+adr)}&travelmode=transit`, gm=`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(r.n+' '+adr)}`;
+  const adr=full(r)+r.a, nav=`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(r.n+' '+adr)}&travelmode=transit`, gm=`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(r.n+' '+adr)}`;
   const f=(k,v)=>v?`<div><dt>${k}</dt><dd>${v}</dd></div>`:'';
   const cant=r.book.how.length===0, rv=r.rev||{good:[],bad:[],src:[]};
   $('#sheet').innerHTML=`<div class="sb"><button data-x class="x" aria-label="關閉">關閉</button><span>${pv?`<a href="${link({r:pv.id})}" data-r="${pv.id}" aria-label="上一間：${esc(pv.n)}">上一間</a>`:''}${nx?`<a href="${link({r:nx.id})}" data-r="${nx.id}" aria-label="下一間：${esc(nx.n)}">下一間</a>`:''}</span><button class="lk" data-save="${r.id}" data-txt aria-pressed="${saved.has(r.id)}">${saved.has(r.id)?'已收藏':'收藏'}</button></div>
-  <header class="sh"><b class="wm" aria-hidden="true">${MARK[r.t]}</b><p class="kk">${esc(r.d)}　${esc(r.cu)}</p><h1>${esc(r.n)}</h1>${r.en&&r.en!==r.n?`<p class="en" lang="en">${esc(r.en)}</p>`:''}<p class="bd">${mich(r)}${r.m>0?`<span class="tag">米其林${'一二三'[r.m-1]}星</span>`:''}${green(r)}${r.form.map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</p><p class="one">${esc(r.one)}</p></header>
+  <header class="sh"><b class="wm" aria-hidden="true">${MARK[r.t]}</b><p class="kk">${esc(r.dn)}　${esc(r.cu)}</p><h1>${esc(r.n)}</h1>${r.en&&r.en!==r.n?`<p class="en" lang="en">${esc(r.en)}</p>`:''}<p class="bd">${mich(r)}${r.m>0?`<span class="tag">米其林${'一二三'[r.m-1]}星</span>`:''}${green(r)}${r.form.map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</p><p class="one">${esc(r.one)}</p></header>
   ${r.warn?`<p class="warn">${esc(r.warn)}</p>`:''}
   <section class="two"><div><h2>價格</h2><p class="pp">${r.pd?`<small>晚餐</small>${rng(r.pd)}`:''}${r.pl?`<small>午餐</small>${rng(r.pl)}`:''}${!r.pd&&!r.pl?'未確認':''}</p>${priceBar(r)}<p>${esc(r.pn||'')}</p><p class="sm">${r.svc?`另加 ${r.svc}% 服務費。`:''}${r.pas?`價格資料時間：${esc(r.pas)}。`:''}${r.ps?ext(r.ps,'價格出處'):''}</p></div>
   <div><h2>訂位</h2><p>${cant?'查不到公開的訂位方式。':r.book.how.map(x=>HOW[x]||esc(x)).join('、')}</p><p>${esc(r.book.note||'')}</p><p class="bt">${r.book.url?ext(r.book.url,'前往訂位','cta'):''}${r.tel?`<a class="lk" href="tel:${esc(r.tel.replace(/[^+\d]/g,''))}">${esc(r.tel)}</a>`:''}</p></div></section>
@@ -345,8 +363,8 @@ function sheet(r){
 }
 function years(r){
   const h=r.mh||{}, note='<p class="sm">入選名單查得到的不完整，2023 年尤其少；沒有標示不代表當年沒入選。星級則年年齊全。</p>';
-  if(!Object.values(h).some(v=>+v>0)){const y=Object.keys(h); return y.length?`<p>米其林入選年份：${y.join('、')}</p>${note}`:'';}
-  return `<div class="yrs" role="img" aria-label="米其林歷年：${Object.entries(h).map(([y,v])=>y+' 年'+(+v>0?'一二三'[v-1]+'星':v==='bib'?'必比登':'入選')).join('、')}">${[2018,2019,2020,2021,2022,2023,2024,2025,2026].map(y=>{const v=h[y];return `<span class="${+v>0?'on':''}"><i>${+v>0?star.repeat(+v):v?'入選':'–'}</i>${y}</span>`}).join('')}</div>${note}`;
+  if(!Object.values(h).some(v=>+v>0)){const y=k=>Object.keys(h).filter(x=>(h[x]==='bib')===k).join('、'); return Object.keys(h).length?`<p>${y(false)?'米其林入選年份：'+y(false):''}${y(false)&&y(true)?'；':''}${y(true)?'必比登年份：'+y(true):''}</p>${note}`:'';}
+  return `<div class="yrs" role="img" aria-label="米其林歷年：${Object.entries(h).map(([y,v])=>y+' 年'+(+v>0?'一二三'[v-1]+'星':v==='bib'?'必比登':'入選')).join('、')}">${[2018,2019,2020,2021,2022,2023,2024,2025,2026].filter(y=>y>=(PACK[r.c].city.my||2018)).map(y=>{const v=h[y];return `<span class="${+v>0?'on':''}"><i>${+v>0?star.repeat(+v):v==='bib'?'必比登':v?'入選':'–'}</i>${y}</span>`}).join('')}</div>${note}`;
 }
 const host=u=>{if(/google\.[^/]+\/maps/.test(u))return 'Google 地圖';try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return '來源'}};
 const wrap=$('#sheetwrap');
@@ -368,7 +386,7 @@ function settings(m){
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-set]');if(!b)return;T.put(b.dataset.set,b.dataset.val);$$(`[data-set="${b.dataset.set}"]`).forEach(x=>x.setAttribute('aria-pressed',x===b));});
 function about(m){
-  m.innerHTML=`<div class="abt"><h1>收錄標準與資料來源</h1>${ABOUT.replace(/\{(\w+):(\w+)\}/g,(_,a,b)=>(ALL.find(c=>c.id===a)||{})[b]||0)}</div>`;
+  m.innerHTML=`<div class="abt"><h1>收錄標準與資料來源</h1>${ABOUT.replace('{cities}',ALL.filter(c=>c.ready).map(c=>`${c.name} ${c.n} 間`).join('、')).replace(/\{(\w+):(\w+)\}/g,(_,a,b)=>(ALL.find(c=>c.id===a)||{})[b]||0)}</div>`;
 }
 
 /* ---------- 路由 ---------- */
@@ -377,7 +395,9 @@ async function load(id){
   if(PACK[id]) return;
   const city=ALL.find(c=>c.id===id), [d,geo,rail]=await Promise.all([j('data/'+id+'.json'),j('data/geo-'+id+'.json'),RAILS[city.rail]||j('data/'+city.rail+'.json')]);
   RAILS[city.rail]=rail; PACK[id]={city,geo,items:d.items};
-  d.items.forEach(r=>{r.c=id;BYID[r.id]=r; r._s=[r.n,r.en,r.chef,r.a,r.d,r.cu,r.t,r.near.filter(x=>x[2]<=2500).map(x=>x[0]).join(' ')].join(' ').toLowerCase().replace(/臺/g,'台')});
+  /* 別的縣市也有同名行政區（東區、大安區…）時，內部名稱前面加城市名 */
+  const key=n=>DUP.has(n)?city.name+n:n; geo.districts.forEach(x=>{x.n=x.name;x.cn=city.name;x.at=city.ats&&city.ats[x.n];x.name=key(x.name)});
+  d.items.forEach(r=>{r.c=id;r.dn=r.d;r.d=key(r.d);BYID[r.id]=r; r._s=[r.n,r.en,r.chef,r.a,r.d,r.cu,r.t,r.near.filter(x=>x[2]<=2500).map(x=>x[0]).join(' ')].join(' ').toLowerCase().replace(/臺/g,'台')});
 }
 /* 把選到的城市併成一份資料 */
 let useKey='';
@@ -385,10 +405,16 @@ function use(ids){
   if(ids.join()===useKey) return; useKey=ids.join();
   const P=ids.map(i=>PACK[i]), cat=k=>P.flatMap(p=>p.geo[k]||[]), R=[...new Set(P.map(p=>RAILS[p.city.rail]))];
   DATA=P.flatMap(p=>p.items);
-  GEO={districts:cat('districts'),around:P.length>1?[]:cat('around'),water:cat('water'),parks:cat('parks'),roads:Object.fromEntries(['a','b','c'].map(k=>[k,P.flatMap(p=>p.geo.roads[k]||[])])),mrt:R.flatMap(r=>r.mrt),stations:R.flatMap(r=>r.stations)};
-  CITY={on:P.map(p=>p.city),name:P.map(p=>p.city.name).join('、'),checked:P.map(p=>p.city.checked).sort()[0]};
+  GEO={districts:cat('districts'),around:P.length>1?[]:cat('around'),water:cat('water'),parks:cat('parks'),roads:Object.fromEntries(['a','b','c'].map(k=>[k,P.flatMap(p=>p.geo.roads[k]||[])])),mrt:merge(R.flatMap(r=>r.mrt),'id','path'),stations:merge(R.flatMap(r=>r.stations),'name','lines')};
+  CITY={on:P.map(p=>p.city),name:P.length>3?(P.length===ALL.filter(c=>c.ready).length?'全部城市':P.length+' 個城市'):P.map(p=>p.city.name).join('、'),checked:P.map(p=>p.city.checked).sort()[0]};
 }
 const CN=r=>PACK[r.c].city.name;
+/* 相鄰縣市共用的路線與車站合成一筆 */
+function merge(a,k,j){const m=new Map(); a.forEach(x=>{const o=m.get(x[k]); if(!o) m.set(x[k],Object.assign({},x)); else o[j]=j==='lines'?[...new Set([...o[j],...x[j]])]:o[j].concat(x[j]);}); return [...m.values()];}
+const DN=k=>{const d=GEO.districts.find(x=>x.name===k); return d&&CITY.on.length===1?d.n:k};
+const full=r=>{const c=PACK[r.c].city; return (c.fullBy&&c.fullBy[r.dn])||c.full};
+/* 網址裡的行政區名對到目前的內部名稱 */
+function fixD(){ const H=new Set(GEO.districts.map(d=>d.name)); S.d=[...new Set(S.d.flatMap(x=>H.has(x)?[x]:GEO.districts.filter(d=>d.n===x||x===d.cn+d.n).map(d=>d.name)))]; }
 let ticket=0;
 async function route(){
   const my=++ticket, s=parse(), ids=s.v==='saved'&&saved.size?ALL.filter(c=>c.ready).map(c=>c.id):s.c;
@@ -397,7 +423,7 @@ async function route(){
 }
 const fail=e=>{$('#main').innerHTML='<div class="empty"><p>資料載入失敗，請重新整理頁面。</p></div>';console.error(e)};
 function draw(){
-  S=parse(); if(S.r&&!BYID[S.r]) S.r='';
+  S=parse(); fixD(); if(S.r&&!BYID[S.r]) S.r='';
   const m=$('#main'), key=link({r:''}), same=prevV===S.v, onlyR=same&&key===prevKey; prevKey=key;
   $$('#top nav a').forEach(a=>{const v=a.dataset.v,on=v===S.v; on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'); if(v==='list'||v==='map')a.href=link({v,r:''});});
   document.body.dataset.v=S.v||'home';
@@ -418,5 +444,5 @@ let tq; $('#q').addEventListener('input',e=>{clearTimeout(tq);tq=setTimeout(()=>
 addEventListener('hashchange',route); addEventListener('resize',()=>closePop());
 
 const j=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u+' '+r.status);return r.json()});
-j('data/cities.json').then(c=>{ALL=c.all;ABOUT=c.about;savedCount();return route()}).catch(fail);
+j('data/cities.json').then(c=>{ALL=c.all;DUP=new Set(c.dup||[]);ABOUT=c.about;savedCount();return route()}).catch(fail);
 })();
