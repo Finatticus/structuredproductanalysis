@@ -1,0 +1,38 @@
+{
+ "voice": "zh-TW-HsiaoChenNeural",
+ "duration": 1152.51,
+ "chapters": [
+  {
+   "title": "開場與一週重點",
+   "start": 0.0
+  },
+  {
+   "title": "一週大事",
+   "start": 77.6
+  },
+  {
+   "title": "台股",
+   "start": 292.62
+  },
+  {
+   "title": "美股",
+   "start": 444.66
+  },
+  {
+   "title": "其他市場與總經",
+   "start": 555.64
+  },
+  {
+   "title": "深度主題",
+   "start": 675.33
+  },
+  {
+   "title": "觀點",
+   "start": 936.84
+  },
+  {
+   "title": "下週行事曆與收尾",
+   "start": 1029.68
+  }
+ ]
+}
