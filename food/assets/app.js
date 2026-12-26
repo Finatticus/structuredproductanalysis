@@ -175,9 +175,15 @@ const lineOf=n=>(GEO.stations.find(s=>s.name===n)||{lines:[]}).lines;
 /* 1.5 公里內寫步行時間，更遠的寫直線距離 */
 const far=x=>x[2]>1500, away=x=>far(x)?`直線約 ${(x[2]/1000).toFixed(x[2]<9950?1:0)} 公里`:`步行約 ${walk(x[2])} 分`;
 const nearT=r=>r.near[0]?`<span class="mrt">${dots(lineOf(r.near[0][0]))}${esc(r.near[0][0])} ${away(r.near[0])}</span>`:'';
+/* 名單上的評分：標明來源，今年以前的加註年份 */
+function rate(r){
+  const v=r.rev; if(!v.g) return '<span class="rt no"><small>評分</small>沒有分數</span>';
+  const y=(v.asof||'').slice(0,4), when=/^\d{4}$/.test(y)?(y<CITY.on[0].checked.slice(0,4)?`（${y} 年）`:''):'（日期不明）';
+  return `<span class="rt"><small>${esc(v.by||'Google')}${when}</small><b>${(+v.g).toFixed(1)}</b>${v.n?`<i>${nf(v.n)} 則</i>`:''}</span>`;
+}
 function row(r){
   const p=priceOf(r,S.meal);
-  return `<li class="row"><a href="${link({r:r.id})}" data-r="${r.id}"><b class="mk" aria-hidden="true">${MARK[r.t]}</b><span class="nm"><strong>${esc(r.n)}</strong>${mich(r)}${green(r)}<em>${esc(r.one)}</em></span><span class="mt"><span>${esc(r.cu)}</span>${nearT(r)}</span>${week(r)}<span class="pr">${p?`<small>${S.meal==='noon'&&r.pl?'午餐':r.pd?'晚餐':'午餐'}${old(r)}</small>${rng(p)}`:'<small>價格未確認</small>'}</span></a><button class="sv" data-save="${r.id}" aria-pressed="${saved.has(r.id)}" aria-label="收藏 ${esc(r.n)}"><svg viewBox="0 0 20 24"><path d="M3 2h14v19l-7-5-7 5z"/></svg></button></li>`;
+  return `<li class="row"><a href="${link({r:r.id})}" data-r="${r.id}"><b class="mk" aria-hidden="true">${MARK[r.t]}</b><span class="nm"><strong>${esc(r.n)}</strong>${mich(r)}${green(r)}<em>${esc(r.one)}</em></span><span class="mt"><span>${esc(r.cu)}</span>${nearT(r)}</span>${week(r)}${rate(r)}<span class="pr">${p?`<small>${S.meal==='noon'&&r.pl?'午餐':r.pd?'晚餐':'午餐'}${old(r)}</small>${rng(p)}`:'<small>價格未確認</small>'}</span></a><button class="sv" data-save="${r.id}" aria-pressed="${saved.has(r.id)}" aria-label="收藏 ${esc(r.n)}"><svg viewBox="0 0 20 24"><path d="M3 2h14v19l-7-5-7 5z"/></svg></button></li>`;
 }
 
 /* ---------- 示意地圖 ---------- */
@@ -239,7 +245,7 @@ function list(m,only){
   const head=only?`<div class="bar"><h1>收藏</h1><p>${a.length?a.length+' 間，只存在這台裝置的瀏覽器。':''}</p></div>`:`<div class="bar" id="bar">${sentence()}<div class="ctl"><span class="n">${a.length} 間</span><button class="lk" data-pop="g">依${GROUPS[S.g]}</button><button class="lk" data-pop="s">${SORTS[S.s]}在前</button><a class="lk" href="${link({v:'map'})}">看地圖</a>${active(S)?'<button class="lk" data-reset>清除條件</button>':''}</div></div>`;
   m.innerHTML=`<h1 class="vh">${only?'':'餐廳名單'}</h1>${head}<div class="led g-${S.g}">${a.length?g.map(([n,x],i)=>`<section class="grp"${n?` aria-label="${esc(n)}"`:''}>${n?`<h2 class="sign c${i%3}"><span>${S.g==='type'?`<b>${MARK[n]}</b>`:''}${esc(n)}</span><small>${CITY.on.length>1&&S.g==='dist'?CN(x[0])+' ':''}${x.length} 間</small></h2>`:''}<div class="gb">${S.g==='dist'?silhouette(n):''}<ol>${x.map(row).join('')}</ol></div></section>`).join(''):only?'<div class="empty"><p>還沒有收藏。在名單或餐廳頁按書籤圖示，就會出現在這裡。</p><a class="cta" href="#/list">看名單</a></div>':'<div class="empty"><p>沒有符合所有條件的餐廳，試著放寬其中一項。</p><button class="cta" data-reset>清除條件</button></div>'}</div>${hid?`<p class="foot">另有 ${hid} 間查不到固定營業時間，沒有列入。</p>`:''}${only?'':foot()}`;
 }
-const foot=()=>`<p class="foot">資料查核：${esc(CITY.checked)}。價格、營業時間會變動，訂位前請以店家公告為準。<a href="#/about">收錄標準與資料來源</a></p>`;
+const foot=()=>`<p class="foot">資料查核：${esc(CITY.checked)}。Google 與愛食記的評分算法不同，不要直接比高低。價格、營業時間會變動，訂位前請以店家公告為準。<a href="#/about">收錄標準與資料來源</a></p>`;
 
 /* ---------- 地圖 ---------- */
 const svgPin=r=>`<b class="mk${r.m>0?' s':''}">${MARK[r.t]}</b>`;

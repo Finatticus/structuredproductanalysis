@@ -27,8 +27,8 @@ err=[];warn=[]
 def bad(r,m): err.append(f"{r.get('name')}: {m}")
 gc=J('geocode.json',{}); mich={m['id']:m for m in J('michelin.json')}; fixes=J('fixes.json',{}); hist=J('michelin_history.json',{}); ifs=J('ifscore.json',{}); mman=J('michelin_manual.json',{})
 def score(i,g):
-    if g.get('g'): return dict(g=g['g'],n=g.get('n'),asof=g.get('asof') or '')
     x=ifs.get(i)
+    if g.get('g') and not(x and str(g.get('asof') or '')[:4]!='2026'): return dict(g=g['g'],n=g.get('n'),asof=g.get('asof') or '')  # 今年以前的 Google 分數，有愛食記就改用愛食記
     return dict(g=x['g'],n=x['n'],asof='2026-12',by='愛食記',u='https://ifoodie.tw/restaurant/'+x['id']) if x else dict(g=None,n=None,asof='')
 items=[];ids=set();STN={}  # 八里的店不列淡水河對岸的車站
 def rows():
