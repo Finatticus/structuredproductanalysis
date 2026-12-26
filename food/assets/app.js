@@ -88,9 +88,14 @@ function words(s){
   w.o=!o.length?'其他條件':o.length<=2?o.join('、'):o.length+' 個條件';
   return w;
 }
-function sentence(big){
+/* 首頁的條件列：整列可點，右側箭頭表示會展開選項 */
+function picks(){
+  const w=words(S), rows=[['d','地區',S.d.length||S.st],['t','料理',S.t.length],['p','每人預算',S.p.length],['w','日期',S.day!==''||S.meal],['o','其他',S.m.length||S.f.length||S.b.length]];
+  return `<div class="picks" role="group" aria-label="篩選條件">${rows.map(([k,l,on])=>`<button class="pick${on?' on':''}" data-pop="${k}" aria-haspopup="dialog"><i>${l}</i><b>${esc(k==='o'&&!on?'不限':w[k])}</b><svg viewBox="0 0 16 10" aria-hidden="true"><path d="M2 2l6 6 6-6"/></svg></button>`).join('')}</div>`;
+}
+function sentence(){
   const w=words(S), b=(k,on)=>`<button class="w${on?' on':''}" data-pop="${k}" aria-haspopup="dialog">${esc(w[k])}</button>`;
-  return `<div class="say${big?' big':''}" role="group" aria-label="篩選條件"><span class="ln"><i>在</i>${b('d',S.d.length||S.st)}</span><span class="ln"><i>吃</i>${b('t',S.t.length)}</span><span class="ln"><i>每人</i>${b('p',S.p.length)}</span><span class="ln">${b('w',S.day!==''||S.meal)}</span><span class="ln">${b('o',S.m.length||S.f.length||S.b.length)}</span></div>`;
+  return `<div class="say" role="group" aria-label="篩選條件"><span class="ln"><i>在</i>${b('d',S.d.length||S.st)}</span><span class="ln"><i>吃</i>${b('t',S.t.length)}</span><span class="ln"><i>每人</i>${b('p',S.p.length)}</span><span class="ln">${b('w',S.day!==''||S.meal)}</span><span class="ln">${b('o',S.m.length||S.f.length||S.b.length)}</span></div>`;
 }
 const cnt=(skip,mod)=>{const s=Object.assign({},S,mod);return DATA.filter(r=>pass(r,s,skip)).length};
 function opt(k,v,label,on,n,mark){return `<button class="o${on?' on':''}" data-k="${k}" data-x="${esc(v)}" aria-pressed="${!!on}"${n===0&&!on?' data-zero':''}>${mark?`<b class="mk">${mark}</b>`:''}<span>${esc(label)}</span>${n==null?'':`<small>${n}</small>`}</button>`;}
@@ -122,7 +127,7 @@ function placePop(btn){
 }
 function drawPop(){
   const n=found().length, has={d:S.d.length||S.st,t:S.t.length,p:S.p.length,w:S.day!==''||S.meal,o:S.m.length||S.f.length||S.b.length}[popK];
-  pop.innerHTML=`<div class="pb">${popBody(popK)}</div><div class="pf">${has?'<button class="lk" data-clear>清除這項</button>':'<span></span>'}<button class="go" data-close>看 ${n} 間</button></div>`;
+  pop.innerHTML=`<div class="pb">${popBody(popK)}</div><div class="pf">${has?'<button class="lk" data-clear>清除這項</button>':'<span></span>'}<button class="go" data-close>${S.v?`看 ${n} 間`:`選好了，${n} 間符合`}</button></div>`;
 }
 function closePop(back){ if(pop.hidden) return; pop.hidden=true; if(back){const b=$(`[data-pop="${popK}"]`);b&&b.focus();} }
 pop.addEventListener('click',e=>{
@@ -195,7 +200,7 @@ function readout(name){
 }
 function home(m){
   if(!$('.home',m)){
-    m.innerHTML=`<section class="home"><div class="hl"><div class="cities" role="group" aria-label="城市">${CITY.all.map(c=>c.ready?`<button class="on" aria-pressed="true">${c.name}</button>`:`<button disabled title="準備中">${c.name}</button>`).join('')}<small>其他城市準備中</small></div><h1 class="vh">台北高級餐廳</h1><div id="say"></div><div class="act" id="act"></div></div><div class="hr">${artMap()}<div class="read" id="read" aria-live="polite"></div></div></section>`;
+    m.innerHTML=`<section class="home"><div class="hl"><div class="cities" role="group" aria-label="城市">${CITY.all.map(c=>c.ready?`<button class="on" aria-pressed="true">${c.name}</button>`:`<button disabled title="準備中">${c.name}</button>`).join('')}<small>其他城市準備中</small></div><h1 class="ask"><span class="vh">台北高級餐廳：</span>選好條件，再按查詢</h1><div id="say"></div><div class="act" id="act"></div></div><div class="hr">${artMap()}<div class="read" id="read" aria-live="polite"></div></div></section>`;
     const art=$('.art',m), read=$('#read',m);
     art.addEventListener('pointerover',e=>{const d=e.target.dataset.d; if(d){read.innerHTML=readout(d);$$('[data-l]',art).forEach(t=>t.classList.toggle('hv',t.dataset.l===d));} else if(e.target.dataset.r){const r=BYID[e.target.dataset.r];read.innerHTML=`<b>${esc(r.n)}</b><span>${esc(r.cu)}${r.pd?`，晚餐 ${rng(r.pd)} 元`:''}</span>`;}});
     art.addEventListener('pointerleave',()=>{read.innerHTML=readout();$$('.hv',art).forEach(t=>t.classList.remove('hv'))});
@@ -204,8 +209,8 @@ function home(m){
     art.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.dataset.d){e.preventDefault();pick(e.target.dataset.d)}});
   }
   const a=new Set(found().map(r=>r.id));
-  $('#say',m).innerHTML=sentence(true);
-  $('#act',m).innerHTML=`<a class="cta" href="${link({v:'list'})}">看 ${a.size} 間餐廳</a><a class="lk" href="${link({v:'map'})}">在地圖上看</a>${active(S)?'<button class="lk" data-reset>清除條件</button>':''}`;
+  $('#say',m).innerHTML=picks();
+  $('#act',m).innerHTML=`<a class="cta" href="${link({v:'list'})}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/></svg>查詢<small>${a.size} 間</small></a><a class="lk" href="${link({v:'map'})}">用地圖查詢</a>${active(S)?'<button class="lk" data-reset>清除條件</button>':''}`;
   $$('.dt circle',m).forEach(c=>c.classList.toggle('off',!a.has(c.dataset.r)));
   $$('.di path',m).forEach(p=>{const on=S.d.includes(p.dataset.d);p.classList.toggle('on',on);p.classList.toggle('dim',S.d.length>0&&!on);p.setAttribute('aria-pressed',on)});
   $$('[data-l]',m).forEach(t=>t.classList.toggle('on',S.d.includes(t.dataset.l)));
