@@ -268,7 +268,7 @@ const foot=()=>`<p class="foot">資料查核：${esc(CITY.checked)}。Google 與
 /* ---------- 地圖 ---------- */
 const svgPin=r=>`<b class="mk${r.m>0?' s':''}">${MARK[r.t]}</b>`;
 function makeMap(el,opt={}){
-  const mp=L.map(el,Object.assign({zoomControl:false,minZoom:9.5,maxZoom:19,zoomSnap:.5,attributionControl:true,maxBounds:L.latLngBounds(GEO.districts.flatMap(d=>d.rings.flat())).pad(.25)},opt));
+  const mp=L.map(el,Object.assign({zoomControl:false,minZoom:7,maxZoom:19,zoomSnap:.5,attributionControl:true,maxBounds:L.latLngBounds(GEO.districts.flatMap(d=>d.rings.flat())).pad(.25)},opt));
   mp.attributionControl.setPrefix(false);
   L.control.zoom({position:'bottomright',zoomInTitle:'放大',zoomOutTitle:'縮小'}).addTo(mp);
   const pane=(n,z)=>{mp.createPane(n).style.zIndex=z;return n};

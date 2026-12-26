@@ -1,0 +1,1650 @@
+{
+ "items": [
+  {
+   "id": "boite-a-musique",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "音樂盒法式鄉村餐廳",
+   "en": "Boîte à Musique",
+   "dist": "鼓山區",
+   "addr": "鼓山區明倫路112號",
+   "tel": "07-552-5758",
+   "web": "",
+   "ig": "",
+   "fb": "",
+   "type": "牛排",
+   "cuisine": "法式鄉村牛排、龍蝦",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "瑞豐夜市旁開了約十年的老店，招牌是現殺加拿大龍蝦配牛排的海陸套餐",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     889,
+     2500
+    ],
+    "note": "招牌龍蝦海陸套餐 4,000，食記推薦兩人點；帶骨菲力 2,889、紐約客 4,489 為 2–4 人分享。只收現金",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://eatmary.net/5377"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "18:00-21:30"
+    ],
+    "三": [
+     "18:00-21:30"
+    ],
+    "四": [
+     "18:00-21:30"
+    ],
+    "五": [
+     "18:00-21:30"
+    ],
+    "六": [
+     "18:00-21:30"
+    ],
+    "日": [
+     "18:00-21:30"
+    ]
+   },
+   "hours_note": "只供應晚餐",
+   "book": {
+    "how": [
+     "電話"
+    ],
+    "url": "",
+    "note": "要先訂位，週五到週日常客滿"
+   },
+   "seats": "1樓以 2 人、4 人桌為主，可併成 6–8 人",
+   "room": "有",
+   "roomn": "2樓包廂最多約 20 人",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "瑞豐東門路停車場，走路約 1–2 分鐘",
+   "go": "",
+   "chef": "",
+   "story": "在巨蛋商圈與瑞豐夜市附近營業約十年，熟客很多，家庭聚餐、慶生和公司包場都接。店面是歐洲鄉村風。食記提到主廚待過台北晶華酒店的牛排館，但沒有寫出姓名。",
+   "food": "以厚切牛排和活龍蝦為主。龍蝦現點現殺，抹奶油用火烤，調味很簡單；牛排有適合多人分的丁骨與帶骨菲力。套餐會附松露蒸蛋、麵包、沙拉、湯和甜點，份量偏大。不吃牛的人可選帶骨豬排。",
+   "dishes": [
+    "火烤加拿大活龍蝦",
+    "美國丁骨牛排（3–4 人份）",
+    "帶骨菲力牛排（2 人份）",
+    "戰斧豬排",
+    "松露蒸蛋",
+    "烤布蕾"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.3,
+     "n": null,
+     "asof": "2026-12"
+    },
+    "good": [
+     "龍蝦鮮甜，蝦膏飽滿",
+     "牛排熟度抓得準",
+     "附餐多、份量大"
+    ],
+    "bad": [
+     "只收現金",
+     "假日不好訂"
+    ],
+    "src": [
+     "https://hoolee.tw/boitemusiquerestaurant/",
+     "https://angelala.tw/music-box-steak/",
+     "https://hoolee.tw/boitemusique/"
+    ]
+   },
+   "src": [
+    {
+     "t": "美食好芃友：音樂盒食記（2026-05）",
+     "u": "https://angelala.tw/music-box-steak/"
+    },
+    {
+     "t": "虎麗笑嗨嗨：音樂盒食記（2025-06）",
+     "u": "https://hoolee.tw/boitemusiquerestaurant/"
+    },
+    {
+     "t": "虎麗笑嗨嗨：音樂盒帶骨牛排食記（2025-10）",
+     "u": "https://hoolee.tw/boitemusique/"
+    },
+    {
+     "t": "eatmary：高雄法式餐廳整理（2026-12）",
+     "u": "https://eatmary.net/5377"
+    },
+    {
+     "t": "愛食記：音樂盒",
+     "u": "https://ifoodie.tw/restaurant/5642025a699b6e2cfea06bb5"
+    }
+   ],
+   "unsure": [
+    "龍蝦套餐與分享牛排是 2025 年食記的價格；每人 889–2,500 元是依整理文最低價與食記估算",
+    "網路食記有合作文，缺點寫得少",
+    "最近查到的食記是 2026 年 5 月；2026 年 12 月的整理文仍列出這間店"
+   ]
+  },
+  {
+   "id": "nibbon",
+   "mich": "1",
+   "michhist": {
+    "2025": "sel",
+    "2024": "sel",
+    "2023": "sel",
+    "2022": "sel"
+   },
+   "status": "open",
+   "reason": "",
+   "name": "NIBBON",
+   "en": "NIBBON",
+   "dist": "鼓山區",
+   "addr": "鼓山區龍水二路9號",
+   "tel": "07-586-9570",
+   "web": "https://nibbon.tw/",
+   "ig": "https://www.instagram.com/nibbontw/",
+   "fb": "https://www.facebook.com/nibbontw",
+   "type": "法國料理",
+   "cuisine": "日法融合無菜單",
+   "form": [
+    "無菜單",
+    "套餐"
+   ],
+   "one": "主廚到東京三星餐廳進修後回高雄開店，約 20 席，2026 年摘星",
+   "awards": [
+    "500盤 2026 一盤"
+   ],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     3980,
+     3980
+    ],
+    "note": "季節套餐 3,980；酒搭 6 杯 2,980、半量 1,980；無酒精 3 杯 980；氣泡水 200／瓶；藍龍蝦等加購另計",
+    "svc": 10,
+    "asof": "2026-10",
+    "src": "https://twfoodgirl.com/nibbon/"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [
+     "17:30-20:00",
+     "20:30-23:30"
+    ],
+    "四": [
+     "17:30-20:00",
+     "20:30-23:30"
+    ],
+    "五": [
+     "17:30-20:00",
+     "20:30-23:30"
+    ],
+    "六": [
+     "17:30-20:00",
+     "20:30-23:30"
+    ],
+    "日": [
+     "17:30-20:00",
+     "20:30-23:30"
+    ]
+   },
+   "hours_note": "分兩輪入座。週一固定公休，週二有沒有開說法不一，其他店休日看店家 IG、FB 公告",
+   "book": {
+    "how": [
+     "線上"
+    ],
+    "url": "https://inline.app/booking/-M6ZAIAp9ox-_ayl9U0U:inline-live-1/-M6ZAIEqz2ql0-Z2USv8?language=zh-tw",
+    "note": "每晚 9 點開放未來 15 天內的位子，很難訂"
+   },
+   "seats": "2樓約 20 席、5 桌，開放式廚房",
+   "room": "無",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "go": "",
+   "chef": "Mars",
+   "story": "主廚 Mars 2015 年在左營開 Bon Bon 小餐館，2019 年收店到東京三星餐廳 Quintessence 進修，2020 年回高雄開 NIBBON。連續四年入選米其林後，2026 年首度拿下一星。另有副牌小酒館 MINIBBON。",
+   "food": "用法式技法處理台灣和日本食材，常見海鮮配濃郁醬汁。每季換菜單，只有熱布里歐麵包固定出現。先在1樓喝迎賓飲料，再上2樓用餐；桌上有骰子，可以選擇想聽多少菜色解說。",
+   "dishes": [
+    "熱布里歐麵包",
+    "炸廣島牡蠣佐煙燻塔塔醬（春季）",
+    "干貝佐XO醬（春季）",
+    "白蘆筍佐花枝（春季）",
+    "鴨胸佐紅酒香料醬",
+    "藍龍蝦（加購）"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.5,
+     "n": null,
+     "asof": "2026-12"
+    },
+    "good": [
+     "食材搭配有想法，火候細緻",
+     "服務細心，會解說每道菜",
+     "熱布里歐麵包受好評"
+    ],
+    "bad": [
+     "有食記覺得調味偏鹹",
+     "位子很難訂"
+    ],
+    "src": [
+     "https://twfoodgirl.com/nibbon/",
+     "https://nigi33.tw/nibbon/",
+     "https://bonie.tw/nibbon-fine-dining-25summer/"
+    ]
+   },
+   "src": [
+    {
+     "t": "NIBBON 官方 IG（2026-12 仍有貼文）",
+     "u": "https://www.instagram.com/nibbontw/"
+    },
+    {
+     "t": "NIBBON 官網",
+     "u": "https://nibbon.tw/"
+    },
+    {
+     "t": "eatmary：高雄法式餐廳整理（2026-12）",
+     "u": "https://eatmary.net/5377"
+    },
+    {
+     "t": "聯合報：高雄米其林 2026 名單",
+     "u": "https://udn.com/news/story/7327/9647100"
+    },
+    {
+     "t": "小食姬：NIBBON 食記（2026-10）",
+     "u": "https://twfoodgirl.com/nibbon/"
+    },
+    {
+     "t": "朱寶妮美食隨筆：NIBBON 夏季",
+     "u": "https://bonie.tw/nibbon-fine-dining-25summer/"
+    },
+    {
+     "t": "dinelog：500盤 2026",
+     "u": "https://dinelog.com.tw/guides/500-plates-2026"
+    }
+   ],
+   "unsure": [
+    "週二是否營業說法不一：多數來源寫只休週一，2026 年 12 月的整理文寫休週一、週二，請看訂位頁",
+    "菜單更換頻率有兩個月與三個月兩種說法",
+    "3,980 元與酒搭價格出自食記，請以訂位頁為準"
+   ]
+  },
+  {
+   "id": "minibbon",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "MINIBBON",
+   "en": "MINIBBON",
+   "dist": "鼓山區",
+   "addr": "鼓山區美明路89號",
+   "tel": "07-522-9257",
+   "web": "",
+   "ig": "https://www.instagram.com/minibbontw/",
+   "fb": "https://www.facebook.com/minibbontw/",
+   "type": "法國料理",
+   "cuisine": "法式小酒館",
+   "form": [
+    "可單點"
+   ],
+   "one": "一星餐廳 NIBBON 的副牌小酒館，招牌是焗烤田螺，黑板菜單不定期換",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     3000,
+     4000
+    ],
+    "note": "單點，人均估計（2025 年食記）。2025-10 時單點 580 起、套餐 2,680 起，每人至少點一份套餐或一瓶酒；店家 IG 現寫全單點",
+    "svc": 10,
+    "asof": "2025-10",
+    "src": "https://nigi33.tw/minibbon/"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "17:30-23:00"
+    ],
+    "三": [
+     "17:30-23:00"
+    ],
+    "四": [
+     "17:30-23:00"
+    ],
+    "五": [
+     "17:30-23:00"
+    ],
+    "六": [
+     "17:30-23:00"
+    ],
+    "日": []
+   },
+   "hours_note": "17:30、19:00、20:30 三個入座時段；公休日以店家 IG 公告與訂位頁為準",
+   "book": {
+    "how": [
+     "線上"
+    ],
+    "url": "https://inline.app/booking/-NZVlbMVO-LcoboXut_d:inline-live-3/-NZVlbbJfzrDOu06b5UZ?language=zh-tw",
+    "note": "每天中午開放 15 天內的位子；前 2 小時內取消或未到會影響日後訂位"
+   },
+   "seats": "1樓座位少，2樓也有座位",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "幼兒也要計低消",
+   "dress": "",
+   "cork": "",
+   "park": "晚上附近公有停車格較好找",
+   "go": "",
+   "chef": "",
+   "story": "2023 年 8 月開幕，是 NIBBON 的副牌。主店只做無菜單長套餐，這裡改做氣氛輕鬆的法式小酒館，自己挑菜配酒，店裡有開放式廚房。",
+   "food": "傳統法式小酒館菜加上一點日本和東南亞調味，黑板菜單不定期更換。常見焗烤田螺、內臟、海鮮義大利麵和羊排，適合幾個人分著吃。",
+   "dishes": [
+    "焗烤田螺",
+    "焗烤里昂魚丸餃",
+    "鵝肝曠世奇派",
+    "稻燻和牛塔塔",
+    "煎烤小羔羊排",
+    "藍龍蝦"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "田螺與醬汁配麵包受好評",
+     "服務親切，氣氛輕鬆",
+     "份量不小"
+    ],
+    "bad": [
+     "以小酒館來說價位偏高",
+     "1樓桌子偏小",
+     "甜點較不突出"
+    ],
+    "src": [
+     "https://nigi33.tw/minibbon/",
+     "https://sushigraffiti.com/minibbon-0304/",
+     "https://lionfun.tw/blog/post/578064910"
+    ]
+   },
+   "src": [
+    {
+     "t": "MINIBBON 官方 IG（2026-12 仍有貼文）",
+     "u": "https://www.instagram.com/minibbontw/"
+    },
+    {
+     "t": "捲捲和土豆拿鐵：MINIBBON（2025-10）",
+     "u": "https://nigi33.tw/minibbon/"
+    },
+    {
+     "t": "Lion Fun：Minibbon（2025-10）",
+     "u": "https://lionfun.tw/blog/post/578064910"
+    },
+    {
+     "t": "壽司羊：Minibbon 三訪四訪（2025-02）",
+     "u": "https://sushigraffiti.com/minibbon-0304/"
+    },
+    {
+     "t": "愛食記：MINIBBON",
+     "u": "https://ifoodie.tw/restaurant/64cbc75a33ebbf24b3cf3fad"
+    },
+    {
+     "t": "Yilan 美食生活玩家：MINIBBON（2025-09）",
+     "u": "https://www.yilan.com.tw/article/cjaycontent2/3891"
+    }
+   ],
+   "unsure": [
+    "店家 IG 現在寫「全單點」，2025 年 10 月的食記還有 2,680 元套餐，是否仍有套餐與低消請先問",
+    "價格是 2025 年的，可能已調整",
+    "有食記寫週日、週一公休，同一位作者卻在週日用過餐",
+    "打烊時間有 23:00 與 23:30 兩種說法"
+   ]
+  },
+  {
+   "id": "tonghua-shabu-museum",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "銅花精緻涮涮鍋 美術館店",
+   "en": "",
+   "dist": "鼓山區",
+   "addr": "鼓山區美明路53號",
+   "tel": "07-553-2988",
+   "web": "",
+   "ig": "https://www.instagram.com/tfshabu/",
+   "fb": "https://m.facebook.com/tfshabu/",
+   "type": "火鍋",
+   "cuisine": "日式涮涮鍋",
+   "form": [
+    "套餐"
+   ],
+   "one": "用日本銅鍋煮昆布清湯，專人桌邊涮肉剝蝦，最後把湯收成撒金箔的粥",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     3140,
+     3140
+    ],
+    "note": "雙人豪華海陸套餐 6,280（2026-02 食記，每人約 3,140）；另有吧檯個人鍋，現價沒查到",
+    "svc": 10,
+    "asof": "2026-02",
+    "src": "https://ifoodie.tw/post/698893db927f80295847cd9f-%E6%B4%BB%E9%AB%94%E9%BE%8D%E8%9D%A6%E3%80%81%E5%92%8C%E7%89%9B%E6%8B%BC%E7%9B%A4%E7%9A%84%E9%AB%98%E7%B4%9A%E6%B5%B7%E9%99%B8%E9%9B%99%E4%BA%BA%E5%A5%97%E9%A4%90-%E9%8A%85"
+   },
+   "hours": {
+    "一": [
+     "12:00-15:00",
+     "17:30-23:30"
+    ],
+    "二": [
+     "12:00-15:00",
+     "17:30-23:30"
+    ],
+    "三": [
+     "12:00-15:00",
+     "17:30-23:30"
+    ],
+    "四": [
+     "12:00-15:00",
+     "17:30-23:30"
+    ],
+    "五": [
+     "12:00-15:00",
+     "17:30-23:30"
+    ],
+    "六": [
+     "12:00-15:00",
+     "17:30-23:30"
+    ],
+    "日": [
+     "12:00-15:00",
+     "17:30-23:30"
+    ]
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "電話",
+     "線上",
+     "IG"
+    ],
+    "url": "https://inline.app/booking/tfshabu/tfmeishu",
+    "note": "春節不打烊，2027 年節訂位已開放"
+   },
+   "seats": "1樓共鍋桌與吧檯單人鍋",
+   "room": "有",
+   "roomn": "2樓 2 間，各 8 人",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "go": "",
+   "chef": "",
+   "story": "創始店在左營文奇路，已開十多年；美術館店 2020 年 6 月開幕，是第二個據點。店家以日本進口的手工銅鍋和全程桌邊服務打出名號，價位在高雄火鍋裡偏高。",
+   "food": "湯底只有一種，用昆布、柴魚和蔬果熬成清湯。店員先幫忙煮海鮮、剝殼取肉，再涮和牛或伊比利豬。套餐附前菜、菜盤、主食和甜點，最後用鍋裡的湯煮成雜炊粥。龍蝦、鮑魚看當天到貨。",
+   "dishes": [
+    "日本和牛拼盤",
+    "現撈活龍蝦",
+    "炙燒伊比利豬",
+    "金箔黃金粥",
+    "桂花菜燕",
+    "杏仁豆腐"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "桌邊服務周到，不用自己動手",
+     "海鮮新鮮，現點現處理",
+     "湯越煮越甜，收尾的粥受好評"
+    ],
+    "bad": [
+     "價位偏高",
+     "湯頭清淡，愛重口味的人未必喜歡"
+    ],
+    "src": [
+     "https://nigi33.tw/tf-hot-pot-meishu/",
+     "https://homi1228.pixnet.net/blog/post/36728564"
+    ]
+   },
+   "src": [
+    {
+     "t": "銅花官方 Threads（2026-12）",
+     "u": "https://www.threads.com/@tfshabu"
+    },
+    {
+     "t": "愛食記：貪吃鬼熊熊食記（2026-02）",
+     "u": "https://ifoodie.tw/post/698893db927f80295847cd9f-%E6%B4%BB%E9%AB%94%E9%BE%8D%E8%9D%A6%E3%80%81%E5%92%8C%E7%89%9B%E6%8B%BC%E7%9B%A4%E7%9A%84%E9%AB%98%E7%B4%9A%E6%B5%B7%E9%99%B8%E9%9B%99%E4%BA%BA%E5%A5%97%E9%A4%90-%E9%8A%85"
+    },
+    {
+     "t": "愛食記：愛吃痣食記（2025-12）",
+     "u": "https://ifoodie.tw/post/695a620f927f804348d0a12b-%E9%8A%85%E8%8A%B1%E7%B2%BE%E7%B7%BB%E6%B6%AE%E6%B6%AE%E9%8D%8B-%7C-%E5%90%83%E4%B8%80%E6%AC%A1%E5%B0%B1%E5%9B%9E%E4%B8%8D%E5%8E%BB%EF%BC%81%E7%81%AB%E9%8D%8B"
+    },
+    {
+     "t": "捲捲和土豆拿鐵：銅花美術館店（2025-06）",
+     "u": "https://nigi33.tw/tf-hot-pot-meishu/"
+    },
+    {
+     "t": "星晴小步：銅花美術館店（2025-03）",
+     "u": "https://homi1228.pixnet.net/blog/post/36728564"
+    }
+   ],
+   "unsure": [
+    "只查到雙人海陸套餐的價格，一般套餐與個人鍋請向店家確認",
+    "晚餐時段有 17:30–23:30 與 18:00–23:00 兩種說法"
+   ]
+  },
+  {
+   "id": "waterstone",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "水岩。真料理",
+   "en": "",
+   "dist": "鼓山區",
+   "addr": "鼓山區美術東二路265號1樓",
+   "tel": "07-586-6228",
+   "web": "",
+   "ig": "https://www.instagram.com/shuiyan_creative_restaurant/",
+   "fb": "https://www.facebook.com/hk5866226/",
+   "type": "創新料理",
+   "cuisine": "無國界排餐",
+   "form": [
+    "套餐",
+    "無菜單"
+   ],
+   "one": "港籍主廚 Sam 的跨國排餐，前菜隨季換、主餐自選，可訂生日畫盤",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1380,
+     1880
+    ],
+    "dinner": [
+     1600,
+     3800
+    ],
+    "note": "平日商業午餐 1,380–1,880（週二至五）；晚餐和牛肋眼 3,300、和牛菲力 3,800；加 600 元海鮮可升級龍蝦半尾；水資每人 60",
+    "svc": 10,
+    "asof": "2025-10",
+    "src": "https://angelala.tw/water-rock-2025/"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "11:30-14:00",
+     "18:00-21:00"
+    ],
+    "三": [
+     "11:30-14:00",
+     "18:00-21:00"
+    ],
+    "四": [
+     "11:30-14:00",
+     "18:00-21:00"
+    ],
+    "五": [
+     "11:30-14:00",
+     "18:00-21:00"
+    ],
+    "六": [
+     "11:30-14:00",
+     "18:00-21:00"
+    ],
+    "日": [
+     "11:30-14:00",
+     "18:00-21:00"
+    ]
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-M-sC1yEbCnIyTlHslo_:inline-live-1/-M-sC219RXCriV1yunXu?language=zh-tw",
+    "note": "節日檔期要付訂金（2026 父親節每人 1,000）；指定圖案的畫盤需提前一週，另外收費"
+   },
+   "seats": "",
+   "room": "有",
+   "roomn": "2樓圓桌包廂 1 間，週末常被包場",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "go": "",
+   "chef": "Sam",
+   "story": "2010 年開業，是美術館旁的慶生老店，累積不少熟客。主廚 Sam 來自香港，把幾個國家的做法混進排餐，菜單定期更換。2樓空間可以包場，2026 年仍持續推出節日套餐。",
+   "food": "前菜、湯和麵包由主廚決定，主餐自己選，有和牛、海鮮、雞肉和豬排。前菜常是一盤多款小點，混用泰式、日式和中式調味。海鮮可以加價換成龍蝦，最後是焦糖布丁。",
+   "dishes": [
+    "季節前菜小點拼盤",
+    "日式鮑魚沙巴翁",
+    "鮮蝦南瓜海鮮湯",
+    "日本F1和牛菲力",
+    "蒜烤活龍蝦（加價）",
+    "昭和焦糖布丁"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "前菜花樣多，份量足",
+     "菜單常換，老客人多",
+     "慶生畫盤有心意"
+    ],
+    "bad": [
+     "有人覺得價位偏高",
+     "有早年食記說牛排熟度不穩"
+    ],
+    "src": [
+     "https://weikilin.com.tw/2026/09/28/%E7%BE%8E%E8%A1%93%E9%A4%A8-%E6%B0%B4%E5%B2%A9%E7%9C%9F%E6%96%99%E7%90%86-%E8%B6%85%E9%A9%9A%E8%B1%94%E6%97%A5%E5%BC%8F%E9%AE%91%E9%AD%9A%E6%B2%99%E5%B7%B4%E7%BF%81%E3%80%81%E5%92%8C%E7%89%9B%E8%80%81/",
+     "https://angelala.tw/water-rock-2025/",
+     "https://nellydyu.tw/blog/post/shuiyan",
+     "https://rainieis.tw/waterstone/"
+    ]
+   },
+   "src": [
+    {
+     "t": "水岩真料理官方 Threads（2026-11 仍有貼文）",
+     "u": "https://www.threads.com/@shuiyan_creative_restaurant"
+    },
+    {
+     "t": "林牙齒的日常：水岩（2026-09）",
+     "u": "https://weikilin.com.tw/2026/09/28/%E7%BE%8E%E8%A1%93%E9%A4%A8-%E6%B0%B4%E5%B2%A9%E7%9C%9F%E6%96%99%E7%90%86-%E8%B6%85%E9%A9%9A%E8%B1%94%E6%97%A5%E5%BC%8F%E9%AE%91%E9%AD%9A%E6%B2%99%E5%B7%B4%E7%BF%81%E3%80%81%E5%92%8C%E7%89%9B%E8%80%81/"
+    },
+    {
+     "t": "美食好芃友：水岩（2025-10）",
+     "u": "https://angelala.tw/water-rock-2025/"
+    },
+    {
+     "t": "跟著尼力吃喝玩樂：水岩（2025-07）",
+     "u": "https://nellydyu.tw/blog/post/shuiyan"
+    },
+    {
+     "t": "披著虎皮的貓：水岩（2018 用餐）",
+     "u": "https://rainieis.tw/waterstone/"
+    },
+    {
+     "t": "愛食記：水岩",
+     "u": "https://ifoodie.tw/restaurant/55a517cbc03a10241de64788"
+    }
+   ],
+   "unsure": [
+    "價格是 2025 年的，2026 年的新價沒有查到",
+    "晚餐最低價 1,600 元出自 2018 年的食記，現在可能更高，請向店家確認",
+    "自帶酒水的收費，早年食記寫 400 元，現況請先問清楚",
+    "最近查到的食記是 2026 年 9 月"
+   ]
+  },
+  {
+   "id": "el-le-dining",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "EL.LE Dining 雅樂廚苑",
+   "en": "EL.LE Dining",
+   "dist": "鼓山區",
+   "addr": "鼓山區美術南五街2號",
+   "tel": "07-333-7717",
+   "web": "",
+   "ig": "https://www.instagram.com/elle_dining/",
+   "fb": "https://www.facebook.com/yalerkitchen/",
+   "type": "創新料理",
+   "cuisine": "歐陸混日式無菜單",
+   "form": [
+    "無菜單",
+    "套餐"
+   ],
+   "one": "前鎮老屋私廚「雅樂廚苑」搬到美術館區後的新名字，預約制無菜單",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1800,
+     2200
+    ],
+    "dinner": [
+     1800,
+     2200
+    ],
+    "note": "搬遷前的舊價：2025-01 食記為 2,200，2024 年有 1,800／2,200 兩種。新址現價沒查到，訂位時請確認",
+    "svc": 10,
+    "asof": "2025-01",
+    "src": "https://angelala.tw/good-food-kitchen/"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:00",
+     "17:30-22:00"
+    ],
+    "二": [
+     "11:30-14:00",
+     "17:30-22:00"
+    ],
+    "三": [
+     "11:30-14:00",
+     "17:30-22:00"
+    ],
+    "四": [
+     "11:30-14:00",
+     "17:30-22:00"
+    ],
+    "五": [
+     "11:30-14:00",
+     "17:30-22:00"
+    ],
+    "六": [
+     "11:30-14:00",
+     "17:30-22:00"
+    ],
+    "日": [
+     "11:30-14:00",
+     "17:30-22:00"
+    ]
+   },
+   "hours_note": "預約制，實際供餐日以訂位頁為準",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-MOjhDxgjJmWGNfLHKlq:inline-live-2/-MOjhE64M8urOjbtgclQ?language=zh-tw",
+    "note": "只接受預約。舊址時期規定同桌要選同一價位，忌口訂位時先說"
+   },
+   "seats": "",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "附近有路邊停車格",
+   "go": "",
+   "chef": "",
+   "story": "2017 年創立，原本在前鎮林森三路的老房子，叫雅樂廚苑。2025 年 2 月改名 EL.LE Dining，搬到鼓山現址。EL.LE 是品牌早年在屏東起家時用的名字。",
+   "food": "沒有固定菜單，依季節出菜。前段多是海鮮小點，中間有熱菜和米飯，主餐常見豬肉或牛小排，最後是甜點和可續的紅茶。調味混合日式和歐陸做法，擺盤細緻。飲料除了酒，也有康普茶。",
+   "dishes": [
+    "鮪魚塔塔海苔脆片",
+    "海膽豆腐佐墨魚",
+    "熟成青甘佐白花椰菜泥",
+    "鮑魚佐肝醬",
+    "伊比利豬佐開心果粉",
+    "炭烤牛小排"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "擺盤細緻，調味平衡",
+     "米飯份量足，不怕吃不飽",
+     "紅茶可免費續"
+    ],
+    "bad": [
+     "有人覺得豬肉熟度普通"
+    ],
+    "src": [
+     "https://nigi33.tw/elledining/",
+     "https://nellydyu.tw/blog/post/yalerkitchen",
+     "https://springhappylife.tw/yalerkitchen/"
+    ]
+   },
+   "src": [
+    {
+     "t": "EL.LE 官方 IG（2026-12 仍有貼文）",
+     "u": "https://www.instagram.com/elle_dining/"
+    },
+    {
+     "t": "美食好芃友：雅樂廚苑舊址（2025-01）",
+     "u": "https://angelala.tw/good-food-kitchen/"
+    },
+    {
+     "t": "捲捲和土豆拿鐵：EL.LE Dining（2026-11）",
+     "u": "https://nigi33.tw/elledining/"
+    },
+    {
+     "t": "跟著尼力吃喝玩樂：雅樂廚苑舊址（2024-09）",
+     "u": "https://nellydyu.tw/blog/post/yalerkitchen"
+    },
+    {
+     "t": "春天幸福味：雅樂廚苑舊址（2024-01）",
+     "u": "https://springhappylife.tw/yalerkitchen/"
+    },
+    {
+     "t": "愛食記：雅樂廚苑",
+     "u": "https://ifoodie.tw/restaurant/5b1822ac2756dd6585a568c4"
+    }
+   ],
+   "unsure": [
+    "價格是 2025 年 2 月搬遷前的舊價，新址價格沒有查到",
+    "公開資料沒有寫現任主廚是誰",
+    "搬到現址後的食記只查到一篇，公休日也沒有查到，請以訂位頁為準"
+   ]
+  },
+  {
+   "id": "wagyuga",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "和牛賀日本和牛炭火燒肉專門店 高雄美術館店",
+   "en": "Wagyuga",
+   "dist": "鼓山區",
+   "addr": "鼓山區美術北一街86號",
+   "tel": "07-555-3456",
+   "web": "",
+   "ig": "https://www.instagram.com/honew__wagyu/",
+   "fb": "https://www.facebook.com/wagyuga/",
+   "type": "燒肉",
+   "cuisine": "日本A5和牛燒肉",
+   "form": [
+    "套餐"
+   ],
+   "one": "整頭進口日本 A5 和牛，座位全是包廂，套餐可選自己烤或師傅代烤",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1680,
+     2880
+    ],
+    "dinner": [
+     1680,
+     2880
+    ],
+    "note": "自烤套餐 1,680、1,980；師傅代烤 2,580、2,880；另有無牛套餐",
+    "svc": 10,
+    "asof": "2026-08",
+    "src": "https://n.yam.com/Article/20260817993024"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "11:30-14:30",
+     "17:30-22:00"
+    ],
+    "三": [
+     "11:30-14:30",
+     "17:30-22:00"
+    ],
+    "四": [
+     "11:30-14:30",
+     "17:30-22:00"
+    ],
+    "五": [
+     "11:30-14:30",
+     "17:30-22:00"
+    ],
+    "六": [
+     "11:30-14:30",
+     "17:30-22:00"
+    ],
+    "日": [
+     "11:30-14:30",
+     "17:30-22:00"
+    ]
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-LlZhhvvwTnFPxC19Nak:inline-live-1?language=zh-tw",
+    "note": "壽星有折扣，2026-10 公告當日壽星整桌 85 折，訂位時先問"
+   },
+   "seats": "全包廂，1 人用餐也有包廂",
+   "room": "有",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "附近美術北三路 215 號有停車場",
+   "go": "",
+   "chef": "",
+   "story": "2018 年開業，主打只用日本進口的 A5 和牛，從神戶、飛驒、宮崎等產區整頭買進，並取得神戶牛的販售授權。包廂用和牛產地命名，裝潢仿日本町家。",
+   "food": "套餐以和牛盛合為主，一次吃到幾種部位，搭配前菜、牛舌、伊比利豬、烤蔬菜、釜鍋飯、雞湯和冰淇淋。入門套餐自己烤，店員會教烤法；高價套餐由師傅全程代烤。產地隨到貨更換。",
+   "dishes": [
+    "日本A5和牛盛合",
+    "紐約客薄片月見燒",
+    "和牛創意前菜",
+    "火燒蝦釜鍋飯（加價）",
+    "姬松茸雞湯",
+    "烏龍茶霜淇淋"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.6,
+     "n": 1240,
+     "asof": "2026-10"
+    },
+    "good": [
+     "一次能吃到多種和牛部位",
+     "包廂安靜，適合慶生約會",
+     "釜鍋飯和前菜受好評"
+    ],
+    "bad": [
+     "有人覺得雞湯腥味較重",
+     "有人覺得和牛份量不如台中店"
+    ],
+    "src": [
+     "https://s2905074.pixnet.net/blog/post/576947224",
+     "https://nigi33.tw/wagyuga/",
+     "https://sushigraffiti.com/wagyuga-2023/"
+    ]
+   },
+   "src": [
+    {
+     "t": "和牛賀官方 Threads（2026-10 公告照常營業）",
+     "u": "https://www.threads.com/@honew__wagyu"
+    },
+    {
+     "t": "udn 部落格：和牛賀（店家委託宣傳文）",
+     "u": "https://blog.udn.com/carbar/192115507"
+    },
+    {
+     "t": "蕃薯藤新聞：和牛賀（2026-08）",
+     "u": "https://n.yam.com/Article/20260817993024"
+    },
+    {
+     "t": "journeylift：高雄燒肉整理（2026-10）",
+     "u": "https://journeylift.com.tw/articles/kaohsiung-yakiniku"
+    },
+    {
+     "t": "米陸愛享樂：和牛賀（2024-09）",
+     "u": "https://s2905074.pixnet.net/blog/post/576947224"
+    },
+    {
+     "t": "捲捲和土豆拿鐵：和牛賀（2023-08）",
+     "u": "https://nigi33.tw/wagyuga/"
+    }
+   ],
+   "unsure": [
+    "2026 年的價格與時間出自店家委託的宣傳文，請向店家確認",
+    "2024 年食記的自烤套餐是 2,280 元，比 2026 年宣傳文寫的 1,680–1,980 元還高",
+    "店家 2026 年 10 月仍公告照常營業；最近查到的一般食記是 2024 年 9 月"
+   ]
+  },
+  {
+   "id": "capstone-steakhouse",
+   "mich": "",
+   "michhist": {
+    "2024": "sel",
+    "2023": "sel",
+    "2022": "sel"
+   },
+   "status": "open",
+   "reason": "",
+   "name": "教父牛排 高雄店",
+   "en": "Capstone Steakhouse",
+   "dist": "鼓山區",
+   "addr": "鼓山區明華路366號1樓（H2O水京棧國際酒店）",
+   "tel": "07-555-9682",
+   "web": "",
+   "ig": "https://www.instagram.com/capstone_steakhouse/",
+   "fb": "https://www.facebook.com/CapstoneSteakhouse",
+   "type": "牛排",
+   "cuisine": "美式牛排",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "「牛排教父」鄧有癸的南部據點，套餐制，店內設有牛肉熟成室",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1350,
+     1350
+    ],
+    "dinner": [
+     1850,
+     2780
+    ],
+    "note": "平日午餐紐約客套餐 1,350（2026-03）；晚餐主餐 1,850–2,780 是 2022 年舊價，現在可能更高。水資每人 60 另計",
+    "svc": 10,
+    "asof": "2022",
+    "src": "https://sunnymatcha.com/capstone/"
+   },
+   "hours": {
+    "一": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "二": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "三": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "四": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "五": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "六": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "日": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ]
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-LkavnC-SDw98u7dkw-D:inline-live-1/-Lkavo9HEv2vSWSZctuL?language=zh-tw",
+    "note": "店家說用餐時段不接電話，建議線上訂；慶祝紀念日可在訂位時備註"
+   },
+   "seats": "約 95 席",
+   "room": "有",
+   "roomn": "4 間，可調整大小",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "酒店地下停車場，汽機車都可停",
+   "go": "",
+   "chef": "",
+   "story": "2017 年 4 月在水京棧酒店1樓開幕，是「牛排教父」鄧有癸在南台灣開的第一家店，菜單與台北店大致相同。2022 到 2024 年連續入選米其林，2025、2026 年沒有在名單上。",
+   "food": "以美國 Prime 牛和澳洲和牛為主，午餐和晚餐菜單不同。多數客人點個人套餐，含可續的現烤麵包、開胃菜、湯、主餐、配菜、甜點和飲料。不吃牛可選豬排、羊排或龍蝦。",
+   "dishes": [
+    "乾式熟成紐約客牛排",
+    "美國頂級菲力牛排",
+    "澳洲M9和牛紐約客",
+    "牛肝菌卡布奇諾湯",
+    "蘿勒炒綜合菇",
+    "現烤肉桂蘋果塔"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "牛排軟嫩，熟度抓得準",
+     "現烤麵包可續，受好評",
+     "服務與氣氛適合慶祝"
+    ],
+    "bad": [
+     "湯和部分配菜較普通",
+     "入口附近座位較擠",
+     "水資與服務費另計"
+    ],
+    "src": [
+     "https://chunyakhh.com/capstone-steakhouse/",
+     "https://sunnymatcha.com/capstone/",
+     "https://www.threads.com/@kaohsiung_dacodie/post/DVs5TAzEidp/"
+    ]
+   },
+   "src": [
+    {
+     "t": "教父牛排高雄店官方 IG（2026-12）",
+     "u": "https://www.instagram.com/capstone_steakhouse/"
+    },
+    {
+     "t": "教父牛排高雄店官方 Threads（2026-12）",
+     "u": "https://www.threads.com/@capstone_steakhouse"
+    },
+    {
+     "t": "Threads：平日午餐套餐分享（2026-03）",
+     "u": "https://www.threads.com/@kaohsiung_dacodie/post/DVs5TAzEidp/"
+    },
+    {
+     "t": "椿椿：教父牛排高雄店（2025-01）",
+     "u": "https://chunyakhh.com/capstone-steakhouse/"
+    },
+    {
+     "t": "抹茶控桑尼：教父牛排（2022-12）",
+     "u": "https://sunnymatcha.com/capstone/"
+    },
+    {
+     "t": "捲捲和土豆拿鐵：Capstone 高雄",
+     "u": "https://nigi33.tw/capstone-steakhouse/"
+    }
+   ],
+   "unsure": [
+    "晚餐價格是 2022 年的舊價，沒有查到 2026 年的晚餐價，請向店家確認",
+    "假日午餐與平日午餐菜單不同，1,350 元只適用平日中午"
+   ]
+  },
+  {
+   "id": "oui-steakhouse",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "Oui Steakhouse 是牛排館",
+   "en": "OUI steakhouse",
+   "dist": "鼓山區",
+   "addr": "鼓山區翠華路272號",
+   "tel": "07-552-8027",
+   "web": "",
+   "ig": "https://www.instagram.com/ouisteak/",
+   "fb": "https://www.facebook.com/profile.php?id=100064053909846",
+   "type": "牛排",
+   "cuisine": "直火炭烤牛排",
+   "form": [
+    "套餐"
+   ],
+   "one": "老闆待過教父牛排，炭火直烤原塊牛，2026 年 7 月搬到翠華路",
+   "awards": [],
+   "price": {
+    "lunch": [
+     980,
+     1880
+    ],
+    "dinner": [
+     980,
+     1880
+    ],
+    "note": "主餐價含套餐：紐西蘭菲力 980、雪藏豬 1,180、肋眼與夏朵布里昂菲力各 1,380、老饕 1,880。不收服務費，低消 600",
+    "svc": null,
+    "asof": "2026-08",
+    "src": "https://nigi33.tw/oui-steak/"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "17:30-21:30"
+    ],
+    "三": [
+     "17:30-21:30"
+    ],
+    "四": [
+     "17:30-21:30"
+    ],
+    "五": [
+     "17:30-21:30"
+    ],
+    "六": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "日": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ]
+   },
+   "hours_note": "每月 20 日公布下月公休日",
+   "book": {
+    "how": [
+     "LINE"
+    ],
+    "url": "",
+    "note": "用官方 LINE（@864dwigj）訂位；晚餐 17:30、19:30 兩輪，限 90 分鐘"
+   },
+   "seats": "",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "7 歲以下免低消",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "go": "",
+   "chef": "",
+   "story": "2020 年開在美術東四路的老房子，只有約 14 席。2025 年 10 月租約到期收店，2026 年 7 月在翠華路重開，空間變大，廚房也和用餐區隔開。主廚兼老闆說自己在台北教父牛排學過。",
+   "food": "原塊牛肉用炭火直烤，吃的是炭香和肉味。套餐有可續的佛卡夏麵包、松露野菇湯、烤大蝦、甜點和紅茶，也能加點炸牡蠣。不吃牛可選帶骨豬排，飲料可折價換成康普茶或酒。",
+   "dishes": [
+    "安格斯老饕牛排",
+    "安格斯肋眼牛排",
+    "夏朵布里昂菲力",
+    "芸彰牧場雪藏豬",
+    "松露野菇濃湯",
+    "炭烤大蝦"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "炭香明顯，肉質好",
+     "價格比同級牛排館親切",
+     "新店油煙味少，服務親切"
+    ],
+    "bad": [
+     "有人的肋眼烤得稍過",
+     "有人希望盤子再熱一點"
+    ],
+    "src": [
+     "https://nigi33.tw/oui-steak/",
+     "https://devonsusu.com/ouisteak/"
+    ]
+   },
+   "src": [
+    {
+     "t": "OUI steakhouse 官方 IG（2026-12）",
+     "u": "https://www.instagram.com/ouisteak/"
+    },
+    {
+     "t": "捲捲和土豆拿鐵：Oui steak（2026-08）",
+     "u": "https://nigi33.tw/oui-steak/"
+    },
+    {
+     "t": "多肉動物：OUI steakhouse（2026-07）",
+     "u": "https://devonsusu.com/ouisteak/"
+    },
+    {
+     "t": "愛食記：OUI steakhouse",
+     "u": "https://ifoodie.tw/restaurant/6a69fd58927f80a83917acc0"
+    }
+   ],
+   "unsure": [
+    "2026 年 7 月才搬遷重開，菜單與公休日可能再調整",
+    "午餐只有週六、週日供應"
+   ]
+  },
+  {
+   "id": "majesty-steak-house",
+   "mich": "",
+   "michhist": {
+    "2025": "sel",
+    "2024": "sel",
+    "2023": "sel",
+    "2022": "sel"
+   },
+   "status": "open",
+   "reason": "",
+   "name": "美享地牛排館",
+   "en": "Majesty Steak House",
+   "dist": "鼓山區",
+   "addr": "鼓山區龍德新路222號11樓（高雄萬豪酒店）",
+   "tel": "07-559-6911",
+   "web": "https://www.khhmarriott.com/Foods/Content/MAJESTY_RTR",
+   "ig": "",
+   "fb": "",
+   "type": "牛排",
+   "cuisine": "法式牛排",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "萬豪 11 樓，法籍主廚把法式前菜、醬汁和美國牛排排成套餐",
+   "awards": [
+    "500盤 2026 一盤"
+   ],
+   "price": {
+    "lunch": [
+     1980,
+     3280
+    ],
+    "dinner": [
+     1980,
+     3280
+    ],
+    "note": "牛排套餐 1,980 起，依主餐計價，如肋眼 3,280；客製套餐 5,880，須 48 小時前訂、2 人起",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://www.khhmarriott.com/Foods/Content/MAJESTY_RTR"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "二": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "三": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "四": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "五": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "六": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "日": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ]
+   },
+   "hours_note": "最後入座：午餐 13:00、晚餐 20:00",
+   "book": {
+    "how": [
+     "線上",
+     "電話",
+     "Email"
+    ],
+    "url": "https://www.tablecheck.com/zh-TW/khhmarriott-majesty/reserve/message",
+    "note": "過敏與飲食需求請訂位時先說；帶蛋糕須一天前告知，每桌收 500 元清潔費"
+   },
+   "seats": "76 席",
+   "room": "有",
+   "roomn": "小 1–6 人低消 10,000；中 2–8 人 16,000；大 2–12 人 24,000",
+   "kids": "6 歲以下免低消",
+   "dress": "整齊休閒；男士避免背心、短褲、拖鞋與涼鞋",
+   "cork": "葡萄酒、香檳、清酒每瓶 800 元；烈酒每瓶 1,000 元",
+   "park": "飯店地下停車場",
+   "go": "",
+   "chef": "Fabien Vergé",
+   "story": "前身是萬豪的法式餐廳美享地，2022 到 2025 年都入選米其林，2026 年 3 月改成牛排館。主廚 Fabien Vergé 待過巴黎三星餐廳 Le Meurice，在台灣做菜近 15 年，2018 年拿過米其林一星。",
+   "food": "套餐依序是沙拉、湯、熱前菜、主餐、甜點和飲料，每段都能選。主餐約 12 種，有美國肋眼、日本和牛、羊排、戰斧豬排和活龍蝦。前菜和醬汁保留法式做法，比原本的長套餐快吃完。",
+   "dishes": [
+    "美國頂級肋眼牛排",
+    "戰斧豬排",
+    "香煎北海道干貝佐白酒奶油醬",
+    "蒜香橄欖油紅蝦",
+    "櫛瓜濃湯",
+    "檸檬塔"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "牛排份量大，肉汁保留得好",
+     "湯和前菜細緻",
+     "窗邊座位採光好"
+    ],
+    "bad": [],
+    "src": [
+     "https://nigi33.tw/majesty-steak/",
+     "https://sansalife.tw/kaohsiung-marriott-majesty-steak-house/"
+    ]
+   },
+   "src": [
+    {
+     "t": "高雄萬豪官網：美享地牛排館",
+     "u": "https://www.khhmarriott.com/Foods/Content/MAJESTY_RTR"
+    },
+    {
+     "t": "經濟日報：美享地轉型牛排館（2026-03）",
+     "u": "https://money.udn.com/money/story/5612/9402467"
+    },
+    {
+     "t": "捲捲和土豆拿鐵：美享地牛排館（2026-04）",
+     "u": "https://nigi33.tw/majesty-steak/"
+    },
+    {
+     "t": "珊莎：美享地牛排館（2026-04）",
+     "u": "https://sansalife.tw/kaohsiung-marriott-majesty-steak-house/"
+    },
+    {
+     "t": "dinelog：500盤 2026",
+     "u": "https://dinelog.com.tw/guides/500-plates-2026"
+    }
+   ],
+   "unsure": [
+    "2026 年 3 月報導的起價是 1,880 元，官網現為 1,980 元",
+    "肋眼 3,280 元是 2026 年 4 月的價格",
+    "農曆年期間包廂低消會提高"
+   ]
+  },
+  {
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "dist": "鼓山區",
+   "web": "",
+   "awards": [],
+   "kids": "10 歲以下不接待（2024 年規定）",
+   "dress": "",
+   "cork": "700ml 以下 500 元，以上 1,000 元（2024 年）",
+   "park": "附近停車位不多",
+   "go": "",
+   "id": "yakiniku-hama",
+   "name": "燒肉HAMA",
+   "en": "Yakiniku HAMA",
+   "addr": "鼓山區青海路191號",
+   "tel": "07-553-5666",
+   "ig": "https://www.instagram.com/yakiniku_hama/",
+   "fb": "https://www.facebook.com/profile.php?id=61550227774758",
+   "type": "燒肉",
+   "cuisine": "吧檯代烤日式燒肉",
+   "form": [
+    "板前",
+    "可單點",
+    "套餐"
+   ],
+   "one": "吧檯式炭火燒肉，兩人共用一爐，肉全程由店員代烤",
+   "price": {
+    "lunch": null,
+    "dinner": [
+     1400,
+     3280
+    ],
+    "note": "人均估計：2025-06 單點每人約 1,400，2025-03 日本和牛套餐 3,280。店家 2026-11 換菜單並調降價格，新價沒查到",
+    "svc": 10,
+    "asof": "2025-06",
+    "src": "https://vocus.cc/article/685006e3fd89780001b46588"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "17:00-24:00"
+    ],
+    "三": [
+     "17:00-24:00"
+    ],
+    "四": [
+     "17:00-24:00"
+    ],
+    "五": [
+     "17:00-24:00"
+    ],
+    "六": [
+     "17:00-24:00"
+    ],
+    "日": [
+     "17:00-24:00"
+    ]
+   },
+   "hours_note": "2025 年 6 月食記另寫週六、日中午 11:30–14:00 供應個人套餐，現況請先問",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/hama/hama",
+    "note": "2025 年時每人訂金 1,000 元；一般時段限 2 小時"
+   },
+   "seats": "1樓吧檯約 12 席",
+   "room": "有",
+   "roomn": "2樓 1 間，8 人，每人低消 3,000（2025 年）",
+   "chef": "",
+   "story": "2024 年在青海路開幕，靠近輕軌美術館站。1樓全是吧檯高腳椅，店員站在爐前代烤。原本以和牛套餐為主，後來多改成單點。2026 年 11 月換新菜單，店家說品質不變、價格調降。",
+   "food": "和牛用冷藏肉，炭火現烤。除了日本和牛，也有伊比利豬、雞腿和海鮮。肉以外的小菜有特色，像烏魚子年糕、松露雞白湯和鮭魚茶泡飯。自製辣椒醬用牛油炒，不吃牛的人要先說。",
+   "dishes": [
+    "和牛盛合",
+    "厚切牛舌",
+    "和牛海膽卷",
+    "伊比利豬肋條",
+    "烏魚子年糕",
+    "鮭魚茶泡飯"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "代烤細心，可以專心吃飯聊天",
+     "冷藏肉品質穩定",
+     "鮭魚茶泡飯受好評"
+    ],
+    "bad": [
+     "價位偏高，湯和主食份量小",
+     "座位少，椅背低不適合久坐"
+    ],
+    "src": [
+     "https://vocus.cc/article/685006e3fd89780001b46588",
+     "https://nigi33.tw/hama/",
+     "https://hoolee.tw/hama-yakiniku/"
+    ]
+   },
+   "src": [
+    {
+     "t": "燒肉HAMA 官方 Threads（2026-12）",
+     "u": "https://www.threads.com/@yakiniku_hama"
+    },
+    {
+     "t": "燒肉HAMA 官方 IG（2026-12）",
+     "u": "https://www.instagram.com/yakiniku_hama/"
+    },
+    {
+     "t": "vocus：燒肉HAMA 食記（2025-06）",
+     "u": "https://vocus.cc/article/685006e3fd89780001b46588"
+    },
+    {
+     "t": "ETtoday：燒肉HAMA（2025-03）",
+     "u": "https://travel.ettoday.net/article/2795940.htm"
+    },
+    {
+     "t": "捲捲和土豆拿鐵：HAMA（2024-05）",
+     "u": "https://nigi33.tw/hama/"
+    },
+    {
+     "t": "虎麗笑嗨嗨：燒肉HAMA（2024-08）",
+     "u": "https://hoolee.tw/hama-yakiniku/"
+    }
+   ],
+   "unsure": [
+    "店家 2026 年 11 月說新菜單大幅降價，但沒有查到新價格，這裡是 2025 年的",
+    "現在有沒有套餐說法不一，訂位時請先問",
+    "最近查到的食記是 2025 年 6 月；店家 2026 年 12 月仍在開放跨年訂位"
+   ]
+  },
+  {
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "dist": "鼓山區",
+   "web": "",
+   "awards": [],
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "go": "",
+   "id": "toriten",
+   "name": "TORITEN とり天",
+   "en": "Toriten",
+   "addr": "鼓山區美術東四路2號",
+   "tel": "07-552-8353",
+   "ig": "https://www.instagram.com/toriten_yakitori/",
+   "fb": "",
+   "type": "串燒",
+   "cuisine": "日式燒鳥",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前",
+    "可單點"
+   ],
+   "one": "美術館旁約 12 席的燒鳥店，前段吃無菜單套餐，晚上 8 點半後可單點",
+   "price": {
+    "lunch": null,
+    "dinner": [
+     1080,
+     1080
+    ],
+    "note": "無菜單套餐 1,080（2025-08），約 13 道；20:30 後可單點，雞肝慕斯 160、串物約 70–120",
+    "svc": 10,
+    "asof": "2025-08",
+    "src": "https://www.threads.com/@fattsai/post/DNDmJ-7JadD/"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "18:00-23:30"
+    ],
+    "三": [
+     "18:00-23:30"
+    ],
+    "四": [
+     "18:00-23:30"
+    ],
+    "五": [
+     "18:00-23:30"
+    ],
+    "六": [
+     "18:00-23:30"
+    ],
+    "日": [
+     "18:00-23:30"
+    ]
+   },
+   "hours_note": "套餐 18:00、19:00 入座；單點 20:30–23:30，最後點餐 22:00。另有不定期店休",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-NgmaLdqmlAwPXh1u3HS:inline-live-3/-NgmaLqOoC5K9-NKaoHe?language=zh-tw",
+    "note": "套餐要預約；忌口或過敏請先說"
+   },
+   "seats": "約 12 席",
+   "room": "不詳",
+   "roomn": "",
+   "chef": "Jeff",
+   "story": "2023 年秋天在美術館旁開幕，主廚 Jeff 專做燒鳥。店名的「とり天」指的是燒鳥，不是天婦羅。店裡也開放牆面給在高雄創作的藝術家展出作品。",
+   "food": "套餐從雞湯或小菜開始，接著是不同部位的雞肉串、茶碗蒸、炸物和烤蔬菜，最後上釜飯、親子丼或拉麵其中一種，再加甜點。調味偏清淡，菜色看主廚當天採買。",
+   "dishes": [
+    "半生熟山葵里肌",
+    "雞心佐薑泥",
+    "雞肝慕斯佐酒釀無花果（加點）",
+    "雞肉丸",
+    "澄醋雞腿",
+    "水信玄餅"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "雞心和山葵里肌火候好",
+     "雞肝慕斯最受好評",
+     "套餐價格比同類店親切"
+    ],
+    "bad": [
+     "有人遇到小手羽烤焦",
+     "份量偏少，食量大的人可能吃不飽"
+    ],
+    "src": [
+     "https://sushigraffiti.com/toriten-01/",
+     "https://hhsfoodie.pixnet.net/blog/posts/16161980831",
+     "https://nigi33.tw/toriten/"
+    ]
+   },
+   "src": [
+    {
+     "t": "TORITEN 官方 IG（2026-12）",
+     "u": "https://www.instagram.com/toriten_yakitori/"
+    },
+    {
+     "t": "TORITEN 官方 Threads（2026-10）",
+     "u": "https://www.threads.com/@toriten_yakitori"
+    },
+    {
+     "t": "Threads：TORITEN 介紹（2025-08）",
+     "u": "https://www.threads.com/@fattsai/post/DNDmJ-7JadD/"
+    },
+    {
+     "t": "壽司羊：TORITEN（2025-05）",
+     "u": "https://sushigraffiti.com/toriten-01/"
+    },
+    {
+     "t": "HH's Foodie：TORITEN（2024-09）",
+     "u": "https://hhsfoodie.pixnet.net/blog/posts/16161980831"
+    },
+    {
+     "t": "捲捲和土豆拿鐵：TORITEN（2023-11）",
+     "u": "https://nigi33.tw/toriten/"
+    }
+   ],
+   "unsure": [
+    "套餐 1,080 元是 2025 年 8 月的價格，有網友貼文說已漲到 1,380 元，請以訂位頁為準",
+    "最近查到的食記是 2025 年 5 月；店家 2026 年 12 月仍持續發文"
+   ]
+  }
+ ]
+}
