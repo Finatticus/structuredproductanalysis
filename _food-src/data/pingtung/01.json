@@ -1,0 +1,360 @@
+{
+ "items": [
+  {
+   "id": "futian-pingtung",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "富田日式料理",
+   "en": "",
+   "dist": "屏東市",
+   "addr": "屏東市天津街3號",
+   "tel": "",
+   "web": "",
+   "ig": "",
+   "fb": "https://www.facebook.com/profile.php?id=100054655320114",
+   "type": "割烹懷石",
+   "cuisine": "日式無菜單",
+   "form": [
+    "無菜單",
+    "板前"
+   ],
+   "one": "從壽司小攤做到自己的店面，吧台只坐 7 人，約 15 道不到千元",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     880,
+     880
+    ],
+    "note": "無菜單每人 880 元，約 15 道，含湯和甜點",
+    "svc": 10,
+    "asof": "2025-07",
+    "src": "https://www.threads.com/@kaohsiungfood/post/DMYDAZ4BTeP/%E5%B1%8F%E6%9D%B1%E7%88%86%E7%B4%85%E7%9A%84%E6%97%A5%E5%BC%8F%E7%84%A1%E8%8F%9C%E5%96%AE%E6%96%99%E7%90%86?hl=zh-tw"
+   },
+   "hours": null,
+   "hours_note": "只做晚餐，分 17:30 和 19:30 兩場，週一公休",
+   "book": {
+    "how": [
+     "LINE",
+     "FB"
+    ],
+    "url": "",
+    "note": "完全預約制，依人數備料"
+   },
+   "seats": "板前 7 席",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "go": "",
+   "chef": "",
+   "story": "老闆原本在屏東市廣東路擺壽司攤，後來開了這間只有吧台的小店，改做預約制的無菜單料理。2024 年試營運，2025 年在社群上傳開。",
+   "food": "以生魚片和握壽司為主，中間穿插手捲、蒸蛋、烤物，最後上味噌湯和手工布丁。老闆每天到漁市場挑魚，坐在吧台可以看著他捏壽司，每道菜也會說明。菜色會換，另外備有清酒。",
+   "dishes": [
+    "握壽司（旗魚、花枝、干貝等）",
+    "炙燒旗魚",
+    "鰻魚手捲",
+    "松露蒸蛋",
+    "手工布丁"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "魚新鮮，價格又低",
+     "老闆親切，會介紹每道菜",
+     "坐吧台能看捏壽司的過程"
+    ],
+    "bad": [
+     "只有 7 個位子，一定要先訂"
+    ],
+    "src": [
+     "https://dearshunshun.tw/p-14222958453/",
+     "https://www.threads.com/@xiiian_foodie/post/C999Assvsa9?hl=zh-tw"
+    ]
+   },
+   "src": [
+    {
+     "t": "Dear ShunShun：富田日式料理食記（2025-02）",
+     "u": "https://dearshunshun.tw/p-14222958453/"
+    },
+    {
+     "t": "Threads kaohsiungfood：富田 880 元（2025-07）",
+     "u": "https://www.threads.com/@kaohsiungfood/post/DMYDAZ4BTeP/%E5%B1%8F%E6%9D%B1%E7%88%86%E7%B4%85%E7%9A%84%E6%97%A5%E5%BC%8F%E7%84%A1%E8%8F%9C%E5%96%AE%E6%96%99%E7%90%86?hl=zh-tw"
+    },
+    {
+     "t": "Threads xiiian：屏東市新開日式無菜單（2024-07）",
+     "u": "https://www.threads.com/@xiiian_foodie/post/C999Assvsa9?hl=zh-tw"
+    }
+   ],
+   "unsure": [
+    "最近一次查到的用餐紀錄是 2025 年 7 月，之後沒有新消息，也沒有歇業的消息，去之前一定要先問店家還有沒有開。",
+    "880 元是 2025 年 7 月的價格，2026 年有沒有調整沒有查到。"
+   ]
+  },
+  {
+   "id": "le-son",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "旅頌 Le Son",
+   "en": "Le Son",
+   "dist": "屏東市",
+   "addr": "屏東市豐榮街12號",
+   "tel": "",
+   "web": "",
+   "ig": "https://www.instagram.com/le_son_tw/",
+   "fb": "",
+   "type": "歐陸料理",
+   "cuisine": "現代歐陸料理",
+   "form": [
+    "無菜單",
+    "套餐"
+   ],
+   "one": "樂沐出身的主廚與屏東太太合開，用當地食材做約十道歐陸套餐",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1680,
+     1680
+    ],
+    "dinner": [
+     2500,
+     2500
+    ],
+    "note": "週三到週六晚餐套餐 2,500 元，週日午間套餐 1,680 元，飲料另計；搭酒 3 杯 1,200 元、5 杯 1,580 元是 2025 年 2 月的價格",
+    "svc": 10,
+    "asof": "2026-10",
+    "src": "https://www.instagram.com/le_son_tw/p/De8ycoIkkyg/"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [
+     "18:15-21:30"
+    ],
+    "四": [
+     "18:15-21:30"
+    ],
+    "五": [
+     "18:15-21:30"
+    ],
+    "六": [
+     "18:15-21:30"
+    ],
+    "日": [
+     "11:30-14:30"
+    ]
+   },
+   "hours_note": "週日只做中午；一餐約 2.5 小時，節日檔期的入場時間會調整，以店家公告為準",
+   "book": {
+    "how": [
+     "線上",
+     "LINE"
+    ],
+    "url": "https://inline.app/booking/-OEN8Trp0kjlsHEV1lX9:inline-live-3/-OEN8Tz3BtrJ-bfoIduM",
+    "note": "每人先付 2,000 元訂金，48 小時內取消或減少人數不退；5 人以上另洽"
+   },
+   "seats": "約 20 席，半開放廚房",
+   "room": "不詳",
+   "roomn": "包場低消 60,000 元，最多 20 人",
+   "kids": "滿 10 歲才能入座，沒有兒童餐和兒童椅",
+   "dress": "",
+   "cork": "不可自帶飲料",
+   "park": "可停建豐公園停車場，走路約 2 分鐘",
+   "go": "",
+   "chef": "林威任（Wilson）",
+   "story": "2024 年 5 月開幕。主廚林威任是台中人，待過涵碧樓和香格里拉在上海的中餐廳，去澳洲後轉做西餐，回台進了樂沐。太太謝侑君是屏東人，當過咖啡研發員，在店裡負責飲品和外場。",
+   "food": "菜單跟著季節換，一套約十道。麵包用自己養的酵母做，醬料、發酵物和熟成肉也自己來。食材多取自屏東，像恆春洋蔥、胭脂乳鴿，再配上參巴醬、草莓辣椒醬這類異國味道。主菜曾可在牛排與乳鴿間二選一。",
+   "dishes": [
+    "和羊肩佐草莓辣椒醬",
+    "屏東胭脂乳鴿",
+    "乾式熟成牛排",
+    "恆春洋蔥燉飯",
+    "生魚塔塔",
+    "自製酸種麵包"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "菜有創意，味道層次多",
+     "份量夠，麵包和甜點受好評",
+     "空間明亮，用餐氣氛輕鬆"
+    ],
+    "bad": [
+     "有人覺得前菜不太好懂",
+     "店門口不能停車"
+    ],
+    "src": [
+     "https://dearshunshun.tw/p-14222979591/",
+     "https://www.threads.com/@lele.eat/post/C9bJ2eFyeUm?hl=zh-tw"
+    ]
+   },
+   "src": [
+    {
+     "t": "LE SON 官方 IG：套餐價格（2026-10）",
+     "u": "https://www.instagram.com/le_son_tw/p/De8ycoIkkyg/"
+    },
+    {
+     "t": "LE SON 官方 IG：聖誕套餐與時段（2026-12）",
+     "u": "https://www.instagram.com/le_son_tw/p/Dggll_gkuKC/"
+    },
+    {
+     "t": "LE SON 官方 IG：年末單點週（2026-12）",
+     "u": "https://www.instagram.com/le_son_tw/p/DhaB4RLGCIt/"
+    },
+    {
+     "t": "Dear ShunShun：旅頌食記（2025-03）",
+     "u": "https://dearshunshun.tw/p-14222979591/"
+    },
+    {
+     "t": "500輯：LE SON 開店報導（2024-10）",
+     "u": "https://500times.udn.com/wtimes/story/122412/8308494"
+    },
+    {
+     "t": "Tatler：Le Son 介紹（2024-10）",
+     "u": "https://www.tatlerasia.com/dining/food/le-son-pingtung-tatler-zh-hant"
+    }
+   ],
+   "unsure": [
+    "2026 年 12 月 30 日到 2027 年 1 月 3 日改成單點，不供應套餐，低消是一杯飲品加一道菜。",
+    "搭酒價格是 2025 年 2 月的，訂位時請再確認。"
+   ]
+  },
+  {
+   "id": "land-pingtung",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "LAND",
+   "en": "LAND",
+   "dist": "屏東市",
+   "addr": "屏東市成功路146號",
+   "tel": "",
+   "web": "",
+   "ig": "https://www.instagram.com/land.pingtung/",
+   "fb": "https://www.facebook.com/profile.php?id=100092314009581",
+   "type": "法國料理",
+   "cuisine": "屏東食材法式料理",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "勝利星村日式老屋裡的法餐，把里港餛飩、屏東冷麵做進套餐",
+   "awards": [
+    "500盤 2025 一盤"
+   ],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     2380,
+     2380
+    ],
+    "note": "無菜單套餐 2,380 元（2025 年 2 月）；2024 年食記寫不收服務費，但另收茶水費 100 元，酒和飲料另計",
+    "svc": null,
+    "asof": "2025-02",
+    "src": "https://today.line.me/tw/v3/article/LXY1BBM"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "18:00-22:00"
+    ],
+    "三": [
+     "18:00-22:00"
+    ],
+    "四": [
+     "18:00-22:00"
+    ],
+    "五": [
+     "18:00-22:00"
+    ],
+    "六": [
+     "18:00-22:00"
+    ],
+    "日": []
+   },
+   "hours_note": "只做晚餐",
+   "book": {
+    "how": [
+     "LINE",
+     "IG",
+     "FB"
+    ],
+    "url": "",
+    "note": "完全預約制，訂位時先付餐費；不吃的東西要事先說"
+   },
+   "seats": "吧台為主，另有一張 6 人桌；包場最多 24 位",
+   "room": "有",
+   "roomn": "2025 年 7 月起開放包廂，人數和低消請問店家",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "附近有公有停車場",
+   "go": "",
+   "chef": "邱泓訓",
+   "story": "主廚邱泓訓是屏東人，跟著簡天才做了 11 年法餐，當到高雄 THOMAS CHIEN 主廚。2023 年初返鄉，花了近一年整理勝利星村的日式老屋，同年 12 月開店。2025 年拿到 500盤，也到塭豐和社區媽媽一起開共廚課。2026 年 12 月滿三年。",
+   "food": "菜單每季換，沒有選項，一餐超過十道、約三小時。每季都有一道就叫「LAND」，拿屏東某個鄉鎮的小吃改做，做過里港餛飩、屏東冷麵。常用東港的魚蝦、屏東鴨和萬丹牛，生食不多，長輩也吃得慣。",
+   "dishes": [
+    "LAND（每季換的屏東小吃）",
+    "東港黑鮪魚佐番茄甜菜根（夏）",
+    "屏東鴨胸佐紫蘇葡萄（夏）",
+    "康普茶",
+    "洋蔥湯與麵包"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "把屏東小吃變成法餐，好懂又有新意",
+     "坐吧台能看廚師做菜、聽解說",
+     "份量足，吃得飽"
+    ],
+    "bad": [
+     "有人覺得收尾的瑪德蓮普通",
+     "一餐約三小時，不適合趕時間"
+    ],
+    "src": [
+     "https://thiskp.com/2024/03/15/land/",
+     "https://dearshunshun.tw/p-14222403609/",
+     "https://www.threads.com/@lele.eat/post/C9bJ2eFyeUm?hl=zh-tw"
+    ]
+   },
+   "src": [
+    {
+     "t": "LAND 官方 IG：冬季菜單與 12 月訂位（2026-11）",
+     "u": "https://www.instagram.com/land.pingtung/p/DflOCPQSGK7/"
+    },
+    {
+     "t": "LAND 官方 Threads：包場與近況（2026-12）",
+     "u": "https://www.threads.com/@land.pingtung"
+    },
+    {
+     "t": "台南陳太太：LAND 食記（2024 年春、夏）",
+     "u": "https://thiskp.com/2024/03/15/land/"
+    },
+    {
+     "t": "Amazing Pingtung：LAND 主廚專訪（2025-12）",
+     "u": "https://www.pingtung-media.com/post/land%E4%B8%BB%E5%BB%9A%E9%82%B1%E6%B3%93%E8%A8%93%E8%AE%93%E9%A3%9F%E7%89%A9%E8%AA%AA%E8%A9%B1"
+    },
+    {
+     "t": "500輯：500盤 2025 得獎名單",
+     "u": "https://500times.udn.com/wtimes/story/122412/9007797"
+    },
+    {
+     "t": "LINE TODAY：LAND 主廚報導與價格（2025-02）",
+     "u": "https://today.line.me/tw/v3/article/LXY1BBM"
+    }
+   ],
+   "unsure": [
+    "2,380 元是 2025 年 2 月報導的價格，2026 年的現價店家沒有公開寫，訂位時請問清楚。",
+    "包場日期不少，想去的那天有沒有開放，請看店家 IG。"
+   ]
+  }
+ ]
+}

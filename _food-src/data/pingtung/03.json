@@ -1,0 +1,504 @@
+{
+ "items": [
+  {
+   "id": "akame",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "AKAME",
+   "en": "AKAME",
+   "dist": "霧台鄉",
+   "addr": "霧台鄉古茶柏安街17巷8號",
+   "tel": "",
+   "web": "",
+   "ig": "https://www.instagram.com/akame_restaurant/",
+   "fb": "https://www.facebook.com/akame.in",
+   "type": "創新料理",
+   "cuisine": "原住民柴燒料理",
+   "form": [
+    "可單點",
+    "板前"
+   ],
+   "one": "魯凱族主廚在部落裡用柴窯直火做菜，全店單點、菜單每天換",
+   "awards": [
+    "500盤 2025 一盤",
+    "Tatler Best Taiwan 2026 Best 20",
+    "Tatler 亞太最佳餐廳 100 2025"
+   ],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     2000,
+     3250
+    ],
+    "note": "單點，人均是 2024 年食記的估計，不含酒。當年野菜 320、乳鴿 790、牛菲力 2,890、龍蝦 2,180 元；只收現金或轉帳",
+    "svc": 10,
+    "asof": "2024-10",
+    "src": "https://bonie.tw/pingtung-akame-fine-dining/"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [
+     "18:00-20:45",
+     "21:00-24:00"
+    ],
+    "四": [
+     "18:00-20:45",
+     "21:00-24:00"
+    ],
+    "五": [
+     "18:00-20:45",
+     "21:00-24:00"
+    ],
+    "六": [
+     "18:00-20:45",
+     "21:00-24:00"
+    ],
+    "日": [
+     "18:00-21:00"
+    ]
+   },
+   "hours_note": "週三到週六兩輪，最後點餐 19:30、22:30；週日一輪。包場或臨時公休看官方公告",
+   "book": {
+    "how": [
+     "線上",
+     "LINE"
+    ],
+    "url": "https://inline.app/booking/-LzoDiSgrwoz1PHLtibz:inline-live-1/-LzoDjNruO8RBsVIMQ9W",
+    "note": "每月最後一天 23:00 開放下下個月，常幾分鐘內訂完；21:00 那輪較好訂。一般座位不用訂金"
+   },
+   "seats": "約 20–28 席，吧台 8 席",
+   "room": "有",
+   "roomn": "7–8 人，低消 22,000 元另加 10%，訂位後要先付訂金 10,000 元（2024 年）",
+   "kids": "滿 6 歲才能入座，沒有兒童椅和兒童餐具",
+   "dress": "不能穿拖鞋",
+   "cork": "可自帶酒，每瓶 300 元（日期不明，請先確認）",
+   "park": "停部落停車場（紅藜故事館前或好茶長老教會旁），再走進去",
+   "go": "在禮納里部落，沒有軌道車站；從高雄開車約 1 小時，喝酒的人多半包車。車停部落停車場，不要開進巷子",
+   "chef": "彭天恩（Alex）",
+   "story": "彭天恩是魯凱族，18 歲開始學廚，當過高雄法式餐廳主廚，35 歲寫信給江振誠，到新加坡 Restaurant ANDRÉ 見習、工作。2015 年 3 月回好茶村開了 AKAME，店名是魯凱語的「烤」。500盤前五屆每年都上榜，2025 年滿十週年。",
+   "food": "不用現代爐具，靠父親砌的柴窯燒、燻、慢烤。小米、馬告、刺蔥、土當歸配上台東野菜、東港蝦、海釣魚、屏東乳鴿和雲林養的 AKAME 牛，做法有法餐底子。菜單每天印上日期，採單點，適合幾個人分著吃。沒有素食。",
+   "dishes": [
+    "台東手採野菜",
+    "稻燻屏東乳鴿",
+    "慢烤 AKAME 牛小排",
+    "東北角花枝",
+    "馬祖淡菜（夏秋）",
+    "五葉松吉拿棒佐巧克力"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "火候準，乳鴿、花枝和海鮮最常被稱讚",
+     "服務細心，每道菜都會說明",
+     "單點制，想吃多少點多少",
+     "部落夜裡安靜，看得到星星"
+    ],
+    "bad": [
+     "非常難訂，地點也遠",
+     "份量偏小，多人分食不太夠",
+     "牛肉評價不一，有人吃到偏乾偏柴",
+     "包廂靠近爐火，會熱"
+    ],
+    "src": [
+     "https://bonie.tw/pingtung-akame-fine-dining/",
+     "https://486word.com/Page/486fun/A260126000768ff/",
+     "https://www.walkerland.com.tw/article/view/417246",
+     "https://sushigraffiti.com/akame-2023-06-11/"
+    ]
+   },
+   "src": [
+    {
+     "t": "AKAME 官方 IG（2026-12 仍更新）",
+     "u": "https://www.instagram.com/akame_restaurant/"
+    },
+    {
+     "t": "捲捲和土豆拿鐵：AKAME 食記（2026-09）",
+     "u": "https://nigi33.tw/akame/"
+    },
+    {
+     "t": "486部落格：AKAME 食記（2026-01）",
+     "u": "https://486word.com/Page/486fun/A260126000768ff/"
+    },
+    {
+     "t": "朱寶妮：AKAME 食記，人均約 3,250 元（2024-10）",
+     "u": "https://bonie.tw/pingtung-akame-fine-dining/"
+    },
+    {
+     "t": "AKAME 食記，附單點價格（2024-08）",
+     "u": "https://openchiang1113.pixnet.net/blog/posts/7122435762"
+    },
+    {
+     "t": "orstyle：主廚彭天恩專訪（2026-02）",
+     "u": "https://orstyle.net/article-b0366/"
+    }
+   ],
+   "unsure": [
+    "查得到的菜價是 2024 年的，人均是用當年食記估的，2026 年現價沒有查到，可能更高。",
+    "500盤 2026 年公布的文字名單沒有看到 AKAME，實際以官方圖片名單為準。",
+    "AKAME 門牌屬霧台鄉好茶村，但村子在禮納里，靠近瑪家，導航請直接找店名。"
+   ]
+  },
+  {
+   "id": "lang-yakiniku",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "廊 燒肉",
+   "en": "",
+   "dist": "屏東市",
+   "addr": "屏東市自由路548號2樓",
+   "tel": "08-734-9197",
+   "web": "",
+   "ig": "https://www.instagram.com/longyakiniku/",
+   "fb": "https://www.facebook.com/Longyakiniku",
+   "type": "燒肉",
+   "cuisine": "日式燒肉",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "2026 年 10 月新開，用日本無煙烤爐，主打現切牛肉的雙人套餐",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     1090,
+     1090
+    ],
+    "note": "極選牛肉雙人套餐 2,180 元，換算每人 1,090 元；也可單點，低消 350 元",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://nigi33.tw/longyakiniku/"
+   },
+   "hours": null,
+   "hours_note": "只做晚餐 17:00–22:00，公休日沒查到",
+   "book": {
+    "how": [
+     "電話",
+     "IG"
+    ],
+    "url": "",
+    "note": "包廂和包場可私訊店家談日期、人數"
+   },
+   "seats": "全店最多 66 人",
+   "room": "有",
+   "roomn": "10 人和 15 人包廂各一",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "自由路沿線有收費停車格",
+   "go": "",
+   "chef": "",
+   "story": "屏東縣政府對面的新店，2026 年 10 月 1 日開幕，是「走廊倉廚」旗下的燒肉品牌。",
+   "food": "肉品現切，部分不先醃。極選牛肉套餐有日本和牛小排、美國霜降牛小排和肩胛小排，再搭雞腿、鴨腿、豬肋排、草蝦、干貝、沙拉和白飯，白飯可加價換海鮮粥。排煙做得好，吃完身上味道不重。",
+   "dishes": [
+    "日本和牛小排",
+    "霜降牛小排",
+    "草蝦與干貝",
+    "鹹鴨蛋乳酪烤餅",
+    "焦糖烤布丁"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "排煙好，衣服不太沾味道",
+     "環境安靜，有包廂可聚餐"
+    ],
+    "bad": [
+     "在 2 樓又沒有電梯"
+    ],
+    "src": [
+     "https://nigi33.tw/longyakiniku/"
+    ]
+   },
+   "src": [
+    {
+     "t": "捲捲和土豆拿鐵：廊 燒肉（2026-12）",
+     "u": "https://nigi33.tw/longyakiniku/"
+    },
+    {
+     "t": "廊 燒肉官方 IG：地址、時段與近況（2026-12）",
+     "u": "https://www.instagram.com/longyakiniku/"
+    },
+    {
+     "t": "廊 燒肉官方 Threads：包廂與包場（2026-12）",
+     "u": "https://www.threads.com/@longyakiniku"
+    }
+   ],
+   "unsure": [
+    "2026 年 10 月才開，目前只有一篇食記，價格和評價都只出自這一篇。",
+    "有沒有公休日沒有查到，去之前先打電話。"
+   ]
+  },
+  {
+   "id": "the-kinfolk",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "The Kinfolk 餐桌",
+   "en": "The Kinfolk",
+   "dist": "潮州鎮",
+   "addr": "潮州鎮中洲路147號",
+   "tel": "08-788-0957",
+   "web": "",
+   "ig": "https://www.instagram.com/the_kinfolk_table/",
+   "fb": "https://www.facebook.com/p/The-Kinfolk-%E9%A4%90%E6%A1%8C-100063626868454/",
+   "type": "歐陸料理",
+   "cuisine": "地中海風無菜單私廚",
+   "form": [
+    "無菜單",
+    "套餐"
+   ],
+   "one": "潮州夫妻檔私廚，主廚一人掌廚，一晚通常只接一個餐期、六道套餐",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     1400,
+     1600
+    ],
+    "note": "六道套餐依主餐定價：豬肉 1,400 元、牛肉 1,600 元（2025 年 8 月網友貼文）；2023 年是 1,000–1,200 元",
+    "svc": null,
+    "asof": "2025-08",
+    "src": "https://www.dcard.tw/f/food/p/259541522"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "18:30-21:30"
+    ],
+    "三": [
+     "18:30-21:30"
+    ],
+    "四": [
+     "18:30-21:30"
+    ],
+    "五": [
+     "18:30-21:30"
+    ],
+    "六": [
+     "18:30-21:30"
+    ],
+    "日": [
+     "18:30-21:30"
+    ]
+   },
+   "hours_note": "18:30 統一入場，週一公休（2023 年資料）；7 人以上包場可另約時間",
+   "book": {
+    "how": [
+     "IG",
+     "FB",
+     "電話"
+    ],
+    "url": "",
+    "note": "全預約制，最晚前一天私訊預約，要先選主餐並付訂金"
+   },
+   "seats": "一般一場最多 8 人",
+   "room": "無",
+   "roomn": "包場 7–10 人",
+   "kids": "不收 12 歲以下（2023 年規定）",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "go": "",
+   "chef": "Ryker",
+   "story": "主廚 Ryker 原本在高雄的餐廳工作，回潮州和太太 Ali 開店，他做菜、太太招呼外場並介紹菜色。起初賣簡餐，2020 年改成全預約的無菜單套餐。2024 年加入綠色餐廳，2026 年受邀到台灣美食展屏東館做料理秀。",
+   "food": "底子是地中海菜，混入美式、日式和台灣口味。一餐六道：五道菜加一道甜點，主菜看當天市場買到什麼。食材多用屏東在地貨，2026 年 12 月有一道菜用萬巒甜白蝦和東港中卷包餛飩，配胡麻酸奶醬。",
+   "dishes": [
+    "蝦與中卷餛飩（2026 年 12 月）",
+    "馬告雞肉",
+    "奶油花生味噌燉飯",
+    "紅茶燻鮮蚵",
+    "番紅花燉飯配比目魚",
+    "馬斯卡彭冰淇淋"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "每道菜都會說明，服務親切",
+     "羊肉沒有腥味，雞肉和醬汁受稱讚",
+     "人少，用餐時間不趕"
+    ],
+    "bad": [
+     "只有 18:30 一個入場時間",
+     "有人訂了牛肉套餐，當天才知道缺貨"
+    ],
+    "src": [
+     "https://www.walkerland.com.tw/article/view/375742",
+     "https://hhsfoodie.pixnet.net/blog/post/82836145",
+     "https://dearshunshun.tw/p-14219714265/"
+    ]
+   },
+   "src": [
+    {
+     "t": "The Kinfolk 官方 IG：12 月菜色（2026-12）",
+     "u": "https://www.instagram.com/the_kinfolk_table/p/DhPjKkRJNtn/"
+    },
+    {
+     "t": "工商時報：台灣美食展屏東館（2026-07）",
+     "u": "https://www.ctee.com.tw/news/20260727701502-431401"
+    },
+    {
+     "t": "Dcard：THE KINFOLK 餐桌食記（2025-08 價格）",
+     "u": "https://www.dcard.tw/f/food/p/259541522"
+    },
+    {
+     "t": "壽司羊：The Kinfolk 餐桌（2023-11）",
+     "u": "https://www.walkerland.com.tw/article/view/375742"
+    },
+    {
+     "t": "S怎麼那麼愛吃：The Kinfolk（2023-01）",
+     "u": "https://hhsfoodie.pixnet.net/blog/post/82836145"
+    },
+    {
+     "t": "Dear ShunShun：The Kinfolk（2021-03）",
+     "u": "https://dearshunshun.tw/p-14219714265/"
+    }
+   ],
+   "unsure": [
+    "1,400–1,600 元是 2025 年 8 月網友貼文的價格，2026 年現價沒有查到，訂位時請問清楚。",
+    "公休日、人數上限和兒童規定是 2023 年的資料，以店家回覆為準。"
+   ]
+  },
+  {
+   "id": "mathariri",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "Mathariri 山菜野寮",
+   "en": "Mathariri",
+   "dist": "瑪家鄉",
+   "addr": "瑪家鄉北葉村風景巷200號",
+   "tel": "",
+   "web": "",
+   "ig": "https://www.instagram.com/mathariri_restaurant/",
+   "fb": "https://www.facebook.com/p/Mathariri-100063651266183/",
+   "type": "鐵板燒",
+   "cuisine": "原住民鐵板料理",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "AKAME 的姊妹店，在山上對著大武山吃鐵板套餐，只開白天",
+   "awards": [],
+   "price": {
+    "lunch": [
+     2080,
+     2480
+    ],
+    "dinner": null,
+    "note": "套餐依主餐定價，2,080–2,480 元（2023 年 5 月）；不能刷卡",
+    "svc": 10,
+    "asof": "2023-05",
+    "src": "https://kenalice.tw/blog/post/mathariri"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [
+     "12:00-14:30"
+    ],
+    "四": [
+     "12:00-14:30"
+    ],
+    "五": [
+     "12:00-14:30"
+    ],
+    "六": [
+     "12:00-14:30",
+     "15:00-17:30"
+    ],
+    "日": [
+     "12:00-14:30",
+     "15:00-17:30"
+    ]
+   },
+   "hours_note": "依 2026 年 11 月公告：週三到週五 12:00 一場，週末加開 15:00 一場；結束時間是估計，週一、二沒有列場次",
+   "book": {
+    "how": [
+     "線上",
+     "LINE",
+     "IG"
+    ],
+    "url": "https://inline.app/booking/-MW5LEBQ8Wkn308HkJZD:inline-live-2/-MW5LEJ0qvn9Xc5-azxz",
+    "note": "每月公告開放下個月的線上訂位；2026 年 12 月中下旬仍有空位，1 月也已開放。包場用 LINE（@784uvwfb）或私訊"
+   },
+   "seats": "約 22 席，鐵板前約 10 席、窗邊約 12 席",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "不收 6 歲以下",
+   "dress": "不能穿拖鞋",
+   "cork": "可自帶酒，每瓶 300 元（2023 年）",
+   "park": "門口只能停 3–4 台，多半停路邊",
+   "go": "在瑪家山上，沿路沒什麼路牌，建議開車；導航可找「站在高崗上休閒餐廳」",
+   "chef": "彭天耀（Sky）",
+   "story": "2021 年 3 月開幕，AKAME 主廚彭天恩找來一起長大的鐵板燒師傅徐忠和合作，當時由徐忠和掌廚。2025 年 6 月的文章寫主廚已是彭天恩的弟弟彭天耀，他在台東做過 Sky Burger 快閃店。2025 年 AKAME 十週年餐會也辦在這裡。",
+   "food": "以鐵板料理為主，用馬告、部落野菜配東港海鮮、屏東乳鴿和 AKAME 牛。2025 年 6 月的一餐從馬告麵包、沙拉、花枝、干貝，走到阿拜、胭脂蝦、乳鴿和牛肋眼，最後是愛玉和港口茶。菜單會換，2026 年 11 月剛換新。",
+   "dishes": [
+    "馬告奶油麵包",
+    "東北角花枝配馬告番茄",
+    "阿拜（劍蝦與南瓜醬）",
+    "東港胭脂蝦",
+    "屏東乳鴿",
+    "AKAME 牛肋眼"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "山景開闊，環境舒服",
+     "蒸蛋、麵包和甜點受稱讚",
+     "坐鐵板前能和師傅互動"
+    ],
+    "bad": [
+     "位置偏遠，停車位少",
+     "想吃濃厚部落味的人會覺得偏溫和",
+     "燉飯和濃湯評價普通"
+    ],
+    "src": [
+     "https://celiawinetravel.co/mathariri/",
+     "https://kenalice.tw/blog/post/mathariri",
+     "https://pboss.tw/mathariri/",
+     "https://flyblog.cc/mathariri/"
+    ]
+   },
+   "src": [
+    {
+     "t": "Mathariri 官方 IG：場次與訂位（2026-11）",
+     "u": "https://www.instagram.com/mathariri_restaurant/reel/DfjZdGWIJ4m/"
+    },
+    {
+     "t": "Mathariri 官方 IG：12 月、1 月訂位（2026-12）",
+     "u": "https://www.instagram.com/mathariri_restaurant/reel/DhKKTFlMacE/"
+    },
+    {
+     "t": "Célia Wine Travel：Mathariri 用餐（2025-06）",
+     "u": "https://celiawinetravel.co/mathariri/"
+    },
+    {
+     "t": "kenalice：Mathariri 食記（2023-05）",
+     "u": "https://kenalice.tw/blog/post/mathariri"
+    },
+    {
+     "t": "Shopping Design：Mathariri 開幕專訪（2021-03）",
+     "u": "https://www.shoppingdesign.com.tw/post/view/6433"
+    },
+    {
+     "t": "Trip.com：Mathariri 訂位與規定（2023-03）",
+     "u": "https://tw.trip.com/moments/detail/majia-township-2015930-18841626/"
+    }
+   ],
+   "unsure": [
+    "套餐價是 2023 年 5 月的，2026 年現價沒有查到，請看訂位頁。",
+    "主廚彭天耀出自 2025 年 6 月的一篇文章，店家近期貼文沒有寫主廚名字。",
+    "兒童、服裝和自帶酒的規定是 2023 年的資料，訂位時請再確認。"
+   ]
+  }
+ ]
+}

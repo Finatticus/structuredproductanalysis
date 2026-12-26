@@ -79,7 +79,7 @@ for city,r in rows():
         if not ll: (warn if DRAFT else err).append(f"{r['name']}: 沒有座標 {r['addr']}")
         else:
             d=next((d['name'] for d in geo['districts'] if any(inside(ll,g) for g in d['rings'])),None)
-            if d!=r['dist']:
+            if d!=r['dist'] and not r.get('distok'):  # distok：門牌屬於這區、實際蓋在別區的飛地（例如霧台的古茶柏安街）
                 e=min(dist(ll,p) for x in geo['districts'] if x['name']==r['dist'] for g in x['rings'] for p in g)
                 (warn if e<150 else err).append(f"{r['name']}: 座標在 {d}，資料寫 {r['dist']}（離邊界 {e:.0f} m）")
         if not r['addr'].startswith(r['dist']): bad(r,'地址開頭 '+r['addr'])

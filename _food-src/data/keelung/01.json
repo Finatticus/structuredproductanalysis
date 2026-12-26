@@ -1,0 +1,246 @@
+{
+ "items": [
+  {
+   "id": "moms-soup",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "特色：只接預約的 10 席老宅私廚，菜色由店家依季節配好；合菜每人約 730–1,095 元，個人套餐 580 元偏低，屬邊緣",
+   "name": "母湯",
+   "en": "Mom's Soup",
+   "dist": "中正區",
+   "addr": "中正區正濱路96號3樓",
+   "tel": "0936-455-939",
+   "web": "",
+   "ig": "",
+   "fb": "https://www.facebook.com/mommsoup/",
+   "type": "台菜",
+   "cuisine": "漁村客家私廚菜",
+   "form": [
+    "套餐"
+   ],
+   "one": "漁港老宅三樓的預約制私廚，基隆海鮮配客家菜，附精釀啤酒",
+   "awards": [],
+   "price": {
+    "lunch": [
+     580,
+     1095
+    ],
+    "dinner": [
+     580,
+     1095
+    ],
+    "note": "合菜 4–6 人一桌 4,380 元、8 道，每人約 730–1,095 元（2026-01）；個人套餐 580 元、免服務費（2026-08）；部分酒水暢飲",
+    "svc": null,
+    "asof": "2026-08",
+    "src": "https://shouyadog.com/keelung-moms-soup-zhengbin-port-restaurant-review/"
+   },
+   "hours": {
+    "一": [
+     "12:00-19:30"
+    ],
+    "二": [
+     "12:00-19:30"
+    ],
+    "三": [
+     "12:00-19:30"
+    ],
+    "四": [
+     "12:00-19:30"
+    ],
+    "五": [
+     "12:00-19:30"
+    ],
+    "六": [
+     "12:00-19:30"
+    ],
+    "日": [
+     "12:00-19:30"
+    ]
+   },
+   "hours_note": "要先預約才開；2026-01 兩篇食記都寫 12:00–19:30，想吃晚餐要早點到。公休日沒寫，訂位時先確認",
+   "book": {
+    "how": [
+     "FB",
+     "電話"
+    ],
+    "url": "",
+    "note": "全預約制，用臉書粉絲頁私訊，訂位時就要選主菜；2026-01 食記說不用先付訂金"
+   },
+   "seats": "約 10 席，長桌最多坐 8 人",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "go": "從基隆火車站搭市公車 101、103 或 104 到正濱漁港一帶，車程約 20 分鐘",
+   "chef": "",
+   "story": "開在正濱漁港旁的老房子三樓，沒有電梯，窗外正對彩色屋。店主是專業侍酒師，自己到魚市買海鮮，也會依菜色配酒。店裡的白帶魚卷得過 2024 年基隆山海遊憩料理徵件比賽第一名，烏麻糜火鍋也入選過 2025 年的麻油料理比賽。",
+   "food": "主打 4 到 6 人的合菜，一共八道，菜色跟著季節換。常見有老菜脯捲白帶魚、客家桔醬配小卷、吉古拉炒青菜，最後上黑麻油糜火鍋，可以再下麵線。兩人來多半吃個人套餐，吃不到火鍋。",
+   "dishes": [
+    "老菜脯白帶魚卷",
+    "小卷佐客家桔醬",
+    "烏麻糜火鍋",
+    "西瓜綿魚片湯",
+    "剁椒烏魚排",
+    "清酒煮大蛤"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "窗邊正對彩色屋，景色好",
+     "老闆親切，會幫忙配酒",
+     "桔醬小卷和湯品受好評"
+    ],
+    "bad": [
+     "在三樓沒電梯",
+     "有人覺得幾道菜調味太像",
+     "剁椒魚偏辣，不吃辣要先說"
+    ],
+    "src": [
+     "https://www.walkerland.com.tw/article/view/421218",
+     "https://shouyadog.com/keelung-moms-soup-zhengbin-port-restaurant-review/",
+     "https://nanocakl.com/2026momssoup/"
+    ]
+   },
+   "src": [
+    {
+     "t": "窩客島：母湯合菜（2026-01）",
+     "u": "https://www.walkerland.com.tw/article/view/421218"
+    },
+    {
+     "t": "食記：母湯個人套餐（2026-08）",
+     "u": "https://shouyadog.com/keelung-moms-soup-zhengbin-port-restaurant-review/"
+    },
+    {
+     "t": "食記：母湯合菜套餐",
+     "u": "https://nanocakl.com/2026momssoup/"
+    },
+    {
+     "t": "基隆海嗨：預約制餐廳（2023-08）",
+     "u": "https://keelunghihi.com.tw/54211"
+    },
+    {
+     "t": "食尚玩家：正濱漁港一日遊交通",
+     "u": "https://supertaste.tvbs.com.tw/amp/food/354106"
+    }
+   ],
+   "unsure": [
+    "營業日各處說法不同，有每天和週四到週一兩種",
+    "個人套餐與合菜的最低人數規定，訂位時要問清楚",
+    "合菜價格是 2026 年 1 月的，現在可能有變"
+   ]
+  },
+  {
+   "id": "sen-keelung",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "SEN",
+   "en": "Sen Keelung",
+   "dist": "仁愛區",
+   "addr": "仁愛區忠二路68號2樓",
+   "tel": "",
+   "web": "",
+   "ig": "https://www.instagram.com/sen_keelung/",
+   "fb": "https://www.facebook.com/378706412004012",
+   "type": "歐陸料理",
+   "cuisine": "義式創意小館",
+   "form": [
+    "板前",
+    "可單點"
+   ],
+   "one": "主廚 Sam 一人顧店，約 10 個吧台位，菜單每三個月全部換掉",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     1000,
+     2000
+    ],
+    "note": "單點，人均估計；每人低消 1,000 元（小孩佔位也算）。2026 秋冬菜單：前菜 280–350 元、主菜 590–820 元，有人每人吃到約 2,000 元",
+    "svc": null,
+    "asof": "2026-12",
+    "src": "https://eatsy.tech/booking/sen_keelung"
+   },
+   "hours": null,
+   "hours_note": "17:00–21:30，不固定公休，以 IG 行事曆為準",
+   "book": {
+    "how": [
+     "線上"
+    ],
+    "url": "https://eatsy.tech/booking/sen_keelung",
+    "note": "每月 20 日 00:00 開放下個月，很難搶；1–4 人，用餐 120 分鐘；前 3 天寄確認信，沒回覆會取消"
+   },
+   "seats": "吧台約 8–10 席",
+   "room": "無",
+   "roomn": "",
+   "kids": "沒有兒童椅和餐具，不建議帶嬰兒車",
+   "dress": "",
+   "cork": "自帶酒每瓶 500 元",
+   "park": "",
+   "go": "",
+   "chef": "Sam",
+   "story": "主廚 Sam 是基隆人，做過飯店餐飲，也在澳洲待過一年。他先和朋友在正濱漁港合開叁坪，結束後於 2025 年 3 月在火車站對面的老公寓二樓開了 Sen，店名取自他名字裡的「森」。",
+   "food": "以義大利菜為底，搭配自然酒。全部單點，每季道數不多，兩三個人就能幾乎點完。常見海鮮前菜、炭烤肉類和兩道主菜，菜色會換，提拉米蘇則常被老客人點名。只收現金，不做素食。",
+   "dishes": [
+    "提拉米蘇",
+    "鮪魚韃靼（2026 秋）",
+    "小牛肋排佐甜菜根（2026 秋）",
+    "咖哩牛小排（2026 秋冬）",
+    "絲瓜鮑魚（2026 夏）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "每季換菜，再訪也有新東西",
+     "醬汁和配菜搭得細緻",
+     "開放廚房，看得到做菜過程"
+    ],
+    "bad": [
+     "非常難訂位",
+     "只有一位主廚，主菜要等",
+     "二樓沒電梯，只收現金"
+    ],
+    "src": [
+     "https://lemonadellen.pixnet.net/blog/posts/958613911412925826",
+     "https://vocus.cc/article/6b092a0afd897800011ef188",
+     "https://ifoodie.tw/post/6948f843927f8022aa7a33c6-Sen-Keelung",
+     "https://www.bella.tw/articles/travel&foodies/57593/keelung-sen-cafe-popular-table-reservation-seasonal-dining"
+    ]
+   },
+   "src": [
+    {
+     "t": "SEN 官方訂位頁",
+     "u": "https://eatsy.tech/booking/sen_keelung"
+    },
+    {
+     "t": "食記：Ellen（2026-11）",
+     "u": "https://lemonadellen.pixnet.net/blog/posts/958613911412925826"
+    },
+    {
+     "t": "方格子：SEN 秋冬新菜單心得",
+     "u": "https://vocus.cc/article/6b092a0afd897800011ef188"
+    },
+    {
+     "t": "Tatler：Sen 專訪（2025-07）",
+     "u": "https://www.tatlerasia.com/dining/food/keelung-bistro-sen-interview-zh-hant"
+    },
+    {
+     "t": "儂儂：基隆人帶路（2026-05）",
+     "u": "https://www.bella.tw/articles/travel&foodies/57593/keelung-sen-cafe-popular-table-reservation-seasonal-dining"
+    },
+    {
+     "t": "美麗佳人：Sen",
+     "u": "https://www.marieclaire.com.tw/lifestyle/taste/94528"
+    }
+   ],
+   "unsure": [
+    "低消以訂位頁的 1,000 元為準，2026 年 11 月的食記寫 600 元",
+    "是否收服務費，訂位頁沒有寫"
+   ]
+  }
+ ]
+}

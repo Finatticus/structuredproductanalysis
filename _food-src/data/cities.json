@@ -48,7 +48,9 @@
    14
   ],
   "area": "北部",
-  "sh": 1
+  "sh": 1,
+  "ready": true,
+  "checked": "2026-12-27"
  },
  {
   "id": "taoyuan",
@@ -267,7 +269,9 @@
    "東區": "嘉義市"
   },
   "area": "南部",
-  "sh": 0
+  "sh": 0,
+  "ready": true,
+  "checked": "2026-12-27"
  },
  {
   "id": "tainan",
@@ -328,7 +332,9 @@
    11
   ],
   "area": "南部",
-  "sh": 0
+  "sh": 0,
+  "ready": true,
+  "checked": "2026-12-27"
  },
  {
   "id": "hualien",

@@ -1,0 +1,238 @@
+{
+ "items": [
+  {
+   "id": "ht-sky-bar",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "H.T Sky Bar",
+   "en": "H.T Sky Bar",
+   "dist": "恆春鎮",
+   "addr": "恆春鎮紅柴路3號之6頂樓（泊思．紅柴居）",
+   "tel": "08-886-9888",
+   "web": "https://www.hayatahotel.com/bar/7/",
+   "ig": "https://www.instagram.com/htbar.kenting/",
+   "fb": "",
+   "type": "割烹懷石",
+   "cuisine": "日式無菜單",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "旅店頂樓露天吧台，一位廚師現做九道日式無菜單，沒住宿也能訂",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     1200,
+     1200
+    ],
+    "note": "無菜單每客 1,200 元，住客另有優惠；只收現金。店家另寫每人低消 300 元",
+    "svc": null,
+    "asof": "2026-12",
+    "src": "https://www.instagram.com/htbar.kenting/p/DgY73qmo7kQ/"
+   },
+   "hours": null,
+   "hours_note": "只做晚餐：10–3 月 18:00 開餐，4–9 月 18:30 開餐，約 2 小時。每月公休日不固定，公布在 IG",
+   "book": {
+    "how": [
+     "LINE"
+    ],
+    "url": "",
+    "note": "全預約制，最晚前一天用 LINE（@844szkyb）預約並匯款；遲到超過 30 分鐘不能入場也不退款；不做素食"
+   },
+   "seats": "頂樓露天座位與吧台",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "可自帶酒，要付開瓶費",
+   "park": "",
+   "go": "",
+   "chef": "阿坤（KUN）",
+   "story": "恆春紅柴海邊的設計旅店「紅柴居」頂樓酒吧，原本以調酒和夕陽出名，後來由料理長阿坤推出日式無菜單晚餐，沒有住宿也能預約。",
+   "food": "共九道，照日式套餐的順序走：蒸蛋、湯、生魚片、烤物、燉煮、醋物、炸物、飯糰，最後是甜點。食材以恆春半島的海味為主，也有烤牛肋條。因為只有一人掌廚，要準時入座。",
+   "dishes": [
+    "鮭魚卵花枝茶碗蒸",
+    "土魠魚等生魚片",
+    "烤牛肋條",
+    "干貝佛卡夏",
+    "明太子烤飯糰",
+    "烤麻糬紅豆湯"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "露天看海，黃昏時最美",
+     "海鮮新鮮，蒸蛋受稱讚",
+     "主廚健談，坐吧台能看他做菜"
+    ],
+    "bad": [
+     "看不看得到夕陽要碰運氣",
+     "一定要先預約，並準時到"
+    ],
+    "src": [
+     "https://www.ifunscenic.com/omakase/",
+     "https://zatannn.com/ht-sky-bar/",
+     "https://kuolife.com/pingtung-hengchun-hayatahotel/"
+    ]
+   },
+   "src": [
+    {
+     "t": "H.T Sky Bar 官方 IG：12 月公休、價格與對象（2026-11-30）",
+     "u": "https://www.instagram.com/htbar.kenting/p/DgY73qmo7kQ/"
+    },
+    {
+     "t": "紅柴居官網：料理長阿坤的海味晚餐",
+     "u": "https://www.hayatahotel.com/bar/6/"
+    },
+    {
+     "t": "紅柴居官網：H.T Sky Bar",
+     "u": "https://www.hayatahotel.com/bar/7/"
+    },
+    {
+     "t": "在海邊的人：無菜單晚餐食記（2025-01）",
+     "u": "https://www.ifunscenic.com/omakase/"
+    },
+    {
+     "t": "ZaKi桑：H.T Sky Bar（2024-04）",
+     "u": "https://zatannn.com/ht-sky-bar/"
+    }
+   ],
+   "unsure": [
+    "座位在戶外，沒有冷氣也沒有室內座位，下雨怎麼處理請先問店家。",
+    "菜色是 2025 年 1 月食記的內容，會隨季節換。"
+   ]
+  },
+  {
+   "id": "mu-gloria-manor",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "沐餐廳",
+   "en": "MU Restaurant",
+   "dist": "恆春鎮",
+   "addr": "恆春鎮公園路101號（華泰瑞苑）",
+   "tel": "08-886-3666",
+   "web": "https://www.gloriamanor.com/en/dining/murestaurant",
+   "ig": "",
+   "fb": "",
+   "type": "創新料理",
+   "cuisine": "中西合併的在地料理",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "國家公園山上的飯店餐廳，窗外是大尖石山，晚餐吃六道式套餐",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     1680,
+     1680
+    ],
+    "note": "晚間套餐六道 1,680 元（2026 年 10 月住客食記）；也有單點菜單",
+    "svc": 10,
+    "asof": "2026-10",
+    "src": "https://mimigo.tw/gloria-manor-hotel/"
+   },
+   "hours": {
+    "一": [
+     "12:00-14:00",
+     "17:30-22:00"
+    ],
+    "二": [
+     "12:00-14:00",
+     "17:30-22:00"
+    ],
+    "三": [
+     "12:00-14:00",
+     "17:30-22:00"
+    ],
+    "四": [
+     "12:00-14:00",
+     "17:30-22:00"
+    ],
+    "五": [
+     "12:00-14:00",
+     "17:30-22:00"
+    ],
+    "六": [
+     "12:00-14:00",
+     "17:30-22:00"
+    ],
+    "日": [
+     "12:00-14:00",
+     "17:30-22:00"
+    ]
+   },
+   "hours_note": "晚餐最後點餐 21:30；套餐只在晚上供應",
+   "book": {
+    "how": [
+     "電話"
+    ],
+    "url": "",
+    "note": "撥 08-886-3666 轉 1511；晚間套餐要 3 天前訂，現場不能換菜"
+   },
+   "seats": "有雙人座和適合家族的圓桌",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "飯店有停車場，內有 6 個電動車充電位",
+   "go": "在墾丁國家公園的山上，建議開車。飯店週五到週一有高鐵左營站接駁車，沒住宿能不能搭請先問飯店",
+   "chef": "",
+   "story": "華泰瑞苑在墾丁國家公園裡，房子的前身是蔣公行館，後來改成設計飯店，2026 年 4 月加入萬豪旗下。沐是館內的主餐廳，從早餐做到晚餐。官網寫明沒住宿的客人也能來用餐，但要先打電話訂位。",
+   "food": "把在地食材用中西混合的方式做，晚間套餐有六道，從前菜、湯、海鮮、主菜到甜點，內容隨季節換。湯多半是中式燉湯，主菜常見牛排。吃素或有過敏，訂位時先說可以調整。",
+   "dishes": [
+    "烤活鮑（前菜，隨季節換）",
+    "蜜棗排骨湯",
+    "鮭魚與明蝦",
+    "沙朗牛排佐時蔬",
+    "泰式蝦餅"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "看得到大尖石山，環境安靜",
+     "服務好，擺盤和食材受稱讚",
+     "湯和牛排評價不錯"
+    ],
+    "bad": [
+     "單買套餐價格偏高，跟住宿一起訂較划算",
+     "位置在山上，沒開車不方便"
+    ],
+    "src": [
+     "https://mimigo.tw/gloria-manor-hotel/",
+     "https://margaret.tw/gloriamanor-kenting/",
+     "https://paulyear.com/mu-restaurant/"
+    ]
+   },
+   "src": [
+    {
+     "t": "華泰瑞苑官網：沐餐廳",
+     "u": "https://www.gloriamanor.com/en/dining/murestaurant"
+    },
+    {
+     "t": "華泰瑞苑官網：常見問題（非住客可用餐）",
+     "u": "https://www.gloriamanor.com/faq"
+    },
+    {
+     "t": "mimigo：華泰瑞苑住宿與晚餐（2026-10）",
+     "u": "https://mimigo.tw/gloria-manor-hotel/"
+    },
+    {
+     "t": "寶寶溫：華泰瑞苑一泊二食（2026-03）",
+     "u": "https://bobowin.blog/p4198/"
+    }
+   ],
+   "unsure": [
+    "官網說沒住宿的客人也能吃晚間套餐，但 1,680 元出自住客的文章，外客是不是同一個價錢，請打電話確認。"
+   ]
+  }
+ ]
+}
