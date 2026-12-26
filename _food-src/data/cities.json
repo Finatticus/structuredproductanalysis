@@ -103,7 +103,9 @@
   ],
   "area": "北部",
   "my": 2025,
-  "sh": 0
+  "sh": 0,
+  "ready": true,
+  "checked": "2026-12-27"
  },
  {
   "id": "yilan",
@@ -137,7 +139,9 @@
    11.5
   ],
   "area": "中部",
-  "sh": 2
+  "sh": 2,
+  "ready": true,
+  "checked": "2026-12-27"
  },
  {
   "id": "taichung",

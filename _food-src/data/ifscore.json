@@ -3070,5 +3070,53 @@
 "n": 711,
 "id": "659b3c437be9c3639faadd40",
 "name": "隱覓鉄板燒 中壢元化"
+},
+"salud-kitchen": {
+"g": 4.7,
+"n": 101,
+"id": "65f1b49d58fdbe47c83365c1",
+"name": "橘舍三食-山里廚房 Salud Kitchen"
+},
+"hua-zi-zai": {
+"g": 4.6,
+"n": 637,
+"id": "55a4b952c03a1002ad8ad900",
+"name": "花自在"
+},
+"jasmine-cuisine": {
+"g": 4.6,
+"n": 1071,
+"id": "6443385877b9e940750d2367",
+"name": "格拉斯行館 Grasse Grace Inn"
+},
+"the-afterglow": {
+"g": 4.4,
+"n": 1345,
+"id": "62eb1e69cd99574bf008e884",
+"name": "沐暉苑食"
+},
+"miyaco": {
+"g": 4.3,
+"n": 243,
+"id": "641da56d01ba3324ea15aee2",
+"name": "都日本料理"
+},
+"chienpa-ryotei": {
+"g": 4.3,
+"n": 942,
+"id": "58aa36112756dd0c9362cd65",
+"name": "千八料亭-日本料理"
+},
+"jhenying-kitchen": {
+"g": 4.5,
+"n": 251,
+"id": "68c9999beb74c424eb0bd756",
+"name": "真櫻廚房-頭份特色景觀餐廳"
+},
+"bbq-house-guanxin": {
+"g": 4.4,
+"n": 1117,
+"id": "63f8bb2201ba33561f686efa",
+"name": "The BBQ House"
 }
 }

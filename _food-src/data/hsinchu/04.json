@@ -1,0 +1,1212 @@
+{
+ "items": [
+  {
+   "id": "uenomura",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "上野村日式燒肉專門店",
+   "en": "Uenomura",
+   "dist": "東區",
+   "addr": "東區藝術路19號1樓",
+   "tel": "03-520-0081",
+   "web": "",
+   "ig": "https://www.instagram.com/shang_yecun",
+   "fb": "https://www.facebook.com/profile.php?id=61550226754832",
+   "type": "燒肉",
+   "cuisine": "和牛燒肉套餐",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "青草湖一帶住宅社區裡的燒肉店，約 14 道套餐全程由店員代烤",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1480,
+     2080
+    ],
+    "dinner": [
+     1480,
+     2080
+    ],
+    "note": "非牛盛合1,480、和牛盛合1,680、全牛盛合2,080；加點厚切牛舌660",
+    "svc": 10,
+    "asof": "2025-10",
+    "src": "https://ningl.tw/shang_yecun/"
+   },
+   "hours": {
+    "一": [
+     "12:00-14:30",
+     "17:30-22:30"
+    ],
+    "二": [
+     "12:00-14:30",
+     "17:30-22:30"
+    ],
+    "三": [
+     "12:00-14:30",
+     "17:30-22:30"
+    ],
+    "四": [
+     "12:00-14:30",
+     "17:30-22:30"
+    ],
+    "五": [
+     "12:00-14:30",
+     "17:30-22:30"
+    ],
+    "六": [
+     "12:00-14:30",
+     "17:30-22:30"
+    ],
+    "日": [
+     "12:00-14:30",
+     "17:30-22:30"
+    ]
+   },
+   "hours_note": "午餐 13:00、晚餐 21:00 最後收客；平日限 2 小時，假日 1.5 小時",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-NcWB3Tj9yjevX5cIPDf:inline-live-3/-NcWB3htsxpXiVHjCIkz",
+    "note": "線上可訂 1–6 人，更多人要打電話；座位保留 10 分鐘"
+   },
+   "seats": "兩層樓，以 4 人、6 人桌為主",
+   "room": "不詳",
+   "roomn": "二樓半開放，較隱密，可洽包場",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "雙子星停車場，消費滿 3,000 元折抵 2 小時",
+   "go": "離新竹火車站有一段距離，建議開車或搭計程車；導航到雙子星停車場，消費滿 3,000 元折抵 2 小時",
+   "chef": "",
+   "story": "最早查到的食記是 2023 年 12 月，當時雙人和牛套餐每人 1,480 元，2025 年的食記寫 1,680 元。店開在藝術路的雙子星社區一樓，附近是煙波大飯店與青草湖。查不到創辦人與主廚的公開資料。",
+   "food": "以套餐為主，從漬物、沙拉、前菜吃到燒肉、飯和甜點，約 14 道。和牛盛合的肉有美國牛小排、澳洲和牛橫膈膜、日本和牛三個部位，再加台灣松阪豬和桂丁雞腿。前菜會出現鮑魚、海膽手捲、蟹膏干貝，不吃牛的人可選非牛套餐。",
+   "dishes": [
+    "炙燒和牛海膽手捲",
+    "蟹膏干貝佐魚子醬",
+    "特選日和三品（和牛三部位）",
+    "和牛紐約客松露越光米飯",
+    "厚切牛舌（加點）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "店員全程代烤，會介紹肉的部位",
+     "炙燒和牛海膽手捲評價高",
+     "挑高兩層樓，座位寬、適合聚餐"
+    ],
+    "bad": [
+     "用餐限時，假日只有 1.5 小時",
+     "藏在住宅社區裡，位置隱密"
+    ],
+    "src": [
+     "https://ningl.tw/shang_yecun/",
+     "https://3yboy.tw/uenomurabbq2025/",
+     "https://yeh0410.com/uenomura/",
+     "https://donna.tw/shangyecun/"
+    ]
+   },
+   "src": [
+    {
+     "t": "inline：新竹市訂位餐廳",
+     "u": "https://dining.inline.app/region/tw/hsinchu-city/"
+    },
+    {
+     "t": "寗好生活：上野村 2025-09",
+     "u": "https://ningl.tw/shang_yecun/"
+    },
+    {
+     "t": "3yboy：上野村 2025-10",
+     "u": "https://3yboy.tw/uenomurabbq2025/"
+    },
+    {
+     "t": "YEH 小葉：上野村 2024-03",
+     "u": "https://yeh0410.com/uenomura/"
+    },
+    {
+     "t": "donna：上野村 2025-09",
+     "u": "https://donna.tw/shangyecun/"
+    }
+   ],
+   "unsure": [
+    "價格來自 2025 年 9–10 月食記，沒查到 2026 年的菜單。",
+    "讀到最近的用餐紀錄是 2025 年 10 月，去之前先確認營業時間。",
+    "讀到的食記多半是推薦文，幾乎不寫缺點，評價可能偏好。"
+   ]
+  },
+  {
+   "id": "a-cut-hsinchu",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "A CUT 牛排館（新竹國賓）",
+   "en": "A CUT Steakhouse",
+   "dist": "東區",
+   "addr": "東區中華路二段188號9樓（新竹國賓大飯店）",
+   "tel": "03-515-1111 分機3437",
+   "web": "https://www.ambassador-hotels.com/tc/hsinchu/dining/a-cut-steakhouse",
+   "ig": "",
+   "fb": "https://www.facebook.com/250401954982871",
+   "type": "牛排",
+   "cuisine": "飯店牛排館",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "國賓飯店 9 樓牛排館，附自助沙拉吧的套餐 1,280 元起",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1280,
+     5860
+    ],
+    "dinner": [
+     1280,
+     6160
+    ],
+    "note": "半自助1,280起、牛排主菜1,900起；午間套餐1,860起、晚間套餐2,200起，多數牛排2,500–4,000",
+    "svc": 10,
+    "asof": "2026-10",
+    "src": "https://www.ambassador-hotels.com/tc/hsinchu/dining/a-cut-steakhouse"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "二": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "三": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "四": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "五": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "六": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "日": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ]
+   },
+   "hours_note": "午餐最後入場 13:00、最後點餐 14:00；晚餐最後入場 20:00、最後點餐 21:00",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://www.tablecheck.com/zh-TW/a-cut-steakhouse-ambassador-hotel-hsinchu/reserve",
+    "note": "用 TableCheck 訂位，座位保留 30 分鐘；包廂要打電話"
+   },
+   "seats": "可承接 50–90 人包場",
+   "room": "有",
+   "roomn": "5 間：6 人 2 間、10 人 3 間，要電話預訂",
+   "kids": "",
+   "dress": "",
+   "cork": "葡萄酒每瓶 500 元、烈酒每瓶 800 元",
+   "park": "飯店停車場，用餐可折抵 4 小時",
+   "go": "",
+   "chef": "",
+   "story": "台北國賓 A CUT 的新竹分店，開在新竹國賓大飯店 9 樓。官網的季節菜單由行政總主廚凌維廉與團隊設計。2026 年 1 月起推出新竹館才有的半自助套餐，點一份主菜，沙拉吧自由取用。查不到新竹店的開幕年份。",
+   "food": "以牛排為主，配海鮮與季節前菜，分午間套餐、晚間套餐、單點和半自助四種吃法。半自助每人一份主菜、湯、甜點和飲料，沙拉、冷肉、起士和冷盤自取。2026 年秋季新菜有香煎干貝、和牛牛舌、炭烤龍蝦和反轉蘋果塔。",
+   "dishes": [
+    "日本九州和牛紐約克牛排",
+    "日本九州和牛菲力",
+    "美國熟成 30 天帶骨肋眼",
+    "炙烤澳洲和牛牛舌（秋季）",
+    "炭烤波士頓龍蝦（秋季）",
+    "反轉蘋果塔（秋季）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "牛排熟度與軟嫩度多人滿意",
+     "沙拉吧選擇多，附餐吃得飽",
+     "氣氛適合紀念日與慶生"
+    ],
+    "bad": [
+     "有人覺得靠牆座位偏暗",
+     "自助吧以冷盤為主，熱食少"
+    ],
+    "src": [
+     "https://suni.tw/hsinchu-steak-2/",
+     "https://justin6921.pixnet.net/blog/posts/17339157248",
+     "https://hishao.tw/acut/",
+     "https://timmyblog.cc/2019-05-11-1577/"
+    ]
+   },
+   "src": [
+    {
+     "t": "國賓官網：新竹 A CUT",
+     "u": "https://www.ambassador-hotels.com/tc/hsinchu/dining/a-cut-steakhouse"
+    },
+    {
+     "t": "國賓官網：半自助專案",
+     "u": "https://www.ambassador-hotels.com/tc/hsinchu/offers/fb_promotion_ACUT_HSINCHU_semibuffet_202601"
+    },
+    {
+     "t": "國賓官網：2026 秋季新菜",
+     "u": "https://www.ambassador-hotels.com/tc/hsinchu/offers/2026-HS-ACUT-NEW-DISH-Autumn_202610"
+    },
+    {
+     "t": "TableCheck 訂位頁",
+     "u": "https://www.tablecheck.com/zh-TW/a-cut-steakhouse-ambassador-hotel-hsinchu/reserve"
+    },
+    {
+     "t": "欣晴：新竹牛排 2026-07",
+     "u": "https://suni.tw/hsinchu-steak-2/"
+    }
+   ],
+   "unsure": [
+    "價格依官網 2026 年 10 月的秋季菜單，換季後可能調整。",
+    "有食記說這家得過米其林一星，但查不到新竹店得星的可靠紀錄，可能是與台北店混淆。",
+    "詳細食記多在 2019–2022 年，近期心得較少。"
+   ]
+  },
+  {
+   "id": "the-bbq-house-park",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "The BBQ House 公園店",
+   "en": "The BBQ House",
+   "dist": "東區",
+   "addr": "東區公園路312號",
+   "tel": "03-542-9894",
+   "web": "https://www.thebbqhouse.com.tw/",
+   "ig": "",
+   "fb": "https://www.facebook.com/103879274675002",
+   "type": "牛排",
+   "cuisine": "美式炭烤牛排",
+   "form": [
+    "可單點"
+   ],
+   "one": "從冷藏櫃挑肉、秤重計價再炭烤的牛排店，就在新竹公園對面",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1500,
+     2700
+    ],
+    "dinner": [
+     1500,
+     2700
+    ],
+    "note": "單點，人均估計；肋眼每克5.8、菲力每克6.6、A5和牛紐約克每克7.6，200克起切；湯飲甜點套餐加180",
+    "svc": null,
+    "asof": "2026-07",
+    "src": "https://suni.tw/hsinchu-thebbqhouse/"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:00",
+     "17:30-22:00"
+    ],
+    "二": [
+     "11:30-14:00",
+     "17:30-22:00"
+    ],
+    "三": [
+     "11:30-14:00",
+     "17:30-22:00"
+    ],
+    "四": [
+     "11:30-14:00",
+     "17:30-22:00"
+    ],
+    "五": [
+     "11:30-14:00",
+     "17:30-22:00"
+    ],
+    "六": [
+     "11:30-14:00",
+     "17:30-22:00"
+    ],
+    "日": [
+     "11:30-14:00",
+     "17:30-22:00"
+    ]
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "",
+    "note": "可線上或電話訂位；三樓包廂與二樓包場要先洽詢"
+   },
+   "seats": "三層樓；一樓大桌為主，二樓雙人座為主",
+   "room": "有",
+   "roomn": "三樓獨立包廂，一張大桌坐十多人",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "沒有專屬停車場；可停路邊或後站停車場（步行約 350 公尺）",
+   "go": "",
+   "chef": "",
+   "story": "新竹起家的牛排店，到 2026 年開業約 17 年，最早的店在東大路，現在桃園、台南、高雄等地也有分店。創始店在 2025 年底搬到公園路現址，改叫公園店，空間比舊店大。同品牌在新竹另有關新店，訂位時別弄錯分店。",
+   "food": "主打現切炭烤牛排：先在冷藏櫃選肉，再決定重量，依克數計價。常見部位有美國安格斯 Prime 肋眼、菲力和無骨牛小排，也有日本 A5 和牛。加 180 元可配湯、飲料和甜點，另有沙拉、炸物、薄餅和義大利麵可分食。",
+   "dishes": [
+    "安格斯 Prime 肋眼牛排",
+    "安格斯 Prime 無骨牛小排",
+    "A5 和牛紐約克",
+    "爐烤松阪豬沙拉",
+    "炸物拼盤"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "牛小排、肋眼、菲力的肉質普遍受好評",
+     "自己挑部位和厚薄，會說明烤法",
+     "新址座位寬，看得到公園"
+    ],
+    "bad": [
+     "秤重計價，一餐容易超過預期",
+     "義大利麵、沙拉等配菜表現普通"
+    ],
+    "src": [
+     "https://suni.tw/hsinchu-thebbqhouse/",
+     "https://yeh0410.com/the-bbq-house/",
+     "https://blog.pklife.tw/2026/05/hsinchu-bbq-house.html"
+    ]
+   },
+   "src": [
+    {
+     "t": "欣晴：公園店 2026-07",
+     "u": "https://suni.tw/hsinchu-thebbqhouse/"
+    },
+    {
+     "t": "YEH 小葉：創始本店搬新址 2026-04",
+     "u": "https://yeh0410.com/the-bbq-house/"
+    },
+    {
+     "t": "走著走著就吃了 2026-05",
+     "u": "https://blog.pklife.tw/2026/05/hsinchu-bbq-house.html"
+    },
+    {
+     "t": "欣晴：新竹牛排 2026-07",
+     "u": "https://suni.tw/hsinchu-steak-2/"
+    },
+    {
+     "t": "The BBQ House 官網",
+     "u": "https://www.thebbqhouse.com.tw/"
+    }
+   ],
+   "unsure": [
+    "有收服務費，但查不到是幾成。",
+    "牛排最低份量有的寫 200 克，有的寫 250 克，會影響最低花費。",
+    "有網站寫只收現金，未能確認現況，建議先問。",
+    "每天營業是依食記所寫，沒有核對到官方公告。",
+    "品牌官網的分店頁還寫舊的東大店，沒有更新成公園店；公園路地址以 2026 年的食記為準。"
+   ]
+  },
+  {
+   "id": "dela-grill-house",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "Dela Grill House",
+   "en": "Dela Grill House",
+   "dist": "東區",
+   "addr": "東區關新一街6號",
+   "tel": "03-579-8899",
+   "web": "https://oggroup.com.tw/dela-grill-house.html",
+   "ig": "https://www.instagram.com/delagrillhouse/",
+   "fb": "https://www.facebook.com/p/Dela-Grill-House-61593707284856/",
+   "type": "牛排",
+   "cuisine": "直火炭烤牛排",
+   "form": [
+    "可單點"
+   ],
+   "one": "竹北 Dela 餐酒館團隊 2026 年 10 月新開的炭火牛排館",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     1800,
+     3600
+    ],
+    "note": "單點，人均估計；主餐1,180–3,600，附一醬一配菜；低消800、水資30；耶誕雙人餐5,999（到2027年1月2日）",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://suni.tw/dela-grill-house/"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "17:30-24:00"
+    ],
+    "三": [
+     "17:30-24:00"
+    ],
+    "四": [
+     "17:30-24:00"
+    ],
+    "五": [
+     "17:30-24:00"
+    ],
+    "六": [
+     "17:30-24:00"
+    ],
+    "日": []
+   },
+   "hours_note": "最後點餐 22:30、最後收客 23:00",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-OcnXpsnRFp0TwIOe8Nv:inline-live-3/-OcnXpysuw0e884ZEJ31",
+    "note": "線上可訂 1–6 人，7 人以上打電話；線上沒位子也可電話詢問"
+   },
+   "seats": "一樓 18 席、二樓 24 席",
+   "room": "無",
+   "roomn": "沒有獨立包廂，二樓可拉布簾隔開；可分層或全店包場，平日 40,000 元起",
+   "kids": "有兒童座椅",
+   "dress": "",
+   "cork": "自備葡萄酒，每杯收 150 元洗杯費",
+   "park": "附近有 24 小時收費停車場",
+   "go": "",
+   "chef": "",
+   "story": "歐聚集團的新店，2026 年 10 月初在關新路商圈開幕。集團在竹北有 Dela 餐酒館，在台北有法式料理 Oie Taipei，另做私廚到府服務。主廚姓名沒有公開資料。",
+   "food": "用炭火直烤牛排，主餐多為大份量，可兩人分食，附一款醬汁和一款配菜。牛肉以澳洲和牛為主，從 340 克菲力到 750 克帶骨肋眼，另有羊排、戰斧豬排。前菜有生蠔、蟹肉餅、秘魯魚生、牛肉塔塔，也能點整座海鮮塔配酒。",
+   "dishes": [
+    "澳洲和牛菲力 M6+ 340g",
+    "澳洲帶骨和牛肋眼 750g",
+    "澳洲和羊小羔羊",
+    "蟹肉餅",
+    "Dela 海鮮塔（2–6 人）",
+    "法式焗烤洋蔥湯"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "澳洲和牛菲力軟嫩，外層有炭香",
+     "服務周到",
+     "二樓可拉布簾隔開，聚餐有隱私"
+    ],
+    "bad": [
+     "牛排和海鮮塔單價偏高",
+     "焗烤馬鈴薯偏鹹"
+    ],
+    "src": [
+     "https://suni.tw/dela-grill-house/",
+     "https://yeh0410.com/dela-grill-house/",
+     "https://srice.tw/dela-grill-house/"
+    ]
+   },
+   "src": [
+    {
+     "t": "歐聚集團官網：Dela Grill House",
+     "u": "https://oggroup.com.tw/dela-grill-house.html"
+    },
+    {
+     "t": "欣晴：Dela Grill House",
+     "u": "https://suni.tw/dela-grill-house/"
+    },
+    {
+     "t": "YEH 小葉 2026-12",
+     "u": "https://yeh0410.com/dela-grill-house/"
+    },
+    {
+     "t": "srice 2026-12-03",
+     "u": "https://srice.tw/dela-grill-house/"
+    }
+   ],
+   "unsure": [
+    "開幕才兩個多月，讀到的食記至少兩篇是店家邀約，評價可能偏好。",
+    "用餐時間有的寫不限時，有的寫 120 分鐘、平日沒有後續訂位才不限。",
+    "寵物入店規定兩篇食記說法不同，帶寵物前先問。"
+   ]
+  },
+  {
+   "id": "taivii",
+   "mich": "sel",
+   "michhist": {
+    "2025": "sel"
+   },
+   "status": "open",
+   "reason": "",
+   "name": "TAIVII",
+   "en": "TAIVII",
+   "dist": "東區",
+   "addr": "東區東門街32號後棟（辛志平校長故居）",
+   "tel": "03-525-0353",
+   "web": "",
+   "ig": "",
+   "fb": "https://www.facebook.com/taiviirestaurant",
+   "type": "台菜",
+   "cuisine": "時尚台灣菜",
+   "form": [
+    "可單點"
+   ],
+   "one": "在辛志平校長故居後棟的日式木造老屋裡，吃帶點新做法的台菜",
+   "awards": [],
+   "price": {
+    "lunch": [
+     600,
+     1000
+    ],
+    "dinner": [
+     600,
+     1000
+    ],
+    "note": "單點，人均估計；菜色220–600，份量多為3–4人份，海鮮1,880–3,280",
+    "svc": 10,
+    "asof": "2026-01",
+    "src": "https://tingandkao.com/taivii/"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "11:30-15:00",
+     "18:00-23:00"
+    ],
+    "三": [
+     "11:30-15:00",
+     "18:00-23:00"
+    ],
+    "四": [
+     "11:30-15:00",
+     "18:00-23:00"
+    ],
+    "五": [
+     "11:30-15:00",
+     "18:00-23:00"
+    ],
+    "六": [
+     "11:30-15:00",
+     "18:00-23:00"
+    ],
+    "日": [
+     "11:30-15:00",
+     "18:00-23:00"
+    ]
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://www.google.com/maps/reserve/v/dine/c/aZtVUhvinLM",
+    "note": "假日常客滿，建議先訂；部分限量菜要提早預訂"
+   },
+   "seats": "",
+   "room": "有",
+   "roomn": "最裡面有包廂，適合聚會（2024 年食記）",
+   "kids": "",
+   "dress": "要脫鞋並穿襪子，現場可買襪子",
+   "cork": "",
+   "park": "門前小型收費停車場常滿，可停東區區公所停車場",
+   "go": "",
+   "chef": "",
+   "story": "開在新竹市的古蹟辛志平校長故居後棟，離新竹火車站步行約 6–10 分鐘。最早查到的食記是 2021 年 11 月。2025 年米其林指南首次納入新竹就入選，2026 年再度入選。查不到主廚與經營者的公開資料。",
+   "food": "以台菜為底，加進日式與西式做法，適合幾個人點菜分食。菜單有蛤蜊絲瓜煮新竹米粉、櫻花蝦炒飯、炸豬腳，也有蒼蠅頭配起司馬鈴薯、麻婆豆腐配農夫麵包這類混搭。食記提到店內不賣白飯，想吃主食可點炒飯或米粉。",
+   "dishes": [
+    "鮮蝦蛤蜊絲瓜新竹米粉",
+    "東港櫻花蝦蝦卵炒飯",
+    "酸辣海鮮混蛋",
+    "蒼蠅頭起司馬鈴薯",
+    "酥炸鹹酥豬腳"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "日式老屋和庭園氣氛好",
+     "絲瓜蛤蜊米粉料多、湯鮮",
+     "份量適合多人分食"
+    ],
+    "bad": [
+     "價格比一般台菜高",
+     "豬腳、牛小排有人嫌硬",
+     "門前停車場小，常滿"
+    ],
+    "src": [
+     "https://tingandkao.com/taivii/",
+     "https://brianviews.com/hsinchu_taivii/",
+     "https://lillian.tw/taiviirestaurant/"
+    ]
+   },
+   "src": [
+    {
+     "t": "tingandkao：TAIVII 2026-01",
+     "u": "https://tingandkao.com/taivii/"
+    },
+    {
+     "t": "瑪格麗特：新竹米其林入選名單",
+     "u": "https://margaret.tw/michelin-selected-hsinchu/"
+    },
+    {
+     "t": "布萊恩：TAIVII 2024-09",
+     "u": "https://brianviews.com/hsinchu_taivii/"
+    },
+    {
+     "t": "莉莉嗯：TAIVII 2021-11",
+     "u": "https://lillian.tw/taiviirestaurant/"
+    }
+   ],
+   "unsure": [
+    "營業時間各處寫法不同，午餐收在 14:00 到 15:00、晚餐收在 22:00 到 23:00 都有，請以店家為準。",
+    "人均是用菜價估的，兩三人分食、不點酒約 600 元上下，點海鮮會高出不少。",
+    "讀到最近的用餐心得是 2026 年 1 月。"
+   ]
+  },
+  {
+   "id": "ming-court-hsinchu",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "明宮粵菜廳（新竹老爺酒店）",
+   "en": "Ming Court",
+   "dist": "東區",
+   "addr": "東區光復路一段227號3樓（新竹老爺酒店）",
+   "tel": "03-563-1122 分機340",
+   "web": "https://www.hotelroyal.com.tw/zh-tw/hsinchu/dining/1463",
+   "ig": "",
+   "fb": "",
+   "type": "粵菜",
+   "cuisine": "飯店粵菜、烤鴨",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "新竹老爺酒店的粵菜廳，烤鴨限量供應，要在三天前預約",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1080,
+     2860
+    ],
+    "dinner": [
+     1860,
+     2860
+    ],
+    "note": "商業午餐1,080–1,480；個人套餐1,960–2,860、素食1,860；10人桌菜19,600–28,600；烤鴨兩吃2,600",
+    "svc": 10,
+    "asof": "2026-11",
+    "src": "https://www.hotelroyal.com.tw/zh-tw/hsinchu/dining/1463"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "11:30-14:30",
+     "17:30-21:00"
+    ],
+    "三": [
+     "11:30-14:30",
+     "17:30-21:00"
+    ],
+    "四": [
+     "11:30-14:30",
+     "17:30-21:00"
+    ],
+    "五": [
+     "11:30-14:30",
+     "17:30-21:00"
+    ],
+    "六": [
+     "11:30-14:30",
+     "17:30-21:00"
+    ],
+    "日": [
+     "11:30-14:30",
+     "17:30-21:00"
+    ]
+   },
+   "hours_note": "午餐 14:00、晚餐 20:30 最後點餐",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://tlathena.ec-hotel.net/webtable/0232/index",
+    "note": "片皮鴨與脆皮雞限量，要提前 3 天預約"
+   },
+   "seats": "124 席",
+   "room": "有",
+   "roomn": "只供應桌菜或套餐，每人低消 1,960 元",
+   "kids": "",
+   "dress": "",
+   "cork": "葡萄酒每瓶 500 元、烈酒每瓶 1,000 元",
+   "park": "配合停車場在旁邊的世界高中，有人員引導",
+   "go": "在竹科旁，建議開車；搭大眾運輸要再轉計程車，飯店接駁車班次不多，先向飯店確認",
+   "chef": "黃堯國",
+   "story": "新竹老爺酒店 3 樓的中餐廳，台北老爺也有同名餐廳。現任主廚黃堯國從學徒做起，做傳統粵菜，也會依季節換菜。2026 年夏天推出一鴨三吃的垂涎鴨，把川味帶進菜單。查不到開幕年份。",
+   "food": "以粵菜、港點和烤鴨為主。烤鴨先片皮包餅，剩下的鴨肉、鴨架再做成粥、湯或熱炒，幾種吃法可以選，適合 4–6 人。另有商業午餐、個人套餐和桌菜。食記常點的還有牛小排、蟹粉豆腐煲和櫻花蝦炒飯。",
+   "dishes": [
+    "黃金片皮鴨（3 天前預約）",
+    "鴨架煲粥",
+    "乾煎牛小排",
+    "蟹粉海鮮豆腐煲",
+    "晶瑩鮮蝦餃",
+    "東港櫻花蝦炒飯"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "烤鴨皮酥脆，鴨架粥味道濃",
+     "乾煎牛小排肉嫩",
+     "桌距寬、服務細心"
+    ],
+    "bad": [
+     "烤鴨臨時吃不到",
+     "黑椒牛柳煲口味偏重",
+     "周邊上下班時間容易塞車"
+    ],
+    "src": [
+     "https://ladyvirka.com/ming-court-restaurant/",
+     "https://travelersunny.com/royalhotel-hsinchu-roastduck/",
+     "https://y00.tw/roast-duck-royal/"
+    ]
+   },
+   "src": [
+    {
+     "t": "新竹老爺官網：明宮粵菜廳",
+     "u": "https://www.hotelroyal.com.tw/zh-tw/hsinchu/dining/1463"
+    },
+    {
+     "t": "586：夏季限定垂涎鴨 2026-07",
+     "u": "https://focus.586.com.tw/2026/07/17/p395876/"
+    },
+    {
+     "t": "ladyvirka 2026-03",
+     "u": "https://ladyvirka.com/ming-court-restaurant/"
+    },
+    {
+     "t": "新竹老爺：明宮個人套餐菜單",
+     "u": "https://www.hotelroyal.com.tw/Files/Documents/HgE20261105104341278.pdf"
+    }
+   ],
+   "unsure": [
+    "烤鴨價格來自官網 2025 年 2 月的菜單檔，現價請先問。",
+    "只點幾道菜分食，花費可能比套餐低。"
+   ]
+  },
+  {
+   "id": "jiulou-ambassador-hsinchu",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "玖樓中餐廳（新竹國賓）",
+   "en": "The Chinese Restaurant",
+   "dist": "東區",
+   "addr": "東區中華路二段188號9樓（新竹國賓大飯店）",
+   "tel": "03-515-1111 分機3448",
+   "web": "https://www.ambassador-hotels.com/tc/hsinchu/dining/the-chinese-restaurant",
+   "ig": "",
+   "fb": "https://www.facebook.com/418784975318999",
+   "type": "粵菜",
+   "cuisine": "粵菜、川菜、港點",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "新竹國賓 9 樓中餐廳，粵菜和川菜都做，片皮鴨要三天前預訂",
+   "awards": [],
+   "price": {
+    "lunch": [
+     2080,
+     3680
+    ],
+    "dinner": [
+     2080,
+     3680
+    ],
+    "note": "個人套餐2,580–3,680、素食2,080；10人包廂桌菜20,800–26,800；片皮鴨3,000–3,600；也可單點",
+    "svc": 10,
+    "asof": "2026-05",
+    "src": "https://www.ambassador-hotels.com/tc/hsinchu/dining/the-chinese-restaurant"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:00",
+     "18:00-21:00"
+    ],
+    "二": [
+     "11:30-14:00",
+     "18:00-21:00"
+    ],
+    "三": [
+     "11:30-14:00",
+     "18:00-21:00"
+    ],
+    "四": [
+     "11:30-14:00",
+     "18:00-21:00"
+    ],
+    "五": [
+     "11:30-14:00",
+     "18:00-21:00"
+    ],
+    "六": [
+     "11:30-14:00",
+     "18:00-21:00"
+    ],
+    "日": [
+     "11:30-14:00",
+     "18:00-21:00"
+    ]
+   },
+   "hours_note": "午餐 13:30、晚餐 20:30 最後點餐",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://www.tablecheck.com/chinese-restaurant-ambassador-hotel-hsinchu/reserve",
+    "note": "座位保留 10 分鐘，12 人以上要打電話；片皮鴨 3 天前、冬季鍋物 2 天前預訂"
+   },
+   "seats": "",
+   "room": "有",
+   "roomn": "6 間，可坐 8–40 人，有低消，只供應套餐或桌菜",
+   "kids": "",
+   "dress": "",
+   "cork": "葡萄酒每瓶 500 元、烈酒每瓶 800 元",
+   "park": "飯店地下停車場，用餐可停 4 小時",
+   "go": "",
+   "chef": "",
+   "story": "新竹國賓大飯店 9 樓的中餐廳，和 A CUT 牛排館在同一層。2025 年春夏推出川粵合作菜單，由做川菜逾 45 年的陳西滿與做粵菜逾 40 年的鄭志橋搭檔。官網 2026 年的湯品只寫由香港主廚精選，沒有公布姓名。",
+   "food": "以粵菜和港式點心為主，也有川菜。片皮鴨是招牌，先吃鴨皮，鴨肉和鴨架再另做，吃法可選。另有主廚個人套餐、素食套餐和十人桌菜，2026 年 11 月起每天供應煲湯，冬天加賣羊肉鍋、肉骨茶和酸菜白肉鍋。",
+   "dishes": [
+    "廣式片皮鴨（3 天前預訂）",
+    "黃金流沙包",
+    "晶瑩明蝦餃",
+    "脆皮乳豬",
+    "港式煲湯",
+    "一品羊肉鍋（冬季）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "片皮鴨皮香肉嫩，是最多人點的菜",
+     "空間寬敞，適合家族聚餐",
+     "停車後可直接搭電梯上樓"
+    ],
+    "bad": [
+     "價位偏高",
+     "片皮鴨不能臨時點"
+    ],
+    "src": [
+     "https://suni.tw/ambassador-restaurant/",
+     "https://www.walkerland.com.tw/article/view/381540",
+     "https://mmslovelife.com/jiulou/"
+    ]
+   },
+   "src": [
+    {
+     "t": "國賓官網：玖樓中餐廳",
+     "u": "https://www.ambassador-hotels.com/tc/hsinchu/dining/the-chinese-restaurant"
+    },
+    {
+     "t": "國賓官網：2026 冬季鍋物",
+     "u": "https://www.ambassador-hotels.com/tc/hsinchu/offers/fb_promotion_chineserestaurant_hotpot_winter_2026"
+    },
+    {
+     "t": "國賓官網：尾牙春酒專案",
+     "u": "https://www.ambassador-hotels.com/tc/hsinchu/offers/fb_promotion_chineserestaurant_annualparty_2026-2027"
+    },
+    {
+     "t": "欣晴：玖樓 2026-02",
+     "u": "https://suni.tw/ambassador-restaurant/"
+    },
+    {
+     "t": "鏡週刊：春季川粵饗宴 2025-04",
+     "u": "https://www.mirrormedia.mg/story/20250408mkt001"
+    }
+   ],
+   "unsure": [
+    "只點幾道菜分食，花費可能比套餐低。",
+    "冬季鍋物供應到 2027 年 1 月 31 日。",
+    "寫到優缺點的食記多在 2021–2024 年，近期心得少。",
+    "現任主廚是誰沒有查到 2026 年的公開說明。"
+   ]
+  },
+  {
+   "id": "minsuizenraku-hsinchu",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "明水然・樂 新竹大遠百店",
+   "en": "Minsuizenraku",
+   "dist": "東區",
+   "addr": "東區西大路323號9樓（新竹大遠百）",
+   "tel": "03-522-0822",
+   "web": "",
+   "ig": "",
+   "fb": "https://www.facebook.com/minsuizenraku",
+   "type": "鐵板燒",
+   "cuisine": "無菜單鐵板燒",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "1,600 元約 14 道的無菜單鐵板燒，有龍蝦三吃與和牛",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1600,
+     2400
+    ],
+    "dinner": [
+     1600,
+     2400
+    ],
+    "note": "樂饗宴1,600（約14道）、限量樂盛宴2,400",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://yunoting.com/hsinchu-food-guide-yuno/"
+   },
+   "hours": {
+    "一": [
+     "12:00-14:00",
+     "17:10-21:40"
+    ],
+    "二": [
+     "12:00-14:00",
+     "17:10-21:40"
+    ],
+    "三": [
+     "12:00-14:00",
+     "17:10-21:40"
+    ],
+    "四": [
+     "12:00-14:00",
+     "17:10-21:40"
+    ],
+    "五": [
+     "11:10-15:40",
+     "17:10-21:40"
+    ],
+    "六": [
+     "11:10-15:40",
+     "17:10-21:40"
+    ],
+    "日": [
+     "11:10-15:40",
+     "17:10-21:40"
+    ]
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://booking.twledodo.com/minsuizenraku/tw/",
+    "note": "預約制，訂位時要先付餐費；過去只開放一個月內的場次"
+   },
+   "seats": "",
+   "room": "有",
+   "roomn": "食記寫鐵板座位就在包廂裡",
+   "kids": "有兒童餐具",
+   "dress": "",
+   "cork": "",
+   "park": "新竹大遠百停車場",
+   "go": "",
+   "chef": "",
+   "story": "台北起家的無菜單鐵板燒品牌，新竹店原本在火車站對面林森路 2 巷 4 樓，2025 年 10 月搬到大遠百 9 樓，電話沒變。基本套餐一直維持 1,600 元。舊址現在是另一家 F3 創意料理鐵板燒。",
+   "food": "坐在鐵板前看師傅現做，菜色由店家安排，約 14 道。固定重點是活龍蝦三吃，常見做成龍蝦蒸蛋、鐵板龍蝦和味噌湯，再配干貝、鮮魚、和牛、和牛漢堡，最後是炒飯和甜點。另有限量的 2,400 元套餐。",
+   "dishes": [
+    "活龍蝦三吃",
+    "日本和牛",
+    "和牛漢堡",
+    "北海道干貝",
+    "鐵板炒飯"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "1,600 元有龍蝦、干貝、和牛，覺得划算",
+     "龍蝦新鮮，三種吃法有變化",
+     "和牛漢堡是不少人的亮點"
+    ],
+    "bad": [
+     "有人覺得和牛偏薄、份量不夠",
+     "舊店時期有人嫌服務生疏"
+    ],
+    "src": [
+     "https://cherish818029.pixnet.net/blog/posts/15347704049",
+     "https://yunoting.com/hsinchu-food-guide-yuno/",
+     "https://k272821.pixnet.net/blog/posts/13365369578",
+     "https://tisshuang.com/blog/post/minsuizenraku-hsinchu"
+    ]
+   },
+   "src": [
+    {
+     "t": "YUNO：新竹美食 2026-12",
+     "u": "https://yunoting.com/hsinchu-food-guide-yuno/"
+    },
+    {
+     "t": "cherish：大遠百店 2025-10",
+     "u": "https://cherish818029.pixnet.net/blog/posts/15347704049"
+    },
+    {
+     "t": "ai-finedining：營業時間 2026-12",
+     "u": "https://ai-finedining.com/restaurants/明水然・樂-新竹大遠百店/"
+    },
+    {
+     "t": "TISS：林森店時期 2024-11",
+     "u": "https://tisshuang.com/blog/post/minsuizenraku-hsinchu"
+    }
+   ],
+   "unsure": [
+    "搬家月份來自食記；其中一篇把新址寫成竹北，但地址與其他食記都是新竹市大遠百。",
+    "營業時間來自評分網站整理的 Google 地圖資料（2026 年 12 月），各處寫法略有差異。",
+    "份量與服務的批評多來自搬家前的林森路舊店。",
+    "預付金額與取消規定沒查到現行的官方說明。"
+   ]
+  },
+  {
+   "id": "f3-teppanyaki",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "F3創意料理鐵板燒",
+   "en": "F3 Teppanyaki",
+   "dist": "東區",
+   "addr": "東區林森路2巷9號4樓",
+   "tel": "03-522-0098",
+   "web": "",
+   "ig": "",
+   "fb": "",
+   "type": "鐵板燒",
+   "cuisine": "無菜單鐵板燒",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "新竹火車站對面 4 樓的鐵板燒，約 2,280 元起，龍蝦做兩吃",
+   "awards": [],
+   "price": {
+    "lunch": [
+     2280,
+     3000
+    ],
+    "dinner": [
+     2280,
+     3000
+    ],
+    "note": "2,280元可選羊排等主餐，3,000元等級有日本A5和牛與加拿大鴨肝；依一篇食記",
+    "svc": null,
+    "asof": "2026-05",
+    "src": "https://www.threads.com/@kimjo.food.hsinchu/post/DYhSJp_j9Tn"
+   },
+   "hours": {
+    "一": [
+     "11:15-15:15",
+     "17:30-21:45"
+    ],
+    "二": [
+     "11:15-15:45",
+     "17:15-21:45"
+    ],
+    "三": [
+     "11:15-15:45",
+     "17:15-21:45"
+    ],
+    "四": [
+     "11:15-15:45",
+     "17:15-21:45"
+    ],
+    "五": [
+     "11:15-15:45",
+     "17:15-21:45"
+    ],
+    "六": [
+     "11:15-15:45",
+     "17:15-21:45"
+    ],
+    "日": [
+     "11:15-15:15",
+     "17:15-21:45"
+    ]
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-OeedctaENvAwQRLqYze:inline-live-3/-Oeedd-b73bHwQdmZulv",
+    "note": "可在 inline 線上訂位"
+   },
+   "seats": "",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "go": "",
+   "chef": "",
+   "story": "開在新竹火車站對面大樓的 4 樓，這裡到 2025 年 9 月底為止是明水然・樂的林森店，對方搬走後換成 F3。兩家電話和訂位系統都不同，查不到有關聯的說法。開幕日期與主廚姓名也沒有公開資料。",
+   "food": "鐵板前現做的套餐，價格看主餐決定。前段會上活龍蝦，做成兩種吃法，主餐可選羊排、牛排或日本 A5 和牛，高價套餐多一道加拿大鴨肝。最後以加了飛魚卵和櫻花蝦的炒飯收尾，甜點吃過芋頭餅。",
+   "dishes": [
+    "活龍蝦兩吃",
+    "日本 A5 和牛老饕肉",
+    "紐西蘭小羔羊排",
+    "加拿大鴨肝（高價套餐）",
+    "飛魚卵櫻花蝦炒飯"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "活龍蝦兩吃，店員會解說",
+     "A5 和牛入口即化",
+     "附餐份量足，擺盤講究"
+    ],
+    "bad": [
+     "羊排帶一點羊味"
+    ],
+    "src": [
+     "https://www.threads.com/@kimjo.food.hsinchu/post/DYhSJp_j9Tn"
+    ]
+   },
+   "src": [
+    {
+     "t": "Threads：kimjo 2026-05-19",
+     "u": "https://www.threads.com/@kimjo.food.hsinchu/post/DYhSJp_j9Tn"
+    },
+    {
+     "t": "inline：新竹市訂位餐廳",
+     "u": "https://dining.inline.app/region/tw/hsinchu-city/"
+    },
+    {
+     "t": "ai-finedining：F3 2026-12",
+     "u": "https://ai-finedining.com/restaurants/f3創意料理鐵板燒-新竹鐵板燒必吃美食無菜單料理/"
+    }
+   ],
+   "unsure": [
+    "只找到一篇實際用餐心得（2026 年 5 月），優缺點都是同一個人的看法，去之前先打電話確認。",
+    "價格來自同一篇貼文，沒查到官方菜單，也不確定服務費。",
+    "營業時間來自評分網站整理的 Google 地圖資料，和貼文寫的 11:30–14:30、17:30–22:00 略有不同。"
+   ]
+  }
+ ]
+}
