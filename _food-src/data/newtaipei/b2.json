@@ -1,0 +1,951 @@
+{
+ "items": [
+  {
+   "id": "sushi-shinsho",
+   "status": "open",
+   "reason": "",
+   "name": "鮨心匠",
+   "en": "Sushi Shinsho",
+   "dist": "新店區",
+   "addr": "新店區文化路31號1樓",
+   "tel": "02-8911-0681",
+   "web": "https://eatsy.tech/brand/shinshiousushi",
+   "ig": "https://www.instagram.com/sssushi.231/",
+   "fb": "https://www.facebook.com/profile.php?id=100057276346620",
+   "type": "壽司",
+   "cuisine": "無菜單板前壽司",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "新店少見的預約制板前壽司，先上多道小菜和熱食，再接紅醋飯握壽司",
+   "awards": [],
+   "price": {
+    "lunch": [
+     2500,
+     3800
+    ],
+    "dinner": [
+     2500,
+     3800
+    ],
+    "note": "官方 IG 寫 2,500、3,800 兩種價位，沒有分午晚；2025 年 8 月食記還有 1,800 元。只收現金或轉帳；舊食記寫不收服務費。",
+    "svc": null,
+    "asof": "2026",
+    "src": "https://www.instagram.com/sssushi.231/"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "12:00-15:00",
+     "18:00-21:00"
+    ],
+    "三": [
+     "12:00-15:00",
+     "18:00-21:00"
+    ],
+    "四": [
+     "12:00-15:00",
+     "18:00-21:00"
+    ],
+    "五": [
+     "12:00-15:00",
+     "18:00-21:00"
+    ],
+    "六": [
+     "12:00-15:00",
+     "18:00-21:00"
+    ],
+    "日": []
+   },
+   "hours_note": "依官方訂位頁，週日、週一休；官方 IG 寫 12:00-14:30、18:00-22:00。店家會在 IG 公告當月臨時休假。",
+   "book": {
+    "how": [
+     "線上",
+     "電話",
+     "IG"
+    ],
+    "url": "https://eatsy.tech/brand/shinshiousushi",
+    "note": "全預約制，訂位時先選價位。有人前一天仍訂到週六晚上；店家說每餐期只做一輪。"
+   },
+   "seats": "",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "開瓶費 500 元（2025 年 2 月食記）",
+   "park": "無特約；店家建議停寶中路綠湖公園地下停車場或中興路家樂福",
+   "go": "",
+   "chef": "",
+   "story": "2019 年開業，原本在寶強路 57 之 1 號的巷子裡。2026 年 6 月 25 日起停業搬家，7 月 1 日在文化路 31 號 1 樓重新營業。搬家前的食記提到的師傅有阿豪師和壯壯師傅，店家沒有公開主廚的完整經歷。",
+   "food": "沒有菜單，師傅看當天的魚決定。大致先上生蠔、茶碗蒸、烤魚、干貝等小菜和熱食，再接紅醋飯握壽司，最後是玉子燒、味噌湯和甜點。食材以日本進貨為主，也用東港黑鮪、大溪葡萄蝦等台灣海鮮。價位越高，握壽司貫數和魚種越多。",
+   "dishes": [
+    "醋凍生蠔",
+    "醬漬黑鮪魚握壽司",
+    "赤海膽軍艦",
+    "白子茶碗蒸（冬季）",
+    "北海道干貝",
+    "玉子燒"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "以新店一帶來說價格合理",
+     "魚種多，會隨季節換",
+     "師傅會逐道說明食材",
+     "份量足，吃得飽"
+    ],
+    "bad": [
+     "有人覺得魚漿丸子偏鹹",
+     "離市區稍遠"
+    ],
+    "src": [
+     "https://yuhhuey1.pixnet.net/blog/posts/12227207506",
+     "https://yuhhuey1.pixnet.net/blog/posts/12226994764",
+     "https://yuhhuey1.pixnet.net/blog/posts/12227034145",
+     "https://thudadai.pixnet.net/blog/posts/5069757812"
+    ]
+   },
+   "src": [
+    {
+     "t": "官方 IG：2026 年 7 月 1 日搬到文化路31號1樓",
+     "u": "https://www.instagram.com/sssushi.231/p/DaKKgKOh8El/"
+    },
+    {
+     "t": "官方 IG：2026 年 6 月搬遷停業公告",
+     "u": "https://www.instagram.com/sssushi.231/p/DaACgXhB0eO/"
+    },
+    {
+     "t": "官方 IG：價位、電話、近期貼文",
+     "u": "https://www.instagram.com/sssushi.231/"
+    },
+    {
+     "t": "官方訂位頁：地址與營業時間",
+     "u": "https://eatsy.tech/brand/shinshiousushi"
+    },
+    {
+     "t": "janetfoodhunt：2025 年 8 月 1,800 元套餐",
+     "u": "https://janetfoodhunt.com/2025/08/18/%E6%96%B0%E5%8C%97%E6%96%B0%E5%BA%97%EF%BD%9C%E6%97%A5%E5%BC%8F%E6%96%99%E7%90%86-%E5%B9%B3%E5%83%B9%E6%9D%BF%E5%89%8D%E6%8F%A1%E5%A3%BD%E5%8F%B8%E6%8E%A8%E8%96%A6%EF%BC%81%E9%AE%A8%E5%BF%83%E5%8C%A0/"
+    },
+    {
+     "t": "部落格：2025 年 2 月用餐",
+     "u": "https://yuhhuey1.pixnet.net/blog/posts/12227207506"
+    }
+   ],
+   "unsure": [
+    "2026 年 7 月才搬到新址，網路上的食記和評論都是舊店的，新店的座位數和包廂還查不到。",
+    "官方訂位頁的電話是 0938-469-115，和官方 IG 的市話不同。",
+    "2025 年還有 1,800 元的價位，現在官方 IG 只寫 2,500 和 3,800 元。"
+   ]
+  },
+  {
+   "id": "elite-cuisine-xindian",
+   "status": "open",
+   "reason": "",
+   "name": "名流水岸私廚料理（新店館）",
+   "en": "Elite Cuisine",
+   "dist": "新店區",
+   "addr": "新店區新烏路二段302號",
+   "tel": "02-2666-6616",
+   "web": "https://www.elitecuisine.com.tw/",
+   "ig": "https://www.instagram.com/elite.fusioncuisine/",
+   "fb": "https://www.facebook.com/Elite.FusionCuisine",
+   "type": "割烹懷石",
+   "cuisine": "景觀懷石套餐",
+   "form": [
+    "無菜單",
+    "套餐"
+   ],
+   "one": "燕子湖畔的榻榻米景觀餐廳，套餐固定有蒸籠鍋鱘龍魚，高價位再加清酒蒸蟳",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1200,
+     2400
+    ],
+    "dinner": [
+     1200,
+     2400
+    ],
+    "note": "名品雅饌 1,200、臻品御饌 2,400；蛋奶素 1,200、兒童餐 520。同桌要選同價位（兒童餐、蛋奶素除外）。",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://www.elitecuisine.com.tw/pages/reservation-policy"
+   },
+   "hours": {
+    "一": [
+     "11:30-15:30"
+    ],
+    "二": [
+     "11:30-15:30"
+    ],
+    "三": [
+     "11:30-15:30"
+    ],
+    "四": [
+     "11:30-15:30"
+    ],
+    "五": [
+     "11:30-15:30"
+    ],
+    "六": [
+     "11:30-15:30",
+     "17:30-21:00"
+    ],
+    "日": [
+     "11:30-15:30",
+     "17:30-21:00"
+    ]
+   },
+   "hours_note": "2025 年 10 月起週一、週二也營業，晚餐只有週六、日。午餐最後入場 14:30、晚餐 19:30，限用餐 2 小時。",
+   "book": {
+    "how": [
+     "線上",
+     "電話",
+     "LINE"
+    ],
+    "url": "https://shop.ichefpos.com/store/Uzs8NGmq/reserve",
+    "note": "開放 30 天內訂位，至少前一天訂。信用卡預授權每人 1,200 元，用餐前 1 天內取消或未到會全額扣款。"
+   },
+   "seats": "榻榻米座位，桌間有隔簾",
+   "room": "有",
+   "roomn": "大型包廂，有投影設備；低消未公布",
+   "kids": "7–11 歲每人一份兒童餐，6 歲以下可共食",
+   "dress": "入內要脫鞋",
+   "cork": "自帶酒每杯收 100 元清潔費",
+   "park": "門口有停車場",
+   "go": "捷運新店站外搭 849 公車（往烏來），「廣興路口」下車走約 3 分鐘；開車較方便，門口可停車。",
+   "chef": "",
+   "story": "開在新店往烏來的山路旁，2018 年就有食記。店名早期叫「名流水岸慢食藝術」，現在官網用「名流水岸私廚料理」。套餐名稱多年沿用，價格從 1,000、2,000 元調到現在的 1,200、2,400 元。2025 年 10 月起改成每天營業。",
+   "food": "菜色固定成兩種套餐，內容隨季節調整。兩種都有蒸籠鍋鱘龍魚、苦茶油雞飯、自家釀的菊花醋和玫瑰醋。2,400 元那套多了鮑魚、海鮮拼盤，以及用清酒在萬古燒鍋裡蒸的沙公（每人半隻），主菜可選岩燒牛小排、羊排或豬排。",
+   "dishes": [
+    "蒸籠鍋鱘龍魚",
+    "吟釀珍蟳（清酒蒸沙公）",
+    "岩燒牛小排",
+    "苦茶油雞飯",
+    "炙香玉鮑佐春蔬",
+    "菊花醋、玫瑰醋"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "落地窗外是樹林和溪流",
+     "桌間有隔簾，不受打擾",
+     "鱘龍魚和沙公最受好評",
+     "調味清淡，份量夠"
+    ],
+    "bad": [
+     "有人嫌牛小排份量少",
+     "假日靠窗位容易客滿",
+     "假日上山常塞車"
+    ],
+    "src": [
+     "https://lemonicetraveling.com/elite-cuisine/",
+     "https://srice.tw/elitecuisine/",
+     "https://duh606.pixnet.net/blog/posts/11403908248",
+     "https://www.tinalife.com/blog/post/349389548"
+    ]
+   },
+   "src": [
+    {
+     "t": "官網：2025 年 10 月起週一、二也營業",
+     "u": "https://www.elitecuisine.com.tw/blogs/news/opening-hours"
+    },
+    {
+     "t": "官網：套餐內容與聯絡方式",
+     "u": "https://www.elitecuisine.com.tw/"
+    },
+    {
+     "t": "官網：訂位須知",
+     "u": "https://www.elitecuisine.com.tw/pages/reservation-policy"
+    },
+    {
+     "t": "官方 IG：2026 年 12 月仍有貼文",
+     "u": "https://www.instagram.com/elite.fusioncuisine/"
+    },
+    {
+     "t": "食記：2025 年 8 月，含公車資訊",
+     "u": "https://srice.tw/elitecuisine/"
+    },
+    {
+     "t": "食記：2025 年 9 月",
+     "u": "https://lemonicetraveling.com/elite-cuisine/"
+    },
+    {
+     "t": "食記：2026 年 12 月，1,200 與 2,400 元套餐",
+     "u": "https://jojoke2831.pixnet.net/blog/posts/972025657448161852"
+    }
+   ],
+   "unsure": [
+    "網路上不少文章仍寫週一、二公休或 1,000、2,000 元，都是舊資料，這裡以官網為準。"
+   ]
+  },
+  {
+   "id": "kamekona-xindian",
+   "status": "open",
+   "reason": "",
+   "name": "Kamekona 夏威夷鐵板燒（誠品生活新店）",
+   "en": "Kamekona Hawaii",
+   "dist": "新店區",
+   "addr": "新店區中興路三段70號4樓（裕隆城・誠品生活新店）",
+   "tel": "02-8914-7050",
+   "web": "",
+   "ig": "https://www.instagram.com/kamekona_xindian/",
+   "fb": "",
+   "type": "鐵板燒",
+   "cuisine": "夏威夷式鐵板燒",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "夏威夷風的表演型鐵板燒，師傅邊煎邊玩火焰秀，每季換一套主題菜單",
+   "awards": [],
+   "price": {
+    "lunch": [
+     2498,
+     2498
+    ],
+    "dinner": [
+     2498,
+     2498
+    ],
+    "note": "單人套餐約十道加一杯飲料；另有雙人套餐 6,000 元。加價：活龍蝦 900、A5 和牛 550。兒童餐 680–1,180（2025 年 2 月）。",
+    "svc": 10,
+    "asof": "2026-02",
+    "src": "https://pekoblog.tw/kamekona/"
+   },
+   "hours": {
+    "一": [
+     "11:30-21:30"
+    ],
+    "二": [
+     "11:30-21:30"
+    ],
+    "三": [
+     "11:30-21:30"
+    ],
+    "四": [
+     "11:30-21:30"
+    ],
+    "五": [
+     "11:30-22:00"
+    ],
+    "六": [
+     "11:30-22:00"
+    ],
+    "日": [
+     "11:30-21:30"
+    ]
+   },
+   "hours_note": "全天營業，套餐準時開演，請先訂位並準時到。",
+   "book": {
+    "how": [
+     "線上",
+     "電話",
+     "LINE"
+    ],
+    "url": "https://inline.app/booking/-LbOq463wEQ2NhPkp-Nh:inline-live-2a466?language=zh-tw",
+    "note": "訂位頁可能同時列出多間分店，請選新店店。慶生可先告知。"
+   },
+   "seats": "三個鐵板區，每區約 8–14 人",
+   "room": "有",
+   "roomn": "其中一區是獨立包廂，適合團體；低消請洽店家",
+   "kids": "5–12 歲點兒童餐，5 歲以下免低消，有兒童椅",
+   "dress": "",
+   "cork": "",
+   "park": "裕隆城停車場；消費滿 1,000 元折 1 小時，最多 4 小時（2025 年 10 月）",
+   "go": "",
+   "chef": "",
+   "story": "品牌 2016 年由夏威夷日裔的 Aaron Kamemoto 和台灣籍太太在台灣創立，店名取自他的姓氏「龜本」和夏威夷的 Kona。台北另有逸仙店、安和店，新店這間開在裕隆城 4 樓誠品書店旁，部落客說是三間裡最大的。",
+   "food": "整套約十道，從夏威夷生拌鮪魚開場，接湯、火焰蝦、干貝、活鮑魚，主菜是菲力等肉類，最後用烤豬肉炒飯、迷你漢堡排飯和甜點收尾。每季換主題，例如萬聖節、聖誕節或海盜尋寶，菜色跟著故事走。",
+   "dishes": [
+    "夏威夷生拌鮪魚",
+    "火焰鮮蝦",
+    "活南非鮑魚",
+    "美國頂級菲力",
+    "煙燻烤豬炒飯",
+    "迷你漢堡排太陽蛋飯"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "表演熱鬧，慶生氣氛好",
+     "龍蝦、鮑魚是店內現撈",
+     "份量多，吃得飽",
+     "可帶寵物，也適合帶小孩"
+    ],
+    "bad": [
+     "龍蝦和和牛要另外加價",
+     "店面位置不明顯，第一次不好找",
+     "氣氛很熱情，內向的人要適應"
+    ],
+    "src": [
+     "https://kafu.tw/kamekona/",
+     "https://coolmiaw.pixnet.net/blog/posts/7122483690",
+     "https://n-square0314.com/kamekona-hawaii-xindian/",
+     "https://gzifood.com/kamekona-xindian/"
+    ]
+   },
+   "src": [
+    {
+     "t": "官方 IG：營業時間、2026 年 11 月冬季菜單貼文",
+     "u": "https://www.instagram.com/kamekona_xindian/"
+    },
+    {
+     "t": "PEKO：2026 年 2 月更新的菜單與價格",
+     "u": "https://pekoblog.tw/kamekona/"
+    },
+    {
+     "t": "嘿部落：2025 年 10 月秋季菜單",
+     "u": "https://ha-blog.tw/167-29317-20251007/"
+    },
+    {
+     "t": "恩平方：兒童餐、品牌故事",
+     "u": "https://n-square0314.com/kamekona-hawaii-xindian/"
+    },
+    {
+     "t": "srice：2025 年 7 月，訂位與寵物",
+     "u": "https://srice.tw/kamekona/"
+    },
+    {
+     "t": "艾瑪：兒童規定",
+     "u": "https://almablog.tw/blog/post/kamekona"
+    }
+   ],
+   "unsure": [
+    "2026 年冬季菜單已推出，但沒查到公開價格，這裡是部落格 2026 年 2 月的資料，以訂位時報價為準。"
+   ]
+  },
+  {
+   "id": "le-mei-studio",
+   "mich": "2026 入選",
+   "status": "open",
+   "reason": "",
+   "name": "梅工作坊西餐",
+   "en": "Le Mei Studio",
+   "dist": "新店區",
+   "addr": "新店區中興路一段30號",
+   "tel": "02-8914-6473",
+   "web": "",
+   "ig": "https://www.instagram.com/le_mei_studio/",
+   "fb": "",
+   "type": "歐陸料理",
+   "cuisine": "季節歐陸套餐",
+   "form": [
+    "套餐",
+    "板前"
+   ],
+   "one": "碧潭旁約十席的開放廚房小店，選一道主餐，麵包、湯、沙拉、甜點都附",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     1400,
+     1400
+    ],
+    "note": "每人一份套餐，2025 年 7 月食記寫 1,400 元。2024 年初櫻桃鴨胸套餐是 900 元。飲料另計，週五午餐價格沒查到。",
+    "svc": 10,
+    "asof": "2025-07",
+    "src": "https://www.dcard.tw/f/food/p/259320601"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [
+     "18:30-21:30"
+    ],
+    "四": [
+     "18:30-21:30"
+    ],
+    "五": [
+     "12:30-15:30"
+    ],
+    "六": [
+     "18:30-21:30"
+    ],
+    "日": []
+   },
+   "hours_note": "依 OpenTable 訂位頁，週五只有中午，其他營業日只有晚上。",
+   "book": {
+    "how": [
+     "線上",
+     "電話",
+     "IG"
+    ],
+    "url": "https://inline.app/booking/-N6uYSlXwIGQ6pylDpIW:inline-live-2/-N6uYT1o0M8xJzPKrNvS",
+    "note": "全預約制，不接臨時客。OpenTable 也可訂，只開放當月、2–4 人，人多請打電話或私訊 IG。座位保留 15 分鐘。"
+   },
+   "seats": "約 10 席，面對開放式廚房",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "只接待 7 歲以上",
+   "dress": "",
+   "cork": "自備酒每人收 150 元洗杯費",
+   "park": "店旁停車場平日每小時 30 元，假日每半小時 40 元（食記資料）",
+   "go": "",
+   "chef": "",
+   "story": "2021 年就有食記，開在捷運新店站和碧潭附近。座位面對開放式廚房，看得到主廚做菜，走的是一人一份套餐的形式。早年部落客寫由兩位年輕兄弟主廚經營，2026 年的餐廳介紹則寫主廚和母親一起掌店。2025、2026 年都入選米其林指南。",
+   "food": "每人選一道主餐，食記提過當日鮮魚、熟成櫻桃鴨胸、美國牛排和小羊排，前後配自製佛卡夏、湯、沙拉、當日甜點和飲料。菜單跟著季節換。佛卡夏吃完可以再續，有食記提到最後招待可麗露。",
+   "dishes": [
+    "熟成櫻桃鴨胸",
+    "自製佛卡夏（可續）",
+    "蛤蜊巧達湯",
+    "市場鮮魚",
+    "可麗露",
+    "奶油伯爵紅茶"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "鴨胸皮脆肉嫩，最常被稱讚",
+     "主廚會說明醬汁和做法",
+     "以價格來說內容完整",
+     "店小安靜，適合約會"
+    ],
+    "bad": [
+     "有人反映開放廚房油煙重",
+     "有人覺得份量偏少",
+     "牛排套餐值不值得看法不一"
+    ],
+    "src": [
+     "https://ddnews.com.tw/53351/",
+     "https://footinder.com.tw/%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E5%BA%97%E5%8D%80/8143/",
+     "https://bitkenney.pixnet.net/blog/posts/15331781203"
+    ]
+   },
+   "src": [
+    {
+     "t": "OpenTable：訂位規定、費用與時段",
+     "u": "https://www.opentable.com/r/le-mei-studio-xindian-district"
+    },
+    {
+     "t": "Dcard：2025 年 7 月食記，1,400 元",
+     "u": "https://www.dcard.tw/f/food/p/259320601"
+    },
+    {
+     "t": "En Primeur Club：2026 年時段與介紹",
+     "u": "https://www.enprimeurclub.com/restaurants/le-mei-studio-new-taipei-restaurant"
+    },
+    {
+     "t": "官方 IG：預約規定、訂位連結，2026 年 7 月有貼文",
+     "u": "https://www.instagram.com/le_mei_studio/"
+    },
+    {
+     "t": "食記：套餐內容與價格",
+     "u": "https://ddnews.com.tw/53351/"
+    },
+    {
+     "t": "瑪格麗特：米其林 2026 新北入選名單",
+     "u": "https://margaret.tw/michelin-selected-newtaipei/"
+    },
+    {
+     "t": "餐廳資料頁：2026 年 12 月營業時間",
+     "u": "https://ai-finedining.com/restaurants/le-mei-studio/"
+    }
+   ],
+   "unsure": [
+    "最近查到的價格是 2025 年 7 月的 1,400 元，不同主餐可能不同價，訂位時請先問。",
+    "舊食記寫週二到週六都有晚餐，現在訂位頁只開週三、四、六晚上和週五中午。",
+    "有資料說是兄弟主廚，也有資料說是主廚和母親一起掌店。"
+   ]
+  },
+  {
+   "id": "deerfish-lily",
+   "status": "open",
+   "reason": "",
+   "name": "魚鹿百合",
+   "en": "DeerFish",
+   "dist": "新店區",
+   "addr": "新店區北新路一段88巷9號",
+   "tel": "02-2918-9589",
+   "web": "",
+   "ig": "https://www.instagram.com/deerfish_restaurant/",
+   "fb": "https://www.facebook.com/profile.php?id=61567791807279",
+   "type": "創新料理",
+   "cuisine": "法式原住民創意料理",
+   "form": [
+    "套餐"
+   ],
+   "one": "排灣族兄弟開的法式餐廳，白天賣早午餐，晚上供應季節套餐，用洛神、刺蔥入菜",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     980,
+     1380
+    ],
+    "note": "2024 年底開幕價：十道雙主餐套餐 980 元，含威靈頓牛排的聖誕套餐 1,380 元。現價沒查到；2027 年節桌菜預估每人 1,180–1,380 元。",
+    "svc": null,
+    "asof": "2024-12",
+    "src": "https://woman.udn.com/woman/story/123162/8419993"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "10:00-15:00",
+     "17:30-21:30"
+    ],
+    "三": [
+     "10:00-15:00",
+     "17:30-21:30"
+    ],
+    "四": [
+     "10:00-15:00",
+     "17:30-21:30"
+    ],
+    "五": [
+     "10:00-15:00",
+     "17:30-21:30"
+    ],
+    "六": [
+     "10:00-15:00",
+     "17:30-21:30"
+    ],
+    "日": [
+     "10:00-15:00",
+     "17:30-21:30"
+    ]
+   },
+   "hours_note": "依官方 IG 2026 年 11 月公告。白天是早午餐，晚上是套餐，最晚訂 19:30。遇假日公休日會調整。",
+   "book": {
+    "how": [
+     "電話",
+     "FB"
+    ],
+    "url": "",
+    "note": "目前暫停線上訂位，改用電話、FB 或簡訊，最晚前一天訂。忌口要提前 2 天說。沒訂位不保證有座位。"
+   },
+   "seats": "",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "go": "",
+   "chef": "",
+   "story": "由來自台東金峰的排灣族兄弟經營，前身是美河市社區裡的「魚鹿 DeerFish」，做地中海料理。2024 年底在新店區公所站旁開了「魚鹿百合」，改走套餐路線。2025 年 10 月原店併入這裡。聖誕、中秋等節日辦過駐唱。",
+   "food": "用法式做法搭配原住民食材，菜單隨季節換。以 2024 年底的套餐為例，從麵包、湯、冷熱前菜開始，中間有燉菜配小米料理和洛神花嫩豆腐，再上海鮮和肉類兩道主菜，接著是麵或燉飯，最後甜點和飲料。",
+   "dishes": [
+    "威靈頓牛排",
+    "香煎石斑佐檸檬奶油",
+    "洛神花醬嫩豆腐",
+    "普羅旺斯燉菜與小米阿拜",
+    "炭烤魷魚佐刺蔥泥",
+    "松露野菇燉飯"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "不到千元吃到兩道主菜",
+     "十道份量足，吃得很飽",
+     "洛神、刺蔥的搭配有特色",
+     "離捷運站走路約 2 分鐘"
+    ],
+    "bad": [
+     "有人覺得洋蔥湯偏酸"
+    ],
+    "src": [
+     "https://woman.udn.com/woman/story/123162/8419993",
+     "https://cherly822.pixnet.net/blog/posts/17347322535",
+     "https://nowhot01.com/deerfish/"
+    ]
+   },
+   "src": [
+    {
+     "t": "官方 IG：2026 年 11 月營業時間與訂位公告",
+     "u": "https://www.instagram.com/deerfish_restaurant/p/Dfc7DkXzXYl/"
+    },
+    {
+     "t": "官方 IG：2026 年 9 月秋季新菜與訂位場次",
+     "u": "https://www.instagram.com/deerfish_restaurant/p/DdgkrrBGinG/"
+    },
+    {
+     "t": "官方 IG：2025 年 11 月原店併入公告",
+     "u": "https://www.instagram.com/deerfish_restaurant/reel/DRBfTSSk5kM/"
+    },
+    {
+     "t": "Go愛旅行：2025 年 10 月搬遷更新",
+     "u": "https://golovetraveling.com/deerfish/"
+    },
+    {
+     "t": "官方 IG：2026 年 12 月仍有貼文",
+     "u": "https://www.instagram.com/deerfish_restaurant/"
+    },
+    {
+     "t": "女子漾：套餐價格與菜色",
+     "u": "https://woman.udn.com/woman/story/123162/8419993"
+    },
+    {
+     "t": "艾家主婦：完整菜單",
+     "u": "https://cherly822.pixnet.net/blog/posts/17347322535"
+    }
+   ],
+   "unsure": [
+    "套餐價格和菜色是 2024 年底剛開幕時的，之後換過菜單，訂位時請先問現在的價格。",
+    "好評多來自開幕時的部落客文章，較近期的評價很少。"
+   ]
+  },
+  {
+   "id": "shanghai-zheyuan",
+   "status": "open",
+   "reason": "",
+   "name": "上海浙園",
+   "en": "",
+   "dist": "新店區",
+   "addr": "新店區中興路一段270-2號",
+   "tel": "02-2915-5009",
+   "web": "",
+   "ig": "https://www.instagram.com/shanghai_zheyuan/",
+   "fb": "https://www.facebook.com/Shanghaizheyuan/",
+   "type": "其他中菜",
+   "cuisine": "上海江浙菜",
+   "form": [
+    "可單點"
+   ],
+   "one": "台北老店「老上海」第二代開的小館，專做醃篤鮮、鱔糊等費工江浙菜",
+   "awards": [
+    "500盤 2026 一盤"
+   ],
+   "price": {
+    "lunch": [
+     1300,
+     1400
+    ],
+    "dinner": [
+     1300,
+     1400
+    ],
+    "note": "單點，人均估計；依 2025 年 2 月一則食記標示的 1,330 元。沒查到菜單價目，也沒查到服務費。",
+    "svc": null,
+    "asof": "2025-02",
+    "src": "https://ifoodie.tw/restaurant/67b87da0927f8046d6a5a7ed"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [
+     "11:00-13:30",
+     "17:00-20:00"
+    ],
+    "四": [
+     "11:00-13:30",
+     "17:00-20:00"
+    ],
+    "五": [
+     "11:00-13:30",
+     "17:00-20:00"
+    ],
+    "六": [
+     "11:00-13:30",
+     "17:00-20:00"
+    ],
+    "日": [
+     "11:00-13:30",
+     "17:00-20:00"
+    ]
+   },
+   "hours_note": "依官方 IG，週一、二公休。食記多寫 12:00 和 17:30 開始供餐，臨時休假會在 IG 公告。",
+   "book": {
+    "how": [
+     "電話"
+    ],
+    "url": "",
+    "note": "店小，用餐時間常客滿，要先訂；也可打 0960-507-238。部分功夫菜要預訂才有，酒席菜單可私訊 IG 索取。"
+   },
+   "seats": "1–4 人小方桌數張、約 10 人大圓桌 1 張（舊文資料）",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "附近不好停車",
+   "go": "",
+   "chef": "",
+   "story": "「老上海」菜館老闆彭永寶（人稱寶哥）的大兒子彭浩倫，約 2018 年在新店開了這家店。台北的老上海在 2020 年 4 月收店後，不少舊客到這裡找熟悉的味道。店面不大，2026 年拿到 500盤的一盤。",
+   "food": "傳統上海、江浙家常大菜，紅燒和燉湯是重點。常見的有清炒河蝦仁、韭黃鱔糊、老鹹菜馬頭魚燒豆腐、蘿蔔牛腩筋，砂鍋醃篤鮮要熬很久。整體調味比一般本幫菜清淡。適合多人合菜，人多才能多點幾道。",
+   "dishes": [
+    "砂鍋醃篤鮮",
+    "清炒河蝦仁",
+    "韭黃鱔糊",
+    "老鹹菜馬頭魚燒豆腐",
+    "蘿蔔牛腩筋（冬季）",
+    "蔥燒鯽魚"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "馬頭魚燒豆腐鮮，常被推薦",
+     "醃篤鮮湯頭濃",
+     "保留老上海的老味道",
+     "蘿蔔牛腩筋軟嫩入味"
+    ],
+    "bad": [
+     "價格比一般合菜館高",
+     "有人覺得蝦仁偏硬",
+     "有老上海舊客覺得味道不如以前"
+    ],
+    "src": [
+     "https://jts3331017.pixnet.net/blog/posts/10358732986",
+     "https://thudadai.pixnet.net/blog/post/71449522",
+     "https://goodeat.tw/food/shanghaizheyuan/",
+     "https://blog.udn.com/uppu/180318725",
+     "https://moptt.tw/p/Food.M.1587888950.A.6BC"
+    ]
+   },
+   "src": [
+    {
+     "t": "官方 IG：營業時間、公休，2026 年 12 月仍有貼文",
+     "u": "https://www.instagram.com/shanghai_zheyuan/"
+    },
+    {
+     "t": "報導者：老上海歇業與兒子開店",
+     "u": "https://www.twreporter.org/a/after-covid-19-fading-taiwan-flavor-old-shanghai-restaurant"
+    },
+    {
+     "t": "DineLog：500盤 2026 名單",
+     "u": "https://dinelog.com.tw/guides/500-plates-2026"
+    },
+    {
+     "t": "美食小組：2025 年 12 月餐敘",
+     "u": "https://jts3331017.pixnet.net/blog/posts/10358732986"
+    },
+    {
+     "t": "三高Sir：2025 年 2 月食記",
+     "u": "https://thudadai.pixnet.net/blog/post/71449522"
+    },
+    {
+     "t": "鄉民食堂：營業時間與背景",
+     "u": "https://goodeat.tw/food/shanghaizheyuan/"
+    },
+    {
+     "t": "愛食記：人均與時段",
+     "u": "https://ifoodie.tw/restaurant/67b87da0927f8046d6a5a7ed"
+    }
+   ],
+   "unsure": [
+    "人均 1,330 元只有 2025 年 2 月一則食記可參考，實際花費看人數和點的菜。"
+   ]
+  },
+  {
+   "id": "su-yan",
+   "status": "open",
+   "reason": "",
+   "name": "素顏齋房",
+   "en": "",
+   "dist": "新店區",
+   "addr": "新店區北宜路三段62號",
+   "tel": "02-2217-5606",
+   "web": "https://sugaotw-official.webnode.tw/",
+   "ig": "https://www.instagram.com/sugaotw.official/",
+   "fb": "https://www.facebook.com/198206333540019",
+   "type": "蔬食",
+   "cuisine": "無國籍創意蔬食",
+   "form": [
+    "無菜單",
+    "套餐"
+   ],
+   "one": "北宜路山上的預約制蔬食餐廳，照西餐順序上菜，招牌是素佛跳牆",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1000,
+     1000
+    ],
+    "dinner": [
+     1000,
+     1000
+    ],
+    "note": "官網寫 1,000 元、過年 1,200 元。2025 年 1 月食記說兩種主餐價格不同，但沒寫金額。舊食記寫不收服務費、不含飲料，平日中午有 400 元簡餐。",
+    "svc": null,
+    "asof": "2025-01",
+    "src": "https://103407048.wixsite.com/sugao/blank-2?menu=%E5%A5%97%E9%A4%90"
+   },
+   "hours": null,
+   "hours_note": "週一公休。官網寫 11:00-14:00、18:00-21:00，但 2024 年後的網站資料只列中午 12:00-15:00，想吃晚餐請先打電話問。",
+   "book": {
+    "how": [
+     "電話"
+    ],
+    "url": "",
+    "note": "只接受電話訂位，至少 3 天前訂，訂位時要先選主餐，也可告知忌口。"
+   },
+   "seats": "前側包廂 2 間、內廳 4 張和式大桌（2019 年食記）",
+   "room": "有",
+   "roomn": "每間約可坐 8 位大人（2019 年食記）",
+   "kids": "和式座位，帶小孩方便",
+   "dress": "",
+   "cork": "",
+   "park": "店旁可停約 6 輛車",
+   "go": "捷運新店站轉綠12 公車；店在山路旁，開車較方便，門口有刻「素顏」的大石頭。",
+   "chef": "",
+   "story": "林幸吾約 2007 年開始經營，花兩年整理前院的日式庭園。林家信佛，把老屋的二樓當佛堂、一樓當餐廳，官網說已經營十多年。店在北宜路山區，隔壁是另一家無菜單餐廳「大山無價」。",
+   "food": "奶素或全素，不用加工素料，菜色跟著當季蔬菜換。上菜順序像西餐：幾道前菜、湯或酥皮咖哩、沙拉、主餐，再上招牌素佛跳牆和甜點。主餐常見爐烤杏鮑菇或日本花菇。另有自家釀的果醋。",
+   "dishes": [
+    "素佛跳牆",
+    "爐烤杏鮑菇佐黑胡椒醬",
+    "日本花菇主餐",
+    "酥皮咖哩",
+    "自製千層香芋",
+    "桂花醋、黑棗醋"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "庭院和日式空間安靜舒服",
+     "佛跳牆料多、湯頭清甜",
+     "沒有一般素料的味道",
+     "創意多，小孩也能接受"
+    ],
+    "bad": [
+     "有人覺得 1,000 元不划算",
+     "有人嫌菇類菜色重複",
+     "入口不明顯，容易開過頭"
+    ],
+    "src": [
+     "https://earthoutside0622.pixnet.net/blog/posts/15347140493",
+     "https://mamibuy.com.tw/talk/article/126794",
+     "https://danny760816.pixnet.net/blog/post/68109372",
+     "https://blog.footinder.app/%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E5%BA%97%E5%8D%80-2/642703fc4452c39081ff8ce1/"
+    ]
+   },
+   "src": [
+    {
+     "t": "官方 IG：2026 年 2 月仍有貼文",
+     "u": "https://www.instagram.com/sugaotw.official/"
+    },
+    {
+     "t": "官網：套餐價格與供餐時間",
+     "u": "https://103407048.wixsite.com/sugao/blank-2?menu=%E5%A5%97%E9%A4%90"
+    },
+    {
+     "t": "官網：餐廳介紹",
+     "u": "https://sugaotw-official.webnode.tw/"
+    },
+    {
+     "t": "食記：2025 年 1 月",
+     "u": "https://earthoutside0622.pixnet.net/blog/posts/15347140493"
+    },
+    {
+     "t": "雞米媽：老闆故事與環境",
+     "u": "https://mamibuy.com.tw/talk/article/126794"
+    },
+    {
+     "t": "料理．台灣：2012 年專訪，店主與店史",
+     "u": "https://ryoritaiwan.fcdc.org.tw/columns/78"
+    },
+    {
+     "t": "FooTinder：評論與營業時間",
+     "u": "https://blog.footinder.app/%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E5%BA%97%E5%8D%80-2/642703fc4452c39081ff8ce1/"
+    }
+   ],
+   "unsure": [
+    "最近的官方貼文是 2026 年 2 月，內容是冷凍料理和菜色，沒提到內用，去之前一定要先打電話。",
+    "1,000 元是官網和 2025 年 1 月食記網站的價格，之後可能已調整。",
+    "晚上有沒有供餐，各網站寫法不同。"
+   ]
+  }
+ ]
+}

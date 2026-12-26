@@ -1,1 +1,43 @@
-[{"id":"taipei","name":"台北","ready":true},{"id":"newtaipei","name":"新北"},{"id":"taoyuan","name":"桃園"},{"id":"hsinchu","name":"新竹"},{"id":"taichung","name":"台中"},{"id":"tainan","name":"台南"},{"id":"kaohsiung","name":"高雄"}]
+[
+ {
+  "id": "taipei",
+  "name": "台北",
+  "full": "台北市",
+  "ready": true,
+  "rail": "rail-north",
+  "checked": "2026-12-26",
+  "view": [
+   25.052,
+   121.542,
+   13.5
+  ]
+ },
+ {
+  "id": "newtaipei",
+  "name": "新北",
+  "full": "新北市",
+  "rail": "rail-north",
+  "checked": "2026-12-26",
+  "ready": true
+ },
+ {
+  "id": "taoyuan",
+  "name": "桃園"
+ },
+ {
+  "id": "hsinchu",
+  "name": "新竹"
+ },
+ {
+  "id": "taichung",
+  "name": "台中"
+ },
+ {
+  "id": "tainan",
+  "name": "台南"
+ },
+ {
+  "id": "kaohsiung",
+  "name": "高雄"
+ }
+]
