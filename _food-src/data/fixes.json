@@ -1,0 +1,830 @@
+{
+ "sens": {
+  "wt": "搬遷中"
+ },
+ "set": {
+  "wt": "1 月歇業",
+  "warn": "店家預告 2027 年 1 月中旬結束營業，想去要把握時間並先確認。"
+ },
+ "rin-kappo": {
+  "status": "unsure",
+  "_": "找不到 2025 下半年以後的用餐紀錄"
+ },
+ "nabo-ulv": {
+  "status": "closed"
+ },
+ "yu-kapo": {
+  "hours_note": "週日公休；每月第1、3週的週一可能也休，訂位時先問清楚。"
+ },
+ "dasuke": {
+  "hours_note": "最後點餐22:00。週一是否營業各處寫法不同，去之前先確認。"
+ },
+ "waynes-new-york": {
+  "hours_note": "最後點餐13:30、20:10。公休日各處寫法不同，有無公休、週三休、週四休三種，去之前先打電話確認。"
+ },
+ "erbensong-shabu": {
+  "hours_note": "多半寫週二公休，也有寫每天營業的，想週二去請先打電話確認。"
+ },
+ "hashiyama-sukiyaki": {
+  "hours_note": "多半寫週二公休，也有寫每天營業的，想週二去請先打電話確認。"
+ },
+ "senshin-sushi": {
+  "hours_note": "多半週日、週一休，但店休日可能調整，訂位前先看店家臉書公告。"
+ },
+ "xiao-man-ya-she": {
+  "status": "unsure"
+ },
+ "kur": {
+  "status": "closed",
+  "_why": "官方 IG 公告 2026-08-29 結束營業 https://www.tatlerasia.com/dining/food/dining-weekly-0809-tatler-news-zh-hant"
+ },
+ "tutto-bello": {
+  "web": ""
+ },
+ "fan-yakiniku": {
+  "web": ""
+ },
+ "sushi-kajin": {
+  "web": ""
+ },
+ "yu-shan-ge": {
+  "web": ""
+ },
+ "thai-and-thai": {
+  "web": "http://www.thaiandthai.com.tw/"
+ },
+ "chen-sushi": {
+  "web": "http://www.csclub.com.tw/"
+ },
+ "gyub-yakiniku": {
+  "status": "unsure"
+ },
+ "coast-taipei": {
+  "status": "closed",
+  "_why": "2026-08-16 起暫時結束營運，未見重開 https://www.tatlerasia.com/dining/food/dining-weekly-0719-tatler-news-zh-hant"
+ },
+ "ecru-cuisine-tobi": {
+  "unsure": [
+   "主廚飛松裕之 2026 年 9 月 30 日卸任，接任主廚與之後的菜單查不到，訂位前請先問清楚。",
+   "價格是2026年春夏的報導，沒查到2026年冬季新菜單的價格。",
+   "公休日會輪替，米其林列週一休，有網站寫週一、週二都休。"
+  ],
+  "src": [
+   {
+    "t": "美麗佳人：2026春季菜單與價格",
+    "u": "https://www.marieclaire.com.tw/lifestyle/taste/93426"
+   },
+   {
+    "t": "工商時報：2026夏季菜單",
+    "u": "https://www.ctee.com.tw/news/20260711700149-439902"
+   },
+   {
+    "t": "NOWnews：冬季菜單與輪休說明",
+    "u": "https://www.nownews.com/news/6783608"
+   },
+   {
+    "t": "米其林指南：ÉCRU",
+    "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/ecru"
+   },
+   {
+    "t": "Tatler：主廚卸任（2026-08）",
+    "u": "https://www.tatlerasia.com/dining/food/dining-weekly-0823-tatler-news-zh-hant"
+   }
+  ],
+  "chef": "飛松裕之（2026 年 9 月底卸任，接任者未公布）"
+ },
+ "ushio-taipei": {
+  "unsure": [
+   "2026 年 10 月品牌在中山區推出「Ushio 和牛咖喱」，燒肉套餐是否照舊供應，訂位前請先確認。",
+   "2025年3月的食記還有3,500元晚餐和1,500元午餐，最新食記只列4,000元套餐和晚上時段。"
+  ],
+  "src": [
+   {
+    "t": "方格子食記：無菜單套餐（2026-11）",
+    "u": "https://vocus.cc/post/6b056ed3fd89780001a55534"
+   },
+   {
+    "t": "Taiwan Dish：500盤2026台北名單",
+    "u": "https://taiwandish.com/areas/taipei-city/"
+   },
+   {
+    "t": "工商時報：主廚與季節菜單（2025-06）",
+    "u": "https://www.ctee.com.tw/news/20250607700183-439902"
+   },
+   {
+    "t": "美麗佳人：台灣首店介紹（2023-07）",
+    "u": "https://www.marieclaire.com.tw/lifestyle/taste/74016"
+   },
+   {
+    "t": "LoveFood食記：午晚餐價格（2025-03）",
+    "u": "https://www.lovefood.cc/2025/03/ushio-taipei-350010-a5.html"
+   },
+   {
+    "t": "Tatler：推出和牛咖哩（2026-10）",
+    "u": "https://www.tatlerasia.com/dining/food/dining-weekly-1011-tatler-news-zh-hant"
+   }
+  ]
+ },
+ "tatami": {
+  "status": "unsure",
+  "_why": "近一年只有 500盤名單，查不到營業紀錄"
+ },
+ "shili-xun": {
+  "status": "unsure",
+  "_why": "近一年只有 500盤名單，查不到營業紀錄"
+ },
+ "helen-shih-cantonese": {
+  "src": [
+   {
+    "t": "TaiwanDish：海倫鮮土司施家粵菜",
+    "u": "https://taiwandish.com/places/v-a0674f7318188725/"
+   },
+   {
+    "t": "愛食記：施家粵菜 海倫鮮土司",
+    "u": "https://ifoodie.tw/restaurant/60190e0c2261391e8d4201e9-%E6%96%BD%E5%AE%B6%E7%B2%B5%E8%8F%9C-%E6%B5%B7%E5%80%AB%E9%AE%AE%E5%9C%9F%E5%8F%B8"
+   },
+   {
+    "t": "500輯：500甜 2026 名單",
+    "u": "https://500times.udn.com/wtimes/story/124537/9696471"
+   },
+   {
+    "t": "山三石：粵法聯名餐會（2023）",
+    "u": "https://larochequichante.com/%E6%96%BD%E5%AE%B6%E6%A5%B5%E8%87%B4%E7%B2%B5%E8%8F%9C-x-%E5%B1%B1%E4%B8%89%E7%9F%B3%E6%B3%95%E5%BC%8F%E6%B2%99%E9%BE%8D/"
+   },
+   {
+    "t": "食尚玩家：海倫鮮土司",
+    "u": "https://supertaste.tvbs.com.tw/infocard/21487"
+   },
+   {
+    "t": "非常木蘭：海倫鮮土司（2020-01）",
+    "u": "https://www.verymulan.com/story/%E5%BE%9E%E5%AE%B6%E7%94%A8%E9%BA%B5%E5%8C%85%E6%A9%9F%E9%96%8B%E5%A7%8B%EF%BC%8C%E5%88%86%E4%BA%AB%E8%87%AA%E9%A4%8A%E9%85%B5%E6%AF%8D%E7%9A%84%E7%A7%81%E6%88%BF%E7%BE%8E%E5%91%B3%EF%BC%9A%E6%B5%B7%E5%80%AB%E9%AE%AE%E5%9C%9F%E5%8F%B8-14868.html?author_id=26"
+   },
+   {
+    "t": "海倫鮮土司官方 IG（2026-12）",
+    "u": "https://www.instagram.com/helenbakershih/p/DgoTwjCmCUJ/"
+   },
+   {
+    "t": "Threads 食記 maggie_chii（2026-01）",
+    "u": "https://www.threads.com/@maggie_chii/post/DT2-j0yiV5A"
+   }
+  ],
+  "unsure": [
+   "價格是 2022–2023 年的資料，現在可能更高。",
+   "2026 年 1 月仍有桌菜食記，之後是否照常接桌請先問。",
+   "施媽媽已八十多歲，2022 年底有食記說當天由年輕人掌廚，不一定是她本人下廚。"
+  ],
+  "ig": "https://www.instagram.com/helenbakershih/"
+ },
+ "in-between": {
+  "src": [
+   {
+    "t": "TableCheck：In Between訂位頁",
+    "u": "https://www.tablecheck.com/zh-TW/in-between-eslite-hotel/reserve"
+   },
+   {
+    "t": "美麗佳人：2025秋冬套餐與價格",
+    "u": "https://www.marieclaire.com.tw/lifestyle/taste/89781"
+   },
+   {
+    "t": "工商時報：2026夏季新菜單",
+    "u": "https://www.ctee.com.tw/news/20260602700700-431401"
+   },
+   {
+    "t": "1111新聞：2026帝王蟹套餐",
+    "u": "https://www.1111.com.tw/news/jobns/166913"
+   },
+   {
+    "t": "蕃薯藤：主廚黃士恭專訪",
+    "u": "https://n.yam.com/Article/20230808820369"
+   },
+   {
+    "t": "誠品行旅官網：In Between（2026-10 菜單）",
+    "u": "https://www.eslitehotel.com/restaurant/in-between/"
+   },
+   {
+    "t": "誠品行旅官網：優惠活動（2026-12）",
+    "u": "https://www.eslitehotel.com/category/promotions/"
+   }
+  ]
+ },
+ "nove": {
+  "src": [
+   {
+    "t": "鏡週刊：Nove 開張試吃",
+    "u": "https://www.mirrormedia.mg/story/20260323food001"
+   },
+   {
+    "t": "旅人誌：Nove 開幕",
+    "u": "https://www.travelerluxe.com/article/desc/260012445"
+   },
+   {
+    "t": "經濟日報：Chef Yen 新餐廳",
+    "u": "https://money.udn.com/money/story/122328/9400185"
+   },
+   {
+    "t": "OpenTable：Nove",
+    "u": "https://www.opentable.com/r/nove-taipei-city"
+   },
+   {
+    "t": "DineLog：500盤2026完整名單",
+    "u": "https://dinelog.com.tw/guides/500-plates-2026"
+   },
+   {
+    "t": "Nove 官方 IG（2026-12）",
+    "u": "https://www.instagram.com/novetaipei/p/Dg4ufmzEvVA/"
+   }
+  ],
+  "ig": "https://www.instagram.com/novetaipei/"
+ },
+ "seasons-by-olivier-e": {
+  "src": [
+   {
+    "t": "輕旅行：2026節慶套餐",
+    "u": "https://travel.yam.com/article/141815"
+   },
+   {
+    "t": "工商時報：歲末節慶餐桌",
+    "u": "https://www.ctee.com.tw/news/20261202700726-431401"
+   },
+   {
+    "t": "台北W飯店官網：餐飲",
+    "u": "https://www.marriott.com/en-us/hotels/tpewh-w-taipei/dining"
+   },
+   {
+    "t": "工商時報：椒焦酥餅",
+    "u": "https://www.ctee.com.tw/news/20260610700886-431401"
+   }
+  ]
+ },
+ "sunlit-teppanyaki": {
+  "src": [
+   {
+    "t": "上林鐵板燒官網",
+    "u": "https://www.thesunlit.com.tw/"
+   },
+   {
+    "t": "幸福生活：2022 年兩次用餐食記",
+    "u": "https://happinessdoor.pixnet.net/blog/posts/10354612961"
+   },
+   {
+    "t": "goodcutecat：上林鐵板燒食記",
+    "u": "https://goodcutecat.pixnet.net/blog/posts/10339621095"
+   },
+   {
+    "t": "niniandblue：2018 米其林餐盤名單",
+    "u": "https://niniandblue.com/blog/post/michelin-star-2018"
+   },
+   {
+    "t": "聯合新聞網：2020 米其林餐盤名單",
+    "u": "https://travel.udn.com/travel/story/11893/4806229"
+   },
+   {
+    "t": "樂活的大方：2022 年午餐食記，寫明加一成",
+    "u": "https://www.bigfang.tw/blog/post/sunlit-teppanyaki-taipei"
+   }
+  ]
+ },
+ "tangye-kappo": {
+  "src": [
+   {
+    "t": "官方臉書：湯葉割烹",
+    "u": "https://www.facebook.com/p/%E6%B9%AF%E8%91%89-%E9%AE%A8-100063813079225/"
+   },
+   {
+    "t": "500盤 2026 名單",
+    "u": "https://dinelog.com.tw/guides/500-plates-2026"
+   },
+   {
+    "t": "鏡週刊：2022 年報導",
+    "u": "https://www.mirrormedia.mg/story/20221021food003"
+   },
+   {
+    "t": "Fon Food：2018 食記",
+    "u": "https://almi.pixnet.net/blog/posts/5066981540"
+   },
+   {
+    "t": "Foodyas 轉錄店家臉書貼文（2026-05）",
+    "u": "https://www.foodyas.com/TW/Taipei/1539715869472565/%E6%B9%AF%E8%91%89-%E9%AE%A8"
+   },
+   {
+    "t": "500輯：500盤 2026 名單（2026-09）",
+    "u": "https://500times.udn.com/wtimes/story/122412/9754110"
+   }
+  ]
+ },
+ "tong-night-view": {
+  "src": [
+   {
+    "t": "潼官網：山景燈海套餐價格",
+    "u": "https://topteppanyaki.com/?p=2717"
+   },
+   {
+    "t": "潼官網：山景燈海",
+    "u": "https://topteppanyaki.com/?page_id=2356"
+   },
+   {
+    "t": "潼官網：夜景與接駁",
+    "u": "https://topteppanyaki.com/?p=2873"
+   },
+   {
+    "t": "Tia妡享慢旅：食記（合作文）",
+    "u": "https://tiya.tw/%E6%BD%BC%E5%B1%B1%E6%99%AF%E7%87%88%E6%B5%B7/"
+   },
+   {
+    "t": "檸檬冰：食記",
+    "u": "https://lemonicetraveling.com/yangmingshan-tong/"
+   }
+  ]
+ },
+ "villa32-the-restaurant": {
+  "src": [
+   {
+    "t": "三二行館官網：冬季住房專案",
+    "u": "https://www.villa32.com/zh-tw/Promotion/promotiondetail/76"
+   },
+   {
+    "t": "Tatler：The Restaurant",
+    "u": "https://www.tatlerasia.com/dining/the-restaurant-zh-hant"
+   },
+   {
+    "t": "美麗佳人：2026春季白蘆筍菜單",
+    "u": "https://www.marieclaire.com.tw/lifestyle/taste/93427"
+   },
+   {
+    "t": "輕旅行：2025秋季菜單",
+    "u": "https://n.yam.com/Article/20251029197068"
+   },
+   {
+    "t": "輕旅行：主廚陳緯勳專訪",
+    "u": "https://n.yam.com/Article/20240202538140"
+   },
+   {
+    "t": "Tatler：2026台灣最佳餐廳名單",
+    "u": "https://www.tatlerasia.com/dining/food/tatler-best-taiwan-2026-zh-hant"
+   },
+   {
+    "t": "三二行館官方 IG（2026-12）",
+    "u": "https://www.instagram.com/villa32_official/"
+   }
+  ]
+ },
+ "sukhothai-taipei": {
+  "src": [
+   {
+    "t": "TableCheck：Sukhothai訂位頁",
+    "u": "https://www.tablecheck.com/zh-TW/sheraton-grand-taipei-hotel-sukhothai/reserve"
+   },
+   {
+    "t": "美麗佳人：2026宋干節菜單",
+    "u": "https://www.marieclaire.com.tw/lifestyle/taste/92687"
+   },
+   {
+    "t": "Vivian食記：2026夏季菜單",
+    "u": "https://vivianguide.tw/sukhothai-sheraton-grande-taipei-hotel/"
+   },
+   {
+    "t": "vocus：客座期間食記與單點價格",
+    "u": "https://vocus.cc/article/68edde68fd8978000146790f"
+   },
+   {
+    "t": "工商時報：泰籍主廚接任（2024-02）",
+    "u": "https://www.ctee.com.tw/news/20240217700186-439902"
+   },
+   {
+    "t": "窩客島食記（2026-06）",
+    "u": "https://www.walkerland.com.tw/article/view/423593"
+   }
+  ]
+ },
+ "earnestos": {
+  "src": [
+   {
+    "t": "2026台北餐廳週：earnestos",
+    "u": "https://restaurant-week.flavornews.com.tw/jp/fine-restaurant/5"
+   },
+   {
+    "t": "FunNow：價格與規定",
+    "u": "https://www.myfunnow.com/en/products/3626558509582"
+   },
+   {
+    "t": "美麗佳人：earnestos",
+    "u": "https://www.marieclaire.com.tw/lifestyle/taste/89394"
+   },
+   {
+    "t": "500輯：earnestos 秋季菜單",
+    "u": "https://500times.udn.com/wtimes/story/122412/9084513"
+   },
+   {
+    "t": "earnestos 官方 IG（2026-12）",
+    "u": "https://www.instagram.com/earnestos.tw/"
+   },
+   {
+    "t": "ppaper：台北餐廳週 9/1–9/30（2026-09）",
+    "u": "https://www.ppaper.net/design-taipei-earnestos/"
+   }
+  ]
+ },
+ "huishi": {
+  "src": [
+   {
+    "t": "聯合新聞網：輝室新主廚",
+    "u": "https://udn.com/news/story/7270/9675772"
+   },
+   {
+    "t": "鏡週刊：輝室試吃",
+    "u": "https://www.mirrormedia.mg/story/20260906food001"
+   },
+   {
+    "t": "美麗佳人：輝室新菜單",
+    "u": "https://beauty-school.marieclaire.com.tw/lifestyle/taste/95073"
+   },
+   {
+    "t": "食尚玩家：輝室",
+    "u": "https://supertaste.tvbs.com.tw/food/361067"
+   },
+   {
+    "t": "Tatler：輝室包廂與低消（2025-04）",
+    "u": "https://www.tatlerasia.com/dining/food/pan-toh-taipei-tatler-zh-hant"
+   },
+   {
+    "t": "輝室官方 IG（2026-12）",
+    "u": "https://www.instagram.com/pantoh212/"
+   }
+  ]
+ },
+ "kui-xin-yan": {
+  "src": [
+   {
+    "t": "現在夯什麼：馗心宴（2025-07）",
+    "u": "https://nowhot01.com/private-dining-taipei/"
+   },
+   {
+    "t": "blogir：馗心宴（2021-09）",
+    "u": "https://blogir123456789.com/taipeieats10/"
+   },
+   {
+    "t": "愛食記：馗心宴",
+    "u": "https://ifoodie.tw/restaurant/63481271658aba09ef87a710"
+   },
+   {
+    "t": "500輯：500盤 2026 名單",
+    "u": "https://500times.udn.com/wtimes/story/122412/9754110"
+   },
+   {
+    "t": "艾妮可：馗心宴（2024-06）",
+    "u": "https://anikofoodie.com/mindofkuidelicacy/"
+   },
+   {
+    "t": "馗心宴官方 IG（2026-12）",
+    "u": "https://www.instagram.com/mindofkuidelicary/p/DhDLUmMR0Cu/"
+   }
+  ]
+ },
+ "sushi-amamoto-363": {
+  "src": [
+   {
+    "t": "Taster美食加：鮨 天本363開幕（2024）",
+    "u": "https://taster.life/announcement/20240805-2/"
+   },
+   {
+    "t": "現在夯什麼：鮨天本363（2025-08）",
+    "u": "https://nowhot01.com/sushi-amamoto-taipei/"
+   },
+   {
+    "t": "KKTL代訂頁：鮨天本363",
+    "u": "https://kktl.com.tw/booking/amamoto363/"
+   },
+   {
+    "t": "Tatler Asia：鮨 天本（提到363可線上訂）",
+    "u": "https://www.tatlerasia.com/dining/sushi-amamoto-zh-hant"
+   },
+   {
+    "t": "twfoodgirl：鮨天本（2026-10）",
+    "u": "https://twfoodgirl.com/sushi-amamoto-winter-menu/"
+   }
+  ]
+ },
+ "ben-teppan-supreme": {
+  "src": [
+   {
+    "t": "犇鐵板燒官網",
+    "u": "https://www.bencuisine.com/"
+   },
+   {
+    "t": "犇官網：常見問題",
+    "u": "https://www.bencuisine.com/faq/"
+   },
+   {
+    "t": "美麗佳人：犇 極上十週年",
+    "u": "https://www.marieclaire.com.tw/lifestyle/taste/89298"
+   },
+   {
+    "t": "食尚玩家：台北鐵板燒名單",
+    "u": "https://supertaste.tvbs.com.tw/food/356378"
+   },
+   {
+    "t": "風傳媒：犇安和本館熄燈",
+    "u": "https://www.storm.mg/lifestyle/5284546"
+   },
+   {
+    "t": "犇 極上官方 IG（2026-12）",
+    "u": "https://www.instagram.com/benteppanyaki/reel/DgcPM6yEV3L/"
+   }
+  ]
+ },
+ "new-hama": {
+  "src": [
+   {
+    "t": "新濱鐵板燒官網",
+    "u": "https://www.newhama.com.tw/"
+   },
+   {
+    "t": "新濱官網：菜單與營業時間",
+    "u": "https://www.newhama.com.tw/blank"
+   },
+   {
+    "t": "食尚玩家：台北鐵板燒名單",
+    "u": "https://supertaste.tvbs.com.tw/food/356378"
+   },
+   {
+    "t": "旅攝日嚐：2025年食記",
+    "u": "https://chant198983.pixnet.net/blog/posts/8234496707"
+   },
+   {
+    "t": "kenalice：新濱食記",
+    "u": "https://kenalice.tw/blog/post/newhama"
+   },
+   {
+    "t": "新濱官網：午餐價格",
+    "u": "https://www.newhama.com.tw/showpage.php?id=569"
+   },
+   {
+    "t": "新濱官網：交通與停車",
+    "u": "https://www.newhama.com.tw/map-page-512.html"
+   }
+  ]
+ },
+ "ye-shanghai": {
+  "src": [
+   {
+    "t": "鏡週刊：夜上海十週年",
+    "u": "https://www.mirrormedia.mg/story/20250917food001"
+   },
+   {
+    "t": "Marie Claire：台北夜上海",
+    "u": "https://www.marieclaire.com.tw/lifestyle/taste/88610/ye-shanghai-taipei"
+   },
+   {
+    "t": "愛食記：夜上海",
+    "u": "https://ifoodie.tw/restaurant/559dae6ec03a103ee86c9a58-%E5%A4%9C%E4%B8%8A%E6%B5%B7"
+   },
+   {
+    "t": "500輯：500盤 2026 名單",
+    "u": "https://500times.udn.com/wtimes/story/122412/9754110"
+   },
+   {
+    "t": "食記：2024 年 8 月菜價",
+    "u": "https://paulchi543.pixnet.net/blog/posts/15345999161"
+   },
+   {
+    "t": "PTT 食記：2022 年 9 月用餐與人均",
+    "u": "https://moptt.tw/p/Food.M.1664949257.A.F8F"
+   },
+   {
+    "t": "LINE GO：新光三越 A4 攻略（2026-12）",
+    "u": "https://www.linego.me/news/7271"
+   }
+  ]
+ },
+ "ben-prive": {
+  "src": [
+   {
+    "t": "犇鐵板燒官網",
+    "u": "https://www.bencuisine.com/"
+   },
+   {
+    "t": "Tatler Asia：2025冬季菜單",
+    "u": "https://www.tatlerasia.com/dining/food/ben-prive-tatler-zh-hant"
+   },
+   {
+    "t": "食尚玩家：季節菜單",
+    "u": "https://supertaste.tvbs.com.tw/food/357576"
+   },
+   {
+    "t": "NOWnews：開幕報導",
+    "u": "https://www.nownews.com/news/6693349"
+   },
+   {
+    "t": "蛋寶趴趴go：食記",
+    "u": "https://eggie.tw/blog/posts/8234865779"
+   },
+   {
+    "t": "私・犇官方 IG（2026-07）",
+    "u": "https://www.instagram.com/benprive_teppan/p/DanaH0CyXEP/"
+   }
+  ]
+ },
+ "maru-taipei": {
+  "src": [
+   {
+    "t": "FunNow：MARU 丸壽司訂位頁",
+    "u": "https://www.myfunnow.com/zh-tw/branches/2430"
+   },
+   {
+    "t": "姍姍來吃：午間套餐食記（2025-12）",
+    "u": "https://angel331716.pixnet.net/blog/posts/843171031100057103"
+   },
+   {
+    "t": "CTWANT：MARU 老闆專訪",
+    "u": "https://www.ctwant.com/article/3486/"
+   },
+   {
+    "t": "好吃Mana：2018 米其林餐盤食記",
+    "u": "https://aabbaabb88.pixnet.net/blog/post/226301357"
+   },
+   {
+    "t": "Wanderlog：MARU 評論彙整",
+    "u": "https://wanderlog.com/place/details/3577262/maru-丸寿司"
+   },
+   {
+    "t": "貓大爺：2018 台北米其林名單（含餐盤）",
+    "u": "https://lordcat.net/archives/714"
+   },
+   {
+    "t": "iCHEF：Maru丸壽司點餐頁",
+    "u": "https://shop.ichefpos.com/store/u96MoH_3/ordering"
+   }
+  ]
+ },
+ "shei-lai-ye": {
+  "src": [
+   {
+    "t": "工商時報：誰來吔私廚開箱（2025-12-13）",
+    "u": "https://www.ctee.com.tw/news/20251213700221-439902"
+   },
+   {
+    "t": "工商時報：誰來吔私廚（2025-12-07）",
+    "u": "https://www.ctee.com.tw/news/20251207700302-430901"
+   },
+   {
+    "t": "PChome 新聞：投資背景（2026-01）",
+    "u": "https://news.m.pchome.com.tw/realestate/myhousing/20260112/index-76819585091817259101.html"
+   },
+   {
+    "t": "LINE TODAY：丁家布局與誰來吔私廚（2026-01）",
+    "u": "https://today.line.me/tw/v3/article/mW5nyLZ"
+   }
+  ]
+ },
+ "fengxun-sushi": {
+  "src": [
+   {
+    "t": "Threads：2025-10 熟客造訪新店",
+    "u": "https://www.threads.com/@cardiovascular_interventionist/post/DP36E_0gcYz/"
+   },
+   {
+    "t": "Threads：2026-02 新店地址",
+    "u": "https://www.threads.com/@housyunn/post/DVNvzeJGG5V"
+   },
+   {
+    "t": "余韻官方臉書：更名搬遷公告",
+    "u": "https://www.facebook.com/yoinn168/"
+   },
+   {
+    "t": "台灣公司網：登記地址",
+    "u": "https://twincn.com/item.aspx?no=60619024"
+   },
+   {
+    "t": "豐旬鮨官方 Threads（2026-12）",
+    "u": "https://www.threads.com/@housyunn"
+   }
+  ],
+  "hours": {
+   "一": [
+    "12:00-14:00",
+    "18:30-21:30"
+   ],
+   "二": [
+    "12:00-14:00",
+    "18:30-21:30"
+   ],
+   "三": [
+    "12:00-14:00",
+    "18:30-21:30"
+   ],
+   "四": [
+    "12:00-14:00",
+    "18:30-21:30"
+   ],
+   "五": [
+    "12:00-14:00",
+    "18:30-21:30"
+   ],
+   "六": [
+    "12:00-14:00",
+    "18:30-21:30"
+   ],
+   "日": []
+  },
+  "hours_note": "完全預約制。晚餐另有 18:00 開始的說法，以訂位時告知為準。",
+  "unsure": [
+   "很多網站還列余韻的舊地址（復興南路二段125巷22號），不要跑錯",
+   "搬家後的價格和電話沒有查到，請用店家社群聯絡",
+   "主廚姓名來自余韻時期的食記，搬家後的客人仍提到阿勳師"
+  ]
+ },
+ "galerie-shina": {
+  "src": [
+   {
+    "t": "Tripool：2026 台北無菜單推介",
+    "u": "https://www.tripool.app/zh-HK/articles/taiwan-taipei-omakase"
+   },
+   {
+    "t": "經濟日報：藝術家合作",
+    "u": "https://money.udn.com/money/story/7843/8398024"
+   },
+   {
+    "t": "wingofrei：2025-12 餐點食記",
+    "u": "https://wingofrei.com/2025/12/13/%E5%93%81-galerie-shina-omakase-%E9%A4%90%E9%BB%9E%E7%AF%87/"
+   },
+   {
+    "t": "現在夯什麼：價格與菜色",
+    "u": "https://nowhot01.com/galerie-shina-omakase/"
+   },
+   {
+    "t": "官網聯絡頁：地址與營業時間",
+    "u": "https://shina-omakase.com.tw/ContactUs"
+   },
+   {
+    "t": "官網：價格與主廚",
+    "u": "https://www.shina.tw/"
+   },
+   {
+    "t": "品 Shina 官方 IG（2026-12）",
+    "u": "https://www.instagram.com/galerie_shina_omakase/p/DgnGE75TSyN/"
+   }
+  ],
+  "ig": "https://www.instagram.com/galerie_shina_omakase/",
+  "price": {
+   "lunch": [
+    2500,
+    2500
+   ],
+   "dinner": [
+    2500,
+    2500
+   ],
+   "note": "午晚同價，約 15 道；A5 和牛等加價菜另計",
+   "svc": 10,
+   "asof": "2026-12",
+   "src": "https://www.instagram.com/galerie_shina_omakase/p/DgnGE75TSyN/"
+  }
+ },
+ "sanshi-xunwei": {
+  "src": [
+   {
+    "t": "愛吃鬼芸芸：參拾尋味（2026-02）",
+    "u": "https://anise.tw/286206"
+   },
+   {
+    "t": "愛食記：參拾尋味",
+    "u": "https://ifoodie.tw/restaurant/6820a3f4927f8058f79dc01f"
+   },
+   {
+    "t": "udn：台北私廚參拾尋味",
+    "u": "https://woman.udn.com/woman/story/123162/8779188"
+   },
+   {
+    "t": "馬鈴薯大哥：參拾尋味",
+    "u": "https://marsfood.tw/explore-and-savor/"
+   },
+   {
+    "t": "美麗佳人：法租界主廚陳柏融",
+    "u": "https://www.marieclaire.com.tw/lifestyle/taste/86055"
+   },
+   {
+    "t": "Donna：參拾尋味（2026-02）",
+    "u": "https://donna.tw/30/"
+   },
+   {
+    "t": "工商時報（2026-05）",
+    "u": "https://www.ctee.com.tw/news/20260514700367-439901"
+   }
+  ]
+ },
+ "narumi-sushi": {
+  "status": "unsure",
+  "_why": "近一年只有 500盤名單，查不到營業紀錄"
+ },
+ "huadundao": {
+  "status": "unsure",
+  "_why": "近一年只有 500盤名單，查不到營業紀錄"
+ },
+ "yuchi-sushi": {
+  "status": "closed",
+  "_why": "原址由鮨灯一接手，2026-12 Google 地圖標永久歇業"
+ },
+ "wok-by-obond": {
+  "one": "Tei by O'BOND 團隊的一星餐廳，每季換主題，可單點茶調酒"
+ }
+}

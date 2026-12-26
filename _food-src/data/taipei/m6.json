@@ -1,0 +1,1938 @@
+{
+ "items": [
+  {
+   "status": "open",
+   "reason": "",
+   "en": "Thai & Thai",
+   "web": "https://www.thaiandthai.com.tw/",
+   "ig": "https://www.instagram.com/thai_thai_restaurant/",
+   "fb": "",
+   "awards": [],
+   "hours_note": "最後點餐：午餐 14:00、晚餐 21:00",
+   "seats": "",
+   "room": "有",
+   "roomn": "包廂需電話洽訂",
+   "kids": "有兒童椅和兒童餐具，訂位時先說",
+   "dress": "",
+   "cork": "每瓶 1,000 元（750ml）",
+   "park": "飯店停車場每小時 100 元，消費滿 1,000 元折抵 1 小時，最多 3 小時",
+   "chef": "",
+   "unsure": [
+    "訂位平台寫人均約 700 元，近期顧客填的多在 800 到 1,200 元以上，實際看點什麼菜",
+    "平日商業午餐是否還有，2026 年的顧客說法不一，想吃請先打電話問",
+    "10% 服務費出自較早的食記，沒有在店家頁面看到"
+   ],
+   "id": "thai-and-thai",
+   "mid": "550900",
+   "name": "Thai & Thai 泰式餐廳",
+   "dist": "松山區",
+   "addr": "松山區敦化北路158號5樓（文華精品）",
+   "tel": "02-2719-6689",
+   "type": "各國料理",
+   "cuisine": "泰國菜",
+   "form": [
+    "可單點"
+   ],
+   "one": "文華精品5樓的泰菜館，班底來自早年中泰賓館，椰奶每天自己做",
+   "price": {
+    "lunch": [
+     800,
+     2000
+    ],
+    "dinner": [
+     800,
+     2000
+    ],
+    "note": "單點，人均估計。近期評論約 800 到 1,200 元，也有人花更多；點沙公、龍蝦會更高",
+    "svc": 10,
+    "asof": "2026",
+    "src": "https://www.google.com/maps/search/Thai%26Thai%20%E6%B3%B0%E5%BC%8F%E9%A4%90%E5%BB%B3%20%E6%95%A6%E5%8C%96%E5%8C%97%E8%B7%AF158%E8%99%9F?hl=zh-TW"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:30",
+     "17:30-22:00"
+    ],
+    "二": [
+     "11:30-14:30",
+     "17:30-22:00"
+    ],
+    "三": [
+     "11:30-14:30",
+     "17:30-22:00"
+    ],
+    "四": [
+     "11:30-14:30",
+     "17:30-22:00"
+    ],
+    "五": [
+     "11:30-14:30",
+     "17:30-22:00"
+    ],
+    "六": [
+     "11:30-14:30",
+     "17:30-22:00"
+    ],
+    "日": [
+     "11:30-14:30",
+     "17:30-22:00"
+    ]
+   },
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://tw.eztable.com/restaurant/15815",
+    "note": "EZTABLE 預付 700 元可折抵餐費；要包廂請直接打電話"
+   },
+   "story": "2015 年在文華精品開幕，由文華精品董事長、泰國華僑林命群推動，找回前中泰賓館泰國菜的老班底。中泰賓館當年的泰菜很有名，歇業後不少老客人一直惦記，這裡等於把那套菜接著做下去。",
+   "food": "香料從泰國進口，用檸檬葉、薑黃、鳥眼辣椒等調味，辣度可以請廚房調整。菜以合菜分享為主，咖哩、酸辣湯、炸物和海鮮都有。七彩椰子綠豆糕是老菜單上的甜點，要提前預訂。",
+   "dishes": [
+    "炒咖哩沙公",
+    "金錢蝦餅",
+    "七葉蘭燒雞",
+    "泰式冬蔭功酸辣蝦湯",
+    "香辣檸檬魚",
+    "七彩椰子綠豆糕（預訂）"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.2,
+     "n": 827,
+     "asof": "2026-12"
+    },
+    "good": [
+     "金錢蝦餅最常被點名",
+     "空間大、桌距寬，適合家庭或商務聚餐",
+     "香料味接近泰國當地，有老客人回訪"
+    ],
+    "bad": [
+     "有人覺得口味偏台式、咖哩不夠辣",
+     "價位偏高",
+     "人少時服務仍有漏接的情況"
+    ],
+    "src": [
+     "https://www.google.com/maps/search/Thai%26Thai%20%E6%B3%B0%E5%BC%8F%E9%A4%90%E5%BB%B3%20%E6%95%A6%E5%8C%96%E5%8C%97%E8%B7%AF158%E8%99%9F?hl=zh-TW",
+     "https://tw.eztable.com/restaurant/15815",
+     "https://natasha-traveler.tw/thai-thai/",
+     "https://difenygo.tw/mo-thai-thai/"
+    ]
+   },
+   "src": [
+    {
+     "t": "米其林指南：Thai & Thai",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/thai-thai"
+    },
+    {
+     "t": "EZTABLE：Thai & Thai 訂位頁",
+     "u": "https://tw.eztable.com/restaurant/15815"
+    },
+    {
+     "t": "鏡週刊：Thai & Thai 報導（2016）",
+     "u": "https://www.mirrormedia.mg/story/20161117wine001"
+    },
+    {
+     "t": "Google 地圖：Thai&Thai 泰式餐廳",
+     "u": "https://www.google.com/maps/search/Thai%26Thai%20%E6%B3%B0%E5%BC%8F%E9%A4%90%E5%BB%B3%20%E6%95%A6%E5%8C%96%E5%8C%97%E8%B7%AF158%E8%99%9F?hl=zh-TW"
+    },
+    {
+     "t": "Tatler：Thai & Thai 與中泰賓館",
+     "u": "https://www.tatlerasia.com/dining/journeys/%E8%A8%98%E6%86%B6%E4%B8%AD%E7%9A%84%E5%91%B3%E9%81%93"
+    }
+   ]
+  },
+  {
+   "status": "open",
+   "reason": "",
+   "en": "ZAAP Authentic Thai Cuisine",
+   "web": "",
+   "ig": "",
+   "fb": "https://www.facebook.com/zaaptaipei",
+   "awards": [],
+   "hours_note": "最後點餐 20:20；連假中午也營業，另有不定期特休；用餐限 110 分鐘",
+   "seats": "約 28 席（2020 年開幕時）",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "限 6 歲以上，沒有嬰兒椅",
+   "dress": "",
+   "cork": "酒杯清潔費每人 100 元，不可帶罐裝啤酒",
+   "park": "",
+   "chef": "簡士捷（Chef AJ）、Khem",
+   "unsure": [
+    "點得少的話，單點人均可能不到 1,000 元",
+    "米其林頁寫營業到 21:30，店家訂位頁寫 21:20，這裡以店家為準"
+   ],
+   "id": "zaap",
+   "mid": "1210702",
+   "name": "Zaap",
+   "dist": "信義區",
+   "addr": "信義區吳興街345巷6號",
+   "tel": "02-2720-1148",
+   "type": "各國料理",
+   "cuisine": "泰式私廚",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "預約制泰菜小館，醬料全部自製，大菜要先預訂，也有12道分享套餐",
+   "price": {
+    "lunch": [
+     900,
+     1400
+    ],
+    "dinner": [
+     900,
+     2280
+    ],
+    "note": "單點，人均估計，多數菜一道 280 到 400 元；平日晚間 12 道套餐每人 2,280，四人成桌。低消每人 600，7 人以上 1,000",
+    "svc": 10,
+    "asof": "2026-08",
+    "src": "https://www.ctee.com.tw/news/20260825700360-430901"
+   },
+   "hours": {
+    "一": [
+     "17:30-21:20"
+    ],
+    "二": [
+     "17:30-21:20"
+    ],
+    "三": [],
+    "四": [
+     "17:30-21:20"
+    ],
+    "五": [
+     "17:30-21:20"
+    ],
+    "六": [
+     "12:00-14:00",
+     "17:30-21:20"
+    ],
+    "日": [
+     "12:00-14:00",
+     "17:30-21:20"
+    ]
+   },
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-MBm97x7Lvy5u1x9yqnC:inline-live-1/-MBm9804OxKcMXq5_1aY",
+    "note": "需預付低消，3 天內取消不退；座位保留 10 分鐘；螃蟹、泰國蝦等大菜要先訂"
+   },
+   "story": "2020 年 8 月開始營運的泰式私廚。老闆兼主廚簡士捷曾在台北喜來登的泰國餐廳 SUKHOTHAI 工作七年，每年至少去泰國兩趟。2026 年泰籍主廚 Khem 加入，同年首次推出 12 道的分享套餐。",
+   "food": "菜色跟著泰國當地口味走，辣度不特別為台灣人調低，醬料都自己做。平常單點沙嗲、蝦餅、炒河粉，想吃生醃螃蟹、黃咖哩炒蟹或炭烤泰國蝦要先預訂。套餐仿泰式家常吃法，多道菜一起上桌分享。",
+   "dishes": [
+    "生醃螃蟹（預訂）",
+    "黃咖哩炒螃蟹（預訂）",
+    "蟹肉蛋捲（預訂）",
+    "金錢蝦餅",
+    "沙嗲豬",
+    "香蕉煎餅"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.1,
+     "n": 516,
+     "asof": "2026-12"
+    },
+    "good": [
+     "金錢蝦餅和綠咖哩雞受好評",
+     "芒果糯米飯等甜點常被提到",
+     "有人說味道很接近泰國當地"
+    ],
+    "bad": [
+     "炒河粉評價兩極，有人嫌淡、有人嫌偏甜",
+     "涼拌沙拉偏鹹",
+     "離捷運站走路約 15 分鐘，外場人手少"
+    ],
+    "src": [
+     "https://www.google.com/maps/search/Zaaptaipei%20%E5%90%B3%E8%88%88%E8%A1%97345%E5%B7%B76%E8%99%9F?hl=zh-TW",
+     "https://janetfoodhunt.com/2025/09/13/%E5%8F%B0%E5%8C%97%E4%BF%A1%E7%BE%A9%EF%BD%9C%E7%B1%B3%E5%85%B6%E6%9E%97%E5%85%A5%E9%81%B8-%E6%B3%B0%E5%BC%8F%E6%96%99%E7%90%86%E6%8E%A8%E8%96%A6%EF%BC%81zaaptaipei/"
+    ]
+   },
+   "src": [
+    {
+     "t": "米其林指南：Zaap",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/zaap"
+    },
+    {
+     "t": "工商時報：Zaap 推 12 道泰式套餐（2026-08）",
+     "u": "https://www.ctee.com.tw/news/20260825700360-430901"
+    },
+    {
+     "t": "工商時報：Zaap 開幕報導（2020-08）",
+     "u": "https://www.ctee.com.tw/news/20200804700421-430901"
+    },
+    {
+     "t": "inline：Zaap 訂位頁",
+     "u": "https://inline.app/booking/-MBm97x7Lvy5u1x9yqnC:inline-live-1/-MBm9804OxKcMXq5_1aY"
+    },
+    {
+     "t": "Google 地圖：Zaaptaipei",
+     "u": "https://www.google.com/maps/search/Zaaptaipei%20%E5%90%B3%E8%88%88%E8%A1%97345%E5%B7%B76%E8%99%9F?hl=zh-TW"
+    },
+    {
+     "t": "Janet：Zaap 食記（2025-09）",
+     "u": "https://janetfoodhunt.com/2025/09/13/%E5%8F%B0%E5%8C%97%E4%BF%A1%E7%BE%A9%EF%BD%9C%E7%B1%B3%E5%85%B6%E6%9E%97%E5%85%A5%E9%81%B8-%E6%B3%B0%E5%BC%8F%E6%96%99%E7%90%86%E6%8E%A8%E8%96%A6%EF%BC%81zaaptaipei/"
+    }
+   ]
+  },
+  {
+   "status": "open",
+   "reason": "",
+   "en": "Rong Rong Yuan",
+   "web": "",
+   "ig": "",
+   "fb": "https://www.facebook.com/rongrongyuan0227038822",
+   "awards": [],
+   "hours_note": "",
+   "seats": "",
+   "room": "有",
+   "roomn": "低消請電話詢問",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "代客泊車 200 元",
+   "chef": "",
+   "unsure": [
+    "有食記寫晚上營業到 21:30，這裡採米其林頁的 21:00",
+    "多人分菜時，有食記算出每人約 760 元（含服務費），點大菜才會超過 1,000 元"
+   ],
+   "id": "rong-rong-yuan",
+   "mid": "569922",
+   "name": "榮榮園",
+   "dist": "大安區",
+   "addr": "大安區信義路四段25號2樓",
+   "tel": "02-2703-8822",
+   "type": "其他中菜",
+   "cuisine": "江浙菜",
+   "form": [
+    "可單點"
+   ],
+   "one": "1965年開業的江浙老館，㸆排骨夾光餅在桌邊幫你夾好再上",
+   "price": {
+    "lunch": [
+     800,
+     1400
+    ],
+    "dinner": [
+     800,
+     1400
+    ],
+    "note": "單點，人均估計；桌菜約 12,000 到 24,000 元一桌，2026 年春節 12 人桌菜 16,800，換算每人 1,400",
+    "svc": 10,
+    "asof": "2026",
+    "src": "https://www.google.com/maps/search/%E6%A6%AE%E6%A6%AE%E5%9C%92%20%E4%BF%A1%E7%BE%A9%E8%B7%AF%E5%9B%9B%E6%AE%B525%E8%99%9F?hl=zh-TW"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:00",
+     "17:30-21:00"
+    ],
+    "二": [
+     "11:30-14:00",
+     "17:30-21:00"
+    ],
+    "三": [
+     "11:30-14:00",
+     "17:30-21:00"
+    ],
+    "四": [
+     "11:30-14:00",
+     "17:30-21:00"
+    ],
+    "五": [
+     "11:30-14:00",
+     "17:30-21:00"
+    ],
+    "六": [
+     "11:30-14:00",
+     "17:00-21:00"
+    ],
+    "日": [
+     "11:30-14:00",
+     "17:00-21:00"
+    ]
+   },
+   "book": {
+    "how": [
+     "電話"
+    ],
+    "url": "",
+    "note": "晚上常客滿，先打電話；食記說週五到週日晚上分兩輪，訂位時問清楚時段"
+   },
+   "story": "1965 年創立，主打寧波、江浙一帶的菜，現在由跟著創辦人約三十年的大徒弟掌廚。過去多年拿到米其林必比登推介，現在列在入選名單。店裡還是圓桌、卡拉OK的老派宴客樣子，服務多是資深阿姨。",
+   "food": "吃的是傳統江浙館子菜：濃醬紅燒、清炒河鮮和慢燉湯。㸆排骨夾光餅由服務人員在桌邊處理，醃篤鮮可以加湯，吃不完也能打包。多則食記提到開場的清蒸臭豆腐和最後的炸元宵是店家招待。",
+   "dishes": [
+    "㸆排骨夾光餅",
+    "寧式鱔糊",
+    "清炒蝦仁",
+    "砂鍋醃篤鮮",
+    "清蒸臭豆腐",
+    "炸元宵"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.1,
+     "n": 3634,
+     "asof": "2026-12"
+    },
+    "good": [
+     "㸆排骨夾光餅幾乎每篇食記都推",
+     "油爆蝦、醃篤鮮受好評",
+     "開場臭豆腐和最後的炸元宵是招待"
+    ],
+    "bad": [
+     "有人覺得名氣大於內容",
+     "鱔糊的刺偏多",
+     "有食記嫌大黃魚有土味、煎麵偏乾"
+    ],
+    "src": [
+     "https://shotfunlady.com/rong-rong-yuan/",
+     "https://juhsin1011.pixnet.net/blog/posts/866221259475740223",
+     "https://shin.tw/taipei-rongrongyuan/",
+     "https://www.google.com/maps/search/%E6%A6%AE%E6%A6%AE%E5%9C%92%20%E4%BF%A1%E7%BE%A9%E8%B7%AF%E5%9B%9B%E6%AE%B525%E8%99%9F?hl=zh-TW"
+    ]
+   },
+   "src": [
+    {
+     "t": "米其林指南：榮榮園",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/rong-rong-yuan"
+    },
+    {
+     "t": "部落格 bunnyann：榮榮園食記（2025-08）",
+     "u": "https://bunnyann.tw/yop08/"
+    },
+    {
+     "t": "udn 部落格：榮榮園食記（2024-09）",
+     "u": "https://blog.udn.com/josh091029/180922220"
+    },
+    {
+     "t": "Google 地圖：榮榮園",
+     "u": "https://www.google.com/maps/search/%E6%A6%AE%E6%A6%AE%E5%9C%92%20%E4%BF%A1%E7%BE%A9%E8%B7%AF%E5%9B%9B%E6%AE%B525%E8%99%9F?hl=zh-TW"
+    },
+    {
+     "t": "shotfunlady：榮榮園菜單與食記（2025-09，2026 再訪）",
+     "u": "https://shotfunlady.com/rong-rong-yuan/"
+    },
+    {
+     "t": "pixnet：榮榮園 16,800 元桌菜食記（2026-02）",
+     "u": "https://juhsin1011.pixnet.net/blog/posts/866221259475740223"
+    }
+   ]
+  },
+  {
+   "status": "open",
+   "reason": "",
+   "en": "Hijo",
+   "web": "https://www.hijo.com.tw",
+   "ig": "",
+   "fb": "",
+   "awards": [],
+   "hours_note": "官網沒有列公休日，過年過節前先打電話確認",
+   "seats": "",
+   "room": "有",
+   "roomn": "全店以包廂為主，依人數安排",
+   "kids": "",
+   "dress": "",
+   "cork": "食記說可以自己帶酒，費用先問",
+   "park": "",
+   "chef": "",
+   "unsure": [
+    "10% 服務費出自 2016 年的食記，現在是否相同請先問",
+    "有彙整網站寫晚上到 22:00，這裡採官網的 22:30"
+   ],
+   "id": "hijo",
+   "mid": "1244580",
+   "name": "海九澎湖海鮮餐廳",
+   "dist": "中山區",
+   "addr": "中山區長安東路二段170號",
+   "tel": "02-2751-7272",
+   "type": "海鮮",
+   "cuisine": "澎湖活海鮮",
+   "form": [
+    "可單點"
+   ],
+   "one": "全包廂的澎湖海鮮店，水族箱現挑現秤，也能報預算請店家配菜",
+   "price": {
+    "lunch": [
+     1500,
+     2500
+    ],
+    "dinner": [
+     1500,
+     2500
+    ],
+    "note": "單點，人均估計；食記說可用每人 1,500 起的預算請店家配菜。活海鮮多為時價，先問清楚",
+    "svc": 10,
+    "asof": "2026",
+    "src": "https://www.google.com/maps/search/%E6%B5%B7%E4%B9%9D%E6%B4%BB%E9%AD%9A%E6%B5%B7%E9%AE%AE%E9%A4%90%E5%BB%B3%20%E9%95%B7%E5%AE%89%E6%9D%B1%E8%B7%AF%E4%BA%8C%E6%AE%B5170%E8%99%9F?hl=zh-TW"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:00",
+     "17:30-22:30"
+    ],
+    "二": [
+     "11:30-14:00",
+     "17:30-22:30"
+    ],
+    "三": [
+     "11:30-14:00",
+     "17:30-22:30"
+    ],
+    "四": [
+     "11:30-14:00",
+     "17:30-22:30"
+    ],
+    "五": [
+     "11:30-14:00",
+     "17:30-22:30"
+    ],
+    "六": [
+     "11:30-14:00",
+     "17:30-22:30"
+    ],
+    "日": [
+     "11:30-14:00",
+     "17:30-22:30"
+    ]
+   },
+   "book": {
+    "how": [
+     "電話"
+    ],
+    "url": "",
+    "note": "官網只有電話訂位；訂位時可以先說人數和預算"
+   },
+   "story": "主打澎湖來的海鮮，活魚蝦蟹養在店內水族箱，官網說養殖系統不使用抗生素。用餐空間幾乎都是包廂，多用來家庭聚會和商務宴客。2026 年第一次列入米其林指南的入選名單。",
+   "food": "先到水族箱選魚蝦蟹，秤重後再決定做法，刺身、鹽烤、清蒸、酥炸、煮湯都可以。一條活比目魚能分成幾種吃法。不熟海鮮的人可以直接報每人預算，由店家安排整桌菜。",
+   "dishes": [
+    "綜合刺身",
+    "鹽烤澎湖大明蝦",
+    "活比目魚多吃",
+    "酥炸丁香魚",
+    "金沙中卷",
+    "烏魚子炒飯"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.4,
+     "n": 2699,
+     "asof": "2026-12"
+    },
+    "good": [
+     "海鮮新鮮是最多人講的優點",
+     "獨立包廂，聚餐不受干擾",
+     "服務勤快"
+    ],
+    "bad": [
+     "價格高，不會點容易超出預算",
+     "包廂裝潢老舊",
+     "有人覺得料理手法普通、偏油"
+    ],
+    "src": [
+     "https://www.google.com/maps/search/%E6%B5%B7%E4%B9%9D%E6%B4%BB%E9%AD%9A%E6%B5%B7%E9%AE%AE%E9%A4%90%E5%BB%B3%20%E9%95%B7%E5%AE%89%E6%9D%B1%E8%B7%AF%E4%BA%8C%E6%AE%B5170%E8%99%9F?hl=zh-TW",
+     "https://kenalice.tw/blog/post/hijo-seafood",
+     "https://shohoku082371.pixnet.net/blog/posts/13201960601"
+    ]
+   },
+   "src": [
+    {
+     "t": "海九官網",
+     "u": "https://www.hijo.com.tw"
+    },
+    {
+     "t": "米其林指南：海九",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/hijo"
+    },
+    {
+     "t": "NOWnews：2026 米其林新入選名單",
+     "u": "https://www.nownews.com/news/6807968"
+    },
+    {
+     "t": "kenalice：海九食記",
+     "u": "https://kenalice.tw/blog/post/hijo-seafood"
+    },
+    {
+     "t": "Google 地圖：海九",
+     "u": "https://www.google.com/maps/search/%E6%B5%B7%E4%B9%9D%E6%B4%BB%E9%AD%9A%E6%B5%B7%E9%AE%AE%E9%A4%90%E5%BB%B3%20%E9%95%B7%E5%AE%89%E6%9D%B1%E8%B7%AF%E4%BA%8C%E6%AE%B5170%E8%99%9F?hl=zh-TW"
+    }
+   ]
+  },
+  {
+   "status": "open",
+   "reason": "",
+   "en": "Really Good Seafood",
+   "web": "https://www.reallygoodseafood.com",
+   "ig": "https://www.instagram.com/reallygoodseafood/",
+   "fb": "https://www.facebook.com/rygdsd/",
+   "awards": [
+    "La Liste 世界 1000 大餐廳（年份未標）"
+   ],
+   "hours_note": "最後點餐：午餐 14:00、晚餐 21:00",
+   "seats": "",
+   "room": "有",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "有代客泊車",
+   "chef": "行政主廚李凌明、主廚陳長正",
+   "unsure": [],
+   "id": "really-good-seafood",
+   "mid": "550787",
+   "name": "真的好海鮮餐廳",
+   "dist": "大安區",
+   "addr": "大安區復興南路一段222號1樓",
+   "tel": "02-2771-3000",
+   "type": "海鮮",
+   "cuisine": "港式海鮮",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "香港來台三十年的海鮮餐廳，一個人也能點套餐吃鮑魚和龍蝦",
+   "price": {
+    "lunch": [
+     1500,
+     3800
+    ],
+    "dinner": [
+     2800,
+     8880
+    ],
+    "note": "午餐為商業午餐 1,500／2,800／3,800（2026-12）；個人套餐 2,800 到 8,880（2026-06）。也能單點，活海鮮另計",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://www.reallygoodseafood.com/pages/sets-personal"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "二": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "三": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "四": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "五": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "六": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "日": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ]
+   },
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-LYeU29DDhk99QWStGyd%3Ainline-live-2a466/-LYeU2DJmkpyRjQDVcVG?step=0",
+    "note": "要包廂或人數多，建議直接打電話"
+   },
+   "story": "1995 年由香港來台開店，最早在新生南路、大安森林公園對面的花園別墅，2007 年搬到復興南路現址。中間曾在上海開過分店，後來收掉。行政主廚李凌明是香港人，在台灣做菜三十多年。",
+   "food": "以港式手法做活海鮮，清蒸、白灼、煲湯都有，也賣燕窩、排翅這類傳統高價菜。過橋活鮑魚是把鮑魚片放進滾燙雞湯裡燙熟。另外備有素食和穆斯林套餐，請人吃飯比較好安排。",
+   "dishes": [
+    "過橋活鮑魚",
+    "鮮露蒸龍蝦",
+    "蜜椒炒菲力",
+    "頂湯煲排翅",
+    "櫻花蝦米糕",
+    "杏汁天官燕"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.4,
+     "n": 1761,
+     "asof": "2026-12"
+    },
+    "good": [
+     "過橋鮑魚片和雞湯最常被稱讚",
+     "海鮮新鮮",
+     "服務細，適合宴客",
+     "店內有藝術品，環境安靜"
+    ],
+    "bad": [
+     "價格偏高",
+     "有人覺得套餐缺少記憶點",
+     "有人嫌茶水偏淡"
+    ],
+    "src": [
+     "https://www.google.com/maps/search/%E7%9C%9F%E7%9A%84%E5%A5%BD%E6%B5%B7%E9%AE%AE%E9%A4%90%E5%BB%B3%20%E5%BE%A9%E8%88%88%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5222%E8%99%9F?hl=zh-TW",
+     "https://maverick007.pixnet.net/blog/post/44817052"
+    ]
+   },
+   "src": [
+    {
+     "t": "真的好官網：個人套餐",
+     "u": "https://www.reallygoodseafood.com/pages/sets-personal"
+    },
+    {
+     "t": "真的好官網：商業午餐",
+     "u": "https://www.reallygoodseafood.com/pages/business-lunch-1"
+    },
+    {
+     "t": "米其林指南：真的好海鮮",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/really-good-seafood"
+    },
+    {
+     "t": "Google 地圖：真的好海鮮餐廳",
+     "u": "https://www.google.com/maps/search/%E7%9C%9F%E7%9A%84%E5%A5%BD%E6%B5%B7%E9%AE%AE%E9%A4%90%E5%BB%B3%20%E5%BE%A9%E8%88%88%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5222%E8%99%9F?hl=zh-TW"
+    }
+   ]
+  },
+  {
+   "status": "open",
+   "reason": "",
+   "en": "Tajimaya Shabu Shabu",
+   "web": "",
+   "ig": "https://www.instagram.com/tajimaya_shabu_shabu/",
+   "fb": "",
+   "awards": [],
+   "hours_note": "最後點餐：午餐 15:00、晚餐 21:00",
+   "seats": "",
+   "room": "有",
+   "roomn": "有獨立包廂與圓桌座位",
+   "kids": "",
+   "dress": "",
+   "cork": "每瓶 1,000 元（二館公告）",
+   "park": "文華精品地下停車場，用餐可折抵",
+   "chef": "",
+   "unsure": [
+    "價格是 2025 年的報導與食記，2026 年的菜單沒有查到",
+    "OpenTable 寫午餐只到 14:30，米其林頁和同棟二館都寫到 16:00，下午才去請先打電話",
+    "評價有一部分來自 3 樓二館的食記，菜單相近但座位不同"
+   ],
+   "id": "tajimaya-shabu-shabu",
+   "mid": "551801",
+   "name": "但馬家涮涮鍋（本館）",
+   "dist": "松山區",
+   "addr": "松山區敦化北路166號5樓（文華精品）",
+   "tel": "02-2712-1606",
+   "type": "火鍋",
+   "cuisine": "日式涮涮鍋",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "用東京老店手工銅鍋的涮涮鍋，和牛與活海鮮並重，最後煮成雜炊粥",
+   "price": {
+    "lunch": [
+     1290,
+     1290
+    ],
+    "dinner": [
+     2780,
+     4780
+    ],
+    "note": "2025 年價格：平日午間雙人餐 2,580；晚餐套餐 2,780、A5 和牛 4,780 出自 2025 年初食記；山海雙人餐 6,280 起",
+    "svc": 10,
+    "asof": "2025",
+    "src": "https://www.mirrormedia.mg/story/20251018food001"
+   },
+   "hours": {
+    "一": [
+     "11:30-16:00",
+     "17:30-22:00"
+    ],
+    "二": [
+     "11:30-16:00",
+     "17:30-22:00"
+    ],
+    "三": [
+     "11:30-16:00",
+     "17:30-22:00"
+    ],
+    "四": [
+     "11:30-16:00",
+     "17:30-22:00"
+    ],
+    "五": [
+     "11:30-16:00",
+     "17:30-22:00"
+    ],
+    "六": [
+     "11:30-16:00",
+     "17:30-22:00"
+    ],
+    "日": [
+     "11:30-16:00",
+     "17:30-22:00"
+    ]
+   },
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://www.opentable.com.tw/restaurant/profile/185534",
+    "note": "同棟 3 樓另有二館，訂位時看清楚樓層；包廂請打電話"
+   },
+   "story": "文華精品董事長林命群推動的涮涮鍋品牌，店名來自兵庫縣的但馬牛。他赴日找和牛供應商合作，報導稱斥資六千萬元，由日本設計師橋本夕紀夫以摺紙為概念設計。本館在 5 樓，二館在 3 樓。",
+   "food": "銅鍋出自東京 120 年的老店，湯底用豬骨、昆布、柴魚和蔬菜熬成，口味清淡，肉沾柚子醋或胡麻醬。肉有神戶和牛、澳洲和牛與伊比利豬，海鮮有活體蟹、鮑魚。最後可用鍋裡的湯煮雜炊粥。",
+   "dishes": [
+    "神戶和牛",
+    "日本 A5 黑毛和牛",
+    "活體沙公或秋蟹",
+    "安格斯牛小排壽司",
+    "雜炊粥"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.5,
+     "n": 888,
+     "asof": "2026-12"
+    },
+    "good": [
+     "肉和海鮮新鮮，湯頭清爽",
+     "專人幫忙下料、煮海鮮",
+     "座位有隔間，隱私不錯"
+    ],
+    "bad": [
+     "價格偏高，份量中等",
+     "隔間沒有全封，聽得到鄰桌",
+     "有客人反映午間套餐海鮮不夠新鮮"
+    ],
+    "src": [
+     "https://www.google.com/maps/search/%E4%BD%86%E9%A6%AC%E5%AE%B6%E6%B6%AE%E6%B6%AE%E9%8D%8B%20%E6%9C%AC%E9%A4%A8%20%E6%95%A6%E5%8C%96%E5%8C%97%E8%B7%AF166%E8%99%9F5%E6%A8%93?hl=zh-TW",
+     "https://natasha-traveler.tw/tajimaya-shabu-shabu/",
+     "https://anikofoodie.com/tajimaya-shabu/",
+     "https://ifoodie.tw/restaurant/5930d3c6699b6e6630a746a2-%E4%BD%86%E9%A6%AC%E5%AE%B6-%E6%B6%AE%E6%B6%AE%E9%8D%8B-(%E6%96%87%E8%8F%AF%E7%B2%BE%E5%93%81)"
+    ]
+   },
+   "src": [
+    {
+     "t": "米其林指南：但馬家涮涮鍋（本館）",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/tajimaya-shabu-shabu"
+    },
+    {
+     "t": "鏡週刊：但馬家（2025-10）",
+     "u": "https://www.mirrormedia.mg/story/20251018food001"
+    },
+    {
+     "t": "窩客島：但馬家午間套餐（2025-09）",
+     "u": "https://www.walkerland.com.tw/subject/view/416594"
+    },
+    {
+     "t": "愛食記：但馬家評論與價格",
+     "u": "https://ifoodie.tw/restaurant/5930d3c6699b6e6630a746a2-%E4%BD%86%E9%A6%AC%E5%AE%B6-%E6%B6%AE%E6%B6%AE%E9%8D%8B-(%E6%96%87%E8%8F%AF%E7%B2%BE%E5%93%81)"
+    },
+    {
+     "t": "OpenTable：但馬家本館",
+     "u": "https://www.opentable.com.tw/restaurant/profile/185534"
+    }
+   ]
+  },
+  {
+   "status": "open",
+   "reason": "",
+   "en": "",
+   "web": "",
+   "ig": "",
+   "fb": "",
+   "awards": [],
+   "hours_note": "只有週六開中午",
+   "seats": "有吧台座位",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "有代客泊車",
+   "chef": "",
+   "unsure": [
+    "套餐價是 2025 年 10 月報導的價格，安和本店 2026 年是否調整沒有查到",
+    "10% 服務費出自 2022 年食記；週六中午是否同價沒有查到"
+   ],
+   "id": "bahe-yakiniku",
+   "mid": "1193765",
+   "name": "八和和牛燒肉專門店（安和本店）",
+   "dist": "大安區",
+   "addr": "大安區安和路一段102巷4號",
+   "tel": "02-2325-0531",
+   "type": "燒肉",
+   "cuisine": "近江牛燒肉",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "整頭買進滋賀近江牛，分成三十多個部位，全程由專人在桌邊代烤",
+   "price": {
+    "lunch": null,
+    "dinner": [
+     3340,
+     4500
+    ],
+    "note": "經典雙人套餐 6,680（每人 3,340，2025-10 報導）；加點後人均約 4,000 到 4,500。節慶有限定套餐，2026 中秋雙人 9,060",
+    "svc": 10,
+    "asof": "2025-10",
+    "src": "http://travel.udn.com/travel/story/7270/9097268"
+   },
+   "hours": {
+    "一": [
+     "17:00-24:00"
+    ],
+    "二": [
+     "17:00-24:00"
+    ],
+    "三": [
+     "17:00-24:00"
+    ],
+    "四": [
+     "17:00-24:00"
+    ],
+    "五": [
+     "17:00-24:00"
+    ],
+    "六": [
+     "11:30-15:00",
+     "17:00-24:00"
+    ],
+    "日": [
+     "17:00-24:00"
+    ]
+   },
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-Li6tRo4hA7Ne9d_qNro:inline-live-1?language=zh-tw",
+    "note": "食記提到提早一個月訂位；限量牛舌與指定部位可先打電話預訂"
+   },
+   "story": "2019 年由做燒肉約二十年的陳彥豪創立，安和是第一家店。店名的「八」指八大類料理，「和」指和牛。2023 年開敦北店，2025 年 10 月開台中店，安和本店多年列入米其林指南。",
+   "food": "用滋賀縣近江牛，油花融點低，吃起來不那麼膩。除了各部位燒烤，還有生牛肉手捲、現沖牛肉湯、牛骨髓飯等料理穿插。套餐只有一種，為雙人份，其他時候以單點為主，牛舌是限量。",
+   "dishes": [
+    "八和生牛肉手捲",
+    "八和金鑽燒",
+    "蔥鹽牛舌",
+    "涮和牛牛肉湯",
+    "牛骨髓飯",
+    "蟹茸燒"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.8,
+     "n": 1637,
+     "asof": "2026-12"
+    },
+    "good": [
+     "代烤熟度掌握得好，不用自己動手",
+     "生牛肉手捲與金鑽燒最常被推薦",
+     "壽星有招待巴斯克蛋糕"
+    ],
+    "bad": [
+     "價格高，加點後很容易超過 4,000",
+     "套餐只有一種，選擇少",
+     "用餐節奏慢，座位區偏吵"
+    ],
+    "src": [
+     "https://www.google.com/maps/search/%E5%85%AB%E5%92%8C%E5%92%8C%E7%89%9B%E7%87%92%E8%82%89%E5%B0%88%E9%96%80%E5%BA%97%20%E5%AE%89%E5%92%8C%E6%9C%AC%E5%BA%97%20%E5%AE%89%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B5102%E5%B7%B74%E8%99%9F?hl=zh-TW",
+     "https://yasumi0531.com/gourmet-recommendation-baho-anhe/",
+     "https://www.walkerland.com.tw/article/view/326777"
+    ]
+   },
+   "src": [
+    {
+     "t": "米其林指南：八和（大安）",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/baho"
+    },
+    {
+     "t": "udn：八和台中店開幕與套餐（2025-10）",
+     "u": "http://travel.udn.com/travel/story/7270/9097268"
+    },
+    {
+     "t": "NOWnews：八和報導",
+     "u": "https://www.nownews.com/news/6745840"
+    },
+    {
+     "t": "鏡週刊：八和敦北店（2023-05）",
+     "u": "https://www.mirrormedia.mg/story/20230509food002"
+    },
+    {
+     "t": "Google 地圖：八和安和本店",
+     "u": "https://www.google.com/maps/search/%E5%85%AB%E5%92%8C%E5%92%8C%E7%89%9B%E7%87%92%E8%82%89%E5%B0%88%E9%96%80%E5%BA%97%20%E5%AE%89%E5%92%8C%E6%9C%AC%E5%BA%97%20%E5%AE%89%E5%92%8C%E8%B7%AF%E4%B8%80%E6%AE%B5102%E5%B7%B74%E8%99%9F?hl=zh-TW"
+    },
+    {
+     "t": "NOWnews：八和中秋限定套餐（2026）",
+     "u": "https://www.nownews.com/news/6869931"
+    }
+   ]
+  },
+  {
+   "status": "open",
+   "reason": "",
+   "en": "Vanne Yakiniku",
+   "web": "https://www.minamiaoyama-fan-yakiniku.com.tw",
+   "ig": "",
+   "fb": "",
+   "awards": [],
+   "hours_note": "最晚入座 21:00，最後點餐 21:30",
+   "seats": "吧台與 4 到 6 人桌；2 到 3 位多安排在吧台",
+   "room": "有",
+   "roomn": "有低消，僅接受電話預約",
+   "kids": "",
+   "dress": "商務休閒",
+   "cork": "每瓶 600 元，店內開一瓶可抵一瓶",
+   "park": "沒有專屬停車場",
+   "chef": "",
+   "unsure": [
+    "價格依 2025 到 2026 年的食記與顧客評論整理，沒有對照店家菜單",
+    "開幕年份沒有查到可靠說法"
+   ],
+   "id": "fan-yakiniku",
+   "mid": "1188091",
+   "name": "梵燒肉",
+   "dist": "大安區",
+   "addr": "大安區敦化南路一段235號2樓",
+   "tel": "02-2771-0597",
+   "type": "燒肉",
+   "cuisine": "和牛燒肉",
+   "form": [
+    "套餐",
+    "可單點",
+    "板前"
+   ],
+   "one": "東京燒肉名店 Yoroniku 的海外店，套餐一道道由專人烤好上桌",
+   "price": {
+    "lunch": null,
+    "dinner": [
+     3500,
+     4500
+    ],
+    "note": "依顧客評論：個人套餐 4,500，雙人套餐 7,000 與 8,500（每人 3,500／4,250）；也可單點",
+    "svc": 10,
+    "asof": "2026-09",
+    "src": "https://www.google.com/maps/search/%E6%A2%B5%E7%87%92%E8%82%89%20%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5235%E8%99%9F?hl=zh-TW"
+   },
+   "hours": {
+    "一": [
+     "17:00-23:00"
+    ],
+    "二": [
+     "17:00-23:00"
+    ],
+    "三": [
+     "17:00-23:00"
+    ],
+    "四": [
+     "17:00-23:00"
+    ],
+    "五": [
+     "17:00-23:00"
+    ],
+    "六": [
+     "17:00-23:00"
+    ],
+    "日": [
+     "17:00-23:00"
+    ]
+   },
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://www.opentable.com.tw/restaurant/profile/180704",
+    "note": "每月 1 日開放次月；訂金每人 1,000，5 天前取消全退，3 天內退一半，前一天起不退；7 人以上或包廂打電話"
+   },
+   "story": "承襲東京南青山燒肉店 Yoroniku，主廚群赴日研修後回台開店，裝潢也找南青山本店的設計師笠康彰操刀。店在敦化南路一棟豪宅的二樓，2026 年 8 月曾和首爾韓牛店 TTEURAK 客座合作。",
+   "food": "以和牛套餐為主，肉由服務人員全程代烤，中間穿插沙拉、天婦羅和湯來解膩。薄切的絲綢肉和厚切的紅磚菲力是招牌。飯和甜點也算在套餐裡，甜點有焙茶刨冰、布丁等。",
+   "dishes": [
+    "絲綢肉",
+    "紅磚菲力",
+    "金磚燒",
+    "月見和牛",
+    "牛排三明治（先問）",
+    "焙茶刨冰"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.4,
+     "n": 1414,
+     "asof": "2026-12"
+    },
+    "good": [
+     "肉質和代烤熟度穩定",
+     "套餐有蔬菜和湯穿插，不容易膩",
+     "慶生安排貼心，三天前告知有提拉米蘇"
+    ],
+    "bad": [
+     "有回訪客覺得驚喜感變少",
+     "客滿時等下一道菜的時間長",
+     "空間不大、鄰桌聲音明顯，停車不便"
+    ],
+    "src": [
+     "https://www.opentable.com.tw/restaurant/profile/180704",
+     "https://www.google.com/maps/search/%E6%A2%B5%E7%87%92%E8%82%89%20%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5235%E8%99%9F?hl=zh-TW",
+     "https://wendychangblog.com/fan-yakiniku/",
+     "https://cndjourney.pixnet.net/blog/posts/15340052273"
+    ]
+   },
+   "src": [
+    {
+     "t": "OpenTable：梵燒肉訂位與用餐須知",
+     "u": "https://www.opentable.com.tw/restaurant/profile/180704"
+    },
+    {
+     "t": "米其林指南：梵燒肉",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/vanne-yakiniku"
+    },
+    {
+     "t": "工商時報：梵燒肉報導（2023-08）",
+     "u": "https://www.ctee.com.tw/news/20230816700952-431003"
+    },
+    {
+     "t": "Wendy Chang：梵燒肉食記（2025-08）",
+     "u": "https://wendychangblog.com/fan-yakiniku/"
+    },
+    {
+     "t": "Google 地圖：梵燒肉",
+     "u": "https://www.google.com/maps/search/%E6%A2%B5%E7%87%92%E8%82%89%20%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5235%E8%99%9F?hl=zh-TW"
+    }
+   ]
+  },
+  {
+   "status": "open",
+   "reason": "",
+   "en": "A Cut Steakhouse",
+   "web": "https://www.ambassador-hotels.com/tc/taipei/dining/a-cut-steakhouse",
+   "ig": "",
+   "fb": "",
+   "awards": [
+    "Wine Spectator Best of Award of Excellence 2009–2015",
+    "Star Wine List 2024 紅星"
+   ],
+   "hours_note": "最後點餐：午餐 13:30、晚餐 20:30",
+   "seats": "",
+   "room": "有",
+   "roomn": "週一到週四有包廂套餐",
+   "kids": "限 12 歲以上",
+   "dress": "男士需有袖上衣、長褲，避免拖鞋涼鞋",
+   "cork": "葡萄酒 2,000 元、烈酒 3,000 元",
+   "park": "有代客泊車，停車最多折抵 3 小時",
+   "chef": "行政總主廚凌維廉",
+   "unsure": [],
+   "id": "a-cut",
+   "mid": "550698",
+   "name": "A CUT 牛排館",
+   "dist": "中山區",
+   "addr": "中山區遼寧街177號2樓（富邦遼寧大樓）",
+   "tel": "02-2571-0389",
+   "type": "牛排",
+   "cuisine": "熟成牛排",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "國賓飯店的一星牛排館，美澳日牛都有，乾式熟成分30天和50天",
+   "price": {
+    "lunch": [
+     2600,
+     6900
+    ],
+    "dinner": [
+     3950,
+     9480
+    ],
+    "note": "以主菜計價的套餐。平日午餐 2,600 起；晚餐與假日單人 4,800 起，雙人 7,900 起，雙人精選套餐 13,000。水資每人 90",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://www.ambassador-hotels.com/tc/taipei/dining/a-cut-steakhouse"
+   },
+   "hours": {
+    "一": [
+     "11:30-15:00",
+     "17:30-22:00"
+    ],
+    "二": [
+     "11:30-15:00",
+     "17:30-22:00"
+    ],
+    "三": [
+     "11:30-15:00",
+     "17:30-22:00"
+    ],
+    "四": [
+     "11:30-15:00",
+     "17:30-22:00"
+    ],
+    "五": [
+     "11:30-15:00",
+     "17:30-22:00"
+    ],
+    "六": [
+     "11:30-15:00",
+     "17:30-22:00"
+    ],
+    "日": [
+     "11:30-15:00",
+     "17:30-22:00"
+    ]
+   },
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://www.tablecheck.com/zh-TW/the-ambassador-hotel-a-cut-steakhouse/reserve/landing",
+    "note": "訂金每人 1,000，最晚 2 天前取消；電話也可打 02-2100-2100 轉 2268"
+   },
+   "story": "台北國賓大飯店的牛排館，2007 年開業，2020 年由米其林餐盤升為一星，隔年再拿一次。2022 年因飯店原址重建，搬到遼寧街的辦公大樓，那年沒有參評；2023 年拿回一星，到 2026 年都維持著。",
+   "food": "牛肉來自美國、澳洲和日本，乾式熟成有 30 天的美國帶骨肋眼，和 50 天的草飼老乳牛帶骨紐約客，也有吃巧克力飼料的澳洲和牛。牛排附四種鹽。每人至少點一份主餐，前菜、湯和甜點跟著套餐走。",
+   "dishes": [
+    "乾式熟成帶骨肋眼",
+    "Mayura 巧克力和牛",
+    "Coppertree 老乳牛",
+    "龍蝦濃湯",
+    "香草舒芙蕾"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.3,
+     "n": 3536,
+     "asof": "2026-12"
+    },
+    "good": [
+     "熟成牛排風味濃、熟度準",
+     "可頌與核桃麵包好吃又能續",
+     "龍蝦濃湯、甜點也常被提到"
+    ],
+    "bad": [
+     "價格高，有人覺得服務沒跟上",
+     "前菜沒有特別之處",
+     "龍蝦為冷凍品，有人失望"
+    ],
+    "src": [
+     "https://www.google.com/maps/search/A%20CUT%20%E7%89%9B%E6%8E%92%E9%A4%A8%20%E9%81%BC%E5%AF%A7%E8%A1%97177%E8%99%9F?hl=zh-TW",
+     "https://mayawang.site/14879",
+     "https://kuni.pixnet.net/blog/posts/9576439748"
+    ]
+   },
+   "src": [
+    {
+     "t": "國賓飯店官網：A CUT 牛排館與菜單",
+     "u": "https://www.ambassador-hotels.com/tc/taipei/dining/a-cut-steakhouse"
+    },
+    {
+     "t": "TableCheck：A CUT 訂位頁",
+     "u": "https://www.tablecheck.com/zh-TW/the-ambassador-hotel-a-cut-steakhouse/reserve/landing"
+    },
+    {
+     "t": "米其林指南：A Cut",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/a-cut"
+    },
+    {
+     "t": "Maya：A CUT 食記（2026-02 用餐）",
+     "u": "https://mayawang.site/14879"
+    },
+    {
+     "t": "Google 地圖：A CUT 牛排館",
+     "u": "https://www.google.com/maps/search/A%20CUT%20%E7%89%9B%E6%8E%92%E9%A4%A8%20%E9%81%BC%E5%AF%A7%E8%A1%97177%E8%99%9F?hl=zh-TW"
+    }
+   ]
+  },
+  {
+   "status": "open",
+   "reason": "",
+   "en": "N°168 Prime Steakhouse",
+   "web": "https://grandvictoria.com.tw/dining/n168-prime-%E7%89%9B%E6%8E%92%E9%A4%A8%E5%A4%A7%E7%9B%B4%E6%9C%AC%E9%A4%A8/",
+   "ig": "",
+   "fb": "",
+   "awards": [],
+   "hours_note": "最後點餐：午餐 14:00、晚餐 21:00",
+   "seats": "約 150 席",
+   "room": "有",
+   "roomn": "6 間（含戶外玻璃屋），最小間 6 到 8 人，低消 25,000 起",
+   "kids": "",
+   "dress": "男士勿穿背心、短褲、拖鞋",
+   "cork": "葡萄酒 800 元、烈酒 1,000 元",
+   "park": "飯店地下停車場，用餐可折抵，最多 4 小時",
+   "chef": "",
+   "unsure": [],
+   "id": "n168-prime",
+   "mid": "550778",
+   "name": "N°168 PRIME 牛排館（大直本館）",
+   "dist": "中山區",
+   "addr": "中山區敬業四路168號4樓（維多麗亞酒店）",
+   "tel": "02-6602-5678",
+   "type": "牛排",
+   "cuisine": "爐烤牛排",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "維多麗亞酒店4樓的牛排館，用橡木烤爐，還有戶外花園玻璃屋包廂",
+   "price": {
+    "lunch": [
+     2300,
+     5900
+    ],
+    "dinner": [
+     2600,
+     6200
+    ],
+    "note": "以主菜計價的套餐；晚餐雙人牛排 5,300 到 8,600。換雙前菜加 350，水資每人 90，素食套餐 1,800",
+    "svc": 10,
+    "asof": "2026-09",
+    "src": "https://grandvictoria.com.tw/dining/n168-prime-%E7%89%9B%E6%8E%92%E9%A4%A8%E5%A4%A7%E7%9B%B4%E6%9C%AC%E9%A4%A8/"
+   },
+   "hours": {
+    "一": [
+     "12:00-15:00",
+     "17:30-22:00"
+    ],
+    "二": [
+     "12:00-15:00",
+     "17:30-22:00"
+    ],
+    "三": [
+     "12:00-15:00",
+     "17:30-22:00"
+    ],
+    "四": [
+     "12:00-15:00",
+     "17:30-22:00"
+    ],
+    "五": [
+     "12:00-15:00",
+     "17:30-22:00"
+    ],
+    "六": [
+     "11:30-15:00",
+     "17:30-22:00"
+    ],
+    "日": [
+     "11:30-15:00",
+     "17:30-22:00"
+    ]
+   },
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-Ll064OePG1xhEvb5tu0:inline-live-1/-LzBjErVlKCdG-hzK4Be",
+    "note": "官網連到 inline，OpenTable 也能訂；當日與特殊節日要打電話，節日訂金每人 1,000"
+   },
+   "story": "2009 年開幕，店名就是門牌號碼 168。2019 年在市區另外開了分店，大直是本館。從 2018 年台北有米其林指南起，每年都在推薦名單上，2026 年也是入選。從捷運劍南路站 3 號出口走過來約 5 分鐘。",
+   "food": "牛排用橡木烤爐高溫爐烤，附海藻奶油、三種鹽和三種芥末。有美國熟成紐約客、老饕、肋眼，也有日本 A5 菲力；不吃牛可以選伊比利豬或鮮魚。前菜的帝王蟹餅和配菜的明太子筊白筍也很常點。",
+   "dishes": [
+    "美國老饕牛排",
+    "日本 A5 和牛菲力",
+    "乾式熟成肋眼（28天）",
+    "帝王蟹餅",
+    "爐烤明太子筊白筍",
+    "蘑菇卡布奇諾湯"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.5,
+     "n": 2599,
+     "asof": "2026-12"
+    },
+    "good": [
+     "蟹餅、干貝等前菜水準好",
+     "A5 菲力與明太子筊白筍常被推薦",
+     "落地窗外有綠意，氣氛好"
+    ],
+    "bad": [
+     "有人覺得主餐中上、少了驚喜",
+     "加點的龍蝦容易涼掉",
+     "薯條普通"
+    ],
+    "src": [
+     "https://www.google.com/maps/search/N%C2%B0168%20PRIME%E7%89%9B%E6%8E%92%E9%A4%A8%20%E6%95%AC%E6%A5%AD%E5%9B%9B%E8%B7%AF168%E8%99%9F?hl=zh-TW",
+     "https://www.opentable.com.tw/restaurant/profile/186344"
+    ]
+   },
+   "src": [
+    {
+     "t": "維多麗亞酒店官網：N°168 PRIME 大直本館",
+     "u": "https://grandvictoria.com.tw/dining/n168-prime-%E7%89%9B%E6%8E%92%E9%A4%A8%E5%A4%A7%E7%9B%B4%E6%9C%AC%E9%A4%A8/"
+    },
+    {
+     "t": "OpenTable：訂位須知與評論",
+     "u": "https://www.opentable.com.tw/restaurant/profile/186344"
+    },
+    {
+     "t": "米其林指南：N°168 Prime 牛排館",
+     "u": "https://guide.michelin.com/us/en/taipei-region/taipei/restaurant/n%C2%B0168-prime-steakhouse-zhongshan"
+    },
+    {
+     "t": "Google 地圖：N°168 PRIME 牛排館",
+     "u": "https://www.google.com/maps/search/N%C2%B0168%20PRIME%E7%89%9B%E6%8E%92%E9%A4%A8%20%E6%95%AC%E6%A5%AD%E5%9B%9B%E8%B7%AF168%E8%99%9F?hl=zh-TW"
+    },
+    {
+     "t": "inline：N°168 大直本館訂位頁",
+     "u": "https://inline.app/booking/-Ll064OePG1xhEvb5tu0:inline-live-1/-LzBjErVlKCdG-hzK4Be"
+    }
+   ]
+  },
+  {
+   "status": "open",
+   "reason": "",
+   "en": "Danny's Steakhouse",
+   "web": "https://www.dannycompany.com.tw/home/dannys-steakhouse/",
+   "ig": "",
+   "fb": "https://www.facebook.com/DannysSteakhouse/",
+   "awards": [],
+   "hours_note": "",
+   "seats": "",
+   "room": "有",
+   "roomn": "2024 年食記寫適合 2 到 4 人，低消午餐 8,800、晚餐 13,200，現況請問店家",
+   "kids": "沒有兒童椅（2024 年食記）",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "鄧有癸",
+   "unsure": [
+    "大直本店現任行政主廚是誰沒有查到",
+    "包廂低消和兒童椅出自 2024 年食記，可能已經調整"
+   ],
+   "id": "dannys-steakhouse",
+   "mid": "550711",
+   "name": "教父牛排",
+   "dist": "中山區",
+   "addr": "中山區樂群三路58號",
+   "tel": "02-8501-1838",
+   "type": "牛排",
+   "cuisine": "熟成牛排",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "「牛排教父」鄧有癸開的牛排館，套餐價已含前菜、湯、甜點和飲料",
+   "price": {
+    "lunch": [
+     2200,
+     3980
+    ],
+    "dinner": [
+     2400,
+     3980
+    ],
+    "note": "以主菜計價，含前菜、湯、配菜、甜點、飲料；兩人份肋眼每人 3,180 到 3,450。水資每人 80，配酒三杯 990",
+    "svc": 10,
+    "asof": "2026-03",
+    "src": "https://www.dannycompany.com.tw/wp-content/uploads/2026/04/%E7%B6%B2%E9%A0%81-%E6%9C%80%E6%96%B0%E8%8F%9C%E5%96%AE2026-01.jpg"
+   },
+   "hours": {
+    "一": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "二": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "三": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "四": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "五": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "六": [
+     "11:30-15:30",
+     "17:30-22:00"
+    ],
+    "日": [
+     "11:30-15:30",
+     "17:30-22:00"
+    ]
+   },
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-Lhcc8hgL2_MsPhLnZau:inline-live-2a466/-Lhcc9ECucQR5xXgsvL7?language=zh-tw",
+    "note": "線上接受 1 到 6 人，7 人以上打電話；食記建議約一個月前訂。同品牌有分店，看清楚是大直本店"
+   },
+   "story": "創辦人鄧有癸人稱「牛排教父」，日本料理與鐵板燒出身，待過 A CUT 和 N°168 PRIME，2013 年在大直自己開店。2018 年起連續六年拿到米其林一星，2024 年起為入選。南港另有分店，台北 101 店 2026 年 12 月 24 日試營運。",
+   "food": "主菜有美國老饕、紐約客、澳洲和牛與羊排，乾式熟成肋眼是兩人份，用美國頂級牛肉。套餐從前菜、湯一路到甜點都含在價格裡，海鮮前菜有北海道干貝等選項，也有三杯的配酒組合。",
+   "dishes": [
+    "美國頂級老饕牛排",
+    "乾式熟成肋眼（兩人份）",
+    "澳洲羊排",
+    "嫩煎北海道干貝",
+    "牛肝菌卡布奇諾湯"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.2,
+     "n": 4784,
+     "asof": "2026-12"
+    },
+    "good": [
+     "牛排熟度準確穩定",
+     "羊排和甜點也受好評",
+     "慶生有準備蛋糕"
+    ],
+    "bad": [
+     "前菜、湯普通，麵包偏乾",
+     "桌距近，燈光偏暗",
+     "有人覺得同價位更喜歡別家"
+    ],
+    "src": [
+     "https://mega66.tw/dannys-steakhouse/",
+     "https://luhuawei.blog/2026/02/dannys-steakhouse-taipei.html",
+     "https://vocus.cc/article/69756aadfd897800011af73d",
+     "https://www.google.com/maps/search/%E6%95%99%E7%88%B6%E7%89%9B%E6%8E%92%20%E6%A8%82%E7%BE%A4%E4%B8%89%E8%B7%AF58%E8%99%9F?hl=zh-TW"
+    ]
+   },
+   "src": [
+    {
+     "t": "教父牛排官網",
+     "u": "https://www.dannycompany.com.tw/home/dannys-steakhouse/"
+    },
+    {
+     "t": "米其林指南：教父牛排",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/danny-s-steakhouse"
+    },
+    {
+     "t": "米其林指南：教父牛排摘星專訪（2018）",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/article/people/the-first-day-i-got-my-michelin-stars-danny-s-steakhouse"
+    },
+    {
+     "t": "Google 地圖：教父牛排",
+     "u": "https://www.google.com/maps/search/%E6%95%99%E7%88%B6%E7%89%9B%E6%8E%92%20%E6%A8%82%E7%BE%A4%E4%B8%89%E8%B7%AF58%E8%99%9F?hl=zh-TW"
+    },
+    {
+     "t": "mega66：教父牛排食記（2026-09）",
+     "u": "https://mega66.tw/dannys-steakhouse/"
+    },
+    {
+     "t": "NOWnews：教父牛排台北 101 店（2026-12）",
+     "u": "https://www.nownews.com/news/6902594"
+    }
+   ]
+  },
+  {
+   "status": "open",
+   "reason": "",
+   "en": "Restaurant 12, YMS by onefifteen",
+   "web": "https://ymsbyonefifteen.com/restaurant-12/",
+   "ig": "https://www.instagram.com/yms_by_onefifteen/",
+   "fb": "https://www.facebook.com/ymsbyonefifteen",
+   "awards": [
+    "500盤 2026 五盤、年度新秀獎"
+   ],
+   "hours_note": "最後入座 19:30",
+   "seats": "",
+   "room": "有",
+   "roomn": "1 間，有落地窗",
+   "kids": "限 10 歲以上",
+   "dress": "整潔休閒；不可穿短褲、拖鞋，避免濃香水",
+   "cork": "葡萄酒 2,000 元、烈酒 3,000 元",
+   "park": "沒有專屬停車場，附近路邊可停",
+   "chef": "Jonatan Motos Ferrán",
+   "unsure": [
+    "米其林寫建業路 12 號，官網寫園區 10 號，導航到園區即可",
+    "部分媒體寫套餐 5,800 元，那是較早的價格，訂位頁為 6,800 元",
+    "Google 上只有整個園區的評分，所以不列餐廳分數"
+   ],
+   "id": "restaurant-12",
+   "mid": "1244468",
+   "name": "Restaurant 12",
+   "dist": "士林區",
+   "addr": "士林區建業路10號（YMS by onefifteen 園區）",
+   "tel": "02-2861-8880",
+   "type": "歐陸料理",
+   "cuisine": "現代西班牙料理",
+   "form": [
+    "無菜單",
+    "套餐"
+   ],
+   "one": "陽明山美軍宿舍改建的一星餐廳，開飯前先端出一盒當晚食材給你看",
+   "price": {
+    "lunch": null,
+    "dinner": [
+     6800,
+     6800
+    ],
+    "note": "只有一種品嚐套餐；配酒 2,980 或 6,800，雞尾酒搭配 2,280，無酒精搭配 1,680",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://www.tablecheck.com/zh-TW/yms-by-onefifteen-restaurant-12/reserve/landing"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [
+     "17:30-22:00"
+    ],
+    "四": [
+     "17:30-22:00"
+    ],
+    "五": [
+     "17:30-22:00"
+    ],
+    "六": [
+     "17:30-22:00"
+    ],
+    "日": [
+     "17:30-22:00"
+    ]
+   },
+   "book": {
+    "how": [
+     "線上",
+     "電話",
+     "Email"
+    ],
+    "url": "https://www.tablecheck.com/zh-TW/yms-by-onefifteen-restaurant-12/reserve/landing",
+    "note": "開放 30 天內，5 人以上用 Email 或電話；3 天內取消收 50%，當天取消或未到收全額；無法配合過敏與素食"
+   },
+   "story": "園區是 1950 年代的美軍宿舍，改建後有旅宿、藝廊、咖啡和這間餐廳。主廚 Jonatan Motos Ferrán 是馬德里人，在墨西哥、倫敦和中東工作過。2025 年夏天已有食記，2026 年首次拿到米其林一星。",
+   "food": "晚上只供應一套約 17 道、含茶點的套餐，用西班牙和法國的做法處理台灣食材，調味輕，由清淡走到濃郁。胭脂蝦番茄、鴨肝水梨、時蔬火腿、龍蝦櫛瓜這四道全年都有，其他隨當天食材更換。",
+   "dishes": [
+    "宜蘭胭脂蝦、番茄、橄欖油",
+    "鴨肝、水梨、南投香草",
+    "季節時蔬、伊比利火腿",
+    "澎湖龍蝦、櫛瓜、羅勒",
+    "彰化玫瑰鴨"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "食材單純，味道層次清楚",
+     "玫瑰鴨和時蔬是食記點名的菜",
+     "山上環境安靜，服務好"
+    ],
+    "bad": [
+     "有人覺得整體偏輕、幾道沒記憶點",
+     "有客人反映忌口食材沒有替換",
+     "離市區車程約 40 到 50 分鐘"
+    ],
+    "src": [
+     "https://www.yilan.com.tw/article/cjaycontent2/3846",
+     "https://guide.michelin.com/tw/zh_TW/article/features/restaurant-12-inspectors-reveal-all-about-this-newly-starred-yangmingshan-gem",
+     "https://www.google.com/maps/search/YMS%20onefifteen%20%E5%88%9D%E8%A1%A3%E9%A3%9F%E5%8D%88%20%E5%BB%BA%E6%A5%AD%E8%B7%AF?hl=zh-TW",
+     "https://www.foodmakesmehappy.com/2026/09/restaurant-12-hidden-jewel-closed-to.html"
+    ]
+   },
+   "src": [
+    {
+     "t": "官網：Restaurant 12",
+     "u": "https://ymsbyonefifteen.com/restaurant-12/"
+    },
+    {
+     "t": "TableCheck：Restaurant 12 訂位與價格",
+     "u": "https://www.tablecheck.com/zh-TW/yms-by-onefifteen-restaurant-12/reserve/landing"
+    },
+    {
+     "t": "米其林指南：評審員談 Restaurant 12",
+     "u": "https://guide.michelin.com/tw/zh_TW/article/features/restaurant-12-inspectors-reveal-all-about-this-newly-starred-yangmingshan-gem"
+    },
+    {
+     "t": "TRENSSE：YMS by onefifteen 菜單（2026-09）",
+     "u": "https://www.trensse.com/2026/09/16/yms-by-onefifteen-3/"
+    },
+    {
+     "t": "foodmakesmehappy：Restaurant 12 食記（2026-09）",
+     "u": "https://www.foodmakesmehappy.com/2026/09/restaurant-12-hidden-jewel-closed-to.html"
+    },
+    {
+     "t": "500輯：500盤 2026 名單",
+     "u": "https://500times.udn.com/wtimes/story/122412/9754110"
+    }
+   ]
+  },
+  {
+   "status": "open",
+   "reason": "",
+   "en": "de nuit",
+   "web": "https://www.denuit.com.tw",
+   "ig": "https://www.instagram.com/denuit_taipei/",
+   "fb": "https://www.facebook.com/denuitTaipei/",
+   "awards": [
+    "Tatler Best Taiwan Top 20（2024–2026）",
+    "500盤 2026 一盤"
+   ],
+   "hours_note": "最後入座：午餐 12:15、晚餐 19:30",
+   "seats": "",
+   "room": "有",
+   "roomn": "1 間，6 人",
+   "kids": "限 12 歲以上",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "古俊基（Kei Koo）",
+   "unsure": [
+    "節日期間價格不同，訂位時看清楚當天的套餐價"
+   ],
+   "id": "de-nuit",
+   "mid": "1193645",
+   "name": "de nuit",
+   "dist": "大安區",
+   "addr": "大安區信義路四段175號",
+   "tel": "02-2700-1958",
+   "type": "法國料理",
+   "cuisine": "當代法國料理",
+   "form": [
+    "套餐"
+   ],
+   "one": "香港主廚做的一星法國菜，羊鞍、鴨肉裡會吃到港式叉燒、燒臘的影子",
+   "price": {
+    "lunch": [
+     3800,
+     3800
+    ],
+    "dinner": [
+     4800,
+     4800
+    ],
+    "note": "午晚各一種套餐；12/22 到 1/2 節日價為午 4,800、晚 6,800。晚餐配酒 6 杯 3,000，無酒精 1,800；午餐 3 杯 1,800",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://www.denuit.com.tw/zh/reservation.html"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "18:00-22:30"
+    ],
+    "三": [
+     "18:00-22:30"
+    ],
+    "四": [
+     "18:00-22:30"
+    ],
+    "五": [
+     "11:30-15:00",
+     "18:00-22:30"
+    ],
+    "六": [
+     "11:30-15:00",
+     "18:00-22:30"
+    ],
+    "日": []
+   },
+   "book": {
+    "how": [
+     "線上",
+     "電話",
+     "Email"
+    ],
+    "url": "https://inline.app/booking/denuit/denuit",
+    "note": "每月 1 日中午 12 點開放，線上最多 6 人；一人用餐請打電話或 Email；需信用卡，3 天內取消收全額"
+   },
+   "story": "米其林一星從 2021 年一路維持到現在。現任主廚古俊基是香港荃灣人，待過香港的 Amber 和台北的 T+T，2023 年 4 月接手 de nuit，之後菜單多了港式和中式的味道。",
+   "food": "底子是法國菜，隨季節換菜單，從開胃小點、海鮮、禽肉到甜點約十多道。主廚會把黃酒、叉燒這類熟悉的味道放進醬汁和主菜。酸種與丹麥麵包很受歡迎。店家不提供素食或客製餐點。",
+   "dishes": [
+    "毛蟹、魚子醬、菊芋",
+    "諾曼第生蠔冰淇淋",
+    "鴨肝鮑魚湯",
+    "羊肚菌干貝鵪鶉",
+    "港式叉燒概念羊鞍",
+    "玫瑰鴨、無花果、野米"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.7,
+     "n": 590,
+     "asof": "2026-12"
+    },
+    "good": [
+     "帶港味的羊和鴨最有記憶點",
+     "麵包好吃，可以續",
+     "無酒精搭餐做得認真",
+     "服務細心"
+    ],
+    "bad": [
+     "份量偏少，有人靠續麵包補",
+     "上菜節奏偏慢",
+     "有人提到洗手間有異味"
+    ],
+    "src": [
+     "https://www.google.com/maps/search/de%20nuit%20%E4%BF%A1%E7%BE%A9%E8%B7%AF%E5%9B%9B%E6%AE%B5175%E8%99%9F?hl=zh-TW",
+     "https://www.tatlerasia.com/dining/food/de-nuit-launches-new-spring-summer-menu-zh-hant"
+    ]
+   },
+   "src": [
+    {
+     "t": "官網：de nuit 訂位與價格",
+     "u": "https://www.denuit.com.tw/zh/reservation.html"
+    },
+    {
+     "t": "官網：de nuit 菜單",
+     "u": "https://www.denuit.com.tw/zh/cuisine.html"
+    },
+    {
+     "t": "米其林指南：de nuit",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/de-nuit"
+    },
+    {
+     "t": "米其林指南：新主廚古俊基",
+     "u": "https://guide.michelin.com/tw/zh_TW/article/people/de-nuit-new-chef-kei-koo"
+    },
+    {
+     "t": "Tatler：de nuit 春夏菜單",
+     "u": "https://www.tatlerasia.com/dining/food/de-nuit-launches-new-spring-summer-menu-zh-hant"
+    },
+    {
+     "t": "dinelog：500盤 2026 名單",
+     "u": "https://dinelog.com.tw/guides/500-plates-2026"
+    }
+   ]
+  },
+  {
+   "status": "open",
+   "reason": "",
+   "en": "komboi",
+   "web": "",
+   "ig": "https://www.instagram.com/komboi_taipei/",
+   "fb": "",
+   "awards": [],
+   "hours_note": "最後入座：午餐 12:30、晚餐 19:00",
+   "seats": "約 20 席",
+   "room": "無",
+   "roomn": "",
+   "kids": "可獨立用餐的孩童可以，沒有兒童椅",
+   "dress": "商務休閒",
+   "cork": "每瓶 500 元，或酒杯每只 120 元",
+   "park": "",
+   "chef": "黃兆偉（David）",
+   "unsure": [
+    "米其林頁把週五列為公休，店家的時間是週二到週六營業，以店家為準",
+    "店家 2026 年 10 月曾公告電話暫停接聽，打不通就改用線上或 Email"
+   ],
+   "id": "komboi",
+   "mid": "1210662",
+   "name": "空盤",
+   "dist": "大安區",
+   "addr": "大安區敦化南路一段270巷28號",
+   "tel": "02-8772-0372",
+   "type": "法國料理",
+   "cuisine": "現代法國料理",
+   "form": [
+    "套餐"
+   ],
+   "one": "每季選一個法國產區或主題換整套菜，中午有四道的短版套餐可選",
+   "price": {
+    "lunch": [
+     1880,
+     3680
+    ],
+    "dinner": [
+     3680,
+     3680
+    ],
+    "note": "狩獵季菜單：午餐 4 道 1,880 或 8 道 3,680，晚餐 8 道 3,680；每季換菜單，價格會跟著變",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://www.opentable.com/r/komboi-taipei-city"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "三": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "四": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "五": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "六": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "日": []
+   },
+   "book": {
+    "how": [
+     "線上",
+     "電話",
+     "Email"
+    ],
+    "url": "https://www.opentable.com/r/komboi-taipei-city",
+    "note": "開放 30 天內；線上 1 到 4 人，5 到 6 人用 Email 或電話。電話時段為週二到週六 14:30–17:30"
+   },
+   "story": "2021 年開幕，由主廚黃兆偉和賴信延共同創辦。黃兆偉在巴黎 FERRANDI 學廚，待過巴黎一星餐廳 La Fourchette du Printemps。店名是台語「空盤」，意思是用麵包把醬汁擦乾淨，吃到盤子見底。",
+   "food": "每季換一個主題，做過波爾多、勃艮第等法國產區，2026 年冬天是狩獵季，用鹿、鴨、鵪鶉、兔等野味。醬汁和現烤麵包是重點。這一季沒辦法配合完全不吃肉、不吃野味或不吃乳製品的客人。",
+   "dishes": [
+    "鴨胸韃靼",
+    "鹿肉薄片熱湯",
+    "鵪鶉",
+    "兔肉派",
+    "現烤麵包"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.7,
+     "n": 584,
+     "asof": "2026-12"
+    },
+    "good": [
+     "服務和菜色解說仔細",
+     "醬汁與現烤麵包受好評",
+     "主題明確，每季都不一樣",
+     "桌距寬，坐起來舒服"
+    ],
+    "bad": [
+     "個別菜酸味偏重，蓋過海鮮",
+     "有食記提到白鰻的刺明顯",
+     "洗手間在地下室，要走樓梯"
+    ],
+    "src": [
+     "https://www.google.com/maps/search/%E7%A9%BA%E7%9B%A4%20komboi%20%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5270%E5%B7%B728%E8%99%9F?hl=zh-TW",
+     "https://choosychou.com/en/komboi-taipei-fine-dining-michelin/"
+    ]
+   },
+   "src": [
+    {
+     "t": "OpenTable：komboi 店家頁",
+     "u": "https://www.opentable.com/r/komboi-taipei-city"
+    },
+    {
+     "t": "米其林指南：空盤",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/komboi"
+    },
+    {
+     "t": "Yahoo／中時：空盤報導（2022）",
+     "u": "https://tw.stock.yahoo.com/news/%E5%8F%B0-%E5%8C%97-%E6%9D%B1-%E5%8D%80-%E6%B3%95-201000497.html"
+    },
+    {
+     "t": "Choosy Chou：komboi 食記（2025-06）",
+     "u": "https://choosychou.com/en/komboi-taipei-fine-dining-michelin/"
+    },
+    {
+     "t": "Google 地圖：空盤 komboi",
+     "u": "https://www.google.com/maps/search/%E7%A9%BA%E7%9B%A4%20komboi%20%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5270%E5%B7%B728%E8%99%9F?hl=zh-TW"
+    }
+   ]
+  }
+ ]
+}

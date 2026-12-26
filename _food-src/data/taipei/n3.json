@@ -1,0 +1,1044 @@
+{
+ "items": [
+  {
+   "id": "d-plus-by-domani",
+   "status": "open",
+   "name": "D+ by DOMANI 鐵板私廚",
+   "en": "D+ by DOMANI",
+   "dist": "大安區",
+   "addr": "大安區建國南路一段65巷9號2樓",
+   "tel": "02-8772-3355",
+   "web": "https://www.domanitaipei.com/ch/d-plus-by-domani.php",
+   "ig": "",
+   "fb": "",
+   "type": "鐵板燒",
+   "cuisine": "包場鐵板私廚",
+   "form": [
+    "套餐",
+    "板前"
+   ],
+   "one": "義式餐廳 DOMANI 的鐵板私廚，一晚只接一組，常做泰式鐵板菜",
+   "awards": [],
+   "price": {
+    "lunch": [
+     3280,
+     4580
+    ],
+    "dinner": [
+     3280,
+     4580
+    ],
+    "note": "季節精選 3,280、鮑魚 3,780、龍蝦海陸 4,580；整組低消午餐 20,000、晚餐 30,000，服務費另計",
+    "svc": null,
+    "asof": "2026-07",
+    "src": "https://www.domanitaipei.com/ch/d-plus-by-domani.php"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "18:00-22:00"
+    ],
+    "三": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "四": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "五": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "六": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "日": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ]
+   },
+   "hours_note": "依官網；2026-07 報導寫的時段不同，訂位時請確認",
+   "book": {
+    "how": [
+     "電話"
+    ],
+    "url": "",
+    "note": "全預約制，只收 60 天內的電話預約；同桌要選同價位，7 天前確認菜單，改菜單需 3 天前來電"
+   },
+   "seats": "最多約 12 人，建議 8–10 人",
+   "room": "有",
+   "roomn": "整間包場，午餐低消 20,000、晚餐 30,000",
+   "kids": "",
+   "dress": "",
+   "cork": "750ml 葡萄酒每瓶 500 元，更大瓶或烈酒每瓶 1,000 元",
+   "park": "",
+   "chef": "陳星同",
+   "story": "2021 年低調開業，藏在建國南路巷內住宅的 2 樓，和義式餐廳 DOMANI 同一個品牌，由主廚陳星同帶隊。2023 年秋季做過日本會席菜單，2024 年春季推出泰式鐵板菜單，2026 年再以「Thai Breeze」為題做泰式風味。空間裡擺了藝術品和設計家具。",
+   "food": "熱菜都在鐵板上完成，但不走傳統鐵板燒的老路，每季換主題，做過日式會席、義式和台灣山海食材。泰式菜單會用綠咖哩、冬蔭功、檸檬魚露搭配海鮮與和牛。套餐分三個價位，差別在鮑魚、龍蝦等主食材，也可以談客製菜單。",
+   "dishes": [
+    "手切鐵板滷肉飯",
+    "綠咖哩配可頌（2024 春）",
+    "明蝦佐冬蔭功醬（2024 春）",
+    "A5 和牛金不換（2024春）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "一次只接一組，隱密，適合小型聚會",
+     "滷肉飯受歡迎，換菜單仍常保留",
+     "主廚就在面前料理，互動近"
+    ],
+    "bad": [
+     "要湊到低消，人少時每人負擔很高"
+    ],
+    "src": [
+     "https://www.mottimes.com/article/detail/6875",
+     "https://500times.udn.com/wtimes/story/122412/7882960"
+    ]
+   },
+   "src": [
+    {
+     "t": "官網：D+ by DOMANI",
+     "u": "https://www.domanitaipei.com/ch/d-plus-by-domani.php"
+    },
+    {
+     "t": "明日誌：D+ 專訪（2026-07）",
+     "u": "https://www.mottimes.com/article/detail/6875"
+    },
+    {
+     "t": "500輯：2024 春夏菜單",
+     "u": "https://500times.udn.com/wtimes/story/122412/7882960"
+    },
+    {
+     "t": "美麗佳人：THAI-PANYAKI 菜單（2024）",
+     "u": "https://www.marieclaire.com.tw/lifestyle/taste/78491/d-plus-by-domani"
+    }
+   ],
+   "unsure": [
+    "營業時間兩種說法：官網寫週一休、週日有晚餐；2026 年 7 月報導寫週一晚上有開、週日只有中午。",
+    "找不到一般客人的用餐心得，稱讚與抱怨主要整理自媒體報導與店家規定。",
+    "官網寫服務費另計，但沒寫幾成。"
+   ]
+  },
+  {
+   "id": "ji-teppanyaki",
+   "status": "open",
+   "name": "極 Teppanyaki 鐵板燒",
+   "en": "Ji Teppanyaki",
+   "dist": "大安區",
+   "addr": "大安區光復南路552號地下1樓",
+   "tel": "02-2701-5111",
+   "web": "https://ji-teppanyaki.com/",
+   "ig": "https://www.instagram.com/ji_teppanyaki/",
+   "fb": "https://www.facebook.com/jiiteppanyaki/",
+   "type": "鐵板燒",
+   "cuisine": "全包廂鐵板燒",
+   "form": [
+    "套餐",
+    "板前"
+   ],
+   "one": "六間全是附廁所和 KTV 的獨立包廂，吃完鐵板燒可以直接唱歌，不限時",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1980,
+     2380
+    ],
+    "dinner": [
+     2980,
+     5880
+    ],
+    "note": "午餐雞腿排 1,980、沙朗 2,380；晚餐 2,980 起，A5 松阪牛 5,880，半隻龍蝦加 800；晚餐 6 人以下每人低消 4,000",
+    "svc": 10,
+    "asof": "2025-12",
+    "src": "https://www.mirrormedia.mg/story/20251216food004"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:00",
+     "17:30-22:00"
+    ],
+    "二": [
+     "11:30-14:00",
+     "17:30-22:00"
+    ],
+    "三": [
+     "11:30-14:00",
+     "17:30-22:00"
+    ],
+    "四": [
+     "11:30-14:00",
+     "17:30-22:00"
+    ],
+    "五": [
+     "11:30-14:00",
+     "17:30-22:00"
+    ],
+    "六": [
+     "11:30-14:00",
+     "17:30-22:00"
+    ],
+    "日": [
+     "11:30-14:00",
+     "17:30-22:00"
+    ]
+   },
+   "hours_note": "官網寫無固定公休",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-OQbDkzBtYZiuxY4Pn-X:inline-live-3/-OQbDl62_yQSp2W3CSW9?language=zh-tw",
+    "note": "全預約制，晚餐每人訂金 1,000 元，可匯款或刷卡；帝王蟹、海膽要先訂"
+   },
+   "seats": "包廂 6 間",
+   "room": "有",
+   "roomn": "6–7 人 2 間、10–11 人 2 間、15 人 1 間、20–22 人 1 間；晚餐低消 10 人房 20,000、15 人房 30,000、20 人房 40,000 元",
+   "kids": "",
+   "dress": "",
+   "cork": "報導提到透過鐵板師傅訂位可免開瓶費，請先問清楚",
+   "park": "",
+   "chef": "",
+   "story": "2025 年 6 月開幕，在光復南路的地下室，入口低調。報導稱老闆 Jason 花了約六千萬元裝潢，以宇宙和金、木、水、土為主題做出六間包廂，每間都有自己的廁所、空調、投影和卡拉 OK，主打聚餐、慶生和商務宴客，晚餐不翻桌。",
+   "food": "走傳統鐵板燒套餐路線：湯品、前菜、海鮮，再選牛排、和牛、羊排或雞腿排當主餐，最後是炒米粉或主食和甜點。師傅進包廂在面前煎。比較特別的是夾和牛漢堡排的刈包，不吃牛可換雞肉。龍蝦可加價換，也能事先談客製菜單。",
+   "dishes": [
+    "和牛漢堡排刈包",
+    "活龍蝦（加價）",
+    "法式田螺",
+    "鮑魚佐奶醬",
+    "鐵板炒米粉",
+    "日本 A5 松阪牛"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "包廂有獨立廁所和 KTV，隱私好",
+     "晚餐不趕時間，適合慶生聚會",
+     "龍蝦、鮑魚口感被稱讚"
+    ],
+    "bad": [
+     "人少時晚餐有每人 4,000 元低消，不划算"
+    ],
+    "src": [
+     "https://nowhot01.com/ji-teppanyaki-taipei/",
+     "https://www.mirrormedia.mg/story/20251216food004"
+    ]
+   },
+   "src": [
+    {
+     "t": "官網：訂位資訊",
+     "u": "https://ji-teppanyaki.com/index.php/contact/"
+    },
+    {
+     "t": "官網：關於極",
+     "u": "https://ji-teppanyaki.com/index.php/about-us-3/"
+    },
+    {
+     "t": "鏡週刊：極鐵板燒（2025-12）",
+     "u": "https://www.mirrormedia.mg/story/20251216food004"
+    },
+    {
+     "t": "nowhot 食記（2025-09）",
+     "u": "https://nowhot01.com/ji-teppanyaki-taipei/"
+    },
+    {
+     "t": "官方 IG（2026-09 仍更新）",
+     "u": "https://www.instagram.com/ji_teppanyaki/"
+    }
+   ],
+   "unsure": [
+    "價格來自 2025 年下半年的報導與食記，沒查到 2026 年有沒有調整。",
+    "找到的文章都偏推薦性質，沒有看到立場中立的負評。",
+    "有資料把營業時間寫成 11:00–14:00、17:00–22:00，這裡採官網訂位頁。"
+   ]
+  },
+  {
+   "id": "den-teppanyaki",
+   "status": "open",
+   "name": "展鐵板燒",
+   "en": "Den Teppanyaki",
+   "dist": "大安區",
+   "addr": "大安區敦化南路二段81巷37號1樓",
+   "tel": "02-2755-6895",
+   "web": "",
+   "ig": "https://www.instagram.com/denteppanyaki/",
+   "fb": "https://www.facebook.com/denteppanyaki/",
+   "type": "鐵板燒",
+   "cuisine": "預約制鐵板燒",
+   "form": [
+    "套餐",
+    "板前"
+   ],
+   "one": "巷弄獨棟裡的預約制鐵板燒，以海鮮和美日牛排為主，曾只收熟客介紹",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     2880,
+     7000
+    ],
+    "note": "套餐 2,880 起；海陸套餐 7,000 見於訂位平台，都沒標日期。2025-06 有揪團開出每人 3,300（含服務費與茶資）約 10 道的菜單",
+    "svc": 10,
+    "asof": "2025-06",
+    "src": "https://inline.app/booking/-MJRMjPZy-BEkp6Lj5Fm:inline-live-1/-MJRMjWhRAxzIklNajAx?language=zh-tw"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:30",
+     "18:00-22:00"
+    ],
+    "二": [
+     "11:30-14:30",
+     "18:00-22:00"
+    ],
+    "三": [
+     "11:30-14:30",
+     "18:00-22:00"
+    ],
+    "四": [
+     "11:30-14:30",
+     "18:00-22:00"
+    ],
+    "五": [
+     "11:30-14:30",
+     "18:00-22:00"
+    ],
+    "六": [
+     "11:30-14:30",
+     "18:00-22:00"
+    ],
+    "日": [
+     "11:30-14:30",
+     "18:00-22:00"
+    ]
+   },
+   "hours_note": "2026-12 查到的 Google 地圖時段；中午是否開放請先問",
+   "book": {
+    "how": [
+     "線上",
+     "電話",
+     "IG",
+     "FB"
+    ],
+    "url": "https://inline.app/booking/-MJRMjPZy-BEkp6Lj5Fm:inline-live-1/-MJRMjWhRAxzIklNajAx?language=zh-tw",
+    "note": "每人訂金 2,000 元、不退；24 小時內取消不能延期。超過 10 人要打電話，忌口須先說，當天不換菜"
+   },
+   "seats": "",
+   "room": "有",
+   "roomn": "5–8 人或 8–12 人包場請來電",
+   "kids": "訂位平台寫不提供兒童餐",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "",
+   "story": "公司在 2020 年 10 月設立，店開在敦化南路巷內的獨棟房子，有日式庭園，外觀像料亭。2022 年媒體報導時由主廚羅至展掌廚，當時只有兩間包廂，要熟客介紹才能訂，每人六千元起。現在已開放線上訂位，也有一般座位，入門價低了不少。",
+   "food": "重點在海鮮和牛排，食材由師傅採買。基本套餐約十道，有麵包、湯、前菜、生蠔、鮮魚、蝦、和牛、釜飯和甜點，魚翅、鴨肝、龍蝦、A5 和牛要另外加價先訂。過去的拿手菜有用冰塊蒸的鱈場蟹腳，和裝在洋蔥殼裡的海膽蒸蛋。",
+   "dishes": [
+    "海膽蒸蛋（洋蔥殼盛裝）",
+    "冰火鱈場蟹腳",
+    "帶殼鐵板明蝦",
+    "鮮煎東石生蠔",
+    "九州穴子魚釜飯",
+    "A5 和牛（加價）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "服務好，部分人員會說英文",
+     "主廚對料理很講究，也健談",
+     "有客人說帶小孩去也自在"
+    ],
+    "bad": [
+     "有評論覺得牛排是較弱的一環"
+    ],
+    "src": [
+     "https://wanderlog.com/place/details/5201549/den-teppanyaki-%E5%B1%95%E9%90%B5%E6%9D%BF%E7%87%92",
+     "https://en.footinder.app/places/642a2adaa99b7dfe5fea34db"
+    ]
+   },
+   "src": [
+    {
+     "t": "inline 訂位頁",
+     "u": "https://inline.app/booking/-MJRMjPZy-BEkp6Lj5Fm:inline-live-1/-MJRMjWhRAxzIklNajAx?language=zh-tw"
+    },
+    {
+     "t": "官方 IG（2026-05 有更新）",
+     "u": "https://www.instagram.com/denteppanyaki/"
+    },
+    {
+     "t": "今周刊：極致好味鐵板燒（2022）",
+     "u": "https://www.businesstoday.com.tw/article/category/183030/post/202202230043/"
+    },
+    {
+     "t": "Wanderlog：評論至 2025-11",
+     "u": "https://wanderlog.com/place/details/5201549/den-teppanyaki-%E5%B1%95%E9%90%B5%E6%9D%BF%E7%87%92"
+    },
+    {
+     "t": "Eatgether：套餐內容（2025-06）",
+     "u": "https://eatgether.com/zh-tw/meetup/dac99c3f-419e-4d77-904e-4b6b6f2c3039"
+    },
+    {
+     "t": "AI Fine Dining：營業時間（2026-12-07 查）",
+     "u": "https://ai-finedining.com/restaurants/den-teppanyaki-%E5%B1%95%E9%90%B5%E6%9D%BF%E7%87%92/"
+    }
+   ],
+   "unsure": [
+    "找不到 2026 年的菜單與價格，2,880 和 7,000 元都沒有標日期，訂位前請先問。",
+    "2022 年報導的主廚是羅至展，現在是否仍由他掌廚沒有查到。",
+    "沒有找到完整的近期食記，評價主要來自簡短的網路評論。"
+   ]
+  },
+  {
+   "id": "nest-teppanyaki",
+   "status": "open",
+   "name": "NEST 巢 Teppanyaki",
+   "en": "NEST Teppanyaki",
+   "dist": "中山區",
+   "addr": "中山區伊通街87巷10-1號",
+   "tel": "02-2508-1391",
+   "web": "",
+   "ig": "https://www.instagram.com/nest_teppanyaki/",
+   "fb": "",
+   "type": "鐵板燒",
+   "cuisine": "無菜單鐵板燒",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "伊通街巷內的無菜單鐵板燒，秋冬會另開鐵板加天婦羅的蟹宴場次",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1880,
+     2980
+    ],
+    "dinner": [
+     2980,
+     2980
+    ],
+    "note": "午餐 1,880 或 2,980、晚餐 2,980；2026 年蟹宴約 11 道，每人 7,500，預訂要付全額",
+    "svc": 10,
+    "asof": "2026-11",
+    "src": "https://www.threads.com/@nest_teppanyaki?hl=zh-tw"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "三": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "四": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "五": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "六": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "日": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ]
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-NHwODHejw4xCRXtLYAt:inline-live-3/-NHwODXjFEDxkxWU0oo8",
+    "note": "預約制、要付訂金；同組須選同價位，超過 6 人或包場請來電。蟹宴場次另行公告"
+   },
+   "seats": "以板前吧檯為主",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "兒童套餐 1,000 或 1,200 元；5 歲以上每人要點一份",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "",
+   "story": "藏在伊通街巷子裡的預約制鐵板燒，2024 年初已有食記。平常做無菜單套餐，也辦過其他餐廳的聯名客座。近年把鐵板、天婦羅和螃蟹放在同一餐，做成季節限定的蟹宴，2026 年 11、12 月都有場次。",
+   "food": "菜色跟著當天食材換。常見走法是蟹肉前菜、小點、龍蝦、鮮魚、干貝，再到和牛和炒飯、甜點。主廚喜歡加點變化，例如把剝皮辣椒、皮蛋和老油條包進和牛捲。蟹宴則以松葉蟹、鱈場蟹為主角，穿插現炸天婦羅。",
+   "dishes": [
+    "松葉蟹佐柴魚晶凍",
+    "七彩龍蝦佐栗子胡椒醬",
+    "A5 和牛捲剝皮辣椒皮蛋",
+    "海膽鮭魚卵吐司",
+    "紫蘇葉干貝天婦羅（蟹宴）",
+    "鱈場蟹（蟹宴）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "龍蝦、海膽等食材新鮮",
+     "菜色有新意，坐吧檯能看主廚做菜",
+     "連給低分的食記也肯定天婦羅"
+    ],
+    "bad": [
+     "有食記嫌七千元蟹宴落差大，蟹殼沒處理好",
+     "有人覺得基本套餐不加龍蝦份量偏少"
+    ],
+    "src": [
+     "https://choosychou.com/taipei-nest-teppanyaki/",
+     "https://tisshuang.com/blog/post/nest",
+     "https://happinessdoor.pixnet.net/blog/post/357080035"
+    ]
+   },
+   "src": [
+    {
+     "t": "官方 Threads：價格與蟹宴（2026-11）",
+     "u": "https://www.threads.com/@nest_teppanyaki?hl=zh-tw"
+    },
+    {
+     "t": "官方 IG（2026-12 有更新）",
+     "u": "https://www.instagram.com/nest_teppanyaki/"
+    },
+    {
+     "t": "TISS 玩味食尚（2026-04）",
+     "u": "https://tisshuang.com/blog/post/nest"
+    },
+    {
+     "t": "Choosy Chou：蟹宴食記（2025-06）",
+     "u": "https://choosychou.com/taipei-nest-teppanyaki/"
+    },
+    {
+     "t": "幸福生活食記（2024-02）",
+     "u": "https://happinessdoor.pixnet.net/blog/post/357080035"
+    }
+   ],
+   "unsure": [
+    "食記評價兩極，推薦文多帶推廣連結，負評則是針對 2025 年 4 月的蟹宴。",
+    "主廚姓名與確切開幕時間沒有查到。"
+   ]
+  },
+  {
+   "id": "h-table-teppanyaki",
+   "status": "open",
+   "name": "H Table Teppanyaki",
+   "en": "H Table Teppanyaki",
+   "dist": "信義區",
+   "addr": "信義區忠孝東路五段71巷20號",
+   "tel": "0921-240-405",
+   "web": "https://www.htableteppanyaki.com/",
+   "ig": "https://www.instagram.com/h.table.teppanyaki/",
+   "fb": "https://www.facebook.com/H-table-Teppanyaki-餐酒館-106871398976280",
+   "type": "鐵板燒",
+   "cuisine": "無菜單鐵板燒",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "市政府站旁 22 席的預約制鐵板燒，8 道以海鮮為主，可單杯配葡萄酒",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1980,
+     1980
+    ],
+    "dinner": [
+     2880,
+     3980
+    ],
+    "note": "午間限定套餐 1,980（2026-06 公告）；標準套餐 2,880；龍蝦套餐 3,980，每人一隻野生龍蝦。葡萄酒單杯 400，礦泉水每人 150",
+    "svc": 10,
+    "asof": "2026-06",
+    "src": "https://www.htableteppanyaki.com/"
+   },
+   "hours": {
+    "一": [
+     "12:00-14:00",
+     "18:00-22:00"
+    ],
+    "二": [
+     "12:00-14:00",
+     "18:00-22:00"
+    ],
+    "三": [
+     "12:00-14:00",
+     "18:00-22:00"
+    ],
+    "四": [
+     "12:00-14:00",
+     "18:00-22:00"
+    ],
+    "五": [
+     "12:00-14:00",
+     "18:00-22:00"
+    ],
+    "六": [
+     "12:00-14:00",
+     "18:00-22:00"
+    ],
+    "日": [
+     "12:00-14:00",
+     "18:00-22:00"
+    ]
+   },
+   "hours_note": "時間來自 Tripadvisor，官網沒寫；完全預約制",
+   "book": {
+    "how": [
+     "LINE",
+     "電話"
+    ],
+    "url": "https://lin.ee/rydDa8f",
+    "note": "至少提前一天，用官方 LINE（@htable）訂；每人先付 1,000 元備料費才算訂成"
+   },
+   "seats": "22 席",
+   "room": "不詳",
+   "roomn": "可用 LINE 詢問包場",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "附近有收費停車場，官網建議停台北轉運站地下停車場",
+   "chef": "",
+   "story": "開在忠孝東路五段巷子裡，離捷運市政府站 4 號出口約 100 公尺。店名早期帶「餐酒館」三字，強調鐵板燒配葡萄酒，酒款來自多國酒莊。現在是完全預約制的套餐店，沒有單點，官網有中英文，也能用 WhatsApp 聯絡。",
+   "food": "一套約 8 道，從前菜和湯開始，接著五、六種海鮮，最後是肉類主菜和甜點。調味偏清淡保守，靠火候和食材。最有記憶點的是在客人面前點火的威士忌鮑魚。兩種套餐差在蝦：一種是澎湖大明蝦，一種是整隻野生龍蝦。",
+   "dishes": [
+    "桌邊點火威士忌鮑魚",
+    "澎湖大明蝦",
+    "香煎寶石魚佐咖哩優格",
+    "明太子干貝鮭魚捲",
+    "日本和牛",
+    "巧克力蛋糕"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "食材新鮮，鐵板火候穩",
+     "環境優雅，離捷運站近",
+     "服務親切，用餐不趕"
+    ],
+    "bad": [
+     "有食記覺得道數少、份量小，以價格來說偏貴",
+     "同一篇食記認為調味保守，記憶點不多"
+    ],
+    "src": [
+     "https://choosychou.com/taipei_h-table-teppanyaki/",
+     "https://en.footinder.app/places/645a9aa7d2eb343a0393c47c"
+    ]
+   },
+   "src": [
+    {
+     "t": "官網",
+     "u": "https://www.htableteppanyaki.com/"
+    },
+    {
+     "t": "官方 IG（2026-07 有更新）",
+     "u": "https://www.instagram.com/h.table.teppanyaki/"
+    },
+    {
+     "t": "Choosy Chou 食記（2025-11）",
+     "u": "https://choosychou.com/taipei_h-table-teppanyaki/"
+    },
+    {
+     "t": "Tripadvisor：營業時間",
+     "u": "https://www.tripadvisor.com/Restaurant_Review-g13808515-d26626386-Reviews-H_Table_Teppanyaki-Xinyi_District_Taipei.html"
+    },
+    {
+     "t": "FooTinder：評論摘錄",
+     "u": "https://en.footinder.app/places/645a9aa7d2eb343a0393c47c"
+    },
+    {
+     "t": "官方 Threads：午間套餐與營業公告（2026-10）",
+     "u": "https://www.threads.com/@h.table.teppanyaki"
+    }
+   ],
+   "unsure": [
+    "官網沒標日期，2,880 元與 2025 年 11 月食記相符，2026 年是否調價請先問。",
+    "午間套餐是店家 2026 年 6 月貼文公布的，是否每天都有要問店家。",
+    "營業時間官網沒寫，這裡用的是旅遊評論網站的資料。"
+   ]
+  },
+  {
+   "id": "xin-premium",
+   "status": "open",
+   "name": "私心",
+   "en": "Xin Premium",
+   "dist": "松山區",
+   "addr": "松山區南京東路五段59巷21號",
+   "tel": "02-2742-2178",
+   "web": "",
+   "ig": "https://www.instagram.com/xin.premium/",
+   "fb": "",
+   "type": "歐陸料理",
+   "cuisine": "地中海與義式私廚",
+   "form": [
+    "套餐"
+   ],
+   "one": "精品選物店裡面的預約制私廚，以威靈頓牛排打響名號，每季換套餐",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     1800,
+     2880
+    ],
+    "note": "隨季換價：2026 年 5 月 1,800、9 道；1 月揪團寫 2,880，可選威靈頓或羊排。2025 年水資每人 200",
+    "svc": 10,
+    "asof": "2026-05",
+    "src": "https://zeroeatforlife.pixnet.net/blog/posts/893890649401164893"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "18:00-22:00"
+    ],
+    "三": [
+     "18:00-22:00"
+    ],
+    "四": [
+     "18:00-22:00"
+    ],
+    "五": [
+     "18:00-22:00"
+    ],
+    "六": [
+     "18:00-22:00"
+    ],
+    "日": []
+   },
+   "hours_note": "分兩輪：18:00–19:50、20:00–22:00",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-OPcdUdZeS41jbM6AAt4:inline-live-3/-OPcdUnbalhSNiHUNCyk?language=zh-tw",
+    "note": "全預約制，用餐 3 天前要訂好；包廂只收電話預約，海鮮盤要先說"
+   },
+   "seats": "包場最多 22 人",
+   "room": "有",
+   "roomn": "低消 12,000 元加一成，可折抵餐飲",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "",
+   "story": "2025 年上半年低調開幕，由精品選物店「欣精品」創辦人 Sunny 和料理主理人 Roger 合作，餐廳藏在展示空間後方，門口沒有明顯招牌。店內另有侍酒師配酒。從捷運南京三民站走過去約 6 分鐘。",
+   "food": "地中海與義式口味的固定套餐，依季節換菜。一套約九道，從生牛肉塔塔、雞肝醬、沙拉、海鮮一路到牛排、伊比利豬和義大利麵。招牌威靈頓牛排用熟成菲力包蘑菇醬和酥皮，不一定每季都在套餐裡。冷盤海鮮可加價，要先訂。",
+   "dishes": [
+    "威靈頓牛排（需先確認）",
+    "私心海鮮義大利麵",
+    "焦糖手工雞肝醬",
+    "伊比利老饕豬",
+    "開心果提拉米蘇",
+    "時令海鮮盤（加價）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "空間隱密安靜，適合約會慶生",
+     "威靈頓牛排和海鮮義大利麵常被點名",
+     "服務細心，會主動拿披肩給怕冷的客人"
+    ],
+    "bad": [],
+    "src": [
+     "https://zeroeatforlife.pixnet.net/blog/posts/893890649401164893",
+     "https://tenjo.tw/xin-premium/",
+     "https://rlaidiary.com/xin-premium/"
+    ]
+   },
+   "src": [
+    {
+     "t": "官方 IG（2026-12 有更新）",
+     "u": "https://www.instagram.com/xin.premium/"
+    },
+    {
+     "t": "食記：五月套餐（2026-05）",
+     "u": "https://zeroeatforlife.pixnet.net/blog/posts/893890649401164893"
+    },
+    {
+     "t": "rlaidiary 食記（2026-05）",
+     "u": "https://rlaidiary.com/xin-premium/"
+    },
+    {
+     "t": "周花花食記（2025-06，合作文）",
+     "u": "https://tenjo.tw/xin-premium/"
+    },
+    {
+     "t": "經濟日報（2025-07）",
+     "u": "https://money.udn.com/money/story/7843/8886871"
+    },
+    {
+     "t": "Eatgether：新菜單價格（2026-01）",
+     "u": "https://eatgether.com/meetups/d8977a76-8923-431d-9b4b-4a034556887f"
+    }
+   ],
+   "unsure": [
+    "套餐每季換，價格也會變，查到的有 1,800、2,380、2,880 元，這一季多少錢請先問。",
+    "2026 年 5 月的套餐主菜是牛排和伊比利豬，沒有威靈頓牛排，想吃請先問當季菜單。",
+    "找到的食記幾乎都是稱讚，其中一篇註明是合作文，沒看到中立的負評。",
+    "主廚說法不一：報導稱 Roger 是主廚，食記稱他是主理人並提到另有主廚。"
+   ]
+  },
+  {
+   "id": "akt",
+   "status": "open",
+   "name": "自由酒食 真実 by AKT",
+   "en": "Jiyu Shushoku Shinjitsu by AKT",
+   "dist": "大安區",
+   "addr": "大安區四維路52巷6號1樓",
+   "tel": "02-2707-9934",
+   "web": "",
+   "ig": "",
+   "fb": "https://www.facebook.com/AKTprivate/",
+   "type": "創新料理",
+   "cuisine": "配酒的無國界板前",
+   "form": [
+    "無菜單",
+    "板前"
+   ],
+   "one": "侍酒師老闆開的 10 席板前，以下酒為出發點，一餐混搭日、法、台式菜",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     2700,
+     2700
+    ],
+    "note": "2023 年約 10 道 2,700，酒水另計；2026 年底單杯葡萄酒約 400。套餐現價沒查到，加酒後會高不少，有食記每人付到 4,200",
+    "svc": 10,
+    "asof": "2023-04",
+    "src": "https://www.walkerland.com.tw/article/view/355643"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "18:00-22:00"
+    ],
+    "三": [
+     "18:00-22:00"
+    ],
+    "四": [
+     "18:00-22:00"
+    ],
+    "五": [
+     "18:00-22:00"
+    ],
+    "六": [
+     "18:00-22:00"
+    ],
+    "日": []
+   },
+   "hours_note": "依 2026-11 報導，週日、週一休",
+   "book": {
+    "how": [
+     "FB",
+     "IG",
+     "電話"
+    ],
+    "url": "",
+    "note": "可從粉專、IG 或 Google 地圖預約。早期食記寫滿 10 人包場才開，不足要用酒水補到低消；現在能不能少人訂請先問"
+   },
+   "seats": "板前 10 席",
+   "room": "無",
+   "roomn": "可整間包場",
+   "kids": "粉專寫只接待成人",
+   "dress": "",
+   "cork": "粉專寫可自帶酒，需付開瓶費",
+   "park": "",
+   "chef": "",
+   "story": "2022 年開業。老闆當過 DJ，有侍酒師資格，日文媒體稱他 Alvin，祖母是日本人，會說一點日文。店名的「真実」是想少用調味、保留食材原味。開幕第一年就常滿，當時食記說要等半年以上。",
+   "food": "沒有菜單，菜色看當天進貨決定，先想酒再配菜。十道左右，口味像升級版家常菜，日式、法式、台式都有，例如紫蘇雞肉小黃瓜、可頌夾鴨肝、蔥油雞和砂鍋鹹豬肉飯。老闆會替每道菜配葡萄酒，也會聊他的想法。",
+   "dishes": [
+    "可頌夾鴨肝",
+    "松露蒸蛋配法國麵包",
+    "蔥油雞",
+    "鹹豬肉炊飯",
+    "奶油乳酪配烏魚子",
+    "紅豆最中餅"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "菜和酒搭得好，風味組合有趣",
+     "蔥油雞、鹹豬肉飯、鴨肝可頌受好評",
+     "氣氛輕鬆，老闆會和客人聊天"
+    ],
+    "bad": [
+     "酒沒有酒單和標價，有人覺得花費偏高",
+     "有食記認為料理細緻度不如科班主廚",
+     "對忌口的彈性小，份量偏少"
+    ],
+    "src": [
+     "https://jimxpplife.com/archives/3781",
+     "https://www.walkerland.com.tw/article/view/355643",
+     "https://leosheng.tw/akt/?mobile=on"
+    ]
+   },
+   "src": [
+    {
+     "t": "台北ジャピオン（2026-11）",
+     "u": "https://taipei.shvoice.com/living/topi20261130-2"
+    },
+    {
+     "t": "窩客島食記（2023-04）",
+     "u": "https://www.walkerland.com.tw/article/view/355643"
+    },
+    {
+     "t": "JimXpp 食記（2022-10）",
+     "u": "https://jimxpplife.com/archives/3781"
+    },
+    {
+     "t": "王獅子食記（2022-08）",
+     "u": "https://leosheng.tw/akt/?mobile=on"
+    },
+    {
+     "t": "官方粉專",
+     "u": "https://www.facebook.com/AKTprivate/"
+    }
+   ],
+   "unsure": [
+    "套餐價格是 2022–2023 年的資料（每人約 2,500–3,000 元），現價請先問。",
+    "公休日說法不同：2026 年 11 月報導寫週日、週一休，粉專寫只休週一。",
+    "是否仍要湊滿 10 人才開席，沒有查到 2026 年的說明。"
+   ]
+  },
+  {
+   "id": "family-li",
+   "status": "open",
+   "name": "厲家菜",
+   "en": "Family Li Imperial Cuisine",
+   "dist": "信義區",
+   "addr": "信義區松仁路28號3樓（BELLAVITA 寶麗廣塲）",
+   "tel": "02-8729-2638",
+   "web": "https://www.bellavita.com.tw/dining/familyli.php",
+   "ig": "",
+   "fb": "https://www.facebook.com/FamilyLiTaipei",
+   "type": "其他中菜",
+   "cuisine": "北京宮廷菜",
+   "form": [
+    "套餐"
+   ],
+   "one": "北京厲家菜的台北分店，把清宮御膳做成一人一份的套餐，先上一輪小碟",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1480,
+     1480
+    ],
+    "dinner": [
+     1980,
+     9880
+    ],
+    "note": "商業午餐 1,480；套餐 1,980／3,080／5,580／9,880，蔬食套餐 2,080，茶水另計。2027 年初一到初四另有春節套餐 2,888 起",
+    "svc": 10,
+    "asof": "2026-10",
+    "src": "https://www.bellavita.com.tw/dining/familyli.php"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "二": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "三": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "四": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "五": [
+     "11:30-14:30",
+     "18:00-22:00"
+    ],
+    "六": [
+     "11:30-14:30",
+     "18:00-22:00"
+    ],
+    "日": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ]
+   },
+   "hours_note": "最後點餐午餐 13:30、晚餐 20:30；假日前一天晚餐到 22:00",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-MWTf6PuRns_CYIAtmRo:inline-live-2/-MWTf6_97kvecw6LfTC1",
+    "note": "需先訂位，訂位平台寫每人訂金 500 元；商業午餐依早期食記只在平日中午供應"
+   },
+   "seats": "約 120 席（2014 年開幕資料）",
+   "room": "有",
+   "roomn": "食記提到有 6 人與 10 人包廂",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "",
+   "story": "厲家菜源自北京，創辦人的祖父在清末掌管御膳，1985 年起在胡同裡一天只做一桌。台北店 2014 年由 BELLAVITA 和第二代厲曉麟合資開設，入口在 3 樓，用餐區在 4 樓。東京分店曾連續三年拿米其林二星，但那不是台北店的成績。",
+   "food": "只賣套餐，依價位分級。開場是好幾樣小碟冷菜，再上熱菜、手工麵或茄子配飯，最後是甜點。調味走老北京路線，招牌有毛豆和干貝做的翡翠豆腐、烤得皮脆的爐肉。高價套餐會加入海參、鮑魚。每道份量都小，重在樣式多。",
+   "dishes": [
+    "翡翠豆腐",
+    "脆皮爐肉",
+    "涼拌火鴨絲",
+    "青蛤丸子",
+    "小炒茄子配飯",
+    "三不沾（蔬食套餐甜點）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "前菜小碟種類多，脆皮爐肉常被稱讚",
+     "裝潢古色古香，座位間距寬",
+     "服務親切，適合宴客"
+    ],
+    "bad": [
+     "不只一篇食記說每道份量小",
+     "價格偏高，也有人吃完覺得不夠驚豔"
+    ],
+    "src": [
+     "https://www.walkerland.com.tw/article/view/396782",
+     "https://ting-gardon.blog/family-litp/",
+     "https://ifoodie.tw/post/623b2813baf6d312465b39d5"
+    ]
+   },
+   "src": [
+    {
+     "t": "BELLAVITA 官網：厲家菜",
+     "u": "https://www.bellavita.com.tw/dining/familyli.php"
+    },
+    {
+     "t": "BELLAVITA 官網：櫃位時間",
+     "u": "https://www.bellavita.com.tw/catalogue/goodslist.php?d=198"
+    },
+    {
+     "t": "瓦倫蒂娜食記：套餐價（2022-09）",
+     "u": "https://valentina288.pixnet.net/blog/posts/16071543812"
+    },
+    {
+     "t": "窩客島食記：商業午餐（2024-08）",
+     "u": "https://www.walkerland.com.tw/article/view/396782"
+    },
+    {
+     "t": "中時：台北店開幕（2014）",
+     "u": "https://www.chinatimes.com/realtimenews/20140509001868-260405"
+    }
+   ],
+   "unsure": [
+    "沒有找到 2025 年以後的完整食記，評價以 2022–2024 年為主，當時價格比現在低。",
+    "商業午餐是不是只有平日供應，官網菜單沒寫，訂位時請先問。"
+   ]
+  }
+ ]
+}

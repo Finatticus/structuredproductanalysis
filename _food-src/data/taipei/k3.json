@@ -1,0 +1,1085 @@
+{
+ "items": [
+  {
+   "id": "kougyoku-minsheng",
+   "status": "open",
+   "reason": "",
+   "name": "高玉日本料理 民生店",
+   "en": "Kougyoku",
+   "dist": "中山區",
+   "addr": "中山區民生東路三段8號B1樓（南山民生大樓）",
+   "tel": "02-2503-2215",
+   "web": "https://www.kougyoku.com.tw/",
+   "ig": "",
+   "fb": "",
+   "type": "割烹懷石",
+   "cuisine": "壽司懷石料理",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "福岡老店1997年來台，晚餐照三種預算由師傅配菜，偏老派日料",
+   "awards": [],
+   "price": {
+    "lunch": [
+     650,
+     1800
+    ],
+    "dinner": [
+     3000,
+     5000
+    ],
+    "note": "晚餐主廚搭配3,000、4,000、5,000三種，另可客製（時價）；午餐散壽司650起、握壽司1,200與1,800、套餐1,680。每人至少點一客。",
+    "svc": 10,
+    "asof": "2026",
+    "src": "https://www.kougyoku.com.tw/autopage/1/Menu-MinSheng-Dinner"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:00",
+     "18:00-21:30"
+    ],
+    "二": [
+     "11:30-14:00",
+     "18:00-21:30"
+    ],
+    "三": [
+     "11:30-14:00",
+     "18:00-21:30"
+    ],
+    "四": [
+     "11:30-14:00",
+     "18:00-21:30"
+    ],
+    "五": [
+     "11:30-14:00",
+     "18:00-21:30"
+    ],
+    "六": [
+     "11:30-14:00",
+     "18:00-21:30"
+    ],
+    "日": [
+     "11:30-14:00",
+     "18:00-21:30"
+    ]
+   },
+   "hours_note": "官網未列固定公休日；2026年除夕休息、初一起營業。",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://www.kougyoku.com.tw/autopage/Online-Booking",
+    "note": "線上可訂30天內、1–10位；包場先付一成訂金。"
+   },
+   "seats": "吧台約12–14席、四人桌5張、包廂2間",
+   "room": "有",
+   "roomn": "大包廂最多14位、小包廂4–6位；低消請洽店家",
+   "kids": "歡迎，有兒童椅與兒童餐具",
+   "dress": "",
+   "cork": "紅白酒或烈酒每瓶400–500元，附酒杯與冰桶",
+   "park": "南山民生停車場，用餐可折抵",
+   "chef": "",
+   "story": "高玉1968年在日本福岡起家，1997年由東元餐飲集團引進台灣，在台北將近三十年。在店裡服務約25年的主廚兼總經理徐建堂，2021年離開，後來自己開了壽司店。目前官網只列民生店一個據點，位在民生東路辦公大樓的地下一樓。",
+   "food": "走傳統日本料理路線，魚貨每週從九州空運，搭配台灣食材。晚餐由師傅依當天食材安排，常見順序是小菜、生魚片、握壽司、和牛或炸物，最後上湯和甜點。擺盤樸實，重點放在魚。中午另有定食，預算較好控制。",
+   "dishes": [
+    "當日握壽司",
+    "綜合生魚片",
+    "月見和牛",
+    "炸魚",
+    "特上散壽司（午）",
+    "白玉紅豆湯"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "生魚片與黑鮪魚油脂足、鮮甜",
+     "和牛柔軟，搭蛋黃液好吃",
+     "包廂寬敞，窗外有庭園造景"
+    ],
+    "bad": [
+     "有人吃到生蠔帶輕微腥味",
+     "擺盤和食材較保守，少有驚喜"
+    ],
+    "src": [
+     "https://www.twjinmedia.com/blog/high-end-japanese-food-without-menu/",
+     "https://jayhellola.com/gao-yu-4/"
+    ]
+   },
+   "src": [
+    {
+     "t": "高玉官網：分店資訊",
+     "u": "https://www.kougyoku.com.tw/"
+    },
+    {
+     "t": "高玉官網：晚膳菜單",
+     "u": "https://www.kougyoku.com.tw/autopage/1/Menu-MinSheng-Dinner"
+    },
+    {
+     "t": "高玉官網：午膳菜單",
+     "u": "https://www.kougyoku.com.tw/autopage/1/Menu-MinSheng-Lunch"
+    },
+    {
+     "t": "高玉官網：常見問題",
+     "u": "https://www.kougyoku.com.tw/faq/all/1"
+    },
+    {
+     "t": "愛食記：高玉日本料理",
+     "u": "https://ifoodie.tw/restaurant/559d9c7dc03a103ee86c907d"
+    },
+    {
+     "t": "工商時報：高玉前主廚動向（2023-10）",
+     "u": "https://www.ctee.com.tw/news/20231012700453-430901"
+    }
+   ],
+   "unsure": [
+    "找得到的詳細食記最新是2024年，近況評價不足。",
+    "官網沒有公布現任主廚姓名，想指定師傅請先電話詢問。",
+    "店家舊的IG寫的電話尾碼是2205，官網是2215，這裡採官網。"
+   ]
+  },
+  {
+   "id": "mudan-yixian",
+   "status": "open",
+   "reason": "",
+   "name": "牡丹．極上 天ぷら．逸仙店",
+   "en": "Mudan Tempura Yixian",
+   "dist": "信義區",
+   "addr": "信義區逸仙路36號1樓",
+   "tel": "02-2720-7777",
+   "web": "https://www.mudantempura.com/",
+   "ig": "https://www.instagram.com/mudantempura",
+   "fb": "",
+   "type": "天婦羅",
+   "cuisine": "板前天婦羅",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "米其林二星牡丹的第二間店，12席板前，一件一件現炸上桌",
+   "awards": [
+    "500盤 2026 五盤（名單以品牌列出，未分店）"
+   ],
+   "price": {
+    "lunch": [
+     7500,
+     7500
+    ],
+    "dinner": [
+     7500,
+     7500
+    ],
+    "note": "無菜單全餐7,500元起，午晚同價；每人另收水費100元。酒水與清酒搭配另計，部分高價食材可加點。",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://www.mudantempura.com/reservation"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "12:00-15:00",
+     "18:00-21:30"
+    ],
+    "三": [
+     "12:00-15:00",
+     "18:00-21:30"
+    ],
+    "四": [
+     "12:00-15:00",
+     "18:00-21:30"
+    ],
+    "五": [
+     "12:00-15:00",
+     "18:00-21:30"
+    ],
+    "六": [
+     "12:00-15:00",
+     "18:00-21:30"
+    ],
+    "日": [
+     "12:00-15:00",
+     "18:00-21:30"
+    ]
+   },
+   "hours_note": "12:30、18:30準時開餐。國定假日公休，每月另有店休，官網會公告。",
+   "book": {
+    "how": [
+     "線上"
+    ],
+    "url": "https://inline.app/booking/-LDdongnxCYYPUTVhhmL/-NNGiVhG3tYoY2_6T6PC?language=zh-tw",
+    "note": "每月1日中午開放次月。需綁信用卡，14天內取消收50%、7天內70%、24小時內全額。"
+   },
+   "seats": "板前約12席",
+   "room": "有",
+   "roomn": "大包廂至少14人",
+   "kids": "不接待10歲以下兒童",
+   "dress": "正式或時尚休閒，不可穿涼鞋、背心",
+   "cork": "一般酒每瓶1,000元、烈酒2,000元（750ml計）",
+   "park": "無專屬停車場，附近有收費停車場",
+   "chef": "劉師傅",
+   "story": "牡丹2018年在大安區四維路開業，由牡丹和食餐飲的林桂鼎投資經營，2021年首次拿下米其林一星，2023年升為二星。逸仙店是後來在國父紀念館附近開的第二間店，2023年夏天已有食記，當時由榮師傅掌廚，目前是曾在本店多年的劉師傅。",
+   "food": "整套約兩個半到三小時，師傅在客人面前逐一沾粉、下鍋。常見開場是用兩種油溫各炸一尾的明蝦，接著是紫蘇包海膽、白鯧、小香魚、魚翅與時令蔬菜，最後以茶泡飯或丼飯收尾。麵衣薄，多半沾鹽吃。",
+   "dishes": [
+    "紫蘇包北海道海膽",
+    "炸魚翅佐松露醬",
+    "兩種油溫的明蝦",
+    "宜蘭小香魚",
+    "栗子地瓜",
+    "蝦仁茶泡飯"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "麵衣薄而酥，吃完不覺得油膩",
+     "魚翅與海膽最常被點名",
+     "蔬菜和地瓜也炸得出色"
+    ],
+    "bad": [
+     "價格高，有人一餐花近萬元",
+     "有人坐在炸鍋正前方，油煙很重",
+     "座位少，不好訂"
+    ],
+    "src": [
+     "https://twfoodgirl.com/mudantempura/",
+     "https://sichapn.pixnet.net/blog/posts/10356457118",
+     "https://tasteitaly.pixnet.net/blog/posts/5070808947",
+     "https://nowhot01.com/mudantempura/"
+    ]
+   },
+   "src": [
+    {
+     "t": "牡丹官網：訂位規則",
+     "u": "https://www.mudantempura.com/reservation"
+    },
+    {
+     "t": "牡丹官網：FAQ與店休",
+     "u": "https://www.mudantempura.com/the-faqs"
+    },
+    {
+     "t": "twfoodgirl：逸仙店食記（2026-10）",
+     "u": "https://twfoodgirl.com/mudantempura/"
+    },
+    {
+     "t": "米其林指南：牡丹",
+     "u": "https://guide.michelin.com/tw/en/taipei-region/taipei/restaurant/mudan"
+    },
+    {
+     "t": "500輯：500盤2026名單",
+     "u": "https://500times.udn.com/wtimes/story/122412/9754110"
+    },
+    {
+     "t": "食尚玩家：2021米其林首摘一星名單",
+     "u": "https://supertaste.tvbs.com.tw/amp/food/332070"
+    }
+   ],
+   "unsure": [
+    "米其林指南登錄的地址是大安區本店，二星不能直接算在逸仙店頭上。",
+    "2023年食記說逸仙店不提供當日菜單，現在是否相同不確定。",
+    "主廚只查到姓氏，沒有全名。"
+   ]
+  },
+  {
+   "id": "torikaze-taipei",
+   "status": "open",
+   "reason": "",
+   "name": "台北鳥風",
+   "en": "TORIKAZE TAIPEI",
+   "dist": "大安區",
+   "addr": "大安區建國南路一段65巷9號1樓",
+   "tel": "02-8772-6255",
+   "web": "",
+   "ig": "https://www.instagram.com/torikaze.tp",
+   "fb": "",
+   "type": "串燒",
+   "cuisine": "東京古典派燒鳥",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "東京鳥しき一門的台灣首店，日籍主廚直火烤赤岩雞，一套15道",
+   "awards": [
+    "500盤 2026 一盤"
+   ],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     2980,
+     4280
+    ],
+    "note": "只有晚餐。平常15道套餐2,980元（2026年開幕時公布）；2026年12月整月只供應年末特別套餐4,280元。酒水另計。",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://inline.app/booking/-OrCOG7e9V88EgiwTrC9:inline-live-4/-OrCOGHKKkoqyrZqdcC8"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "17:30-23:00"
+    ],
+    "三": [
+     "17:30-23:00"
+    ],
+    "四": [
+     "17:30-23:00"
+    ],
+    "五": [
+     "17:30-23:00"
+    ],
+    "六": [
+     "17:30-23:00"
+    ],
+    "日": []
+   },
+   "hours_note": "吧台每晚兩場：17:30與20:30；包廂一場，19:00開始。用餐限時2小時。",
+   "book": {
+    "how": [
+     "線上",
+     "Email"
+    ],
+    "url": "https://inline.app/booking/-OrCOG7e9V88EgiwTrC9:inline-live-4/-OrCOGHKKkoqyrZqdcC8",
+    "note": "每月1日零時開放下個月座位。用餐前7天內取消，收套餐全額；座位保留10分鐘。包廂只收Email預約。"
+   },
+   "seats": "板前12席、包廂1間",
+   "room": "有",
+   "roomn": "最多7人，每場低消36,000元，有獨立出入口",
+   "kids": "",
+   "dress": "",
+   "cork": "每瓶1,500元（750ml內）另加10%；店內每買一瓶酒可抵免一瓶",
+   "park": "周邊停車位少，建議搭捷運",
+   "chef": "武政宇邦",
+   "story": "鳥しき一門是池川義輝在東京創立的燒鳥體系，本店鳥しき多次獲米其林一星，以難訂位聞名。湘樂餐飲集團2026年將它引進台北，5月試營運、6月開幕。主廚武政宇邦2020年加入一門，這是他第一次到海外駐店。",
+   "food": "不用烤網，讓雞肉貼近備長炭，以強火直接烤。雞用台灣養約90天的赤岩雞，主廚自己分切。套餐以串燒為主，穿插蔬菜和烤油豆腐，中段上一碗雞湯烏龍麵，最後是雞肉末土鍋飯和甜點，內容會看當天進貨調整。",
+   "dishes": [
+    "雞腿肉串",
+    "雞膝蓋肉",
+    "七里香",
+    "自製烤油豆腐",
+    "雞湯細烏龍麵",
+    "雞肉末土鍋飯"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "媒體試吃：雞胗、七里香處理乾淨沒異味",
+     "媒體試吃：烏龍麵湯頭單純有層次",
+     "媒體試吃：烤油豆腐豆香明顯"
+    ],
+    "bad": [],
+    "src": [
+     "https://www.marieclaire.com.tw/lifestyle/taste/93372",
+     "https://www.bella.tw/articles/travel&foodies/57729/torikaze-tokyo-yakitori",
+     "https://www.mirrormedia.mg/story/20260528food001"
+    ]
+   },
+   "src": [
+    {
+     "t": "鏡週刊：台北鳥風（2026-05）",
+     "u": "https://www.mirrormedia.mg/story/20260528food001"
+    },
+    {
+     "t": "食尚玩家：鳥風訂位與價格",
+     "u": "https://supertaste.tvbs.com.tw/food/359576"
+    },
+    {
+     "t": "美麗佳人：鳥風主廚與菜色",
+     "u": "https://www.marieclaire.com.tw/lifestyle/taste/93372"
+    },
+    {
+     "t": "欣傳媒：台北鳥風開幕",
+     "u": "https://www.xinmedia.com/article/305566"
+    },
+    {
+     "t": "500輯：500盤2026名單",
+     "u": "https://500times.udn.com/wtimes/story/122412/9754110"
+    },
+    {
+     "t": "台北鳥風訂位頁：年末套餐與包廂規定",
+     "u": "https://inline.app/booking/-OrCOG7e9V88EgiwTrC9:inline-live-4/-OrCOGHKKkoqyrZqdcC8"
+    },
+    {
+     "t": "台北鳥風官方IG",
+     "u": "https://www.instagram.com/torikaze.tp/"
+    }
+   ],
+   "unsure": [
+    "2,980元是2026年開幕時的價格，2027年1月起是否恢復這個價格還沒查到，訂位前請看訂位頁。",
+    "包廂低消與開瓶費是2026年12月訂位頁的規定，之後可能調整。",
+    "評價都來自開幕前後的媒體試吃，還沒找到一般客人的食記。"
+   ]
+  },
+  {
+   "id": "yakitori-sumika",
+   "status": "open",
+   "reason": "",
+   "name": "燒鳥すみか",
+   "en": "Yakitori Sumika",
+   "dist": "大安區",
+   "addr": "大安區敦化南路一段161巷31號",
+   "tel": "02-2776-0005",
+   "web": "",
+   "ig": "https://www.instagram.com/sumikayakitori",
+   "fb": "",
+   "type": "串燒",
+   "cuisine": "大阪系燒鳥",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "大阪鳥匠いし井的台灣姊妹店，招牌是風乾後再烤的雞翅一夜干",
+   "awards": [
+    "500盤 2026 二盤"
+   ],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     2580,
+     2580
+    ],
+    "note": "只有晚餐，15道無菜單套餐2,580元；加點串物約120–200元；酒水另計。",
+    "svc": 10,
+    "asof": "2026-08",
+    "src": "https://nowhot01.com/yakitori-sumika-taipei/"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [
+     "17:00-22:30"
+    ],
+    "四": [
+     "17:00-22:30"
+    ],
+    "五": [
+     "17:00-22:30"
+    ],
+    "六": [
+     "17:00-22:30"
+    ],
+    "日": [
+     "17:00-22:30"
+    ]
+   },
+   "hours_note": "每晚兩場：17:00與19:45（店家IG；較早的報導寫19:30）。",
+   "book": {
+    "how": [
+     "線上"
+    ],
+    "url": "https://inline.app/booking/sumikayakitori/sumikayakitori",
+    "note": "每天中午12:00開放一個月後的座位（2026年5月資訊），開幕初期很快訂滿；包場請電洽。"
+   },
+   "seats": "大板前10席、包廂板前6席",
+   "room": "有",
+   "roomn": "6席板前包廂，低消24,000元",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "陳珽華（Tim）",
+   "story": "母店是大阪的鳥匠いし井，由石井吉智主理，連續十年獲米其林一星。台北店2026年4月22日在東區巷內開幕，由台灣團隊經營，料理長陳珽華曾赴日研習。他試了十多種台灣雞、花半年才選定紅羽土雞，大門用的是從日本運來的江戶時代古門。",
+   "food": "全雞送到店裡由主廚分切，低溫風乾熟成四天，再用備長炭以高溫烤到外皮酥、內裡嫩。套餐15道，除了串燒還有雞胸仙貝、雞肝慕斯等小品，雞湯素麵收尾。串燒每天會換兩三款，特色料理約每月更換。",
+   "dishes": [
+    "雞翅一夜干",
+    "提燈（加點）",
+    "提燈飯（加點）",
+    "雞肝慕斯饅頭",
+    "雞肉丸",
+    "雞湯素麵"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "火候穩，雞皮酥、肉仍軟嫩",
+     "雞翅一夜干鮮味集中",
+     "提燈與提燈飯值得留肚子加點"
+    ],
+    "bad": [
+     "提燈飯的蛋黃容易噴到衣服",
+     "加點選項多，帳單容易超出預算"
+    ],
+    "src": [
+     "https://nowhot01.com/yakitori-sumika-taipei/",
+     "https://www.marieclaire.com.tw/lifestyle/taste/93078",
+     "https://www.nownews.com/news/6811816"
+    ]
+   },
+   "src": [
+    {
+     "t": "NOWnews：燒鳥すみか",
+     "u": "https://www.nownews.com/news/6811816"
+    },
+    {
+     "t": "美人圈：燒鳥すみか開幕資訊",
+     "u": "https://www.beauty321.com/post/72011"
+    },
+    {
+     "t": "現在夯什麼：二訪食記（2026-08）",
+     "u": "https://nowhot01.com/yakitori-sumika-taipei/"
+    },
+    {
+     "t": "食尚玩家：店家資訊",
+     "u": "https://supertaste.tvbs.com.tw/infocard/33441"
+    },
+    {
+     "t": "500輯：500盤2026名單",
+     "u": "https://500times.udn.com/wtimes/story/122412/9754110"
+    },
+    {
+     "t": "燒鳥すみか官方IG",
+     "u": "https://www.instagram.com/sumikayakitori/"
+    }
+   ],
+   "unsure": [
+    "米其林一星是大阪母店的紀錄，不是台北店。",
+    "開店不到一年，一般客人的完整食記只找到一篇。",
+    "第二場入座時間有19:30與19:45兩種說法，請以訂位頁為準。"
+   ]
+  },
+  {
+   "id": "torichikara",
+   "status": "open",
+   "reason": "",
+   "name": "鳥力",
+   "en": "TORICHIKARA",
+   "dist": "中山區",
+   "addr": "中山區建國北路二段125號",
+   "tel": "02-2508-4577",
+   "web": "",
+   "ig": "https://www.instagram.com/torichikara",
+   "fb": "https://www.facebook.com/profile.php?id=61564322583801",
+   "type": "串燒",
+   "cuisine": "燒鳥割烹",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "七成燒鳥、三成割烹，一餐20多道，同時吃到竹地雞和日本海鮮",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     3800,
+     3800
+    ],
+    "note": "只有晚餐一種套餐3,800元，約20–22道；酒水另計。",
+    "svc": 10,
+    "asof": "2026-10",
+    "src": "https://twfoodgirl.com/torichikara/"
+   },
+   "hours": null,
+   "hours_note": "有營業的日子18:15入場、18:30統一開餐，約到22:00。2026年10月的介紹寫週日、週一公休，但店休會變動，以店家IG公告為準。",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-O1pSE_9H3WYWCCnBK6A:inline-live-3/-O1pSEnYntNuw78UZ3yd?language=zh-tw",
+    "note": "全預約制，需綁信用卡。座位保留10分鐘，遲到超過30分鐘不補餐；6人以上請用IG私訊或電話。"
+   },
+   "seats": "板前14席",
+   "room": "無",
+   "roomn": "",
+   "kids": "不接待12歲以下兒童",
+   "dress": "",
+   "cork": "750ml葡萄酒或720ml清酒750元；大瓶裝與烈酒1,500元",
+   "park": "對面建國北路高架橋下停車場",
+   "chef": "劉力瑋（Tom Liu）",
+   "story": "料理長劉力瑋不是餐飲科系出身，離開家中事業後，先後在壽司店和燒鳥店學藝，再與太太許芳瑜一起開店，店名的力就取自他的名字。2024年底試營運，2025年3月正式開幕，位置在榮星花園附近。",
+   "food": "先上日本海鮮做的生食與小品，再進入燒鳥。雞用桃園竹地雞，養到八週，熟成三天才分切，以備長炭直火烤。每人大約吃掉半隻雞，剩下的部位做成雞肉丸、春捲和釜飯，最後以甜點與紅茶收尾。菜色隨季節更換。",
+   "dishes": [
+    "雞生蠔",
+    "半熟雞里肌",
+    "雞肝慕斯配酸種麵包",
+    "昆布漬雞胸配海膽",
+    "牛蒡雞鬆釜飯",
+    "椪糖布丁"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "雞肉緊實有彈性，部位變化多",
+     "份量夠，吃得飽",
+     "排煙好，吃完身上沒油煙味",
+     "板前看得到師傅處理並講解"
+    ],
+    "bad": [
+     "價格偏高",
+     "只有一種套餐，不能單點",
+     "座位少，平日晚上也可能客滿"
+    ],
+    "src": [
+     "https://catalinas.blog/torichikara/",
+     "https://www.mecocute.com/torichikara/",
+     "https://sylvia128.com/torichikara/",
+     "https://twfoodgirl.com/torichikara/"
+    ]
+   },
+   "src": [
+    {
+     "t": "鏡週刊：鳥力（2025-05）",
+     "u": "https://www.mirrormedia.mg/story/20250514food001"
+    },
+    {
+     "t": "Tatler：鳥力開幕（2025-03）",
+     "u": "https://www.tatlerasia.com/dining/food/torichikara-taipei-tatler-zh-hant"
+    },
+    {
+     "t": "Catalina食記（2026-06）",
+     "u": "https://catalinas.blog/torichikara/"
+    },
+    {
+     "t": "twfoodgirl食記（2026-10）",
+     "u": "https://twfoodgirl.com/torichikara/"
+    },
+    {
+     "t": "KKTL：訂位與開瓶規定",
+     "u": "https://kktl.com.tw/booking/torichikara/"
+    },
+    {
+     "t": "ReadyGo：台北燒鳥推薦（2026-10）",
+     "u": "https://imreadygo.com/233393/"
+    },
+    {
+     "t": "鳥力官方IG",
+     "u": "https://www.instagram.com/torichikara/"
+    }
+   ],
+   "unsure": [
+    "公休日說法不同：2025年的報導寫週四，較新的食記和介紹多寫週日、週一，請先看店家IG。",
+    "開瓶費來自代訂網站，頁面沒有標日期。"
+   ]
+  },
+  {
+   "id": "birdy-yakitori",
+   "status": "open",
+   "reason": "",
+   "name": "燒鳥狂想曲",
+   "en": "Birdy Yakitori",
+   "dist": "中山區",
+   "addr": "中山區樂群三路303號2樓（春大直）",
+   "tel": "02-8502-0308",
+   "web": "",
+   "ig": "https://www.instagram.com/birdy.yakitori/",
+   "fb": "",
+   "type": "串燒",
+   "cuisine": "創意燒鳥",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "以雞肉為主的燒鳥套餐，穿插各國風味熱菜，主題菜單會定期更換",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     2580,
+     2580
+    ],
+    "note": "只有晚餐，約18道套餐2,580元；4杯酒水搭配1,580元；第二場才能加點串燒。",
+    "svc": 10,
+    "asof": "2026-07",
+    "src": "https://www.threads.com/@nikuloveeat/post/DaiVnMqEo3p/"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [
+     "18:00-23:00"
+    ],
+    "四": [
+     "18:00-23:00"
+    ],
+    "五": [
+     "18:00-23:00"
+    ],
+    "六": [
+     "18:00-23:00"
+    ],
+    "日": [
+     "18:00-23:00"
+    ]
+   },
+   "hours_note": "每晚兩場：18:00與20:30，用餐約120分鐘。週一、二公休是2026年7月常客貼文的說法，請以店家公告為準。",
+   "book": {
+    "how": [
+     "線上"
+    ],
+    "url": "https://inline.app/booking/-Mxc1G3YnB8c9rKfb0u5:inline-live-2/-N3OZh1FDDCo4nCq9MbM",
+    "note": "不好訂，建議提早一個月。需綁信用卡，72小時內取消每人收500元，24小時內收全額。"
+   },
+   "seats": "長吧台板前，另有包廂",
+   "room": "有",
+   "roomn": "6–8人；人數不足時低消20,000元",
+   "kids": "滿12歲才接待",
+   "dress": "",
+   "cork": "葡萄酒、清酒每瓶1,000元；烈酒1,500元；大瓶裝2,000元",
+   "park": "可停美麗華或樂群三路周邊停車場",
+   "chef": "楊富雄",
+   "story": "2022年7月在大直春大直商場開幕，還沒開門訂位就滿了。開店時由兩位主廚搭檔：楊富雄待過大阪米其林燒鳥店市松，黃晨睿待過香港的Yardbird。2026年10月的介紹只提到楊富雄一位主廚。",
+   "food": "一隻雞拆成多個部位，用備長炭烤，湯和醬汁也以雞為底。套餐除了八串左右的燒鳥，還有熱菜、主食和甜點。菜單有主題，曾做過南洋口味與港式口味，出現過叻沙麵、佛跳牆和小籠湯包。不提供素食與無蛋奶版本。",
+   "dishes": [
+    "雞生蠔",
+    "雞肉丸配蛋黃",
+    "醬烤雞心",
+    "阿基里斯腱",
+    "雞皮串",
+    "主題甜點盤（輪替）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "部位分得細，雞心與阿基里斯腱受好評",
+     "主題菜單有變化，值得再訪",
+     "以內容來說價格合理"
+    ],
+    "bad": [
+     "很難訂到位",
+     "創意菜與甜點偶有失手",
+     "有人覺得酒水搭配與菜不合"
+    ],
+    "src": [
+     "https://choosychou.com/en/birdy_yakitori_taipei/",
+     "https://anikofoodie.com/birdy-yakitori/",
+     "https://bonie.tw/taipei-birdy-yakitor-fine-dining/",
+     "https://travel.yam.com/article/133728"
+    ]
+   },
+   "src": [
+    {
+     "t": "ReadyGo：台北燒鳥推薦（2026-10）",
+     "u": "https://imreadygo.com/233393/"
+    },
+    {
+     "t": "ANIKO食記（2025-08）",
+     "u": "https://anikofoodie.com/birdy-yakitori/"
+    },
+    {
+     "t": "Choosy Chou食記（2025-05）",
+     "u": "https://choosychou.com/en/birdy_yakitori_taipei/"
+    },
+    {
+     "t": "KKTL：訂位與開瓶規定",
+     "u": "https://kktl.com.tw/booking/birdy-yakitori/"
+    },
+    {
+     "t": "愛食記：燒鳥狂想曲",
+     "u": "https://ifoodie.tw/restaurant/63136bd1baf6d321885076fd-Birdy-Yakitori-%E7%87%92%E9%B3%A5%E7%8B%82%E6%83%B3%E6%9B%B2"
+    },
+    {
+     "t": "Threads：第14次造訪（2026-07）",
+     "u": "https://www.threads.com/@nikuloveeat/post/DaiVnMqEo3p/"
+    },
+    {
+     "t": "燒鳥狂想曲官方IG",
+     "u": "https://www.instagram.com/birdy.yakitori/"
+    }
+   ],
+   "unsure": [
+    "公休日說法不同：2026年7月有常客寫週一、二公休，也有餐廳平台寫每天營業，店家沒有查到公告。",
+    "開幕時的另一位主廚黃晨睿是否仍在店內，沒有查到說明。",
+    "酒水搭配的價格最後查到的時間是2025年8月。"
+   ]
+  },
+  {
+   "id": "toriki-taipei",
+   "status": "open",
+   "reason": "",
+   "name": "台北鳥喜",
+   "en": "Toriki Taipei",
+   "dist": "中山區",
+   "addr": "中山區樂群二路199號2樓（台北萬豪酒店中城廣場）",
+   "tel": "02-2723-2288",
+   "web": "",
+   "ig": "https://www.instagram.com/taipei_toriki/",
+   "fb": "",
+   "type": "串燒",
+   "cuisine": "燒鳥、雞懷石",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前",
+    "可單點"
+   ],
+   "one": "東京鳥喜的海外首店，14道雞懷石1,980元，也能單點串燒",
+   "awards": [
+    "米其林餐盤推薦 2018–2020"
+   ],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     1980,
+     1980
+    ],
+    "note": "晚間雞懷石14道1,980元，3杯清酒搭配加880元。低消：平日午餐1,200元、晚餐1,600元；串燒可單點。",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://www.mirrormedia.mg/story/20261213food004"
+   },
+   "hours": {
+    "一": [
+     "12:30-14:30",
+     "18:00-22:30"
+    ],
+    "二": [
+     "12:30-14:30",
+     "18:00-22:30"
+    ],
+    "三": [
+     "12:30-14:30",
+     "18:00-22:30"
+    ],
+    "四": [
+     "12:30-14:30",
+     "18:00-22:30"
+    ],
+    "五": [
+     "12:30-14:30",
+     "18:00-22:30"
+    ],
+    "六": [
+     "12:30-14:30",
+     "18:00-22:30"
+    ],
+    "日": [
+     "12:30-14:30",
+     "18:00-22:30"
+    ]
+   },
+   "hours_note": "打烊前一小時停止收客。",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-MJyhnV67YA5dLH6yam8:inline-live-1/-MJyhneD57cwE3G4_AYs",
+    "note": "可線上或電話訂位。套餐含內臟類，不吃請先告知；限定部位先問價格。"
+   },
+   "seats": "L型吧台14席、4人包廂3間",
+   "room": "有",
+   "roomn": "4人一間、可打通；低消午6,000元、晚8,000元",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "附近有多處停車場",
+   "chef": "蔡宗倫",
+   "story": "東京本店とり喜由坂井康人主理，曾連續十年獲米其林一星。橘焱胡同集團2017年把它引進台灣，台北店2018到2020年連續三年獲米其林餐盤推薦（入選，不是星級）。原本開在信義區Neo19，租約到期後於2022年12月搬到大直的台北萬豪。首任料理長是陳育安，現在由蔡宗倫接手。",
+   "food": "調味清淡，多數串燒只用鹽，想突出各部位本身的味道。2026年改用與養雞業者花近三年培育的脂玉金璟雞，皮下油脂較多，並新增鴨胸串。雞懷石有雞湯、串燒、蔬菜、小品、飯和甜點，烤飯糰可以倒入雞湯做成茶泡飯。",
+   "dishes": [
+    "山葵里肌",
+    "手羽燒（去骨雞翅）",
+    "炭烤鴨胸串",
+    "雞肉丸",
+    "雞肝慕斯",
+    "烤飯糰配雞湯"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "火候穩，內臟處理乾淨沒腥味",
+     "可單點不綁套餐，價格相對親民",
+     "環境舒適，沒什麼油煙味"
+    ],
+    "bad": [
+     "味道偏淡，有人覺得少了驚喜",
+     "包廂隔音不好",
+     "限定部位價格偏高"
+    ],
+    "src": [
+     "https://lemonadellen.pixnet.net/blog/posts/49501640",
+     "https://eggie.tw/blog/posts/8224184818",
+     "https://thudadai.pixnet.net/blog/posts/5070357722"
+    ]
+   },
+   "src": [
+    {
+     "t": "VERSE：秋季餐酒搭配（2026-11）",
+     "u": "https://www.verse.com.tw/article/toriki-taipei-sake-pairing"
+    },
+    {
+     "t": "工商時報：雞懷石（2026-06）",
+     "u": "https://www.ctee.com.tw/news/20260620700117-439902"
+    },
+    {
+     "t": "欣傳媒：低消與包廂（2026-06）",
+     "u": "https://www.xinmedia.com/article/305827"
+    },
+    {
+     "t": "鏡週刊：遷址萬豪（2022-12）",
+     "u": "https://www.mirrormedia.mg/story/20221205food001"
+    },
+    {
+     "t": "鏡週刊：雞懷石（2026-06）",
+     "u": "https://www.mirrormedia.mg/story/20260627food002"
+    },
+    {
+     "t": "鏡週刊：秋季清酒搭配（2026-12）",
+     "u": "https://www.mirrormedia.mg/story/20261213food004"
+    },
+    {
+     "t": "台北鳥喜官方IG",
+     "u": "https://www.instagram.com/taipei_toriki/"
+    },
+    {
+     "t": "2018台北米其林名單",
+     "u": "https://niniandblue.com/blog/post/michelin-star-2018"
+    },
+    {
+     "t": "2019米其林餐盤名單",
+     "u": "https://globalfoodelicious.com/2019-the-plate-michelin-guide/"
+    },
+    {
+     "t": "聯合新聞網：2020米其林名單",
+     "u": "https://travel.udn.com/travel/story/11893/4806229"
+    }
+   ],
+   "unsure": [
+    "米其林一星屬於東京本店，台北店得過的是餐盤推薦，2026年名單沒有它。",
+    "平日晚上打烊時間有20:30與22:30兩種說法，這裡採2026年11、12月報導的22:30，平日晚到請先電話確認。",
+    "現在的午餐套餐價格沒有查到。"
+   ]
+  },
+  {
+   "id": "torishou",
+   "status": "open",
+   "reason": "",
+   "name": "鳥翔",
+   "en": "TORISHOU",
+   "dist": "大安區",
+   "addr": "大安區濟南路三段41號1樓",
+   "tel": "02-2752-5357",
+   "web": "",
+   "ig": "https://www.instagram.com/torishou_taipei/",
+   "fb": "https://www.facebook.com/p/Torishou-%E9%B3%A5%E7%BF%94-100086996674530/",
+   "type": "串燒",
+   "cuisine": "燒鳥無菜單",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前",
+    "可單點"
+   ],
+   "one": "前鳥心料理長開的燒鳥店，早場吃套餐，晚上九點後可以單點",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     2280,
+     2280
+    ],
+    "note": "套餐2,280元；21:00後只供單點，每人低消1,000元，單品約70–300元。酒水另計。",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://www.opentable.com.tw/r/torishou%E9%B3%A5%E7%BF%94-taipei-city"
+   },
+   "hours": {
+    "一": [
+     "18:00-23:00"
+    ],
+    "二": [],
+    "三": [
+     "18:00-23:00"
+    ],
+    "四": [
+     "18:00-23:00"
+    ],
+    "五": [
+     "18:00-23:00"
+    ],
+    "六": [
+     "18:00-23:00"
+    ],
+    "日": [
+     "18:00-23:00"
+    ]
+   },
+   "hours_note": "18:00、19:30為套餐場，21:00為單點場，用餐限時2小時。週二以外偶爾加休，以IG公告為準。",
+   "book": {
+    "how": [
+     "線上",
+     "電話",
+     "Email"
+    ],
+    "url": "https://www.opentable.com.tw/r/torishou%E9%B3%A5%E7%BF%94-taipei-city",
+    "note": "每月1日、15日零時開放兩週後座位；需綁信用卡，每人1,000元訂金，24小時前可取消。包廂只收電話或Email，電話14:00–17:30接聽。"
+   },
+   "seats": "共22席，含包廂1間",
+   "room": "有",
+   "roomn": "8–10人，低消20,000元，另加10%",
+   "kids": "滿12歲才接待",
+   "dress": "",
+   "cork": "葡萄酒、720ml清酒每瓶500元；烈酒1,000元",
+   "park": "無配合停車場",
+   "chef": "李承勳（Tank）",
+   "story": "主廚李承勳曾是東京田町鳥心台北店的料理長，也有懷石料理經驗。他籌備約一年，2022年10月開了鳥翔，店名把自己的日文名字和燒鳥放在一起。2026年9月參加台北餐廳週，當時推出2,600元的限定套餐。",
+   "food": "使用與養雞業者合作的金璟雞，也搭配桂丁雞、竹地雞等不同雞種，依部位挑選，以備長炭直火烤。套餐穿插湯品、小菜和飯麵。九點後可以自己挑部位慢慢點，胸腺、提燈等少見部位數量有限，賣完就沒有。",
+   "dishes": [
+    "雞肝慕斯生吐司",
+    "雞生蠔",
+    "頸皮",
+    "阿基里斯腱",
+    "提燈（限量）",
+    "雞蛋糕"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "雞肝慕斯吐司幾乎人人推薦",
+     "火候穩定，雞皮烤得酥脆",
+     "九點後單點自由，適合小酌"
+    ],
+    "bad": [
+     "熱門部位常賣完，要先請店家保留",
+     "部分串燒偏熟、偏軟或微焦",
+     "有人覺得調味普通，價格不算划算"
+    ],
+    "src": [
+     "https://choosychou.com/en/taipei_yakitori_torishou/",
+     "https://vocus.cc/article/67c6ad32fd89780001aaebd0",
+     "https://www.swirlingeddy.com/2026/01/torishou.html",
+     "https://www.yilan.com.tw/article/cjaycontent2/3388"
+    ]
+   },
+   "src": [
+    {
+     "t": "台北餐廳週2026：鳥翔",
+     "u": "https://restaurant-week.flavornews.com.tw/fine-restaurant/14"
+    },
+    {
+     "t": "OpenTable：鳥翔",
+     "u": "https://www.opentable.com.tw/r/torishou%E9%B3%A5%E7%BF%94-taipei-city"
+    },
+    {
+     "t": "鏡週刊：鳥翔試吃（2023-01）",
+     "u": "https://www.mirrormedia.mg/story/20230118food004"
+    },
+    {
+     "t": "Wowlavie：開幕報導",
+     "u": "https://www.wowlavie.com/article/ae2201617"
+    },
+    {
+     "t": "KKTL：訂位與開瓶規定",
+     "u": "https://kktl.com.tw/booking/torishou/"
+    },
+    {
+     "t": "OpenTable：公休日、電話與包廂",
+     "u": "https://www.opentable.com/restaurant/profile/185933"
+    },
+    {
+     "t": "鳥翔官方IG",
+     "u": "https://www.instagram.com/torishou_taipei/"
+    }
+   ],
+   "unsure": [
+    "包廂人數有6–8人與8–10人兩種說法，這裡採訂位平台的8–10人。",
+    "開瓶費與兒童規定來自代訂網站的舊頁面，可能已調整。",
+    "訂位平台曾列出12月24、25日只供應3,200元節慶套餐，沒有標明年份，節日訂位請先確認價格。"
+   ]
+  }
+ ]
+}

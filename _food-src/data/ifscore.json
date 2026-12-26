@@ -1,0 +1,1070 @@
+{
+"zou-ji": {
+"g": 4.4,
+"n": 393,
+"id": "608ac0d87cc7fc59e39ba90b",
+"name": "鄒記食舖(全預約制私房菜)"
+},
+"ru-yan": {
+"g": 4.9,
+"n": 125,
+"id": "68516c11927f8058f6e25b8f",
+"name": "如嫣 私廚．職人料理"
+},
+"springleek-jihe": {
+"g": 4.2,
+"n": 260,
+"id": "6169884dbaf6d3516016e08e",
+"name": "春韭"
+},
+"jj-private-kitchen": {
+"g": 4.3,
+"n": 145,
+"id": "5736c66d699b6e144a1cb904",
+"name": "J & J Private Kitchen"
+},
+"longyue": {
+"g": 4.5,
+"n": 693,
+"id": "61b6aadda6272829f034bb11",
+"name": "朧粵 Longyue"
+},
+"ambassador-chinese": {
+"g": 4.2,
+"n": 1140,
+"id": "559de5e5c03a103ee86cbd2a",
+"name": "國賓大飯店 川菜廳"
+},
+"ambassador-tianmu": {
+"g": 4,
+"n": 650,
+"id": "5de480db8c906d47425ae709",
+"name": "天母國賓經典川粵菜"
+},
+"hilai-celebrity-twtc": {
+"g": 4.4,
+"n": 2462,
+"id": "5f3a92d32756dd6228e33b07",
+"name": "世貿名人坊"
+},
+"three-coins": {
+"g": 4.2,
+"n": 5078,
+"id": "559d9690c03a103ee86c8d5a",
+"name": "大三元酒樓"
+},
+"hilai-orient": {
+"g": 4.6,
+"n": 555,
+"id": "65312e910fbeb1bc75c66892",
+"name": "東方樓 頂級粵菜"
+},
+"mansion-7": {
+"g": 4.6,
+"n": 2608,
+"id": "64b5481901ba333e1cb502be",
+"name": "柒號洋樓"
+},
+"wanli-xuan": {
+"g": 4.6,
+"n": 1121,
+"id": "607305e97cc7fc037bf0d131",
+"name": "萬麗軒 Wan Li Restaurant - 台北士林萬麗酒店"
+},
+"bando-club": {
+"g": 4.9,
+"n": 703,
+"id": "67602928927f80ff6b15f85e",
+"name": "泉源閣 Bando Club"
+},
+"sinchao-fairyland": {
+"g": 4.5,
+"n": 374,
+"id": "69031a73927f8046f0494541",
+"name": "心潮仙宮 Taiwanese Cuisine & Wine Bar"
+},
+"leputing": {
+"g": 4.5,
+"n": 1207,
+"id": "55a64dadc03a104df53c984a",
+"name": "樂埔町 Leputing"
+},
+"yangming-spring-grand-hotel": {
+"g": 4.5,
+"n": 21614,
+"id": "5f4a64832756dd2482d867c4",
+"name": "圓山大飯店"
+},
+"yu-shan-ge": {
+"g": 4.5,
+"n": 1482,
+"id": "559d1936c03a103ee86c3e20",
+"name": "鈺善閣"
+},
+"csclub": {
+"g": 4.5,
+"n": 1767,
+"id": "55a5eefac03a102ec14158a8",
+"name": "海峽會"
+},
+"yuan-wei": {
+"g": 4.4,
+"n": 362,
+"id": "5dc428812756dd3a501efa88",
+"name": "元味料理"
+},
+"ashin": {
+"g": 4.5,
+"n": 274,
+"id": "650ee7758d3df3e110ed5781",
+"name": "Ashin阿鑫小料理"
+},
+"pu-private-kitchen": {
+"g": 5,
+"n": 17,
+"id": "68b6ef08927f80ba7afca286",
+"name": "璞． 私廚料理"
+},
+"ruths-chris-dazhi": {
+"g": 4.2,
+"n": 2328,
+"id": "559dc708c03a103ee86ca94b",
+"name": "Ruth's Chris Steak House 茹絲葵"
+},
+"prime-one": {
+"g": 4.4,
+"n": 1078,
+"id": "559d7e3fc03a103ee86c8017",
+"name": "PRIME ONE牛排館"
+},
+"antoine-room": {
+"g": 4.4,
+"n": 794,
+"id": "559d4bd1c03a103ee86c5edf",
+"name": "安東廳"
+},
+"mediterranean-steak-house": {
+"g": 4.5,
+"n": 2462,
+"id": "559d717ac03a103ee86c782a",
+"name": "地中海牛排館"
+},
+"waynes-new-york": {
+"g": 4.7,
+"n": 1535,
+"id": "5d50246e2756dd5f4691cc27",
+"name": "Wayne’s New York 瑋恩紐約美式龍蝦牛排餐廳"
+},
+"dannys-steakhouse-101": {
+"g": 4.3,
+"n": 299,
+"id": "5f7eaf93d6895d7e4748dd74",
+"name": "101 柏克金啤酒吧"
+},
+"mao-inn": {
+"g": 4.8,
+"n": 583,
+"id": "63d8aff833ebbf6f930ece30",
+"name": "錨隱廚 Mao Inn"
+},
+"the-ukai-taipei": {
+"g": 4.3,
+"n": 1365,
+"id": "5c5e4efc2261396c2a0a3ea4",
+"name": "THE UKAI TAIPEI"
+},
+"dowa-hidden-house": {
+"g": 4.6,
+"n": 146,
+"id": "6a02dc9eeb74c48e54401d38",
+"name": "DOWA・隱寓 日式鐵板燒"
+},
+"wills-teppanyaki": {
+"g": 4.5,
+"n": 686,
+"id": "6021c47702935e494655c5eb",
+"name": "Will's Teppanyaki"
+},
+"hana-teppanyaki": {
+"g": 4.3,
+"n": 2441,
+"id": "559d16f0c03a103ee86c3cb9",
+"name": "HANA錵鐵板燒餐廳"
+},
+"guan-tian-xia": {
+"g": 4.9,
+"n": 177,
+"id": "69590573eb74c4e4681b18b8",
+"name": "觀天下"
+},
+"ajiya-minquan": {
+"g": 4.9,
+"n": 158,
+"id": "640ed8bffaabb450984ca183",
+"name": "亞企味屋 AJIYA 民權店 (味屋私廚)"
+},
+"xing-teppanyaki": {
+"g": 4.6,
+"n": 300,
+"id": "5ffd1732226139325ef371e8",
+"name": "興鐵板燒"
+},
+"itamae-zonzen-xinyi": {
+"g": 4.9,
+"n": 394,
+"id": "65dd5b027be9c3d48b08d47c",
+"name": "板前中山｜台北信義"
+},
+"aosugi-yakiniku": {
+"g": 4.9,
+"n": 3315,
+"id": "64c2459501ba330a7658c550",
+"name": "青杉燒肉aosugi.yakiniku"
+},
+"yakiniku-pic": {
+"g": 4.7,
+"n": 525,
+"id": "6481d7d701ba33116d37cd0d",
+"name": "燒肉擔當本店"
+},
+"masuhe": {
+"g": 4.9,
+"n": 56,
+"id": "64a11b8afaabb470efdf342a",
+"name": "枡和 和牛清酒專門店"
+},
+"cuihuo-yakiniku": {
+"g": 5,
+"n": 118,
+"id": "6a354149927f8051bfbb3449",
+"name": "粹火日式無菜單燒肉"
+},
+"orange-shabu-a9": {
+"g": 4.6,
+"n": 2384,
+"id": "5ea2f6032756dd061604fcd9",
+"name": "橘色涮涮屋A9館"
+},
+"extension-1": {
+"g": 4.5,
+"n": 1857,
+"id": "59ad96cb2756dd71207e2d9e",
+"name": "Extension 1 by 橘色"
+},
+"erbensong-shabu": {
+"g": 4.8,
+"n": 11353,
+"id": "5e70be73d6895d5d4d2d0f61",
+"name": "二本松涮涮屋 本館"
+},
+"hashiyama-sukiyaki": {
+"g": 4.9,
+"n": 7330,
+"id": "65da0d83927f8031e82c5140",
+"name": "橋山.壽喜燒 すき焼き專門店"
+},
+"gion-zenin": {
+"g": 4.9,
+"n": 1332,
+"id": "69c3e088927f807ca4317d1f",
+"name": "祇園.禪院壽喜燒專門店 すき焼き專門店"
+},
+"shabu-zen": {
+"g": 5,
+"n": 563,
+"id": "67714c79927f80baa73a4289",
+"name": "Shabu Zen"
+},
+"yo-sushi-jinhua": {
+"g": 4.6,
+"n": 1447,
+"id": "5f4b2b0222613949066d3920",
+"name": "游壽司"
+},
+"wildwood": {
+"g": 4,
+"n": 1120,
+"id": "5bbecfacf5246860b03c2a8d",
+"name": "WILDWOOD"
+},
+"hero-tomb": {
+"g": 4.4,
+"n": 384,
+"id": "5d244e5e2261393c4e34a9c1",
+"name": "英雄塚"
+},
+"nikai": {
+"g": 4.6,
+"n": 212,
+"id": "5fd38bbe8c906d62f1e289ef",
+"name": "二階Nikai"
+},
+"watanabe": {
+"g": 2.4,
+"n": 723,
+"id": "627a686c7cc7fc43a74ef18d",
+"name": "日本料理 渡邉"
+},
+"sanhua": {
+"g": 4.3,
+"n": 361,
+"id": "559d5376c03a103ee86c63db",
+"name": "三花日式料理"
+},
+"kagurazaka-kappou": {
+"g": 4.7,
+"n": 1045,
+"id": "59c2aee72756dd6769cce59d",
+"name": "神樂坂割烹"
+},
+"tenko-table": {
+"g": 4.7,
+"n": 252,
+"id": "698a9c7deb74c45d51a19103",
+"name": "天狐 Tenko Table"
+},
+"showa-shokudo": {
+"g": 4.4,
+"n": 253,
+"id": "559d44d7c03a103ee86c5ab1",
+"name": "昭和食堂"
+},
+"toutouan": {
+"g": 4.3,
+"n": 1169,
+"id": "559dc4adc03a103ee86ca821",
+"name": "燈燈庵"
+},
+"waka-kappou": {
+"g": 5,
+"n": 147,
+"id": "6526a2c80fbeb1c53ed22d48",
+"name": "若 割烹"
+},
+"t-home-courtyard": {
+"g": 4.6,
+"n": 134,
+"id": "637b7ce101ba33145681d218",
+"name": "東美院"
+},
+"ershifan": {
+"g": 4.8,
+"n": 323,
+"id": "64813164e94eda21f0bc050e",
+"name": "二十番 酒食料理"
+},
+"mitsui-nongan": {
+"g": 4.2,
+"n": 4238,
+"id": "559d10d5c03a103ee86c3986",
+"name": "三井日本料理"
+},
+"mitsui-dunhua": {
+"g": 3.9,
+"n": 2148,
+"id": "559d10d7c03a103ee86c398b",
+"name": "三井日本料理"
+},
+"mitsui-mingshui": {
+"g": 4.2,
+"n": 3019,
+"id": "55a4f98ec03a10241de63d29",
+"name": "明水三井"
+},
+"kougyoku-minsheng": {
+"g": 4.5,
+"n": 255,
+"id": "559d9c7dc03a103ee86c907d",
+"name": "高玉日本料理"
+},
+"torichikara": {
+"g": 4.8,
+"n": 79,
+"id": "694a9573eb74c459c02c2a85",
+"name": "鳥力"
+},
+"birdy-yakitori": {
+"g": 4.3,
+"n": 341,
+"id": "63136bd1baf6d321885076fd",
+"name": "Birdy Yakitori 燒鳥狂想曲"
+},
+"torishou": {
+"g": 4.1,
+"n": 303,
+"id": "642e8a36cb88154e267f2a7f",
+"name": "Torishou鳥翔"
+},
+"nakayama-royal": {
+"g": 4.4,
+"n": 457,
+"id": "559da984c03a103ee86c96d7",
+"name": "中山日本料理廳"
+},
+"haruyama": {
+"g": 4.4,
+"n": 983,
+"id": "58d7e67623679c04e12815f0",
+"name": "晴山日本料理"
+},
+"momoyama": {
+"g": 4.1,
+"n": 585,
+"id": "5cc85a492756dd37839382f5",
+"name": "桃山 Momoyama"
+},
+"tenshou-kagaya": {
+"g": 4.2,
+"n": 305,
+"id": "559d5d4dc03a103ee86c699d",
+"name": "日勝生加賀屋天翔"
+},
+"yu-dao": {
+"g": 4.9,
+"n": 506,
+"id": "64c3cfbb33ebbf2e9d299bef",
+"name": "漁檤板前壽司"
+},
+"sen-sushi": {
+"g": 4.7,
+"n": 236,
+"id": "559d4868c03a103ee86c5cdb",
+"name": "森壽司"
+},
+"nikukappou-yuu": {
+"g": 4.6,
+"n": 271,
+"id": "5f5729fc2756dd155d8e587c",
+"name": "肉割烹 ゆう-Nikukappou Yuu"
+},
+"kitcho": {
+"g": 4.5,
+"n": 694,
+"id": "55a5f699c03a102ec1415af2",
+"name": "吉兆割烹壽司"
+},
+"sushi-akira": {
+"g": 4.5,
+"n": 593,
+"id": "5f572a4b2756dd155d8e5922",
+"name": "明壽司"
+},
+"sasa": {
+"g": 4.5,
+"n": 458,
+"id": "559d112cc03a103ee86c39b8",
+"name": "笹鮨"
+},
+"sushi-kajin": {
+"g": 4.8,
+"n": 98,
+"id": "68c812b8927f80ba794be0e0",
+"name": "鮨 嘉仁"
+},
+"sushi-nomura": {
+"g": 4.6,
+"n": 706,
+"id": "559d4ad9c03a103ee86c5e38",
+"name": "鮨 野村 のむら"
+},
+"sushi-ryu": {
+"g": 4.3,
+"n": 694,
+"id": "59af710bf5246859c5bdd848",
+"name": "鮨 隆"
+},
+"chuan-ya": {
+"g": 4.8,
+"n": 269,
+"id": "66226f8e927f80a83d8d13fc",
+"name": "川雅 Chuan Ya"
+},
+"the-guest-house": {
+"g": 4.2,
+"n": 2319,
+"id": "559d4bc4c03a103ee86c5ebd",
+"name": "請客樓"
+},
+"sugimura": {
+"g": 4,
+"n": 126,
+"id": "66742c96927f803590ccaea9",
+"name": "天婦羅 杉村"
+},
+"mudan": {
+"g": 4.3,
+"n": 715,
+"id": "5b3bbc6d2756dd0d282595b5",
+"name": "牡丹 天ぷら｜頂級天婦羅"
+},
+"wamaki": {
+"g": 4.6,
+"n": 252,
+"id": "5f5729f62756dd155d8e5870",
+"name": "和蒔炭火割烹"
+},
+"sushiyoshi": {
+"g": 4.1,
+"n": 443,
+"id": "60223489226139205e13fc97",
+"name": "壽司芳"
+},
+"yu-kapo": {
+"g": 4.6,
+"n": 543,
+"id": "5fdb69822756dd79f8c3af62",
+"name": "彧 割烹"
+},
+"tsukiyoiwa": {
+"g": 4.8,
+"n": 667,
+"id": "5cce6521f5246859fb00f9be",
+"name": "月夜岩 蟹懷石"
+},
+"chuan": {
+"g": 4.5,
+"n": 194,
+"id": "5f5729f32756dd155d8e586a",
+"name": "筌壽司割烹"
+},
+"ken-an-ho": {
+"g": 4.3,
+"n": 291,
+"id": "5ab0867023679c7302806678",
+"name": "謙安和 Ken Anho"
+},
+"dasuke": {
+"g": 4.7,
+"n": 142,
+"id": "654e3065927f80247a6fbe9f",
+"name": "季肴酒 駄介 Dasuke by Sakemaru"
+},
+"touryuumon": {
+"g": 4.3,
+"n": 350,
+"id": "63a5aca501ba334ca67c91f9",
+"name": "鮨天本 登龍門"
+},
+"t-plus-t": {
+"g": 4.4,
+"n": 1338,
+"id": "5e72e881d6895d43cf36913d",
+"name": "T+T"
+},
+"logy": {
+"g": 4.3,
+"n": 906,
+"id": "69b019df927f807bea895d1a",
+"name": "logy"
+},
+"clover-bellavita": {
+"g": 4.3,
+"n": 8447,
+"id": "5c5062ae2756dd7245caf4fc",
+"name": "BELLAVITA寶麗廣塲"
+},
+"latelier-de-joel-robuchon": {
+"g": 4.2,
+"n": 2469,
+"id": "559dba99c03a103ee86ca070",
+"name": "L'ATELIER de Joël Robuchon侯布雄法式餐廳"
+},
+"ban-bo": {
+"g": 4.6,
+"n": 216,
+"id": "63f3292733ebbf16a3abddbe",
+"name": "斑泊"
+},
+"nobuo": {
+"g": 4.2,
+"n": 334,
+"id": "65e476de58fdbe73c6d83f63",
+"name": "NOBUO"
+},
+"chaud-doux": {
+"g": 4.3,
+"n": 153,
+"id": "6926fe66927f80534d850dd4",
+"name": "Chaud Doux"
+},
+"thai-and-thai": {
+"g": 4.4,
+"n": 826,
+"id": "562bca1a2756dd74737fb7d4",
+"name": "Thai&Thai 泰式餐廳"
+},
+"85td": {
+"g": 4.5,
+"n": 1266,
+"id": "616e2a1aa6272866c1b5291a",
+"name": "捌伍添第 85TD"
+},
+"the-dragon": {
+"g": 4.4,
+"n": 2183,
+"id": "559d4bd3c03a103ee86c5ee4",
+"name": "辰園"
+},
+"lin-ju": {
+"g": 4.9,
+"n": 197,
+"id": "6550d290927f800615262135",
+"name": "麟聚 Lin Ju Modern Chinese Cuisine"
+},
+"yangming-spring": {
+"g": 4.7,
+"n": 1719,
+"id": "55a49bc7c03a1002ad8ad204",
+"name": "陽明春天心五藝文創園區"
+},
+"mountain-and-sea-house": {
+"g": 4.2,
+"n": 2504,
+"id": "5ca376c923679c1528e2559e",
+"name": "山海樓"
+},
+"cheng-jia": {
+"g": 4.7,
+"n": 249,
+"id": "64a820a977b9e96823c1f47f",
+"name": "承家 私廚"
+},
+"shin-yeh-signature": {
+"g": 4.4,
+"n": 1474,
+"id": "5ff9bbd52756dd705cd91b50",
+"name": "欣葉鐘菜(大直中城廣場)"
+},
+"golden-formosa": {
+"g": 4.3,
+"n": 4816,
+"id": "559d7419c03a103ee86c79ea",
+"name": "金蓬萊遵古台菜餐廳"
+},
+"fumee": {
+"g": 4.5,
+"n": 271,
+"id": "6731d26c7be9c398ae2c8b58",
+"name": "fumée"
+},
+"family-li": {
+"g": 4.5,
+"n": 667,
+"id": "559dba6ec03a103ee86ca018",
+"name": "厲家菜"
+},
+"sushi-ogi": {
+"g": 4.8,
+"n": 129,
+"id": "671b1f5feb74c46a3a60ac1c",
+"name": "鮨荻 sushi ogi"
+},
+"sushi-cometrue": {
+"g": 4.4,
+"n": 279,
+"id": "5fe0c8f68c906d75b95598fb",
+"name": "鮨成真"
+},
+"kakeru-sushi": {
+"g": 4.7,
+"n": 149,
+"id": "61aa31097cc7fc1a3b9c1479",
+"name": "翔鮨"
+},
+"yakichi-sushi": {
+"g": 4.9,
+"n": 194,
+"id": "69aad3ff927f807bea7fc995",
+"name": "鮨 冶吉"
+},
+"sushi-kotani": {
+"g": 4,
+"n": 41,
+"id": "69485336927f80af39cd8696",
+"name": "鮨 小谷 寿司"
+},
+"sushi-tou": {
+"g": 4.8,
+"n": 222,
+"id": "5cc4191f23679c687d65d0ca",
+"name": "騰鮨"
+},
+"yamazato": {
+"g": 4.4,
+"n": 984,
+"id": "559d675fc03a103ee86c7144",
+"name": "山里日本料理"
+},
+"yamano": {
+"g": 4.7,
+"n": 267,
+"id": "69ae17b1927f80d058577c1d",
+"name": "山野-yamano-日本無菜單料理_至誠"
+},
+"sushi-ichi": {
+"g": 4.4,
+"n": 904,
+"id": "55a60a10c03a102ec1416101",
+"name": "鮨一食堂"
+},
+"enjoy-your-sushi": {
+"g": 4.6,
+"n": 446,
+"id": "6138cf3082828757f69e22d4",
+"name": "樂在鮨中"
+},
+"kappou-roku": {
+"g": 4.7,
+"n": 195,
+"id": "67641d6f927f80ff6b1b0f3d",
+"name": "陸 和洋割烹 KappouRoku"
+},
+"yu-sushi-zhongshan": {
+"g": 4.5,
+"n": 1463,
+"id": "59e6a135f524685bb81570c7",
+"name": "游壽司"
+},
+"chuyu-sushi-regent": {
+"g": 4.5,
+"n": 797,
+"id": "60755eebbaf6d35fcae4a6b2",
+"name": "初魚 鮨"
+},
+"sushi-amamoto": {
+"g": 4.4,
+"n": 402,
+"id": "568cd6452756dd0a43650f2c",
+"name": "鮨天本"
+},
+"sushi-27": {
+"g": 4.4,
+"n": 375,
+"id": "5f9d73102756dd2d94d3518b",
+"name": "台北 鮨二七"
+},
+"sushi-chian": {
+"g": 4.6,
+"n": 84,
+"id": "678baa69927f80c879558301",
+"name": "すし謙"
+},
+"sushi-suisen": {
+"g": 4.8,
+"n": 76,
+"id": "6a71e67e927f80a8382c8f52",
+"name": "鮨 水仙sushi-suisen"
+},
+"sushi-kou": {
+"g": 4.8,
+"n": 229,
+"id": "673acf247be9c39795100557",
+"name": "鮨崤"
+},
+"chiyu-sushi": {
+"g": 4.9,
+"n": 119,
+"id": "67bf1518927f8046d7af6048",
+"name": "鮨寓"
+},
+"sushi-ichida": {
+"g": 4.7,
+"n": 178,
+"id": "665b202c927f80cee7287247",
+"name": "鮨一田"
+},
+"sushi-saraku": {
+"g": 4.3,
+"n": 561,
+"id": "5793934c2756dd115dcb4ab3",
+"name": "鮨佐樂"
+},
+"sushi-ritsu": {
+"g": 4.4,
+"n": 382,
+"id": "59b8b530f5246853f3192cb5",
+"name": "鮨処律"
+},
+"tsugawa-sushi": {
+"g": 5,
+"n": 50,
+"id": "6a09f714927f80e80547d541",
+"name": "津川壽司"
+},
+"sushi-uma": {
+"g": 4.8,
+"n": 96,
+"id": "6945bae2eb74c46ac0b2fd72",
+"name": "鮨馬 Sushi Uma Omakase"
+},
+"blu-koi": {
+"g": 4.5,
+"n": 191,
+"id": "64bfcfde77b9e948c0e332c4",
+"name": "blu koi"
+},
+"shoraku": {
+"g": 4.6,
+"n": 406,
+"id": "559d5d6cc03a103ee86c69a7",
+"name": "匠樂割烹壽司"
+},
+"sushi-ranjatai": {
+"g": 4.3,
+"n": 236,
+"id": "5925cc7d2756dd1598f66e90",
+"name": "都鮨蘭奢待"
+},
+"senshin-sushi": {
+"g": 4.8,
+"n": 109,
+"id": "65a16827eb74c429eaa25de5",
+"name": "洗心壽司割烹"
+},
+"yuan-sushi": {
+"g": 4.6,
+"n": 363,
+"id": "5ee0ed09226139685202b3c7",
+"name": "原鮨割烹"
+},
+"jian-sushi": {
+"g": 4.5,
+"n": 327,
+"id": "615da4197cc7fc3edafd38e1",
+"name": "濟安鮨 日本料理"
+},
+"e-sushi": {
+"g": 4.8,
+"n": 200,
+"id": "632a8545a62728352bc6ec03",
+"name": "逸壽司"
+},
+"yuchi-sushi": {
+"g": 4.7,
+"n": 341,
+"id": "5ff682ccd6895d39e8bd11e6",
+"name": "鈺鮨"
+},
+"sushi-xu": {
+"g": 5,
+"n": 182,
+"id": "656f584e7be9c307a6fffefd",
+"name": "鮨序すしじょ"
+},
+"sushi-okashin": {
+"g": 4.5,
+"n": 411,
+"id": "58a49a5b2756dd5bcea2f43c",
+"name": "鮨 岡心"
+},
+"yikuan-kappo": {
+"g": 4.7,
+"n": 745,
+"id": "617c09c1781cc071fe03446d",
+"name": "一冠割烹"
+},
+"takai-sushi": {
+"g": 4.6,
+"n": 225,
+"id": "608c3091a627281843696d4a",
+"name": "貴Takai壽司.割烹"
+},
+"ibuki": {
+"g": 4.2,
+"n": 1284,
+"id": "559dd6bfc03a103ee86cb23e",
+"name": "ibuki 日料餐廳"
+},
+"adachi": {
+"g": 4.8,
+"n": 106,
+"id": "6023489102935e693a5adab6",
+"name": "Adachi足立壽司"
+},
+"chen-sushi": {
+"g": 4.5,
+"n": 194,
+"id": "6339918c658aba439ab9acf0",
+"name": "辰壽司割烹"
+},
+"sushi-wou": {
+"g": 4.4,
+"n": 154,
+"id": "6413198801ba33561f997e04",
+"name": "鮨 をう"
+},
+"sushi-wen": {
+"g": 4.8,
+"n": 301,
+"id": "6144ac3da6272838427fe1fb",
+"name": "鮨文"
+},
+"he-sushi": {
+"g": 4.4,
+"n": 585,
+"id": "5d2461b68c906d20d008b48c",
+"name": "禾鮨"
+},
+"zhen-zhen-an": {
+"g": 4.4,
+"n": 646,
+"id": "559d4755c03a103ee86c5c4a",
+"name": "真真庵 壽司割烹"
+},
+"ichigo-ichie-kappo": {
+"g": 4.6,
+"n": 1387,
+"id": "56fd672f2756dd7b4a21c58b",
+"name": "一期一會割烹"
+},
+"hc-sushi": {
+"g": 4.9,
+"n": 109,
+"id": "6855604a927f8058f6e2ea8a",
+"name": "H&C 鮨"
+},
+"bing-chen-xiang": {
+"g": 4.9,
+"n": 111,
+"id": "68de7bde927f802b7e9aac98",
+"name": "秉宸香おまかせ"
+},
+"sushi-hideyoshi": {
+"g": 4.8,
+"n": 343,
+"id": "67eca192eb74c4ec0e711758",
+"name": "壽司秀吉"
+},
+"xin-feng-gozen": {
+"g": 5,
+"n": 353,
+"id": "63abdd50d20d874f442c058e",
+"name": "心丰御膳日式料理"
+},
+"maru-taipei": {
+"g": 4.6,
+"n": 229,
+"id": "5785ed7d2756dd3ba631026c",
+"name": "MARU 丸壽司"
+},
+"sushi-you": {
+"g": 4.9,
+"n": 105,
+"id": "66abcaf37be9c39bb11cc978",
+"name": "壽司揚（寿し揚）"
+},
+"yu-li-sushi": {
+"g": 4.7,
+"n": 340,
+"id": "6082887e8282873fd678d747",
+"name": "禹立鮨"
+},
+"bon-appetit": {
+"g": 4.5,
+"n": 571,
+"id": "5cca9f7b2261396fc7ac624c",
+"name": "nabo ulv"
+},
+"lopfait": {
+"g": 4.6,
+"n": 345,
+"id": "6169818c7cc7fc4ab2c2708b",
+"name": "LOPFAIT 樂斐"
+},
+"in-between": {
+"g": 4.5,
+"n": 986,
+"id": "568cd77d699b6e30976abd94",
+"name": "In Between之間"
+},
+"cest-bon": {
+"g": 4.6,
+"n": 283,
+"id": "585c93f123679c5eb3d04be7",
+"name": "C'est Bon 歐陸餐廳"
+},
+"mirawan": {
+"g": 4.5,
+"n": 2374,
+"id": "5cd26f0c23679c1bbc69f6e3",
+"name": "UMAMI 金色三麥"
+},
+"coast-taipei": {
+"g": 4.4,
+"n": 606,
+"id": "5faeb1f902935e2b284ed7d3",
+"name": "COAST"
+},
+"season-artisan-patissier": {
+"g": 4.6,
+"n": 1475,
+"id": "559d1da5c03a103ee86c40a6",
+"name": "SEASON Artisan Patissier"
+},
+"xuxu-omakase": {
+"g": 4.8,
+"n": 117,
+"id": "64929c2201ba336f9f3522e9",
+"name": "栩栩OMAKASE"
+},
+"pasti": {
+"g": 3.7,
+"n": 546,
+"id": "594c076b2756dd702d935d58",
+"name": "PASTi TRATTORIA"
+},
+"jipin-dunnan": {
+"g": 4.4,
+"n": 1739,
+"id": "559dadbbc03a103ee86c99de",
+"name": "吉品海鮮餐廳"
+},
+"jipin-xinyi": {
+"g": 4.3,
+"n": 2081,
+"id": "55a51d51c03a10241de64981",
+"name": "吉品海鮮餐廳"
+},
+"kanpai-classic-qingcheng": {
+"g": 4.4,
+"n": 1761,
+"id": "559d0a0cc03a103ee86c3686",
+"name": "老乾杯"
+},
+"chikuen-shabu": {
+"g": 4.6,
+"n": 4675,
+"id": "5c53edc823679c6f956644a0",
+"name": "竹苑shabu"
+},
+"yueerwanwan-shabu": {
+"g": 4.2,
+"n": 86,
+"id": "5fa2b9292756dd2581ff4624",
+"name": "月兒彎彎涮涮鍋 (大地酒店)"
+},
+"yuguan-teppanyaki": {
+"g": 4.4,
+"n": 1448,
+"id": "634d5859658aba09eea1602a",
+"name": "魚貫鐵板燒 YUGUAN"
+},
+"zan-shoto": {
+"g": 4.6,
+"n": 543,
+"id": "5d6cbcb8d6895d034f1ef4d2",
+"name": "讚鐵板燒 & 鮨 松濤日本料理"
+},
+"chuhai-yongkang": {
+"g": 4.7,
+"n": 669,
+"id": "68f2427d927f802b7db5343f",
+"name": "初海和牛鐵板燒 台北永康店"
+},
+"nabo-ulv": {
+"g": 4.5,
+"n": 571,
+"id": "5cca9f7b2261396fc7ac624c",
+"name": "nabo ulv"
+}
+}

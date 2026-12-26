@@ -1,0 +1,1404 @@
+{
+ "items": [
+  {
+   "status": "open",
+   "en": "Mountain and Sea House",
+   "web": "https://www.mountain-n-seahouse.com/",
+   "ig": "",
+   "fb": "https://www.facebook.com/vintagetaiwancuisine",
+   "awards": [
+    "500盤 2026 五盤"
+   ],
+   "hours_note": "",
+   "seats": "",
+   "room": "有",
+   "roomn": "低消依時段與人數：10 人以下 20,000–25,000，20 人以下 35,000–45,000，21–40 人 90,000，另加 10%",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "合作停車場，用餐免費停 3 小時，沒有代客泊車",
+   "chef": "蕭勝章",
+   "unsure": [
+    "2026 年 8 月和 11 月的食記都寫個人套餐最低 1,580 元，官網現在最低是 1,880 元，價格以訂位時店家說的為準。",
+    "包廂低消來自 2026 年 8 月的食記，不是官網公告。"
+   ],
+   "id": "mountain-and-sea-house",
+   "mid": "569918",
+   "name": "山海樓",
+   "dist": "中正區",
+   "addr": "中正區仁愛路二段94號",
+   "tel": "02-2351-3345",
+   "type": "台菜",
+   "cuisine": "1930年代宴席台菜",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "在仁愛路老宅裡做 1930 年代酒家菜，一個人也能點個人套餐",
+   "price": {
+    "lunch": [
+     1880,
+     3680
+    ],
+    "dinner": [
+     2380,
+     3680
+    ],
+    "note": "珍 1,880（限平日午）、梅與素食 2,380、蘭 2,980、竹 3,680；平日午四人合菜 5,999；八人合菜 20,800、28,000。茶資另計",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://www.mountain-n-seahouse.com/zh-hant/dish_set/dinner_b/"
+   },
+   "hours": {
+    "一": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "二": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "三": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "四": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "五": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "六": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "日": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ]
+   },
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-LOEGOiuX6eKriFBx6i2:inline-live-2a466/-LOEGOjuv4YoLm5tNnI-",
+    "note": "熱門時段建議 1–2 週前訂；燒雞、金銀燒豬等大菜要 2 天前預訂"
+   },
+   "story": "2014 年開在中山北路二段，2018 年搬到仁愛路現在這棟老洋樓，屬永豐餘集團。團隊跟老酒家蓬萊閣的師傅黃德興學藝，把快失傳的宴席菜做回來。2019 年起拿米其林一星，2021 年起也有米其林綠星，到 2026 年兩項都還在；主廚蕭勝章是辦桌出身，入行超過 20 年。",
+   "food": "主軸是費工的手路菜：甘蔗燻雞、五柳魚、魷魚螺肉蒜、肚包雞，雞用放養的古早品種，豬用台灣黑豬。金銀燒豬一次吃到脆皮、肋排和刈包，最小 1/4 隻也要 4–6 人分。調味走清淡內斂，不是重油重鹹那種。",
+   "dishes": [
+    "金銀燒豬（2 天前訂）",
+    "掛爐燒雞三吃（2 天前訂）",
+    "紅蟳海鮮米糕",
+    "甘蔗燻雞",
+    "太平町玫瑰蝦",
+    "杏仁豆腐"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "紅蟳米糕配料多、有飽足感",
+     "五柳魚酸甜開胃",
+     "老宅氣氛好",
+     "平日午間四人合菜划算、停車方便"
+    ],
+    "bad": [
+     "小卷炒水蓮偏油，兩篇食記都提到",
+     "有人覺得燻雞肉偏乾",
+     "愛重口味的人可能覺得太淡"
+    ],
+    "src": [
+     "https://blake.com.tw/blog/post/shanhai-lou-2604",
+     "https://appletrees.tw/blog/post/mountain-n-seahouse",
+     "https://icecreamcat.tw/mountain-n-seahouse/"
+    ]
+   },
+   "src": [
+    {
+     "t": "官網：蘭 個人套餐",
+     "u": "https://www.mountain-n-seahouse.com/zh-hant/dish_set/dinner_b/"
+    },
+    {
+     "t": "官網：珍 平日午間套餐",
+     "u": "https://www.mountain-n-seahouse.com/zh-hant/dish_set/lunch_zeng/"
+    },
+    {
+     "t": "官網：關於我們（主廚、沿革）",
+     "u": "https://www.mountain-n-seahouse.com/zh-hant/about_us/"
+    },
+    {
+     "t": "米其林指南：山海樓",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/mountain-and-sea-house"
+    },
+    {
+     "t": "聯合新聞網：山海樓獲 500盤 2026 五盤",
+     "u": "https://udn.com/news/story/7270/9768453"
+    },
+    {
+     "t": "食尚玩家：山海樓必點菜",
+     "u": "https://supertaste.tvbs.com.tw/esg/356174"
+    }
+   ]
+  },
+  {
+   "status": "open",
+   "en": "Cheng Jia",
+   "web": "",
+   "ig": "",
+   "fb": "",
+   "awards": [
+    "500盤 2026 一盤"
+   ],
+   "hours_note": "",
+   "seats": "共 3 桌（含包廂）",
+   "room": "有",
+   "roomn": "1 間，約 10 人",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "李承家",
+   "unsure": [
+    "店家沒有官網，人均價格來自食記，最新的是 2025 年 9 月，現在可能更高。",
+    "付款方式說法不一：2023 年食記寫只收現金，2024 年食記寫刷卡要加收費用，米其林頁面寫可以刷卡，請先問清楚。",
+    "有沒有另收服務費，沒有查到。"
+   ],
+   "id": "cheng-jia",
+   "mid": "1204160",
+   "name": "承家",
+   "dist": "中山區",
+   "addr": "中山區民權東路二段92巷6號",
+   "tel": "02-2522-1276",
+   "type": "台菜",
+   "cuisine": "私房台菜",
+   "form": [
+    "可單點"
+   ],
+   "one": "明福台菜第二代李承家自己開的小店，只有三桌，佛跳牆走清湯路線",
+   "price": {
+    "lunch": [
+     1500,
+     2000
+    ],
+    "dinner": [
+     1500,
+     2000
+    ],
+    "note": "單點，人均估計，依 2023–2025 年食記。小份佛跳牆 4,800（2025 年 1 月報導）；白切雞 800、粉肝 450 是 2023 年的價格",
+    "svc": null,
+    "asof": "2025-09",
+    "src": "https://appletrees.tw/blog/post/chengjiasichu"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "三": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "四": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "五": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "六": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "日": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ]
+   },
+   "book": {
+    "how": [
+     "電話",
+     "LINE"
+    ],
+    "url": "",
+    "note": "座位少很難訂，假日建議 1–2 個月前；佛跳牆、鮑魚糯米雞要先預訂"
+   },
+   "story": "主廚李承家是明福台菜海產的第二代，在老店做了二十多年，2022 年自己出來開店，店名就用自己的名字。店面藏在行天宮附近巷子裡，每個餐期只有三桌。開店沒幾年就進了米其林入選名單，2026 年仍在榜上，也拿到 500盤一盤。",
+   "food": "菜色是老派台菜，靠火候和湯頭。佛跳牆不放芋頭和炸蛋，用雞佛、荸薺、筍和豬腳燉成清湯；白切雞帶一層雞凍，粉肝看的是細緻度。鮑魚糯米雞是濃稠的雞湯粥感，加了海鮮的鮮味，收尾常是包蜜餞的芋泥球。",
+   "dishes": [
+    "佛跳牆（預訂）",
+    "鮑魚糯米雞（預訂）",
+    "白切雞",
+    "粉肝",
+    "麻油雙腰松阪肉",
+    "芋泥球"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "白切雞滑嫩，帶雞凍",
+     "粉肝綿密沒腥味",
+     "佛跳牆湯清、料多",
+     "芋泥球夾蜜餞，解膩"
+    ],
+    "bad": [
+     "位子少，常要等一兩個月以上",
+     "有人覺得招牌以外的菜偏家常",
+     "佛跳牆評價兩極，有人嫌淡、有人嫌甜鹹"
+    ],
+    "src": [
+     "https://appletrees.tw/blog/post/chengjiasichu",
+     "https://anise.tw/269233",
+     "https://smileym.pixnet.net/blog/posts/917487415188483755",
+     "https://caocaoluveat.net/2022/04/taipei-chen-jia-private-restaurant/"
+    ]
+   },
+   "src": [
+    {
+     "t": "米其林指南：承家",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/cheng-jia"
+    },
+    {
+     "t": "食記：蘋果樹（2025-09）",
+     "u": "https://appletrees.tw/blog/post/chengjiasichu"
+    },
+    {
+     "t": "食記：大口老師（2024-08）",
+     "u": "https://anise.tw/269233"
+    },
+    {
+     "t": "食記：蛋寶趴趴go（2023）",
+     "u": "https://eggie.tw/blog/post/233241684"
+    },
+    {
+     "t": "500輯：500盤 2026 完整得獎名單",
+     "u": "https://500times.udn.com/wtimes/story/122412/9754110"
+    },
+    {
+     "t": "今日新聞：承家佛跳牆 4,800 元（2025-01）",
+     "u": "https://www.nownews.com/news/6633786"
+    },
+    {
+     "t": "食記：justnike（2023-10，主廚姓名）",
+     "u": "https://justnike.pixnet.net/blog/posts/5070889938"
+    },
+    {
+     "t": "米其林報導：明福第二代李承家（2020）",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/article/people/the-taste-inherit-from-father"
+    }
+   ]
+  },
+  {
+   "status": "open",
+   "en": "Ming Fu",
+   "web": "",
+   "ig": "",
+   "fb": "",
+   "awards": [
+    "500盤 2026 六盤"
+   ],
+   "hours_note": "公休日說法不一，每月還可能有約三天不固定休假，出發前一定要先打電話",
+   "seats": "6 張圓桌",
+   "room": "無",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "附近有收費停車場和路邊停車格",
+   "chef": "",
+   "unsure": [
+    "公休日說法不一：米其林寫週四休，2026 年 12 月的食記寫週三休，也有食記說每月約三天不固定休。",
+    "佛跳牆價格是 2023 年調漲後的數字：小 4,200、中 7,200、大 13,200，2025 年食記的中份仍是 7,200，現在可能更高。",
+    "開業年份有 1975、1976 兩種說法，店家沒有明確寫。",
+    "現在由誰掌廚沒有查到公開資料，2026 年有食記說已交給第三代。"
+   ],
+   "id": "ming-fu",
+   "mid": "550771",
+   "name": "明福台菜海產",
+   "dist": "中山區",
+   "addr": "中山區中山北路二段137巷18之1號",
+   "tel": "02-2562-9287",
+   "type": "台菜",
+   "cuisine": "海鮮台菜",
+   "form": [
+    "可單點"
+   ],
+   "one": "巷子裡只有六張圓桌的老台菜店，招牌是不放芋頭的清湯佛跳牆",
+   "price": {
+    "lunch": [
+     1000,
+     2500
+    ],
+    "dinner": [
+     1000,
+     2500
+    ],
+    "note": "單點估人均 1,000–1,500，加大菜約 2,400。紅蟳米糕約 2,500；鮑魚糯米雞湯 6,300、佛跳牆中份 7,200（2025）",
+    "svc": 5,
+    "asof": "2026-12",
+    "src": "https://icecreamcat.tw/ming-fu-michelin/"
+   },
+   "hours": {
+    "一": [
+     "12:00-14:00",
+     "18:00-21:00"
+    ],
+    "二": [
+     "12:00-14:00",
+     "18:00-21:00"
+    ],
+    "三": [
+     "12:00-14:00",
+     "18:00-21:00"
+    ],
+    "四": [],
+    "五": [
+     "12:00-14:00",
+     "18:00-21:00"
+    ],
+    "六": [
+     "12:00-14:00",
+     "18:00-21:00"
+    ],
+    "日": [
+     "12:00-14:00",
+     "18:00-21:00"
+    ]
+   },
+   "book": {
+    "how": [
+     "電話"
+    ],
+    "url": "",
+    "note": "只接電話。2026 年 12 月食記說每月 1 日中午 12 點開放下個月整月；佛跳牆、鮑魚糯米雞湯要在訂位時先說"
+   },
+   "story": "開了將近半世紀的家族老店，第一代是李日明，熟客叫他阿明師。第二代李承家後來在 2022 年離開，自己開了「承家」。2018 年台北第一本米其林指南就拿一星，一直維持到 2026 年。老闆娘林麗珠 2026 年代表店裡領 500盤獎，票數從前一年的三盤增加到六盤。",
+   "food": "沒有套餐，看菜單點或請店員配。一品佛跳牆以清湯為底，放松茸、銀杏、鮑魚，不放傳統的炸排骨和芋頭。小菜看手工和鮮度，例如粉肝、烏魚腱、雞佛；大菜有紅蟳米糕和一整鍋的鮑魚糯米雞湯。只收現金。",
+   "dishes": [
+    "一品佛跳牆（預訂）",
+    "鮑魚糯米雞湯（預訂）",
+    "紅蟳米糕",
+    "蒜酥土雞",
+    "粉肝",
+    "脆皮肥腸"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "蒜酥土雞皮脆、肉多汁",
+     "粉肝細嫩",
+     "鮑魚糯米雞湯濃郁",
+     "老店員工親切，會幫忙配菜"
+    ],
+    "bad": [
+     "只收現金，菜價逐年上漲",
+     "只接電話，熱門時段難訂",
+     "兩篇食記對紅蟳本身覺得普通"
+    ],
+    "src": [
+     "https://blake.com.tw/blog/post/ming-fu-2610",
+     "https://bonie.tw/ming-fu-restaurant-taiwanese-cuisine-taipei/",
+     "https://stancylife.com/ming/",
+     "https://icecreamcat.tw/ming-fu-michelin/"
+    ]
+   },
+   "src": [
+    {
+     "t": "米其林指南：明福台菜海產",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/ming-fu"
+    },
+    {
+     "t": "聯合新聞網：明福台菜奪 500盤 2026 六盤",
+     "u": "https://udn.com/news/story/7270/9768473"
+    },
+    {
+     "t": "米其林報導：明福兩代",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/article/people/the-taste-inherit-from-father"
+    },
+    {
+     "t": "今日新聞：明福 2023 年調漲菜價",
+     "u": "https://www.nownews.com/news/6200201"
+    },
+    {
+     "t": "食記：布雷克（2026-10）",
+     "u": "https://blake.com.tw/blog/post/ming-fu-2610"
+    },
+    {
+     "t": "食記：冰淇淋貓（2026-12）",
+     "u": "https://icecreamcat.tw/ming-fu-michelin/"
+    },
+    {
+     "t": "食記：mecocute（2026-12，訂位與服務費）",
+     "u": "https://www.mecocute.com/ming-fu-seafood-restaurant/"
+    },
+    {
+     "t": "食記：快門女子（2025-03，帳單價格）",
+     "u": "https://threethree.tw/202503190130-2/"
+    }
+   ]
+  },
+  {
+   "status": "open",
+   "en": "Shin Yeh Taiwanese Signature",
+   "web": "https://www.shinyeh.com.tw/content/zh/Brand/Index.aspx?BrandId=11",
+   "ig": "",
+   "fb": "https://www.facebook.com/ShinYehSignature",
+   "awards": [
+    "500盤 2026 一盤",
+    "經濟部當代台菜餐廳 2023"
+   ],
+   "hours_note": "最後點餐 14:30、20:50",
+   "seats": "178 席、包廂 4 間",
+   "room": "有",
+   "roomn": "4 間，低消每間 15,000–25,000",
+   "kids": "",
+   "dress": "",
+   "cork": "自備葡萄酒 500、烈酒 1,000（每瓶）",
+   "park": "B2–B4 停車場，消費滿 1,000 折 1 小時，最多 3 小時",
+   "chef": "",
+   "unsure": [
+    "套餐與桌菜價格來自官網現在掛的菜單圖，圖上沒寫日期，看起來是 2025 年版。",
+    "現任主廚沒有查到公開資料。"
+   ],
+   "id": "shin-yeh-signature",
+   "mid": "1199082",
+   "name": "欣葉 鐘菜",
+   "dist": "中山區",
+   "addr": "中山區樂群二路199號1樓（中城廣場）",
+   "tel": "02-2532-7373",
+   "type": "台菜",
+   "cuisine": "精緻台菜",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "欣葉副董款待客人的私房菜做成一間店，一星台菜裡價位較低",
+   "price": {
+    "lunch": [
+     900,
+     2880
+    ],
+    "dinner": [
+     900,
+     2880
+    ],
+    "note": "單點人均估 900–1,500；套餐 2,280、2,880，素食 1,680、2,080（2 位起）；十人桌菜 21,800、26,800。飯、茶另計",
+    "svc": 10,
+    "asof": "2026-03",
+    "src": "https://www.shinyeh.com.tw/content/zh/Brand/Menu.aspx?BrandId=11"
+   },
+   "hours": {
+    "一": [
+     "11:30-15:00",
+     "17:00-21:30"
+    ],
+    "二": [
+     "11:30-15:00",
+     "17:00-21:30"
+    ],
+    "三": [
+     "11:30-15:00",
+     "17:00-21:30"
+    ],
+    "四": [
+     "11:30-15:00",
+     "17:00-21:30"
+    ],
+    "五": [
+     "11:30-15:00",
+     "17:00-21:30"
+    ],
+    "六": [
+     "11:30-15:00",
+     "17:00-21:30"
+    ],
+    "日": [
+     "11:30-15:00",
+     "17:00-21:30"
+    ]
+   },
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://www.tablecheck.com/zh-TW/shops/shin-yeh-taiwanese-signature/reserve",
+    "note": "10 人以上請打電話；座位保留 10 分鐘；個人套餐要 3 天前訂；線上客滿可再打電話問"
+   },
+   "story": "欣葉集團在大直開的高階台菜店，店名來自副董事長鐘德成，菜單以他平常招待貴賓的菜為底。地點在萬豪酒店這一側的中城廣場，空間氣派、有大面落地窗。2022 年起連續拿到米其林一星，到 2026 年仍在榜上。",
+   "food": "菜單是熟悉的台菜，但刀工和火候做得更細：豬肝煎到外香內嫩，花生豬腳滷透，紫蘇蚵嗲一顆顆炸。可以兩三個人單點，也有一人一份的套餐，2,280 元那套有烏魚子拼盤、佛跳牆、米糕和甜點，人少也吃得到多樣大菜。",
+   "dishes": [
+    "香煎豬肝",
+    "花生滷豬腳",
+    "紅蟳米糕",
+    "清燉佛跳牆",
+    "紫蘇蚵嗲",
+    "蔥油土雞"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "豬肝外香內嫩，幾乎必點",
+     "環境氣派，適合帶長輩、宴客",
+     "服務周到、上菜快"
+    ],
+    "bad": [
+     "假日線上位子常客滿",
+     "有人覺得水蓮份量小",
+     "兩篇食記都覺得麻婆豆腐普通"
+    ],
+    "src": [
+     "https://nash.tw/xinyezhongcai202612/",
+     "https://aball.tw/chung/",
+     "https://blake.com.tw/blog/post/xinye-zhongcai-2607"
+    ]
+   },
+   "src": [
+    {
+     "t": "官網：欣葉・鐘菜",
+     "u": "https://www.shinyeh.com.tw/content/zh/Brand/Index.aspx?BrandId=11"
+    },
+    {
+     "t": "官網：單點菜單（2026-03）",
+     "u": "https://www.shinyeh.com.tw/UploadFolder/upload/files/shinyeh_plus_Menu_20260303.pdf"
+    },
+    {
+     "t": "官網：套餐與桌菜菜單",
+     "u": "https://www.shinyeh.com.tw/content/zh/Brand/Menu.aspx?BrandId=11"
+    },
+    {
+     "t": "訂位頁：TableCheck",
+     "u": "https://www.tablecheck.com/zh-TW/shops/shin-yeh-taiwanese-signature/reserve"
+    },
+    {
+     "t": "500輯：500盤 2026 完整得獎名單",
+     "u": "https://500times.udn.com/wtimes/story/122412/9754110"
+    }
+   ]
+  },
+  {
+   "status": "open",
+   "en": "Shin Yeh Taiwanese Cuisine (Main)",
+   "web": "https://www.shinyeh.com.tw/content/zh/Brand/Index.aspx?BrandId=1",
+   "ig": "",
+   "fb": "https://www.facebook.com/shinyehtaiwan/",
+   "awards": [
+    "500盤 2026 二盤"
+   ],
+   "hours_note": "下午不休息，最後點餐 21:30",
+   "seats": "450 席、包廂 12 間",
+   "room": "有",
+   "roomn": "12 間，10–70 人；低消每間 12,000–25,000",
+   "kids": "有寶寶椅",
+   "dress": "",
+   "cork": "自備葡萄酒 500、烈酒 1,000（每瓶）",
+   "park": "有代客停車",
+   "chef": "",
+   "unsure": [
+    "每人花費是用官網 2025 年 6 月的菜單估的，點得簡單會低於 1,000 元。",
+    "評價主要來自一篇 2025 年的食記，僅供參考。"
+   ],
+   "id": "shin-yeh-original",
+   "mid": "551841",
+   "name": "欣葉台菜 (創始店)",
+   "dist": "中山區",
+   "addr": "中山區雙城街34之1號",
+   "tel": "02-2596-3255",
+   "type": "台菜",
+   "cuisine": "經典台菜",
+   "form": [
+    "可單點"
+   ],
+   "one": "欣葉的第一間店，從清粥小菜做到宴席，整天不休息都能吃",
+   "price": {
+    "lunch": [
+     800,
+     1200
+    ],
+    "dinner": [
+     800,
+     1200
+    ],
+    "note": "單點，人均估計；多數菜 280–480、紅蟳米糕 1,280。十人桌菜 21,800、23,800（約 2,200 起／人）。茶資 40。單人套餐只在其他分店賣",
+    "svc": 10,
+    "asof": "2025-06",
+    "src": "https://www.shinyeh.com.tw/content/zh/Brand/Menu.aspx?BrandId=1"
+   },
+   "hours": {
+    "一": [
+     "11:00-21:30"
+    ],
+    "二": [
+     "11:00-21:30"
+    ],
+    "三": [
+     "11:00-21:30"
+    ],
+    "四": [
+     "11:00-21:30"
+    ],
+    "五": [
+     "11:00-21:30"
+    ],
+    "六": [
+     "11:00-21:30"
+    ],
+    "日": [
+     "11:00-21:30"
+    ]
+   },
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://www.tablecheck.com/shops/shin-yeh-main-restaurant/reserve",
+    "note": "線上最多 10 人，要等確認信才算成立；座位保留 10 分鐘；前一天前可線上取消"
+   },
+   "story": "欣葉集團的起點，1977 年在雙城街從 11 張桌子做起。最早賣清粥小菜，後來加進宴席大菜，到 2027 年就滿 50 年。現在集團有好幾個品牌，這間仍是創始店，2026 年列在米其林入選，也拿到 500盤兩盤。",
+   "food": "菜單很長，家常菜和大菜都有：菜脯蛋、煎豬肝、滷肉配地瓜粥，也有紅蟳米糕和宴席桌菜。甜點有手打的杏仁花生豆腐，偶爾也推創始店限定的手路菜。兩三個人點幾道小菜就能吃飽，想吃得隆重可以直接訂桌菜。",
+   "dishes": [
+    "菜脯蛋",
+    "香煎豬肝",
+    "紅蟳米糕",
+    "滷肉",
+    "潤餅",
+    "手打杏仁花生豆腐"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "豬肝軟嫩沒腥味",
+     "杏仁豆腐受好評",
+     "有升降椅和寶寶椅，長幼都方便"
+    ],
+    "bad": [
+     "假日中午常爆滿",
+     "芋頭蝦卷有人吃不習慣"
+    ],
+    "src": [
+     "https://twsala40.com/shinyeh/"
+    ]
+   },
+   "src": [
+    {
+     "t": "官網：欣葉台菜創始店",
+     "u": "https://www.shinyeh.com.tw/content/zh/Brand/Index.aspx?BrandId=1"
+    },
+    {
+     "t": "官網：創始店菜單（2025-06）",
+     "u": "https://www.shinyeh.com.tw/UploadFolder/upload/files/20250625創始店_大菜單.pdf"
+    },
+    {
+     "t": "訂位頁：TableCheck",
+     "u": "https://www.tablecheck.com/shops/shin-yeh-main-restaurant/reserve"
+    },
+    {
+     "t": "今日新聞：欣葉近 50 年（1977 創立）",
+     "u": "https://www.nownews.com/news/6891425"
+    },
+    {
+     "t": "食記：twsala40（2025-06）",
+     "u": "https://twsala40.com/shinyeh/"
+    },
+    {
+     "t": "500輯：500盤 2026 完整得獎名單",
+     "u": "https://500times.udn.com/wtimes/story/122412/9754110"
+    },
+    {
+     "t": "官網：創始店分店資訊",
+     "u": "https://www.shinyeh.com.tw/content/zh/Brand/Store.aspx?BrandId=1&Id=1"
+    }
+   ]
+  },
+  {
+   "status": "open",
+   "en": "Mipon",
+   "web": "https://www.grandmayfull.com/dining/MIPON",
+   "ig": "https://www.instagram.com/grandmayfull/",
+   "fb": "https://www.facebook.com/grandmayfull/",
+   "awards": [],
+   "hours_note": "最後點餐 13:45、20:45",
+   "seats": "190 席，含包廂",
+   "room": "有",
+   "roomn": "8–20 人；低消 25,000–55,000，依人數與時段，須付訂金",
+   "kids": "兒童椅與餐具請 5 天前註明",
+   "dress": "",
+   "cork": "自備葡萄酒 800、烈酒 1,200（每瓶）",
+   "park": "飯店停車場，每台最多免費 4 小時，限高 2.1 公尺",
+   "chef": "",
+   "unsure": [
+    "現任掌杓主廚的姓名沒有查到；2022 年報導的主廚是陳永華。"
+   ],
+   "id": "mipon",
+   "mid": "550772",
+   "name": "米香",
+   "dist": "中山區",
+   "addr": "中山區樂群二路55號3樓（美福大飯店）",
+   "tel": "02-7722-3391",
+   "type": "台菜",
+   "cuisine": "飯店精緻台菜",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "美福大飯店的一星台菜，牛肋排和蜜汁排骨是最多人點的兩道",
+   "price": {
+    "lunch": [
+     1200,
+     4380
+    ],
+    "dinner": [
+     1200,
+     4380
+    ],
+    "note": "單點人均估 1,200–2,000；個人套餐 2,500（限平日）、3,680、4,380，十人桌菜 32,800，都要 3 天前訂。茶資 80 另計",
+    "svc": 10,
+    "asof": "2026-11",
+    "src": "https://www.grandmayfull.com/uploads/about/content/OycZEDwkgto8hdMa8UZoT9Gf4NBGa2mzvD4CpBbR.pdf"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "二": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "三": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "四": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "五": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "六": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "日": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ]
+   },
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://www.tablecheck.com/zh-TW/shops/grand-mayfull-hotel-taipei-mipon-taiwanese/reserve",
+    "note": "開放未來 3 個月；9–12 位每位訂金 500，13 位以上打電話；套餐每套訂金 1,000；座位保留 10 分鐘"
+   },
+   "story": "美福大飯店三樓的台菜廳。2018 年起連續三年列入米其林餐盤推薦，2021 年升上一星，到 2026 年連續六年。米其林提到，原本的主廚已升任行政主廚退到幕後，平常由他帶出來的團隊掌杓。",
+   "food": "以飯店規格做傳統台菜，擺盤和用料比一般台菜館講究。主打厚實的帶骨牛肋排、用黑棗或蜜棗燒的排骨，也有菜脯蛋、煎豬肝這類小菜。白鯧芋頭米粉、八寶布袋雞、佛跳牆適合多人分食，後兩道要前一天訂。",
+   "dishes": [
+    "秘製帶骨牛肋排",
+    "黑棗蜜汁排骨",
+    "香煎豬肝",
+    "紅蟳油飯",
+    "八寶布袋雞（前一天訂）",
+    "杏仁豆腐（夏季）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "牛肋排軟嫩入味，多篇都推",
+     "棗香排骨調味討喜、肉嫩",
+     "環境氣派，適合宴客"
+    ],
+    "bad": [
+     "熱門時段很難訂",
+     "有人覺得價格偏高，像在付飯店環境費",
+     "有人覺得每道份量偏小"
+    ],
+    "src": [
+     "https://pekoblog.tw/mipon/",
+     "https://letsplay.tw/mipon/",
+     "https://carlming.net/64241",
+     "https://thudadai.pixnet.net/blog/post/70665715"
+    ]
+   },
+   "src": [
+    {
+     "t": "官網：美福大飯店 米香",
+     "u": "https://www.grandmayfull.com/dining/MIPON"
+    },
+    {
+     "t": "官網：單點菜單（2026-11）",
+     "u": "https://www.grandmayfull.com/uploads/20261117_120102_239.pdf"
+    },
+    {
+     "t": "訂位頁：TableCheck",
+     "u": "https://www.tablecheck.com/zh-TW/shops/grand-mayfull-hotel-taipei-mipon-taiwanese/reserve"
+    },
+    {
+     "t": "米其林指南：米香",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/mipon"
+    },
+    {
+     "t": "食記：letsplay（2026-09）",
+     "u": "https://letsplay.tw/mipon/"
+    },
+    {
+     "t": "官網：2026 個人套餐菜單",
+     "u": "https://www.grandmayfull.com/uploads/about/content/OycZEDwkgto8hdMa8UZoT9Gf4NBGa2mzvD4CpBbR.pdf"
+    }
+   ]
+  },
+  {
+   "status": "open",
+   "en": "Golden Formosa",
+   "web": "",
+   "ig": "",
+   "fb": "",
+   "awards": [],
+   "hours_note": "",
+   "seats": "",
+   "room": "有",
+   "roomn": "需訂桌菜，2026 年 1 月食記寫 15,800 元起",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "只有路邊停車格，假日難找",
+   "chef": "陳博璿",
+   "unsure": [
+    "菜價來自 2026 年 1 月的食記，沒有找到官方菜單。",
+    "公休日以米其林寫的週一、週二為準，但有食記只寫週一休，去之前先問。",
+    "創業年份有 1950 與 1954 兩種說法。",
+    "主廚資訊來自 2019、2020 年的米其林報導。"
+   ],
+   "id": "golden-formosa",
+   "mid": "551660",
+   "name": "金蓬萊遵古台菜",
+   "dist": "士林區",
+   "addr": "士林區天母東路101號",
+   "tel": "02-2871-1517",
+   "type": "台菜",
+   "cuisine": "北投酒家菜",
+   "form": [
+    "可單點"
+   ],
+   "one": "第三代接手的北投酒家菜老店，排骨酥是招牌，連九年一星",
+   "price": {
+    "lunch": [
+     700,
+     1500
+    ],
+    "dinner": [
+     700,
+     1500
+    ],
+    "note": "單點，人均估計。排骨酥 300（3 支）、嫩煎豬肝 350、小份紅蟳油飯 800；桌菜 7,800 起",
+    "svc": 10,
+    "asof": "2026-01",
+    "src": "https://blake.com.tw/blog/post/golden-formosa-2601"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [
+     "11:30-14:00",
+     "17:30-21:00"
+    ],
+    "四": [
+     "11:30-14:00",
+     "17:30-21:00"
+    ],
+    "五": [
+     "11:30-14:00",
+     "17:30-21:00"
+    ],
+    "六": [
+     "11:30-15:00",
+     "17:30-21:30"
+    ],
+    "日": [
+     "11:30-15:00",
+     "17:30-21:30"
+    ]
+   },
+   "book": {
+    "how": [
+     "電話",
+     "線上"
+    ],
+    "url": "",
+    "note": "以電話為主，2026 年也有人用 FunNow 訂到；熱門時段約要一個月前訂；佛跳牆、紅蟳油飯、香酥鴨等要預訂"
+   },
+   "story": "祖父陳良枝 1950 年代在北投開蓬萊食堂，做酒家菜；第二代陳芳宗把店帶到天母，取名金蓬萊。現在由第三代陳博璿主理，他原本在航空公司上班，後來回家學做菜。2018 年起每年都有米其林一星，天母的興蓬萊是同家族的另一間店。",
+   "food": "排骨酥選腹部帶骨的部位，切成固定長度，用兩段油溫炸，外酥內嫩。佛跳牆有十幾種料，每樣都自己先處理過。平常點幾道小菜就很好吃，海膽麵、肚包雞、香酥鴨這些功夫菜要先預訂。",
+   "dishes": [
+    "蓬萊排骨酥",
+    "嫩煎豬肝",
+    "白斬雞",
+    "香炸芋條",
+    "紅蟳油飯（預訂）",
+    "佛跳牆（預訂）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "排骨酥酥香，幾乎每桌必點",
+     "豬肝脆嫩，帶黑胡椒香",
+     "一星餐廳裡價格算親切"
+    ],
+    "bad": [
+     "位子難訂",
+     "離捷運遠，晚上和假日不好停車",
+     "有人覺得紅蟳油飯、金瓜米粉偏淡",
+     "也有人覺得排骨酥偏乾、不如預期"
+    ],
+    "src": [
+     "https://blake.com.tw/blog/post/golden-formosa-2601",
+     "https://bonie.tw/taipei-goldenformosa-restaurant/",
+     "https://nash.tw/2023golden-formosa/",
+     "https://vocus.cc/article/6ad97d08fd89780001015f25"
+    ]
+   },
+   "src": [
+    {
+     "t": "米其林指南：金蓬萊遵古台菜",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/golden-formosa"
+    },
+    {
+     "t": "米其林報導：金蓬萊三代",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/article/dining-out/golden-formosa-old-soul-new-life"
+    },
+    {
+     "t": "食尚玩家：2026 米其林名單",
+     "u": "https://supertaste.tvbs.com.tw/travel/360622"
+    },
+    {
+     "t": "食記：布雷克（2026-01）",
+     "u": "https://blake.com.tw/blog/post/golden-formosa-2601"
+    },
+    {
+     "t": "食記：大象小朱（2026）",
+     "u": "https://vocus.cc/article/6ad97d08fd89780001015f25"
+    }
+   ]
+  },
+  {
+   "status": "open",
+   "en": "",
+   "web": "https://www.gvrb.com.tw/service/雍翠庭/",
+   "ig": "https://www.instagram.com/grandviewresortbeitou/",
+   "fb": "https://www.facebook.com/twgvrb/",
+   "awards": [],
+   "hours_note": "最後點餐：中午 13:30；晚上套餐 20:00、單點 20:30",
+   "seats": "62 席",
+   "room": "有",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "自備酒每瓶 1,000",
+   "park": "飯店停車場，用餐免費停車",
+   "chef": "",
+   "unsure": [
+    "評價多半來自 2023、2024 年的食記，菜單已經換過，只能參考。",
+    "黃胤凱 2022 年接任主廚，現在是否還在，沒有查到新資料。"
+   ],
+   "id": "yong-cui-ting",
+   "mid": "1204766",
+   "name": "雍翠庭",
+   "dist": "北投區",
+   "addr": "北投區幽雅路30號（北投麗禧溫泉酒店）",
+   "tel": "02-2898-8888",
+   "type": "台菜",
+   "cuisine": "新台菜",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "北投溫泉飯店裡的新台菜，一人一份套餐，窗外就是山景",
+   "price": {
+    "lunch": [
+     1380,
+     2380
+    ],
+    "dinner": [
+     2380,
+     2380
+    ],
+    "note": "午間精緻／蔬食 1,380；經典／經典蔬食 2,380；也可單點，活龍蝦 1,580（隻）、花膠佛跳牆 480（人）。茶資 80",
+    "svc": 10,
+    "asof": "2026-11",
+    "src": "https://www.gvrb.com.tw/service/雍翠庭/"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:00",
+     "18:00-21:00"
+    ],
+    "二": [
+     "11:30-14:00",
+     "18:00-21:00"
+    ],
+    "三": [
+     "11:30-14:00",
+     "18:00-21:00"
+    ],
+    "四": [
+     "11:30-14:00",
+     "18:00-21:00"
+    ],
+    "五": [
+     "11:30-14:00",
+     "18:00-21:00"
+    ],
+    "六": [
+     "11:30-14:00",
+     "18:00-21:00"
+    ],
+    "日": [
+     "11:30-14:00",
+     "18:00-21:00"
+    ]
+   },
+   "book": {
+    "how": [
+     "電話",
+     "Email"
+    ],
+    "url": "",
+    "note": "可打飯店電話訂位；春節等假期菜單會不同，請先問"
+   },
+   "story": "北投麗禧溫泉酒店的中餐廳。2022 年飯店請來原本在請客樓當副主廚的黃胤凱，把方向改成重視擺盤的新台菜，隔年就進了米其林入選名單，到 2026 年連續四年。餐廳三面看得到山，不少人搭配泡湯或住宿一起安排。",
+   "food": "台菜的味道，用日式套餐的方式一道道上，每人一份。經典套餐有花膠佛跳牆、塔香三杯龍蝦球、櫻桃木燻和牛頰、瓜綿蒸魚和麻油雞煨飯，也有同價位的蔬食版。酒水選了台灣葡萄酒和氣泡茶，菜單依季節更換。",
+   "dishes": [
+    "花膠佛跳牆",
+    "塔香三杯龍蝦球（套餐）",
+    "櫻桃木燻和牛頰（套餐）",
+    "酒香麻油雞煨飯",
+    "星蔥牛肋排",
+    "金沙烏魚子炒飯"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "炸干貝外酥內嫩，兩篇都稱讚",
+     "前菜的醉雞和小菜好吃",
+     "擺盤細緻，山景和座位舒服"
+    ],
+    "bad": [
+     "有人覺得甜點和水果較弱",
+     "有人覺得每道份量小，要整套吃完才飽"
+    ],
+    "src": [
+     "https://home.gamer.com.tw/artwork.php?sn=5688975",
+     "https://happy78.pixnet.net/blog/post/233552325",
+     "https://nigi33.tw/chinese-cuisine/",
+     "https://margaret.tw/gvrb-chinese-cuisine/"
+    ]
+   },
+   "src": [
+    {
+     "t": "官網：北投麗禧 雍翠庭",
+     "u": "https://www.gvrb.com.tw/service/雍翠庭/"
+    },
+    {
+     "t": "官網：秋冬套餐菜單（2026-11）",
+     "u": "https://www.gvrb.com.tw/wp-content/uploads/2018/07/20261118雍翠庭秋冬套餐菜單-1.pdf"
+    },
+    {
+     "t": "工商時報：雍翠庭換主廚（2022）",
+     "u": "https://ctee.com.tw/lohas/food/634656.html"
+    },
+    {
+     "t": "食記：巴哈姆特（2023-04）",
+     "u": "https://home.gamer.com.tw/artwork.php?sn=5688975"
+    },
+    {
+     "t": "食記：瑪格（2026-09）",
+     "u": "https://margaret.tw/gvrb-chinese-cuisine/"
+    }
+   ]
+  },
+  {
+   "status": "open",
+   "en": "Robin's Teppanyaki",
+   "web": "https://www.regenttaiwan.com/dining/robins-teppanyaki",
+   "ig": "https://www.instagram.com/regenttaipei/",
+   "fb": "https://www.facebook.com/RegentTaipei/",
+   "awards": [],
+   "hours_note": "最後點餐 14:00、21:30",
+   "seats": "",
+   "room": "有",
+   "roomn": "多間，8–40 人，有低消",
+   "kids": "",
+   "dress": "請勿穿拖鞋、涼鞋；男士也請勿穿短褲、背心",
+   "cork": "自備葡萄酒 500、烈酒 1,000（每瓶）",
+   "park": "可代客停車，也有室外停車場（米其林指南）",
+   "chef": "",
+   "unsure": [
+    "米其林頁寫 12:00–14:00、18:00–21:30，比官網短，這裡用官網時間。",
+    "現行菜單沒有列素食套餐，吃素請先打電話問。",
+    "包廂低消金額沒有公開。"
+   ],
+   "id": "robins-teppanyaki",
+   "mid": "550798",
+   "name": "Robin's 鐵板燒",
+   "dist": "中山區",
+   "addr": "中山區中山北路二段39巷3號2樓（晶華酒店）",
+   "tel": "02-2523-8000",
+   "type": "鐵板燒",
+   "cuisine": "法式鐵板燒",
+   "form": [
+    "套餐",
+    "板前"
+   ],
+   "one": "晶華酒店的法式鐵板燒，選一道主餐，前菜到甜點全包在內",
+   "price": {
+    "lunch": [
+     3200,
+     6080
+    ],
+    "dinner": [
+     3500,
+     6580
+    ],
+    "note": "價格看主餐：沙朗午 3,200／晚 3,500，菲力 3,600／4,000，A5 和牛 4,600 起／5,300 起，海陸最高 6,580。加點另計",
+    "svc": 10,
+    "asof": "2026-06",
+    "src": "https://docs.regenttaiwan.com/link/IHG_Menu/RobinsTeppan.pdf"
+   },
+   "hours": {
+    "一": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "二": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "三": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "四": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "五": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "六": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "日": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ]
+   },
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/regenttaipei-RobinsTeppany/RobinsTeppanyaki",
+    "note": "飯店總機轉 Robin's 鐵板燒，也可線上訂；特定信用卡常有折扣，訂位時先說"
+   },
+   "story": "晶華酒店 1990 年開幕。店名 Robin 不是主廚，而是已故的資深外場主管劉文秀的英文名字，他以待客周到出名，同飯店的牛排屋 2002 年改裝時先用了這個名字。鐵板燒店設在二樓，近年都列在米其林入選名單。",
+   "food": "坐在鐵板前看師傅現煎，用的是沒有明火的電熱鐵板，油煙味少。每份套餐含海鮮、沙拉、湯或前菜和甜點，晚餐多一道炒飯，主餐從美國牛、日本 A5 和牛到海鮮拼盤都有。吃完主餐會請客人換到另一區坐下來吃甜點。",
+   "dishes": [
+    "美國老饕上蓋牛排",
+    "日本 A5 和牛",
+    "海鮮盤",
+    "伊比利豬",
+    "經典炒飯（晚餐）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "用餐後身上幾乎沒油煙味",
+     "師傅先展示食材，邊做邊講解",
+     "換區吃甜點，步調舒服"
+    ],
+    "bad": [
+     "價位高，氣泡水和加點另外算",
+     "有人覺得炒飯偏濕軟"
+    ],
+    "src": [
+     "https://nash.tw/gogorobinsteppanyaki/",
+     "https://lupanda.tw/robins/",
+     "https://www.pokem.tw/2022/12/RegentTaiwanTEPPANYAKI.INTRO.html"
+    ]
+   },
+   "src": [
+    {
+     "t": "官網：晶華酒店 Robin's 鐵板燒",
+     "u": "https://www.regenttaiwan.com/dining/robins-teppanyaki"
+    },
+    {
+     "t": "官網：菜單（2026-06）",
+     "u": "https://docs.regenttaiwan.com/link/IHG_Menu/RobinsTeppan.pdf"
+    },
+    {
+     "t": "米其林指南：Robin's 鐵板燒",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/robin-s-teppanyaki"
+    },
+    {
+     "t": "蕃新聞：Robin's 店名由來（2019）",
+     "u": "https://n.yam.com/Article/20191226316128"
+    },
+    {
+     "t": "食記：寶可孟（2026 更新）",
+     "u": "https://www.pokem.tw/2022/12/RegentTaiwanTEPPANYAKI.INTRO.html"
+    },
+    {
+     "t": "食記：udn 女子漾（2026-11）",
+     "u": "https://woman.udn.com/woman/story/123162/9897281"
+    }
+   ]
+  },
+  {
+   "status": "open",
+   "en": "Fumée Yakitori",
+   "web": "",
+   "ig": "https://www.instagram.com/fumee_tw/",
+   "fb": "",
+   "awards": [
+    "500盤 2026 四盤",
+    "Tatler Best Taiwan 2026 Best 20"
+   ],
+   "hours_note": "",
+   "seats": "吧台最多 18 席，另有包廂",
+   "room": "有",
+   "roomn": "低消 40,000（2025 年 10 月食記）",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "笠春介",
+   "unsure": [
+    "2,580 元是 2025 年 10 月食記上的價格；2026 年 4 月有客人說套餐不到 3,000 元，確切現價沒有查到。",
+    "主廚笠春介 2026 年仍掛名主廚，但有客人去的那天是別的師傅掌爐，不保證每次都遇得到。"
+   ],
+   "id": "fumee",
+   "mid": "1213502",
+   "name": "fumée",
+   "dist": "中山區",
+   "addr": "中山區中山北路二段39巷3號B3（晶華酒店）",
+   "tel": "02-2536-1600",
+   "type": "串燒",
+   "cuisine": "日式燒鳥套餐",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "大阪一星「燒鳥市松」的海外第一間姊妹店，用台灣雞做全雞套餐",
+   "price": {
+    "lunch": null,
+    "dinner": [
+     2580,
+     2580
+    ],
+    "note": "16 道的單一套餐，2025 年 10 月食記價；清酒搭配另加 1,880。可再加點單串，約 150–240",
+    "svc": 10,
+    "asof": "2025-10",
+    "src": "https://anikofoodie.com/fumeeyakitori/"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "17:30-22:30"
+    ],
+    "三": [
+     "17:30-22:30"
+    ],
+    "四": [
+     "17:30-22:30"
+    ],
+    "五": [
+     "17:30-22:30"
+    ],
+    "六": [
+     "17:30-22:30"
+    ],
+    "日": [
+     "17:30-22:30"
+    ]
+   },
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-NdcVTihF03AzdgpS38Q:inline-live-3/-NdcVTuhlCqT4WfSAaUm",
+    "note": "每月 1 日開放下個月整月，很搶手；訂位時先選要不要搭酒"
+   },
+   "story": "大阪米其林一星燒鳥店「市松」與台灣 MMHG 餐飲集團合作，2023 年秋天開在晶華酒店地下三樓，是市松第一間海外姊妹店。主廚笠春介生在福岡，父親也開燒鳥店，他在大阪市松學藝，23 歲就被派來台灣掌店。",
+   "food": "整套都圍繞雞來做，用竹地雞、文昌雞、黑羽土雞等台灣品種，不同部位配不同火力。除了炭烤雞串，還有雞肝慕斯、自家做的雞肉風乾火腿和雞湯，也會用馬告、刺蔥這些台灣香料。籠燒是把雞肉裝進鐵籠，用大火快烤，最有看頭。",
+   "dishes": [
+    "雞肝慕斯",
+    "籠燒雞肉",
+    "雞肉風乾火腿（加點）",
+    "雞屁股（加點）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "雞肝慕斯配果乾，兩篇都說最難忘",
+     "籠燒的大火秀很有看頭",
+     "吃完身上沒什麼煙味",
+     "清酒搭配受好評"
+    ],
+    "bad": [
+     "位子難訂",
+     "吧台高，看不太到師傅動作",
+     "有人覺得部分串偏油、醬偏鹹",
+     "有人覺得上菜節奏和服務不太穩定"
+    ],
+    "src": [
+     "https://lemonadellen.pixnet.net/blog/post/49721512",
+     "https://wensgoodlife.com/fumee/",
+     "https://ifoodie.tw/post/693e24eaeb74c4c8f6010a54-Fum%C3%A9e-Yakitori",
+     "https://choosychou.com/en/fumee-yakitori-taipei/"
+    ]
+   },
+   "src": [
+    {
+     "t": "米其林指南：fumée",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/fumee"
+    },
+    {
+     "t": "Tatler：Fumée Yakitori",
+     "u": "https://www.tatlerasia.com/dining/fumee-yakitori-zh-hant"
+    },
+    {
+     "t": "儂儂：開幕報導（2023）",
+     "u": "https://www.bella.tw/articles/travel&foodies/42992"
+    },
+    {
+     "t": "儂儂：專訪主廚笠春介（2023-11）",
+     "u": "https://www.bella.tw/articles/travel&foodies/43270"
+    },
+    {
+     "t": "食記：pixnet（2025-09）",
+     "u": "https://lemonadellen.pixnet.net/blog/post/49721512"
+    },
+    {
+     "t": "500輯：500盤 2026 完整得獎名單",
+     "u": "https://500times.udn.com/wtimes/story/122412/9754110"
+    },
+    {
+     "t": "食記：艾妮可（2025-10，價格與訂位）",
+     "u": "https://anikofoodie.com/fumeeyakitori/"
+    }
+   ]
+  }
+ ]
+}

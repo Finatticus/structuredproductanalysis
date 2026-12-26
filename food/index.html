@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>席｜台北高級餐廳</title>
+<meta name="description" content="台北無菜單料理、fine dining、板前割烹與米其林餐廳名錄，可依行政區、料理、價位、營業日篩選，附捷運地圖。">
+<meta name="theme-color" content="#E3EBE5">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/vendor/leaflet.css">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header id="top">
+  <a class="brand" href="#/" aria-label="席，回首頁"><b>席</b><span id="brandcity">台北</span></a>
+  <nav aria-label="主選單">
+    <a href="#/list" data-v="list">名單</a>
+    <a href="#/map" data-v="map">地圖</a>
+    <a href="#/saved" data-v="saved">收藏<i id="savedn"></i></a>
+    <a href="#/settings" data-v="settings">設定</a>
+  </nav>
+  <label class="find"><span class="vh">搜尋店名、主廚、地址</span><input id="q" type="search" placeholder="搜尋店名、主廚、路名" autocomplete="off"></label>
+</header>
+<main id="main" tabindex="-1"><p class="loading">載入中</p></main>
+<div id="pop" hidden></div>
+<div id="sheetwrap" hidden><div id="scrim"></div><article id="sheet" role="dialog" aria-modal="true" tabindex="-1"></article></div>
+<noscript>這個網站需要開啟 JavaScript。</noscript>
+<script src="assets/vendor/leaflet.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

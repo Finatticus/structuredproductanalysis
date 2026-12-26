@@ -1,0 +1,1662 @@
+{
+ "items": [
+  {
+   "id": "circum",
+   "mid": "1213513",
+   "status": "open",
+   "reason": "",
+   "name": "Circum-",
+   "en": "",
+   "dist": "中山區",
+   "addr": "中山區中山北路二段39巷3號B2（晶華酒店）",
+   "tel": "02-2581-6575",
+   "web": "",
+   "ig": "https://www.instagram.com/circum1005",
+   "fb": "https://www.facebook.com/Circumhyphen/",
+   "type": "創新料理",
+   "cuisine": "法式技法華人菜",
+   "form": [
+    "套餐"
+   ],
+   "one": "把各地華人菜用法式手法重做，開場小點裝在七巧板造型的餐具裡",
+   "awards": [
+    "Tatler Best 2026 Spotlight"
+   ],
+   "price": {
+    "lunch": [
+     2880,
+     2880
+    ],
+    "dinner": [
+     4980,
+     4980
+    ],
+    "note": "蟹宴季價格；水資每人100元。晚餐酒搭3杯1,280、5杯1,880，無酒精3杯800元。2026年春夏曾是午1,880、晚2,880，價格隨季變動",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://inline.app/booking/-NemBiZ4Jql9Uvpdq6t8%3Ainline-live-3/-NemBikqGZ7A4Fi9Lp4d"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [],
+    "四": [
+     "18:00-21:30"
+    ],
+    "五": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "六": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "日": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ]
+   },
+   "hours_note": "午餐最晚12:50、晚餐最晚19:15入座。2027年1月公休日另排，1/6、1/27（週三）加開",
+   "book": {
+    "how": [
+     "線上"
+    ],
+    "url": "https://inline.app/booking/-NemBiZ4Jql9Uvpdq6t8%3Ainline-live-3/-NemBikqGZ7A4Fi9Lp4d",
+    "note": "每天中午12點開放第20天後的位子，需信用卡。用餐前5天內取消扣訂金一半，3天內扣全額；9人以上寫Email"
+   },
+   "seats": "一般桌位與吧檯座位，席數未公布",
+   "room": "不詳",
+   "roomn": "9人以上或包場請寫 Email 洽詢",
+   "kids": "不接待12歲以下",
+   "dress": "",
+   "cork": "葡萄酒每瓶1,000元、烈酒每瓶1,500元（750ml以內）",
+   "park": "",
+   "chef": "羅偉誠（Leo）",
+   "story": "2023年秋天開幕，是米其林一星餐廳 T+T 的姊妹店，主廚羅偉誠與副主廚陳泊均都來自 T+T。店名取自拉丁文的「圓」，有團圓的意思，菜色講的是華人移居各地後的飲食故事。開幕不到一年就拿下一星，2026年仍維持。",
+   "food": "以法式底子處理中菜題材，像牛肉麵、佛跳牆、剁椒魚都曾被改寫成套餐裡的一道。只賣套餐，約三個月換一次菜單，秋冬多以螃蟹為主題。開場常是七種味道的小點拼盤，最後的茶點有時用抽籤決定。",
+   "dishes": [
+    "七巧板開場小點（部分季節）",
+    "魚子醬、皮蛋、和牛",
+    "一抹紅（剁椒魚）",
+    "結好果（鳳梨酥塔）",
+    "蟹宴系列（秋冬）"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.4,
+     "n": 169,
+     "asof": "2026-10"
+    },
+    "good": [
+     "魚子醬皮蛋和牛一道層次多",
+     "中西融合有想法，不是硬湊",
+     "可提前告知忌口替換菜色"
+    ],
+    "bad": [
+     "空間小、桌距近",
+     "有食客覺得蟹宴偏鹹、蟹味被蓋過",
+     "改編菜評價兩極，如牛肉麵"
+    ],
+    "src": [
+     "https://rankedfood.com/restaurant/circum-taipei/",
+     "https://choosychou.com/en/taipei-circum-michelin-one-star/"
+    ]
+   },
+   "src": [
+    {
+     "t": "店家訂位頁：套餐與訂位須知",
+     "u": "https://inline.app/booking/-NemBiZ4Jql9Uvpdq6t8%3Ainline-live-3/-NemBikqGZ7A4Fi9Lp4d"
+    },
+    {
+     "t": "美麗佳人：Circum- 蟹宴（2026-01）",
+     "u": "https://www.marieclaire.com.tw/lifestyle/taste/90862"
+    },
+    {
+     "t": "工商時報：2026春季菜單",
+     "u": "https://www.ctee.com.tw/news/20260314700174-439902"
+    },
+    {
+     "t": "食尚玩家：2026夏季菜單",
+     "u": "https://supertaste.tvbs.com.tw/food/360657"
+    },
+    {
+     "t": "Tatler：Circum- 開幕報導",
+     "u": "https://www.tatlerasia.com/dining/food/circum-regent-taipei-zh-hant"
+    }
+   ],
+   "unsure": [
+    "店家訂位頁寫週一到週三公休，米其林與部分媒體仍列週二、週三有晚餐，請以訂位頁能選的日期為準。",
+    "目前是蟹宴季價格，換菜單後可能不同；2026年春夏是午餐1,880元、晚餐2,880元。"
+   ]
+  },
+  {
+   "id": "hugh-dessert-dining",
+   "mid": "1204730",
+   "status": "open",
+   "reason": "",
+   "name": "HUGH dessert dining",
+   "en": "",
+   "dist": "大同區",
+   "addr": "大同區重慶北路三段136巷56號1樓",
+   "tel": "02-2598-0223",
+   "web": "https://hughdessert.com/dining",
+   "ig": "https://www.instagram.com/hugh_dessert_dining/",
+   "fb": "",
+   "type": "甜點套餐",
+   "cuisine": "盤式甜點套餐",
+   "form": [
+    "套餐"
+   ],
+   "one": "整套餐都是甜點，一次吃六到七道，每季全部換新，只開下午兩個場次",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1800,
+     1800
+    ],
+    "dinner": null,
+    "note": "2026年夏季甜點套餐每人價格。可加點主廚即興甜點，2025年為300元；飲料另計，2025年五杯酒搭1,200元。2025年時不收服務費",
+    "svc": null,
+    "asof": "2026-07",
+    "src": "https://inline.app/booking/-MUCv_Wuk72FcAuZHBol:inline-live-2/-MUCv_hI4g3T_WLOELwP"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [],
+    "四": [
+     "13:00-15:30",
+     "16:00-18:30"
+    ],
+    "五": [
+     "13:00-15:30",
+     "16:00-18:30"
+    ],
+    "六": [
+     "13:00-15:30",
+     "16:00-18:30"
+    ],
+    "日": [
+     "13:00-15:30",
+     "16:00-18:30"
+    ]
+   },
+   "hours_note": "每天兩場。每月營業日會先在社群公布",
+   "book": {
+    "how": [
+     "線上"
+    ],
+    "url": "https://inline.app/booking/-MUCv_Wuk72FcAuZHBol:inline-live-2/-MUCv_hI4g3T_WLOELwP",
+    "note": "每月20日晚上10點開放下個月，每組1–5人（含小孩）。需填信用卡，每人圈存1,800元，太晚取消或沒到會扣款。不接受現場候位"
+   },
+   "seats": "座位很少，席數未公布",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "每瓶500元（2026年訂位頁）",
+   "park": "沒有停車場，可停延平國小地下停車場",
+   "chef": "鄭為修（Victor Cheng）",
+   "story": "由甜點主廚鄭為修和品牌主理人應庚宏（Kent）共同創立，前身是老公寓裡的實驗甜點空間 HUGH LAB。主廚過去長期在高級餐廳做盤式甜點。2022年底起改為完整的六道套餐，之後連年入選米其林必比登，2026年仍在名單上。",
+   "food": "把甜點當正餐來排：有開場、主菜和配茶小點，酸、甜、苦、鹹交錯，吃完不太膩。食材跟著四季換，常放進高麗菜、山藥、綠蘆筍這類不像甜點的材料，也很講究冷熱和軟脆的對比。",
+   "dishes": [
+    "開場小點（每季更換）",
+    "一小杯驚喜",
+    "鹹甜交錯的蔬菜甜點",
+    "主廚即興甜點（加點）",
+    "配茶小點"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.5,
+     "n": 215,
+     "asof": "2026"
+    },
+    "good": [
+     "創意高，擺盤漂亮",
+     "每道都有解說，服務細心",
+     "酒搭配得好，值得加點"
+    ],
+    "bad": [
+     "每季表現有落差，不是道道驚豔",
+     "甜度低，愛吃甜的人可能不過癮",
+     "位子少，很難訂"
+    ],
+    "src": [
+     "https://wanderlog.com/place/details/5201596/hugh-dessert-dining",
+     "https://choosychou.com/en/hugh_taipei_dessert_dining/",
+     "https://connie740829.pixnet.net/blog/posts/17345402496"
+    ]
+   },
+   "src": [
+    {
+     "t": "米其林指南：HUGH dessert dining",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/hugh"
+    },
+    {
+     "t": "Tatler：主廚與主理人專訪",
+     "u": "https://www.tatlerasia.com/dining/food/interview-hugh-dessert-dining-zh-hant"
+    },
+    {
+     "t": "現在夯什麼：套餐與訂位（2025-07）",
+     "u": "https://nowhot01.com/fine-dessert-experience/"
+    },
+    {
+     "t": "米其林指南：主廚專文",
+     "u": "https://guide.michelin.com/tw/zh_TW/article/dining-in/valentine-recipe-hugh-dessert-dining"
+    },
+    {
+     "t": "店家訂位頁：2026夏季價格與訂位須知",
+     "u": "https://inline.app/booking/-MUCv_Wuk72FcAuZHBol:inline-live-2/-MUCv_hI4g3T_WLOELwP"
+    }
+   ],
+   "unsure": [
+    "1,800元是2026年夏季的價格，沒查到冬季菜單是否調整。",
+    "是否收服務費，2025年的報導說不收，2026年沒能再確認。"
+   ]
+  },
+  {
+   "id": "impromptu",
+   "mid": "569910",
+   "status": "open",
+   "reason": "",
+   "name": "Impromptu by Paul Lee",
+   "en": "",
+   "dist": "中山區",
+   "addr": "中山區中山北路二段39巷3號B1（晶華酒店）",
+   "tel": "02-2521-2518",
+   "web": "",
+   "ig": "https://www.instagram.com/impromptu_tw/",
+   "fb": "https://www.facebook.com/Impromptu.tw/",
+   "type": "創新料理",
+   "cuisine": "法式底的台美創意菜",
+   "form": [
+    "套餐",
+    "板前"
+   ],
+   "one": "主廚李皞把眷村、客家和美國的成長記憶做成一套菜，可坐吧檯看出餐",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     4750,
+     4750
+    ],
+    "note": "11道套餐，2026年3月報導的價格，鏡週刊寫4,750元起。葡萄酒搭配7杯3,680、清酒5杯2,580、調酒6杯1,980、無酒精6杯1,280元",
+    "svc": 10,
+    "asof": "2026-03",
+    "src": "https://www.mirrormedia.mg/story/20260327food001"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [
+     "18:00-22:30"
+    ],
+    "四": [
+     "18:00-22:30"
+    ],
+    "五": [
+     "18:00-22:30"
+    ],
+    "六": [
+     "18:00-22:30"
+    ],
+    "日": [
+     "17:30-22:00"
+    ]
+   },
+   "hours_note": "只做晚餐；訂位頁寫最晚19:15入座，週日19:00",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-LHc6eHwN-k9m52dJVb6/-LHc6eHwN-k9m52dJVb7?language=zh-tw",
+    "note": "2024年資料為每月1日開放60天內的位子。線上限1–6人，更多人請打電話（營業日14:00–17:00）。熱門日子建議提早約一個月"
+   },
+   "seats": "開放廚房吧檯與沙發桌位；2026年改裝後減少，席數未公布",
+   "room": "有",
+   "roomn": "包廂有獨立出入口，人數與低消未公布",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "李皞（Paul Lee）",
+   "story": "2018年開業，店名是「即興曲」的意思，多年維持米其林一星。2025年8月加入豊漁餐飲集團，主廚李皞兼任集團西式餐飲執行長。2026年3月17日完成開業以來最大的改裝重新開幕，座位減少，並設有獨立出入口的包廂。",
+   "food": "用法式技法做，味道常帶台灣和美式影子。2026年改裝後的菜單刻意不靠酸味，改用食材本身的鮮味撐出層次。一套11道，從干貝、生醃蝦、蟹、魚一路到羊排，收尾前還有一碗海膽炸醬麵。",
+   "dishes": [
+    "生醃牡丹蝦",
+    "海膽炸醬麵",
+    "松葉蟹百合魚子醬",
+    "紅喉魚青豆",
+    "羊排馬鈴薯千層",
+    "酒釀碧螺春巧克力"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.1,
+     "n": 840,
+     "asof": "2026-09"
+    },
+    "good": [
+     "坐吧檯看主廚團隊出菜很有趣",
+     "調酒搭配受好評",
+     "改裝後空間更寬敞沉穩"
+    ],
+    "bad": [
+     "評分落差大，低分評論不少",
+     "有人覺得服務人手不足"
+    ],
+    "src": [
+     "https://wanderlog.com/place/details/1136800/impromptu-by-paul-lee-%E9%BA%97%E6%99%B6%E7%B2%BE%E5%93%81%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF%E5%87%BA%E5%85%A5%E5%8F%A3%E4%B8%8B%E4%BE%86",
+     "https://www.yilan.com.tw/article/cjaycontent2/4031"
+    ]
+   },
+   "src": [
+    {
+     "t": "鏡週刊：改裝重開與價格",
+     "u": "https://www.mirrormedia.mg/story/20260327food001"
+    },
+    {
+     "t": "美麗佳人：新菜單",
+     "u": "https://www.marieclaire.com.tw/lifestyle/taste/92703"
+    },
+    {
+     "t": "工商時報：硬體換裝與包廂",
+     "u": "https://www.ctee.com.tw/news/20260331700345-430901"
+    },
+    {
+     "t": "米其林指南：Impromptu by Paul Lee",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/impromptu-by-paul-lee"
+    },
+    {
+     "t": "Tatler：餐廳頁",
+     "u": "https://www.tatlerasia.com/dining/impromptu-by-paul-lee-zh-hant"
+    },
+    {
+     "t": "店家訂位頁：公休與入座時間",
+     "u": "https://inline.app/booking/-LHc6eHwN-k9m52dJVb6/-LHc6eHwN-k9m52dJVb7"
+    }
+   ],
+   "unsure": [
+    "2026年3月有媒體寫週日、週一休，店家訂位頁和米其林都寫週一、週二休，這裡採後者。",
+    "4,750元是2026年3月的價格，沒查到秋冬菜單的新價格；耶誕節等節日另有特別套餐。"
+   ]
+  },
+  {
+   "id": "set",
+   "mid": "1213504",
+   "status": "open",
+   "reason": "",
+   "name": "Set.",
+   "en": "",
+   "dist": "大同區",
+   "addr": "大同區承德路二段110號",
+   "tel": "0935-391-095",
+   "web": "",
+   "ig": "https://www.instagram.com/set_taiwan/",
+   "fb": "",
+   "type": "創新料理",
+   "cuisine": "北歐風發酵料理",
+   "form": [
+    "套餐"
+   ],
+   "one": "夫妻檔用發酵和食材邊角做成一套菜，2027年1月中旬結束營業",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     2680,
+     2680
+    ],
+    "note": "2025年9月食記記錄的套餐價，之前是2,380元；2025年初五杯酒搭1,920元。最後一季菜單價格未查到",
+    "svc": 10,
+    "asof": "2025-09",
+    "src": "https://sushigraffiti.com/set-01/"
+   },
+   "hours": {
+    "一": [
+     "18:30-21:30"
+    ],
+    "二": [],
+    "三": [],
+    "四": [],
+    "五": [],
+    "六": [
+     "12:00-14:30",
+     "18:30-21:30"
+    ],
+    "日": [
+     "12:00-14:30",
+     "18:30-21:30"
+    ]
+   },
+   "hours_note": "依米其林2026年頁面；結束營業前可能再調整",
+   "book": {
+    "how": [
+     "線上",
+     "IG"
+    ],
+    "url": "https://inline.app/booking/-O735biXVkbkE66jM_oH:inline-live-3/-O735bteJFht0399-4Ln?language=zh-tw",
+    "note": "2027年1月中旬結束營業，想去要快，先看IG公告"
+   },
+   "seats": "空間不大，席數未公布",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "祐麟（YuLin）、Natasha",
+   "story": "由主廚祐麟和 Natasha 這對夫妻檔經營，兩人就在小店的廚房裡做菜。開業不到一年就在2024年入選米其林指南，2026年仍在名單上。2026年11月宣布將在2027年1月中旬結束營業，結束前推出最後一季菜單，目前沒有搬遷或重開計畫。",
+   "food": "以西式做法配亞洲味道，主軸是發酵，也盡量把食材用完，切下來的邊角會做成醬料再放回菜裡。一套十多道小份量的菜，從開胃小點、魚、肉到兩三道甜點，酸香明顯。酒單以自然酒為主。",
+   "dishes": [
+    "瑞可塔鹹豆漿味泡芙",
+    "魷魚鮮蝦清湯",
+    "鯖魚佐發酵李子",
+    "自製麵包",
+    "發酵風味甜點"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "發酵風味少見，記憶點強",
+     "主廚會親自說明菜色",
+     "麵包和清湯常被稱讚"
+    ],
+    "bad": [
+     "有些菜味道複雜，不太好懂",
+     "部分菜偏淡或味道沒融合",
+     "口味很看個人喜好"
+    ],
+    "src": [
+     "https://sushigraffiti.com/set-01/",
+     "https://choosychou.com/en/set-taipei-michelin/",
+     "https://kuohsinni.pixnet.net/blog/posts/8234337866"
+    ]
+   },
+   "src": [
+    {
+     "t": "Tatler：結束營業消息（2026-11）",
+     "u": "https://www.tatlerasia.com/dining/food/dining-weekly-1108-tatler-news-zh-hant"
+    },
+    {
+     "t": "米其林指南：Set.",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/set"
+    },
+    {
+     "t": "美食旅行：食記與價格",
+     "u": "https://sushigraffiti.com/set-01/"
+    },
+    {
+     "t": "Choosy Chou：2025年食記",
+     "u": "https://choosychou.com/en/set-taipei-michelin/"
+    }
+   ],
+   "unsure": [
+    "將在2027年1月中旬結束營業，確切最後一天沒查到。",
+    "營業日各來源不同，有的寫週三到週日，這裡採米其林的週六、日、一。",
+    "2,680元是2025年的價格，最後一季可能不同；午餐價格也沒查到。"
+   ]
+  },
+  {
+   "id": "tableau-craig-yang",
+   "mid": "1216373",
+   "status": "open",
+   "reason": "",
+   "name": "Tableau by Craig Yang",
+   "en": "",
+   "dist": "大安區",
+   "addr": "大安區安和路一段78巷33號",
+   "tel": "",
+   "web": "",
+   "ig": "",
+   "fb": "",
+   "type": "創新料理",
+   "cuisine": "當代法式辦桌",
+   "form": [
+    "套餐"
+   ],
+   "one": "辦桌世家出身的主廚用法式手法重做辦桌菜，五道套餐不到兩千元",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     1850,
+     1850
+    ],
+    "note": "五道式「共鳴」菜單，2026年9月價格，訂位頁也列同價。蜜汁排骨要加點（食記為每支250元）。週四、週五中午可包場，低消20,000元，另加一成",
+    "svc": 10,
+    "asof": "2026-09",
+    "src": "https://www.marieclaire.com.tw/lifestyle/taste/95933"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "18:00-21:30"
+    ],
+    "三": [
+     "12:00-15:00",
+     "18:00-21:30"
+    ],
+    "四": [
+     "18:00-21:30"
+    ],
+    "五": [
+     "18:00-21:30"
+    ],
+    "六": [
+     "12:00-15:00",
+     "18:00-21:30"
+    ],
+    "日": []
+   },
+   "hours_note": "午餐只有週三、週六",
+   "book": {
+    "how": [
+     "線上",
+     "LINE",
+     "Email"
+    ],
+    "url": "https://inline.app/booking/-Nv5z3AJDal9NOeFSJ0e:inline-live-3/-Nv5z3LuBBidXHJBDzBG",
+    "note": "訂位時每人先付1,680元，服務費當天現場付。遲到15分鐘以上未通知可能取消。包廂或人多請用 LINE、Email 洽詢"
+   },
+   "seats": "座位不多，席數未公布",
+   "room": "有",
+   "roomn": "最裡面有可坐約8人的包廂區（2024年食記）",
+   "kids": "7歲以下請先用 LINE 詢問，不要直接線上訂位",
+   "dress": "",
+   "cork": "2024年食記：自帶酒洗杯費每個杯子300元",
+   "park": "",
+   "chef": "楊子毅（Craig Yang）",
+   "story": "主廚楊子毅出身北海岸辦桌世家，外公和父親都是總鋪師。他15歲入行，在 RAW 待過三年，2024年開了這間店。2025年入選米其林必比登，2026年仍在名單上。",
+   "food": "把辦桌會出現的菜拆開，用法式醬汁和火候重做。2026年秋天的菜單以法式五大母醬為架構，再放進美乃滋、五味醬這些台灣人熟悉的味道。套餐固定五道，外加小點和甜點，招牌排骨要另外加點。",
+   "dishes": [
+    "巧克力豬蜜汁排骨（加點）",
+    "辦桌小點拼盤",
+    "千層烤甘藍（曾供應）",
+    "法式燉肉（曾供應）",
+    "五味醬小卷（2026秋）"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.6,
+     "n": 197,
+     "asof": "2026"
+    },
+    "good": [
+     "以精緻套餐來說價格親民",
+     "辦桌題材有創意又好懂",
+     "招牌排骨最常被推薦"
+    ],
+    "bad": [
+     "有人覺得上菜太趕",
+     "部分菜偏淡或偏甜，整套不夠連貫"
+    ],
+    "src": [
+     "https://wanderlog.com/place/details/11855637/tableau-by-craig-yang",
+     "https://www.popdaily.com.tw/forum/food/1679960",
+     "https://www.yilan.com.tw/article/cjaycontent2/3960"
+    ]
+   },
+   "src": [
+    {
+     "t": "美麗佳人：「共鳴」菜單（2026-09）",
+     "u": "https://www.marieclaire.com.tw/lifestyle/taste/95933"
+    },
+    {
+     "t": "Tatler：主廚背景與回席菜單",
+     "u": "https://www.tatlerasia.com/dining/food/tableau-by-craig-yang-launches-new-menu-reunion-banquet-zh-hant"
+    },
+    {
+     "t": "鏡週刊：開店報導（2025-02）",
+     "u": "https://www.mirrormedia.mg/story/20250218food001"
+    },
+    {
+     "t": "米其林指南：Tableau by Craig Yang",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/tableau-by-craig-yang"
+    },
+    {
+     "t": "店家訂位頁：價格、預付與付款方式",
+     "u": "https://inline.app/booking/-Nv5z3AJDal9NOeFSJ0e:inline-live-3/-Nv5z3LuBBidXHJBDzBG"
+    }
+   ],
+   "unsure": [
+    "店家訂位頁寫現場只收現金或台灣的銀行轉帳、不收信用卡，但米其林頁面標示可刷卡，建議帶現金。",
+    "1,850元是2026年秋季菜單的價格，沒查到冬季是否調整。"
+   ]
+  },
+  {
+   "id": "wok-by-obond",
+   "mid": "1210701",
+   "status": "open",
+   "reason": "",
+   "name": "Wok by O'BOND",
+   "en": "",
+   "dist": "中山區",
+   "addr": "中山區龍江路18號",
+   "tel": "02-2778-4503",
+   "web": "",
+   "ig": "https://www.instagram.com/wokbyobond",
+   "fb": "https://www.facebook.com/wokbyobond",
+   "type": "創新料理",
+   "cuisine": "法式技法中台菜",
+   "form": [
+    "套餐"
+   ],
+   "one": "茶調酒吧 Tei by O'BOND 團隊開的一星餐廳，每季換主題，可單點茶調酒",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     3980,
+     3980
+    ],
+    "note": "2026年10月食記記錄的套餐價；水資每人150元，單杯調酒450元。11月中旬已換新菜單，價格未查到是否調整",
+    "svc": 10,
+    "asof": "2026-10",
+    "src": "https://rankedfood.com/restaurant/wok-by-obond/"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [
+     "18:00-23:00"
+    ],
+    "四": [
+     "18:00-23:00"
+    ],
+    "五": [
+     "18:00-23:00"
+    ],
+    "六": [
+     "18:00-23:00"
+    ],
+    "日": [
+     "18:00-23:00"
+    ]
+   },
+   "hours_note": "只做晚餐",
+   "book": {
+    "how": [
+     "線上"
+    ],
+    "url": "https://inline.app/booking/-NZyltfbIwtcknzK-Mua:inline-live-3/-NZyltuMK93bfWDoglfE",
+    "note": "線上訂位；忌口請先告知，取消規定看訂位頁"
+   },
+   "seats": "主用餐區約5張桌子（2024年食記），總席數未公布",
+   "room": "有",
+   "roomn": "有一區可當包廂，沒人包時會排一般客人",
+   "kids": "",
+   "dress": "",
+   "cork": "2024年：啤酒500、葡萄酒類1,000、烈酒2,000元（每公升）",
+   "park": "",
+   "chef": "曾治淮（James Tseng）",
+   "story": "劉明杰（Tom Liu）的團隊先以茶調酒吧 Tei by O'BOND 出名，2023年再開這間餐廳。主廚曾治淮是台中大甲人，在樂沐法式餐廳學藝，也待過 MiraWan 和樂斐。餐廳已連續三年拿下米其林一星。",
+   "food": "用法式技法拆解台菜和中菜，每季訂一個主題，做過滷、酒家菜、山與海。2026年11月起的主題是水循環，用不同的水和氣泡水入菜。一套約11道，最後通常有飯或麵，飲料可單點茶調酒，不一定要買整套搭配。",
+   "dishes": [
+    "油封鴨腿酥（2026冬）",
+    "白菜愛玉湯（2026冬）",
+    "海膽番茄雲（2026冬）",
+    "舞菇土鍋飯（2026冬）",
+    "茶調酒 Woktail"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.4,
+     "n": 193,
+     "asof": "2026-10"
+    },
+    "good": [
+     "每季主題完整，菜色有故事",
+     "調酒和茶飲搭配出色",
+     "服務會細講，忌口可調整"
+    ],
+    "bad": [
+     "燈光暗、音樂大，不好聊天",
+     "有幾篇食記提到部分菜偏鹹",
+     "水資另外收費"
+    ],
+    "src": [
+     "https://rankedfood.com/restaurant/wok-by-obond/",
+     "https://www.trip.com/moments/theme/poi-wok-by-obond-148185127-restaurant-993134/",
+     "https://smileym.pixnet.net/blog/post/234294360"
+    ]
+   },
+   "src": [
+    {
+     "t": "鏡週刊：水循環菜單（2026-11）",
+     "u": "https://www.mirrormedia.mg/story/20261030food006"
+    },
+    {
+     "t": "美麗佳人：主廚與餐廳背景",
+     "u": "https://www.marieclaire.com.tw/lifestyle/taste/95812"
+    },
+    {
+     "t": "RankedFood：食記與價格（2026-10）",
+     "u": "https://rankedfood.com/restaurant/wok-by-obond/"
+    },
+    {
+     "t": "米其林指南：Wok by O'BOND",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/wok-by-o-bond"
+    }
+   ],
+   "unsure": [
+    "3,980元來自2026年10月的食記，不是店家公告；11月中旬換了新菜單，價格可能不同，訂位時請再看一次。",
+    "開瓶費是2024年食記的資料，可能已調整。"
+   ]
+  },
+  {
+   "id": "nikukappou-yuu",
+   "mid": "569935",
+   "status": "open",
+   "reason": "",
+   "name": "肉割烹ゆう",
+   "en": "Nikukappou Yuu",
+   "dist": "大安區",
+   "addr": "大安區忠孝東路四段216巷33弄15號",
+   "tel": "02-2711-2080",
+   "web": "",
+   "ig": "https://www.instagram.com/nikukappou.yuu/",
+   "fb": "https://www.facebook.com/nikukappou.yuu/",
+   "type": "割烹懷石",
+   "cuisine": "和牛割烹",
+   "form": [
+    "無菜單",
+    "板前"
+   ],
+   "one": "以和牛為主角的無菜單割烹，同一餐吃到多個部位，中間穿插海鮮",
+   "awards": [],
+   "price": {
+    "lunch": [
+     3800,
+     3800
+    ],
+    "dinner": [
+     5800,
+     6800
+    ],
+    "note": "這是2023年11月食記的價格，之後很可能調整，請先問店家。酒水另計",
+    "svc": 10,
+    "asof": "2023-11",
+    "src": "https://www.jeffiafang.com/2311262021-2/"
+   },
+   "hours": {
+    "一": [
+     "12:00-14:00",
+     "18:30-21:30"
+    ],
+    "二": [
+     "12:00-14:00",
+     "18:30-21:30"
+    ],
+    "三": [
+     "12:00-14:00",
+     "18:30-21:30"
+    ],
+    "四": [
+     "12:00-14:00",
+     "18:30-21:30"
+    ],
+    "五": [
+     "12:00-14:00",
+     "18:30-21:30"
+    ],
+    "六": [
+     "12:00-14:00",
+     "18:30-21:30"
+    ],
+    "日": []
+   },
+   "hours_note": "另有不定期公休，店家在 FB、IG 公布",
+   "book": {
+    "how": [
+     "電話",
+     "線上"
+    ],
+    "url": "",
+    "note": "每月1號開放下個月。線上只開15天內部分座位，包廂、當天或更遠日期要打電話（營業日11:30–18:30）"
+   },
+   "seats": "板前約14–16席，另有包廂",
+   "room": "有",
+   "roomn": "包廂要電話預約，人數與低消未公布",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "米其林頁面標示有戶外停車位",
+   "chef": "裕桑（全名未確認）",
+   "story": "2018年開業，位在東區巷子裡，門面低調，要穿過走廊才會走到用餐區。米其林指南介紹主廚在日本學藝多年，擅長直火料理，並混入其他國家的做法。2026年仍入選米其林指南。",
+   "food": "不是燒肉店，而是由師傅在吧檯前一道道做。牛肉來自日本、美國和澳洲，常見近江牛、佐賀牛，會用炭烤、涮、炸、生食等不同方式處理各部位，中間搭海膽、蟹、鮮魚，後段常有炸菲力三明治和米飯。",
+   "dishes": [
+    "炸菲力三明治",
+    "生牛肉海膽手捲",
+    "和牛涮涮鍋或壽喜燒",
+    "直火燒烤牛舌",
+    "水蕨餅",
+    "紫蘇炸白子（冬）"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.6,
+     "n": 272,
+     "asof": "2026"
+    },
+    "good": [
+     "和牛部位多，做法變化大",
+     "炸菲力三明治最讓人記得",
+     "服務周到，板前互動好"
+    ],
+    "bad": [
+     "價格高",
+     "以肉為主，有人提醒份量偏重",
+     "有食記覺得海膽甜味蓋過牛肉"
+    ],
+    "src": [
+     "https://www.jeffiafang.com/2311262021-2/",
+     "https://thudadai.pixnet.net/blog/posts/5068612678",
+     "https://nowhot01.com/yuu-wagyu-omakase/",
+     "https://wanderlog.com/place/details/2957326/yuu%E8%82%89%E5%89%B2%E7%83%B9-%E3%82%86%E3%81%86-nikukappou-yuu"
+    ]
+   },
+   "src": [
+    {
+     "t": "米其林指南：Yuu",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/yuu"
+    },
+    {
+     "t": "店家 Facebook",
+     "u": "https://www.facebook.com/nikukappou.yuu/"
+    },
+    {
+     "t": "現在夯什麼：食記（2025-07）",
+     "u": "https://nowhot01.com/yuu-wagyu-omakase/"
+    },
+    {
+     "t": "傑菲亞娃：食記與價格（2023-11）",
+     "u": "https://www.jeffiafang.com/2311262021-2/"
+    }
+   ],
+   "unsure": [
+    "價格是2023年的，沒有查到2025年以後的公開價目，請先向店家確認。",
+    "主廚只查到「裕桑」這個稱呼，沒有查到店家公布的全名。"
+   ]
+  },
+  {
+   "id": "ecru-cuisine-tobi",
+   "mid": "1213316",
+   "status": "open",
+   "reason": "",
+   "name": "ÉCRU CUISINE TOBI",
+   "en": "",
+   "dist": "大安區",
+   "addr": "大安區敦化南路一段177巷19號1樓",
+   "tel": "02-2779-0146",
+   "web": "",
+   "ig": "https://www.instagram.com/ecrutobi",
+   "fb": "",
+   "type": "法國料理",
+   "cuisine": "日本食材的法國菜",
+   "form": [
+    "套餐"
+   ],
+   "one": "福岡出身的飛松裕之主理，用九州等地的日本食材做正統法國菜",
+   "awards": [],
+   "price": {
+    "lunch": [
+     2400,
+     2980
+    ],
+    "dinner": [
+     3980,
+     5980
+    ],
+    "note": "2026年7月：午餐7道2,400元、晚餐8道3,980元。5月報導另有午餐2,980元、晚餐5,980元（10道）方案。羊肉威靈頓要加價",
+    "svc": 10,
+    "asof": "2026-07",
+    "src": "https://www.ctee.com.tw/news/20260711700149-439902"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "18:00-22:00"
+    ],
+    "三": [
+     "18:00-22:00"
+    ],
+    "四": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "五": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "六": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "日": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ]
+   },
+   "hours_note": "採輪休，每月公休日以線上訂位頁為準；媒體多寫晚餐18:15開始",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-Ndmlnou4v1A_vkck6im:inline-live-3/-Ndmlo0r3qKJsHr4uY_1?language=zh-tw",
+    "note": "有食客說用餐前幾天店家會來電確認忌口"
+   },
+   "seats": "約25–30席（2024年食記）",
+   "room": "有",
+   "roomn": "1間，可坐8人（2024年食記）",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "飛松裕之（Hiroyuki Tobimatsu）",
+   "story": "主廚飛松裕之是福岡人，在東京法式餐廳 Chez Inno 待過五年，也到法國布根地研修。2021年移居台灣，2022年擔任巴黎廳1930駐店主廚時，該店拿到米其林一星。2023年和台灣友人合開這間店，2024年起入選米其林指南。",
+   "food": "走經典法國菜路線，醬汁和酥皮做得講究，但食材多從日本來，也用台灣時令蔬果。每季換主題，常設的有真鯛蕈菇澄清湯和小可頌配豆漿奶油。主菜可加價換成酥皮包肉的威靈頓，向師父的名菜致敬。",
+   "dishes": [
+    "真鯛蕈菇澄清湯",
+    "小可頌配豆漿奶油",
+    "竹筍蝸牛布根地奶油（冬）",
+    "鹿肉佐黑蒜醬（冬）",
+    "羊肉威靈頓（加價）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "澄清湯和豆漿奶油最受稱讚",
+     "服務親切，會逐道解說",
+     "空間舒適有質感"
+    ],
+    "bad": [
+     "有人覺得技術表現普通",
+     "有食記提到肉類偏乾、甜點普通",
+     "客滿時偏吵，店內手機收訊差"
+    ],
+    "src": [
+     "https://sammytsai0621.pixnet.net/blog/posts/16142230667",
+     "https://www.novacircle.com/spots/tw/daan-district/ecru-e2591c",
+     "https://www.myfunnow.com/en/branches/3053356639932"
+    ]
+   },
+   "src": [
+    {
+     "t": "美麗佳人：2026春季菜單與價格",
+     "u": "https://www.marieclaire.com.tw/lifestyle/taste/93426"
+    },
+    {
+     "t": "工商時報：2026夏季菜單",
+     "u": "https://www.ctee.com.tw/news/20260711700149-439902"
+    },
+    {
+     "t": "NOWnews：冬季菜單與輪休說明",
+     "u": "https://www.nownews.com/news/6783608"
+    },
+    {
+     "t": "米其林指南：ÉCRU",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/ecru"
+    }
+   ],
+   "unsure": [
+    "價格是2026年春夏的報導，沒查到2026年冬季新菜單的價格。",
+    "公休日會輪替，米其林列週一休，有網站寫週一、週二都休。"
+   ]
+  },
+  {
+   "id": "amaze",
+   "mid": "1217008",
+   "status": "open",
+   "reason": "",
+   "name": "心宴",
+   "en": "aMaze",
+   "dist": "中山區",
+   "addr": "中山區明水路598號1樓",
+   "tel": "02-8501-5980",
+   "web": "https://www.amaze598.com/",
+   "ig": "",
+   "fb": "https://www.facebook.com/aMazeRestaurant.Taipei/",
+   "type": "其他中菜",
+   "cuisine": "江浙底新中菜",
+   "form": [
+    "套餐"
+   ],
+   "one": "前天香樓主廚楊光宗退休後再開的私房菜，用江浙老功夫做新中菜",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     6500,
+     6500
+    ],
+    "note": "2026年10月「圓圓」套餐價。價格隨季浮動，12月冬季菜單「納」的價格未查到。茶搭配5杯1,280、酒搭配8杯2,200元，另加一成",
+    "svc": 10,
+    "asof": "2026-10",
+    "src": "https://udn.com/news/story/7270/9836510"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "18:00-21:30"
+    ],
+    "三": [
+     "18:00-21:30"
+    ],
+    "四": [
+     "18:00-21:30"
+    ],
+    "五": [
+     "18:00-21:30"
+    ],
+    "六": [
+     "18:00-21:30"
+    ],
+    "日": []
+   },
+   "hours_note": "只做晚餐，最晚19:00入座",
+   "book": {
+    "how": [
+     "線上",
+     "電話",
+     "Email"
+    ],
+    "url": "https://inline.app/booking/-NrYsGNikWMkx54ruPU3%3Ainline-live-3/-NrYsGccvEkkXRXE8fiy",
+    "note": "預約制，電話於營業日15:00–21:00接聽；歲末包廂建議提早"
+   },
+   "seats": "開放用餐區約16–18席、包廂2間",
+   "room": "有",
+   "roomn": "每間8人，兩間打通可坐16人；8–30人可談包場",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "楊光宗（行政總主廚）、黃俊仁（主廚）",
+   "story": "楊光宗在亞都麗緻飯店的天香樓做了近三十年，退休後應熟客邀約，2024年8月在大直開了這間店，並找來多年搭檔黃俊仁擔任主廚。2025年拿下米其林一星，同時獲得台灣首屆年度開業大獎，2026年維持一星。",
+   "food": "底子是江浙菜，講究湯、火候和費時的功夫，再加進番紅花、起司、巴薩米克醋等西式材料。只賣套餐，跟著季節換，常見燻蛋、手打魚丸湯、蟹粉麵。2026年冬天的菜單放進西魯肉、魷魚螺肉蒜等台灣老菜。",
+   "dishes": [
+    "煙燻溏心蛋",
+    "手打東星斑魚丸湯",
+    "蟹粉拌麵（冬）",
+    "白菜西魯肉（2026冬）",
+    "無錫子排",
+    "乳鴿（2026冬）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "湯品和功夫菜火候扎實",
+     "空間高雅，桌距舒服",
+     "服務到位"
+    ],
+    "bad": [
+     "價格不便宜",
+     "有專欄認為少數創新搭配太過頭"
+    ],
+    "src": [
+     "https://lordcat.net/archives/159076",
+     "https://taster.life/liz-amaze-2025/"
+    ]
+   },
+   "src": [
+    {
+     "t": "心宴官網",
+     "u": "https://www.amaze598.com/"
+    },
+    {
+     "t": "心宴官網：包廂與包場（2026-11）",
+     "u": "https://www.amaze598.com/news/aMazeprivaterooms"
+    },
+    {
+     "t": "美麗佳人：冬季菜單「納」（2026-12）",
+     "u": "https://www.marieclaire.com.tw/lifestyle/taste/97773"
+    },
+    {
+     "t": "聯合報：「圓圓」套餐價格（2026-10）",
+     "u": "https://udn.com/news/story/7270/9836510"
+    },
+    {
+     "t": "米其林指南：楊光宗專訪",
+     "u": "https://guide.michelin.com/tw/zh_TW/article/people/opening-year-award-amaze-jim-yang"
+    },
+    {
+     "t": "鏡週刊：開幕報導（2024-08）",
+     "u": "https://www.mirrormedia.mg/story/20240813food002"
+    }
+   ],
+   "unsure": [
+    "週日是否營業說法不同：米其林列週日、週一休，2026年12月的媒體只寫週一休，訂位前請確認。",
+    "2026年12月冬季菜單的價格沒有公開報導，2026年前幾季是6,280元和6,500元。"
+   ]
+  },
+  {
+   "id": "restaurant-page",
+   "mid": "550780",
+   "status": "open",
+   "reason": "",
+   "name": "頁小館（大直本店）",
+   "en": "Restaurant Page",
+   "dist": "中山區",
+   "addr": "中山區北安路595巷20弄4號1樓",
+   "tel": "02-2532-8003",
+   "web": "https://www.restaurant-page.com",
+   "ig": "https://www.instagram.com/restaurantpage/",
+   "fb": "https://www.facebook.com/restaurantpagetaipei/",
+   "type": "歐陸料理",
+   "cuisine": "台味西式小館",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "把桶仔雞放進義式燉飯的西式小館，單點為主，也有分享套餐",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     1000,
+     1500
+    ],
+    "note": "單點，人均估計。2026年食記：桶仔雞燉飯580、鴨胸720、和牛肋眼1,980元；另有雙人、四人套餐，每人約1,000–1,500元",
+    "svc": 10,
+    "asof": "2026-10",
+    "src": "https://tiffanylin66.pixnet.net/blog/posts/954387090232930136"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "二": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "三": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "四": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "五": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "六": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "日": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ]
+   },
+   "hours_note": "午餐最後點餐14:00，晚餐20:00",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-LESbsL9bsZtLcRHgaeq/-LESbsL9bsZtLcRHgaer",
+    "note": "線上可訂1–5人。座位有限，假日建議先訂；大巨蛋另有分店，訂位時別選錯"
+   },
+   "seats": "約40席（食記目測）",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "",
+   "story": "藏在大直巷子裡的小餐館，主廚是西餐出身，用台灣食材做份量大方的家常西式菜。2018年起多次入選米其林指南，2026年仍在名單上。後來也在大巨蛋的遠東 Garden City 開了分店。",
+   "food": "菜單以單點為主，也有雙人和四人的分享套餐。招牌是桶仔雞蕈菇燉飯，雞先像桶仔雞那樣烤到皮脆，再配義式燉飯，店員會先讓客人看過再去骨。牆上會寫當天的特別菜，常見海鮮和炭烤肉類。",
+   "dishes": [
+    "桶仔雞蕈菇燉飯",
+    "招牌蒜味薯條",
+    "板煎櫻桃鴨胸",
+    "爐烤羔羊排",
+    "當日鮮魚海鮮"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "蒜味薯條和沾醬大受歡迎",
+     "桶仔雞燉飯皮脆肉嫩",
+     "份量足，肉類火候穩"
+    ],
+    "bad": [
+     "有人覺得價格偏高",
+     "座位不多，常要先訂"
+    ],
+    "src": [
+     "https://tiffanylin66.pixnet.net/blog/posts/954387090232930136",
+     "https://alinalife.tw/restaurant-page/"
+    ]
+   },
+   "src": [
+    {
+     "t": "頁小館官網：地點與時間",
+     "u": "https://www.restaurant-page.com/location"
+    },
+    {
+     "t": "頁小館官網",
+     "u": "https://www.restaurant-page.com"
+    },
+    {
+     "t": "米其林指南：頁小館",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/page"
+    },
+    {
+     "t": "痞客邦食記：菜價（2026-10）",
+     "u": "https://tiffanylin66.pixnet.net/blog/posts/954387090232930136"
+    },
+    {
+     "t": "愛食記：均消與服務費",
+     "u": "https://ifoodie.tw/restaurant/57740e682756dd5158c80645-Restaurant-Page-%E9%A0%81%E5%B0%8F%E9%A4%A8"
+    }
+   ],
+   "unsure": [
+    "人均是依食記菜價估的，只點一道主菜會低於1,000元，點牛排會高出不少。",
+    "店家有低消，但沒有查到金額。"
+   ]
+  },
+  {
+   "id": "izmir-turk-kitchen",
+   "mid": "1212007",
+   "status": "open",
+   "reason": "",
+   "name": "伊茲密爾土耳其廚房",
+   "en": "Izmir Turk Kitchen",
+   "dist": "信義區",
+   "addr": "信義區基隆路一段147巷14號",
+   "tel": "0912-157-996",
+   "web": "",
+   "ig": "",
+   "fb": "https://www.facebook.com/IzmirTurkKitchen/",
+   "type": "各國料理",
+   "cuisine": "土耳其菜",
+   "form": [
+    "可單點"
+   ],
+   "one": "曾任土耳其駐美大使館廚師的主廚開店，櫃檯每天擺出多款冷盤小菜",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     1000,
+     2000
+    ],
+    "note": "單點，人均估計。2026年4月食記：五種冷盤1,255、阿達納烤肉790、雞肉串610元，4人含酒共8,096元",
+    "svc": null,
+    "asof": "2026-04",
+    "src": "https://www.chikanonbe.com/entry/2026/04/24/092135"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [
+     "11:30-14:30",
+     "17:30-21:00"
+    ],
+    "四": [
+     "11:30-14:30",
+     "17:30-21:00"
+    ],
+    "五": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "六": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "日": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ]
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-NJICPhTTyN8Iz9rykx8:inline-live-3/-NJICPu5zrJcNojSFDIS",
+    "note": "線上選日期、時間和人數即可，也可打電話"
+   },
+   "seats": "",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "2026年食記：自帶紅酒收500元",
+   "park": "",
+   "chef": "Metin",
+   "story": "土耳其籍主廚 Metin 曾在土耳其駐華盛頓大使館掌廚，負責大使家與宴客的餐點，在美國認識了台灣籍太太 Betty。兩人回台後在2022年3月底開了這間店，一人管廚房、一人管外場，2026年仍入選米其林指南。",
+   "food": "做土耳其內陸和愛琴海沿岸的家鄉菜。進門先看冷盤櫃，十多種小菜可自選拼盤，再點炭烤肉類或海鮮分著吃，菜單上會寫每道菜的由來。甜點很甜，適合配紅茶。人多一起分享最划算。",
+   "dishes": [
+    "土耳其冷盤拼盤（Meze）",
+    "貝提烤肉",
+    "阿達納烤肉",
+    "炭烤雞肉串",
+    "庫納法起司甜點"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.7,
+     "n": 976,
+     "asof": "2026-11"
+    },
+    "good": [
+     "口味道地，在台北少見",
+     "冷盤種類多，適合分享",
+     "烤肉軟嫩，老闆熱情"
+    ],
+    "bad": [
+     "價格偏高",
+     "甜點很甜，有人覺得菜偏油",
+     "羊肉味和煙燻味較重，不一定習慣"
+    ],
+    "src": [
+     "https://wanderlog.com/place/details/9038734",
+     "https://www.chikanonbe.com/entry/2026/04/24/092135",
+     "https://foodybirdtravel.com/archives/6168"
+    ]
+   },
+   "src": [
+    {
+     "t": "米其林指南：伊茲密爾土耳其廚房",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/izmir-turk-kitchen"
+    },
+    {
+     "t": "Chika 食記：菜價（2026-04）",
+     "u": "https://www.chikanonbe.com/entry/2026/04/24/092135"
+    },
+    {
+     "t": "方格子：主廚背景",
+     "u": "https://vocus.cc/article/6254fda9fd89780001a3e134"
+    },
+    {
+     "t": "店家 Facebook",
+     "u": "https://www.facebook.com/IzmirTurkKitchen/"
+    },
+    {
+     "t": "店家訂位頁",
+     "u": "https://inline.app/booking/-NJICPhTTyN8Iz9rykx8:inline-live-3/-NJICPu5zrJcNojSFDIS"
+    }
+   ],
+   "unsure": [
+    "是否收服務費、低消多少，沒有查到明確說明。",
+    "人均是依食記估的，只吃主菜不喝酒大約1,000元上下。"
+   ]
+  },
+  {
+   "id": "aleisha",
+   "mid": "1213500",
+   "status": "open",
+   "reason": "",
+   "name": "Aleisha'",
+   "en": "",
+   "dist": "大安區",
+   "addr": "大安區忠孝東路三段217巷4弄16號1樓",
+   "tel": "0978-003-000",
+   "web": "https://www.aleisha.tw",
+   "ig": "https://www.instagram.com/aleisha.taiwan/",
+   "fb": "https://www.facebook.com/aleisha.tw",
+   "type": "歐陸料理",
+   "cuisine": "現代地中海料理",
+   "form": [
+    "套餐",
+    "板前",
+    "可單點"
+   ],
+   "one": "阿根廷出生的主廚做現代地中海菜，混中東香料，也用虱目魚等台灣食材",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     3480,
+     3480
+    ],
+    "note": "訂位頁的套餐價，含水資；四杯酒搭1,680元。換A3和牛加450元。也可單點，每道280–1,280元",
+    "svc": 10,
+    "asof": "2026-07",
+    "src": "https://inline.app/booking/-NhkR6HeFHSEAsd87uZB:inline-live-3/-NhkR6TiylxIjc97bbiV"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [],
+    "四": [
+     "18:00-23:00"
+    ],
+    "五": [
+     "18:00-23:00"
+    ],
+    "六": [
+     "18:00-23:00"
+    ],
+    "日": []
+   },
+   "hours_note": "只做晚餐；官網寫週日到週三只接包場",
+   "book": {
+    "how": [
+     "線上",
+     "電話",
+     "LINE"
+    ],
+    "url": "https://inline.app/booking/-NhkR6HeFHSEAsd87uZB:inline-live-3?language=zh-tw",
+    "note": "套餐要事先預約。2026年9月餐廳週方案可訂30天內、每人訂金500元，平日規定請看訂位頁。公休日不接電話，可傳簡訊"
+   },
+   "seats": "主廚檯面約20席",
+   "room": "有",
+   "roomn": "有一間包廂（2024年報導），人數未公布；包場請寫 Email",
+   "kids": "2026餐廳週方案限6歲以上，平日規定未查到",
+   "dress": "",
+   "cork": "葡萄酒750ml每瓶1,000元",
+   "park": "",
+   "chef": "Nico Gellon",
+   "story": "主廚 Nico Gellon 生於阿根廷、在愛爾蘭長大，在香港工作過幾年，也待過葡萄牙、西班牙、法國、義大利等地的農場和餐廳，之後來到台灣。餐廳2023年底在東區開幕，之後入選米其林指南，2026年仍在名單上。",
+   "food": "以地中海沿岸的菜為底，加進中東和北非的香料，像鷹嘴豆泥、羊肉、優格都常出現。近年也放入虱目魚、豬腳等台灣材料。套餐從海鮮小點走到羊排和甜點，菜名愛玩雙關語，開放式廚房可看出餐。",
+   "dishes": [
+    "北海道干貝佐薑與橙",
+    "虱目魚番茄清湯",
+    "豬腳餃配馬德拉酒",
+    "羊鞍肉佐白蘆筍",
+    "鷹嘴豆炸丸子",
+    "炙燒章魚"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.7,
+     "n": 160,
+     "asof": "2026-11"
+    },
+    "good": [
+     "味道有新意，台灣食材用得巧",
+     "空間有質感，適合約會慶生",
+     "主廚與服務親切"
+    ],
+    "bad": [
+     "有人反映用餐區油煙味重",
+     "有人覺得味道普通"
+    ],
+    "src": [
+     "https://restaurantguru.com/Aleisha-Taipei",
+     "https://jzhappylifeday.com/aleisha/"
+    ]
+   },
+   "src": [
+    {
+     "t": "Aleisha 官網：套餐菜單",
+     "u": "https://www.aleisha.tw/view-menu/tasting-menu"
+    },
+    {
+     "t": "Aleisha 官網：單點菜單",
+     "u": "https://www.aleisha.tw/a-la-carte-menu"
+    },
+    {
+     "t": "2026臺北餐廳週：Aleisha",
+     "u": "https://restaurant-week.flavornews.com.tw/fine-restaurant/10"
+    },
+    {
+     "t": "Tatler：主廚背景（2024-01）",
+     "u": "https://www.tatlerasia.com/dining/food/aleisha-mediterranean-cuisine-chef-nico-gellon-zh-hant"
+    },
+    {
+     "t": "米其林指南：Aleisha",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/aleisha"
+    },
+    {
+     "t": "店家訂位頁：套餐與開瓶費",
+     "u": "https://inline.app/booking/-NhkR6HeFHSEAsd87uZB:inline-live-3/-NhkR6TiylxIjc97bbiV"
+    },
+    {
+     "t": "jzhappylifeday 食記：價格（2026-05）",
+     "u": "https://jzhappylifeday.com/aleisha/"
+    }
+   ],
+   "unsure": [
+    "營業日說法不同：官網時間欄和米其林寫週四到週六，2026年9月餐廳週寫週三到週日，請以訂位頁為準。",
+    "套餐價有兩種：訂位頁和2026年5月食記是3,480元，官網菜單頁是3,280元且沒有標日期，請以訂位頁為準。"
+   ]
+  },
+  {
+   "id": "kitcho",
+   "mid": "550738",
+   "status": "open",
+   "reason": "",
+   "name": "吉兆割烹壽司",
+   "en": "Kitcho",
+   "dist": "大安區",
+   "addr": "大安區忠孝東路四段181巷48號1樓",
+   "tel": "02-2771-1020",
+   "web": "",
+   "ig": "",
+   "fb": "https://www.facebook.com/people/%E5%90%89%E5%85%86%E5%89%B2%E7%83%B9%E5%A3%BD%E5%8F%B8-Kitcho/100071565049573/",
+   "type": "壽司",
+   "cuisine": "江戶前壽司",
+   "form": [
+    "無菜單",
+    "板前"
+   ],
+   "one": "台灣師傅許文杰掌舵的壽司店，從第一屆台北米其林起連九年一星",
+   "awards": [],
+   "price": {
+    "lunch": [
+     4500,
+     7500
+    ],
+    "dinner": [
+     6000,
+     7500
+    ],
+    "note": "午餐4,500／6,000／7,500元，晚餐6,000／7,500元，皆為無菜單，酒水另計。同組要選同價位。EZTABLE 的午餐最低價為4,545元",
+    "svc": 10,
+    "asof": "2026",
+    "src": "https://inline.app/booking/-Ldvr6Iz4DheqBWlduOx:inline-live-2a466/-Ldvr6r0KrYfKiNgDfhl"
+   },
+   "hours": {
+    "一": [
+     "12:00-14:30",
+     "18:00-22:30"
+    ],
+    "二": [
+     "12:00-14:30",
+     "18:00-22:30"
+    ],
+    "三": [
+     "12:00-14:30",
+     "18:00-22:30"
+    ],
+    "四": [
+     "12:00-14:30",
+     "18:00-22:30"
+    ],
+    "五": [
+     "12:00-14:30",
+     "18:00-22:30"
+    ],
+    "六": [
+     "12:00-14:30",
+     "18:00-22:30"
+    ],
+    "日": []
+   },
+   "hours_note": "統一開餐：午餐12:30、晚餐18:30，請提前10–15分鐘到",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-Ldvr6Iz4DheqBWlduOx:inline-live-2a466/-Ldvr6r0KrYfKiNgDfhl",
+    "note": "每月1日上午10點開放下個月，線上或電話都可。也可用 EZTABLE，但要先付全額，用餐前120小時內不能改或退。晚餐較難訂"
+   },
+   "seats": "板前約13–14席，另有包廂",
+   "room": "有",
+   "roomn": "未滿5人低消30,000元，另加一成，不含酒水",
+   "kids": "只接待12歲以上，按成人收費",
+   "dress": "沒有嚴格規定",
+   "cork": "720ml以下每瓶1,000元，超過720ml每瓶2,500元",
+   "park": "",
+   "chef": "許文杰",
+   "story": "許文杰十幾歲入行，在高玉日本料理當過三年學徒，2008年開了吉兆。開業初期生意不好，第三年他不降價，反而改用更好的食材往高級走，才站穩腳步。2018年起連續九年拿下米其林一星。",
+   "food": "以生魚片和握壽司為主，中間穿插兩三道熱菜，走江戶前的熟成、鹽漬等手法。魚貨每週從日本進約三次。店內幾乎都是生食，不提供全熟或素食套餐，不敢吃生的人不適合。也自己代理日本清酒，會隨季節換酒。",
+   "dishes": [
+    "星鰻握壽司",
+    "赤貝握壽司",
+    "炸魚翅",
+    "玉子燒",
+    "海膽鮪魚泥飯"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "魚料新鮮，處理有巧思",
+     "玉子燒口感像起司蛋糕",
+     "外場服務親切"
+    ],
+    "bad": [
+     "師傅與一般客人互動少",
+     "有人覺得菜色重複、不夠驚豔",
+     "空間不大，客滿時偏吵"
+    ],
+    "src": [
+     "https://tw.eztable.com/restaurant/14225",
+     "https://anikofoodie.com/kitcho/",
+     "https://wendychen0701.pixnet.net/blog/posts/16013884998"
+    ]
+   },
+   "src": [
+    {
+     "t": "EZTABLE：吉兆套餐價格與須知",
+     "u": "https://tw.eztable.com/restaurant/14225"
+    },
+    {
+     "t": "今周刊：許文杰與九連星（2026-09）",
+     "u": "https://www.businesstoday.com.tw/article/category/183016/post/202609080037/"
+    },
+    {
+     "t": "米其林指南：許文杰專訪",
+     "u": "https://guide.michelin.com/tw/zh_TW/article/people/first-day-i-got-my-michelin-stars-kitcho"
+    },
+    {
+     "t": "米其林指南：吉兆割烹壽司",
+     "u": "https://guide.michelin.com/tw/taipei/kitcho/restaurant"
+    },
+    {
+     "t": "店家訂位頁：價格、包廂與訂位須知",
+     "u": "https://inline.app/booking/-Ldvr6Iz4DheqBWlduOx:inline-live-2a466/-Ldvr6r0KrYfKiNgDfhl"
+    }
+   ],
+   "unsure": [
+    "週一是否營業說法不同：店家訂位頁的資料寫週日、週一休，米其林和 EZTABLE 只列週日休，訂位前請確認。",
+    "打烊時間不同：EZTABLE 寫午餐到14:00、晚餐到20:30，米其林寫到14:30與22:30；有食客說整餐約三小時。"
+   ]
+  }
+ ]
+}

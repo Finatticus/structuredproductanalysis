@@ -1,0 +1,762 @@
+{
+ "items": [
+  {
+   "id": "latelier-de-patrick",
+   "status": "open",
+   "name": "法式派翠克餐廳",
+   "en": "L'Atelier de Patrick",
+   "dist": "大安區",
+   "addr": "大安區四維路42號",
+   "tel": "02-2707-9586",
+   "web": "https://www.patrick-atelier.com/",
+   "ig": "https://www.instagram.com/patrick_restaurant",
+   "fb": "https://www.facebook.com/LAtelierDePatrickFaShiPaiCuiKeCanTing",
+   "type": "法國料理",
+   "cuisine": "傳統法式套餐",
+   "form": [
+    "套餐"
+   ],
+   "one": "離開公職去法國學廚的范姜群煜自己開店掌廚，做傳統法式多道式套餐",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     3300,
+     5000
+    ],
+    "note": "依主菜計價：羊肋排3,300、伊比利豬或肋眼3,500、M9和牛4,500、龍蝦5,000；水資每人200；每人低消一份套餐",
+    "svc": 10,
+    "asof": "2026-06",
+    "src": "https://anikofoodie.com/latelierdepatrick/"
+   },
+   "hours": {
+    "一": [
+     "18:00-22:00"
+    ],
+    "二": [
+     "18:00-22:00"
+    ],
+    "三": [
+     "18:00-22:00"
+    ],
+    "四": [
+     "18:00-22:00"
+    ],
+    "五": [
+     "18:00-22:00"
+    ],
+    "六": [
+     "18:00-22:00"
+    ],
+    "日": []
+   },
+   "hours_note": "官網寫週一至週六晚餐、週日公休；2026年6月食記仍列中午12:00至15:00，官網也有週二至週五商業午餐，想吃午餐請先電話確認。",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-OG8NLqxS68XtPtUOwLk:inline-live-3/-OG8NLzmMiUSpMD_qwvh",
+    "note": "官網首頁有線上訂位入口；網路最多訂4人，5人以上或包場要打電話（2025年公告）"
+   },
+   "seats": "",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "自備酒每瓶500元，另加10%服務費（2025年公告）",
+   "park": "",
+   "chef": "范姜群煜（Patrick）",
+   "story": "范姜群煜原本是公務員，2006年辭職赴法國，進 Lenôtre 廚藝學校學料理與烘焙，也在巴黎米其林三星餐廳 Le Pré Catelan 實習。2009年7月回台北開了這間店，一直自己掌廚，店名的意思是派翠克的工作坊。",
+   "food": "走傳統法式路線，一套從麵包、開胃小點、前菜、湯、清口冰沙吃到主菜、甜點與茶點，主菜決定價格。食材一部分從歐洲空運，一部分用台灣當季貨，像宜蘭鴨配焦化洋蔥。麵包、甜點多為店內自製，會在桌邊解說菜色。",
+   "dishes": [
+    "勃艮第焗烤蝸牛",
+    "煎烤宜蘭豪野鴨",
+    "澳洲M9和牛肋眼佐松露",
+    "布列塔尼龍蝦",
+    "紐西蘭小羊肋排"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "環境安靜典雅，適合慶生約會",
+     "主菜熟度與醬汁表現穩定",
+     "麵包、甜點和茶點手工感足"
+    ],
+    "bad": [
+     "一餐約三小時，節奏偏慢",
+     "價格不低，還要另付水資"
+    ],
+    "src": [
+     "https://anikofoodie.com/latelierdepatrick/",
+     "https://feitravel.tw/p-5064507315/"
+    ]
+   },
+   "src": [
+    {
+     "t": "官網：首頁與營業時間",
+     "u": "https://www.patrick-atelier.com/"
+    },
+    {
+     "t": "官網：主廚介紹",
+     "u": "https://www.patrick-atelier.com/introduce.html"
+    },
+    {
+     "t": "艾妮可：2026年6月食記與價格",
+     "u": "https://anikofoodie.com/latelierdepatrick/"
+    },
+    {
+     "t": "餐廳訂位須知（2025-02）",
+     "u": "https://restaurant.tue.com.tw/news-20250220.html"
+    },
+    {
+     "t": "加小菲：食記",
+     "u": "https://feitravel.tw/p-5064507315/"
+    }
+   ],
+   "unsure": [
+    "營業時間各處不同：官網寫週一到週六晚餐、週日公休，2025年公告則寫有午餐、週一公休。官網2026年夏天又公告過調整時段和恢復正常，訂位前請再確認。",
+    "網路上仍常見1,980至4,280元的舊價，2026年6月食記的套餐從3,300元起。",
+    "上菜節奏慢等意見來自較早的食記，近期負評很少。"
+   ]
+  },
+  {
+   "id": "season-artisan-patissier",
+   "status": "open",
+   "name": "SEASON Artisan Pâtissier",
+   "en": "SEASON Artisan Pâtissier",
+   "dist": "大安區",
+   "addr": "大安區敦化南路一段295巷16號1樓",
+   "tel": "02-2708-5299",
+   "web": "https://www.seedbyseason.com/",
+   "ig": "https://www.instagram.com/seedbyseason/",
+   "fb": "",
+   "type": "甜點套餐",
+   "cuisine": "甜鹹十道劇場套餐",
+   "form": [
+    "套餐",
+    "板前"
+   ],
+   "one": "甜點師洪守誠每週五、六開演的十道套餐，前五道做成菜，後五道才是甜點",
+   "awards": [
+    "500盤 2026 一盤",
+    "500甜 2026 八甜、當代餐桌甜點獎",
+    "Tatler Best 2026 Spotlight"
+   ],
+   "price": {
+    "lunch": [
+     2800,
+     2800
+    ],
+    "dinner": null,
+    "note": "「甜點師的料理劇場」十道，含咖啡、茶或酒類搭配三選一；這是2026年4月第三季的價格，12月新一季的價格沒有查到",
+    "svc": 10,
+    "asof": "2026-04",
+    "src": "https://alive.businessweekly.com.tw/single/Index/ARTL006004121"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [],
+    "四": [],
+    "五": [
+     "11:30-14:00",
+     "14:30-17:00"
+    ],
+    "六": [
+     "11:30-14:00",
+     "14:30-17:00"
+    ],
+    "日": []
+   },
+   "hours_note": "以上是套餐場次。店面賣蛋糕與禮盒，官網寫12:00至19:00，2025年報導寫11:30至19:00、每月第一個週一公休。",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-OGT7aA4n0T7YYuzYsXf:inline-live-3/-OGT7aHEwyqdo2_fwkUK",
+    "note": "須預約；每月16日晚上開放下個月訂位，每場最多9位，飲品搭配在訂位時選"
+   },
+   "seats": "板前9席",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "洪守誠（Season）",
+   "story": "洪守誠2011年創立 SEASON，以馬卡龍和盤式甜點出名。2024年10月起關店約半年重新裝修，2025年春天以法國美好年代風格重開，並在店內最深處加了只有9個位子的料理劇場。菜單約三、四個月換一季，2026年拿下500甜的八甜。",
+   "food": "一套十道，前五道用甜點手法做鹹食，例如把雞肝醬藏進焦糖布蕾、把肉腸做成舒芙蕾；後五道用做菜的思路做甜點。每季換主題，2026年12月4日起的新一季叫「往返西苔島之間」，靈感來自洛可可名畫《舟發西苔島》。",
+   "dishes": [
+    "水果潤餅（2026春夏）",
+    "雞肝焦糖布蕾（2026春夏）",
+    "肉腸舒芙蕾（2026春夏）",
+    "章魚番茄巴巴（2026春夏）",
+    "桌邊炙燒里爾煎餅（2026春夏）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "甜鹹界線模糊，每道都有新意",
+     "做工細，擺盤像看一場表演",
+     "水果潤餅與黑芝麻泡芙常被點名"
+    ],
+    "bad": [
+     "創意步伐大，喜歡傳統甜點的人未必習慣",
+     "只有週五、六白天，位子少"
+    ],
+    "src": [
+     "https://yilan.com.tw/article/cjaycontent2/4060",
+     "https://www.marieclaire.com.tw/lifestyle/taste/85784",
+     "https://500times.udn.com/wtimes/story/124537/9704832"
+    ]
+   },
+   "src": [
+    {
+     "t": "Tatler：店家頁與訂位規則",
+     "u": "https://www.tatlerasia.com/dining/season-artisan-patissier-zh-hant"
+    },
+    {
+     "t": "商周 alive：第三季菜單與價格",
+     "u": "https://alive.businessweekly.com.tw/single/Index/ARTL006004121"
+    },
+    {
+     "t": "Tatler：2026年12月新季消息",
+     "u": "https://www.tatlerasia.com/dining/food/dining-weekly-1129-tatler-news-zh-hant"
+    },
+    {
+     "t": "鏡週刊：料理劇場開演",
+     "u": "https://www.mirrormedia.mg/story/20250507food001"
+    },
+    {
+     "t": "500輯：500盤2026名單",
+     "u": "https://500times.udn.com/wtimes/story/122412/9754110"
+    }
+   ],
+   "unsure": [
+    "2026年12月新一季的價格沒有查到，2,800元是前三季的定價。",
+    "主廚名字有「洪守誠」與「洪守成」兩種寫法，這裡採多數媒體的前者。",
+    "店面營業時間各處寫法略有不同，買蛋糕前請先看官網。",
+    "列出的菜色是2026年春夏那一季的，12月起已換新菜單。"
+   ]
+  },
+  {
+   "id": "li-lin-li",
+   "status": "open",
+   "name": "栗林裏",
+   "en": "Li Lin Li",
+   "dist": "中山區",
+   "addr": "中山區北安路630巷25弄1號",
+   "tel": "",
+   "web": "",
+   "ig": "https://www.instagram.com/lilinli_tw/",
+   "fb": "https://www.facebook.com/lilinli.tw",
+   "type": "甜點套餐",
+   "cuisine": "盤式甜點套餐",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "兩位甜點師在吧台現做整套盤式甜點，把蔬菜、海鮮也編進甜點順序裡",
+   "awards": [
+    "500甜 2026 二甜",
+    "500甜 2025 十二甜",
+    "Tatler Best 2026 Spotlight"
+   ],
+   "price": {
+    "lunch": [
+     3880,
+     3880
+    ],
+    "dinner": null,
+    "note": "台灣咖啡季套餐3,880元，供應期2027年1月8日至3月15日；水資每人150元；咖啡或酒類搭配另計",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://kktl.com.tw/booking/lilinli/"
+   },
+   "hours": {
+    "一": [
+     "12:00-14:30",
+     "15:30-17:30"
+    ],
+    "二": [],
+    "三": [],
+    "四": [],
+    "五": [
+     "12:00-14:30",
+     "15:30-17:30"
+    ],
+    "六": [
+     "12:00-14:30",
+     "15:30-17:30"
+    ],
+    "日": [
+     "12:00-14:30",
+     "15:30-17:30"
+    ]
+   },
+   "hours_note": "午場最後入座12:10、下午場15:40；週二至週四公休。2027年1月1至7日、1月25至31日、2月1至18日休息，其他特休看官方 IG。",
+   "book": {
+    "how": [
+     "線上"
+    ],
+    "url": "https://inline.app/booking/lilinli.tw/lilinlitw",
+    "note": "每月16日晚上10點開放下個月；每組最多2人；訂位須綁信用卡，用餐前3天內取消或未到收全額餐費"
+   },
+   "seats": "吧台座位",
+   "room": "無",
+   "roomn": "不提供包場",
+   "kids": "須滿16歲",
+   "dress": "請留意香水不要太濃",
+   "cork": "葡萄酒、清酒每瓶1,000元，烈酒1,500元",
+   "park": "",
+   "chef": "Wise、Sylvia",
+   "story": "2023年2月在大直巷弄開業，主理人 Wise 和 Sylvia 是在餐廳 MUME 共事的甜點師。店名取自 Wise 台中潭子老家栗林里的諧音。剛開店時六道1,600元，之後道數和鹹食比例都增加，2025年拿到500甜的十二甜。",
+   "food": "整套甜點照西餐順序走，從開胃小點、湯、主菜排到茶點，常用蔬菜、乳酪甚至海鮮入甜點。每一兩個月換一次主題，2026年做過春茶、可可、可可栗子季，2027年初是台灣咖啡季。菜單固定，不能依個人飲食限制調整。",
+   "dishes": [
+    "菱角搭栗子（2026夏末）",
+    "文旦搭可可果汁（2026夏末）",
+    "可可栗子帕菲（2026夏末）",
+    "茄子可可泡芙（2026夏）",
+    "瑞可塔搭綠蘆筍（2025乳酪季）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "食材組合少見，甜而不膩",
+     "鹹食比例提高後更像一餐",
+     "主廚在吧台互動，步調輕鬆"
+    ],
+    "bad": [
+     "每道都有個性，整體記憶點較分散",
+     "少數搭配或口感有人不習慣",
+     "位子難訂，規則也嚴"
+    ],
+    "src": [
+     "https://nowhot01.com/li-lin-li/",
+     "https://vocus.cc/article/6a83cf49fd89780001080a3d",
+     "https://vocus.cc/article/68ba8352fd89780001ff1ec0",
+     "https://www.cecily.tw/lilinli"
+    ]
+   },
+   "src": [
+    {
+     "t": "代訂平台：場次、價格與取消規定",
+     "u": "https://kktl.com.tw/booking/lilinli/"
+    },
+    {
+     "t": "現在夯什麼：2026可可栗子季",
+     "u": "https://nowhot01.com/li-lin-li/"
+    },
+    {
+     "t": "Tatler：主理人專訪",
+     "u": "https://www.tatlerasia.com/dining/food/li-lin-li-tatler-zh-hant"
+    },
+    {
+     "t": "食力：開店初期評論",
+     "u": "https://www.foodnext.net/column/columnist/paper/5470820286"
+    },
+    {
+     "t": "500輯：500甜2026名單",
+     "u": "https://500times.udn.com/wtimes/story/124537/9696471"
+    },
+    {
+     "t": "娜姐 Foodelicious：2025年春季食記與價格",
+     "u": "https://globalfoodelicious.com/li-lin-li/"
+    }
+   ],
+   "unsure": [
+    "價格與場次取自代訂平台整理的店家規則，不是官方頁面，訂位時請再核對。",
+    "同一平台的表單另寫每位餐費4,080元，和3,880元不同，請以訂位頁為準。",
+    "以前晚上另有較便宜的帕菲套餐（2026年初2,280元），目前公布的場次只有中午和下午，應已不是固定供應。"
+   ]
+  },
+  {
+   "id": "facile",
+   "status": "open",
+   "name": "FACILE 法斯樂",
+   "en": "FACILE",
+   "dist": "內湖區",
+   "addr": "內湖區大湖山莊街209號",
+   "tel": "0983-853-916",
+   "web": "https://wise-iris-lrd61r.mystrikingly.com/",
+   "ig": "",
+   "fb": "",
+   "type": "法國料理",
+   "cuisine": "法式無菜單私廚",
+   "form": [
+    "無菜單",
+    "套餐"
+   ],
+   "one": "廚藝競賽選手開的內湖預約制私廚，最後一道是直接在桌面上作畫的甜點",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1680,
+     1680
+    ],
+    "dinner": [
+     1680,
+     1680
+    ],
+    "note": "無菜單套餐每人1,680元；早年另有2,680與3,680元等級，現在是否提供請先詢問",
+    "svc": null,
+    "asof": "2025-10",
+    "src": "https://jjtheday.com/facile/"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "二": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "三": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "四": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "五": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "六": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "日": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ]
+   },
+   "hours_note": "全預約制，沒有預約不開放入座。",
+   "book": {
+    "how": [
+     "LINE",
+     "電話"
+    ],
+    "url": "https://page.line.me/709bimxx",
+    "note": "用官方 LINE 或電話預約，不收現場客；早年規定要提前3天訂"
+   },
+   "seats": "",
+   "room": "不詳",
+   "roomn": "可包場，人數請先討論",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "",
+   "story": "由幾位年輕的廚藝競賽選手創立，創辦人 James Chien 在2014年上海 FHC 國際廚藝競賽拿過金牌，兄弟 Vincent 負責甜點。最晚2017年已在內湖營業，待過內湖路和星雲街，目前在大湖公園站附近的大湖山莊街。",
+   "food": "以法式手法做一套約六道的無菜單料理：冷熱前菜、湯、海鮮、肉類主菜到甜點。早期曾做過客家主題，用桔醬、老菜脯入菜。甜點由主廚在桌邊把醬汁、蛋糕、冰品排成一幅畫，可以藏字，常被拿來慶生。",
+   "dishes": [
+    "桌邊星空甜點畫",
+    "炭燒黑石斑佐白酒奶油",
+    "香煎干貝佐鳳梨莎莎",
+    "甘藍濃湯佐黑松露",
+    "蒜香焦糖板腱"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "桌邊甜點有表演感，慶生討喜",
+     "以這個道數來說價格親民",
+     "海鮮熟度掌握得好"
+    ],
+    "bad": [
+     "有的配料互相搶味，主題不夠突出",
+     "較舊評論提到只收現金"
+    ],
+    "src": [
+     "https://jjtheday.com/facile/",
+     "https://liufranco.pixnet.net/blog/post/343786543",
+     "https://ifoodie.tw/restaurant/55a669bdc03a104df53ca0c7-FACILE-%E6%B3%95%E6%96%AF%E6%A8%82"
+    ]
+   },
+   "src": [
+    {
+     "t": "JJ.Hsu：2025年10月食記",
+     "u": "https://jjtheday.com/facile/"
+    },
+    {
+     "t": "愛食記：店家頁",
+     "u": "https://ifoodie.tw/restaurant/55a669bdc03a104df53ca0c7-FACILE-%E6%B3%95%E6%96%AF%E6%A8%82"
+    },
+    {
+     "t": "chic人魚：2017年食記與團隊背景",
+     "u": "https://chic88.pixnet.net/blog/posts/8222326769-facile%E6%B3%95%E6%96%AF%E6%A8%82%E7%A7%81%E5%BB%9A"
+    },
+    {
+     "t": "窩客島：2018年食記",
+     "u": "https://www.walkerland.com.tw/article/view/190982"
+    },
+    {
+     "t": "法斯樂 Threads：2026年5月貼文與地址",
+     "u": "https://www.threads.com/@facile_kitchen/post/DYUKKD_GiT1/"
+    }
+   ],
+   "unsure": [
+    "1,680元是2025年10月食記的價格，2026年是否調整請先問。",
+    "舊文章寫的是內湖路或星雲街的舊址，不要跑錯。",
+    "2017、2018年的食記寫只收現金、不加服務費，現在是否照舊、由誰掌廚，近期資料沒有寫。"
+   ]
+  },
+  {
+   "id": "le-coin-de-sophie",
+   "status": "open",
+   "name": "在她家",
+   "en": "Le Coin de Sophie",
+   "dist": "大同區",
+   "addr": "大同區貴德街47之2號",
+   "tel": "0922-800-097",
+   "web": "",
+   "ig": "https://www.instagram.com/coindesophie_bistroepicerie/",
+   "fb": "",
+   "type": "法國料理",
+   "cuisine": "法式家常套餐",
+   "form": [
+    "無菜單",
+    "套餐"
+   ],
+   "one": "旅法十年的 Sophie 在大稻埕老屋做法式家常套餐，不用點菜",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1000,
+     1500
+    ],
+    "dinner": [
+     1500,
+     1500
+    ],
+    "note": "年末菜單：午餐家常餐桌1,000元、完整餐桌1,500元（多兩道前菜）；晚餐只有完整餐桌1,500元",
+    "svc": null,
+    "asof": "2026-12",
+    "src": "https://inline.app/booking/-N1b2X3hNvnPS-GDIXYs:inline-live-2/-N1b2XIabcd6iyID4T-d?language=zh-tw"
+   },
+   "hours": {
+    "一": [
+     "12:00-14:30",
+     "18:00-21:00"
+    ],
+    "二": [
+     "12:00-14:30",
+     "18:00-21:00"
+    ],
+    "三": [
+     "12:00-14:30",
+     "18:00-21:00"
+    ],
+    "四": [
+     "12:00-14:30",
+     "18:00-21:00"
+    ],
+    "五": [
+     "12:00-14:30",
+     "18:00-21:00"
+    ],
+    "六": [
+     "12:00-14:30",
+     "18:00-21:00"
+    ],
+    "日": []
+   },
+   "hours_note": "週日公休；店家開放日會變動，過去也有一週只開三天的時候，以訂位頁可選的日期為準。",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-N1b2X3hNvnPS-GDIXYs:inline-live-2/-N1b2XIabcd6iyID4T-d?language=zh-tw",
+    "note": "線上可訂1至6人，超過6人打電話；以往當天臨時訂位加收10%"
+   },
+   "seats": "約26席（2019年報導）",
+   "room": "不詳",
+   "roomn": "可包場，條件請洽店家",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "附近停車位少，停車場要走一段",
+   "chef": "Sophie",
+   "story": "Sophie 待過劇場、時裝和教育界，之後旅居法國約十年並學做菜。回台後當過假日農夫，再回到家鄉大稻埕，在貴德街老屋開了這間店。早年一套不到700元，2022年底調到860元，現在晚餐是1,500元。",
+   "food": "當天有什麼食材就煮什麼，一套有湯、主菜加配菜、甜點和熱飲，完整餐桌再加兩道季節前菜。做的是法國家裡吃的菜，用台灣小農食材，麵包和甜點自己做。有忌口或吃素可以在訂位時先說。",
+   "dishes": [
+    "自製麵包",
+    "鴨胸配蘋果與地瓜（2022）",
+    "蘋果芥末子烤豬五花（2020）",
+    "無麵粉巧克力蛋糕（2020）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "麵包和甜點特別受好評",
+     "老屋安靜，像到朋友家吃飯",
+     "服務親切，忌口可先溝通"
+    ],
+    "bad": [
+     "份量偏少，食量大的人吃不飽",
+     "沒有明顯招牌，不好找"
+    ],
+    "src": [
+     "https://clairetila.com/lecoindesophie/",
+     "https://ifoodie.tw/post/5e6f43248c906d514a5af59c"
+    ]
+   },
+   "src": [
+    {
+     "t": "inline：店家訂位頁與年末菜單",
+     "u": "https://inline.app/booking/-N1b2X3hNvnPS-GDIXYs:inline-live-2/-N1b2XIabcd6iyID4T-d?language=zh-tw"
+    },
+    {
+     "t": "Claire：2022年食記與規定",
+     "u": "https://clairetila.com/lecoindesophie/"
+    },
+    {
+     "t": "LINE TODAY：主廚背景",
+     "u": "https://today.line.me/tw/v3/article/8MlVax"
+    },
+    {
+     "t": "愛食記：店家頁",
+     "u": "https://ifoodie.tw/restaurant/5e6f43598c906d55e62563f8-%E5%9C%A8%E5%A5%B9%E5%AE%B6"
+    },
+    {
+     "t": "綠媒體：2019年 Sophie 專訪",
+     "u": "https://greenmedia.today/article_detail.php?cid=10&mid=59"
+    },
+    {
+     "t": "在她家 Instagram（2026年12月仍更新）",
+     "u": "https://www.instagram.com/coindesophie_bistroepicerie/"
+    }
+   ],
+   "unsure": [
+    "價格與時段來自訂位頁的年末菜單，過完年可能更換。",
+    "開店日各處說法不同：訂位頁寫週一到週六，較早的食記寫一週只開三天。",
+    "找到的食記都在2022年以前，當時價格便宜很多，評價和菜色只能參考。"
+   ]
+  },
+  {
+   "id": "veatalia",
+   "status": "open",
+   "name": "谷廚義味",
+   "en": "VEATALIA",
+   "dist": "中山區",
+   "addr": "中山區林森北路508號2樓",
+   "tel": "0913-100-041",
+   "web": "",
+   "ig": "",
+   "fb": "https://www.facebook.com/VEATALIA2022/",
+   "type": "義大利料理",
+   "cuisine": "羅馬主廚義式私廚",
+   "form": [
+    "無菜單",
+    "套餐"
+   ],
+   "one": "羅馬主廚在老公寓二樓做義式套餐，長桌只坐12人，只開晚餐",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     2500,
+     2500
+    ],
+    "note": "單一套餐，節日菜單另計；雙人包廂低消每人3,000元，餐酒合計；酒水與氣泡水另計",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://reserve.oddle.me/zh_TW/veatalia"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [
+     "18:30-22:00"
+    ],
+    "四": [
+     "18:30-22:00"
+    ],
+    "五": [
+     "18:30-22:00"
+    ],
+    "六": [
+     "18:30-22:00"
+    ],
+    "日": [
+     "18:30-22:00"
+    ]
+   },
+   "hours_note": "週一、週二公休；18:30統一開餐，平日與週日有資料寫到21:30。",
+   "book": {
+    "how": [
+     "線上",
+     "電話",
+     "LINE"
+    ],
+    "url": "https://reserve.oddle.me/zh_TW/veatalia",
+    "note": "至少提前5個工作天，每人訂金1,000元；長桌4人起訂，5天內不能改期或退訂金"
+   },
+   "seats": "長桌12席、雙人包廂1間",
+   "room": "有",
+   "roomn": "2人包廂，每人低消3,000元；包場10人起或低消20,000元",
+   "kids": "",
+   "dress": "",
+   "cork": "每瓶500元，須先向店內買一瓶才能帶一瓶",
+   "park": "",
+   "chef": "Vito Grippa",
+   "story": "Vito Grippa 是羅馬人，做了約三十年菜，待過義大利米其林餐廳，也在邁阿密、杜拜的五星飯店工作，還帶過北京麗思卡爾頓酒店的義大利餐廳。他和台灣太太 Jennifer 搬來台北，2022年底在中山國小站旁的老公寓開了這間私廚。",
+   "food": "一套約八道，從開胃酒、小點、麵包、手工麵或燉飯、湯、海鮮到肉類主菜和甜點。菜以義大利傳統食譜為底，加上一些法式做法，不限哪一個地區。菜單按季更換，2026年12月16日起是冬季菜單；提拉米蘇也能單獨訂購。",
+   "dishes": [
+    "提拉米蘇",
+    "松露燉飯球（2023）",
+    "手工馬鈴薯麵疙瘩配甜蝦（2022）",
+    "龍蝦濃湯佐白巧克力泡沫（2022）",
+    "南瓜燉飯配牛骨髓（2022）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "像到朋友家作客，氣氛溫暖",
+     "開胃小點和燉飯最常被稱讚",
+     "離捷運站近，適合小型包場"
+    ],
+    "bad": [
+     "長桌要4人起訂，兩人只能訂包廂",
+     "訂金與改期規定較嚴"
+    ],
+    "src": [
+     "https://globalfoodelicious.com/veatalia-restaurant/",
+     "https://www.mirrormedia.mg/story/20230130food001"
+    ]
+   },
+   "src": [
+    {
+     "t": "Oddle：官方訂位頁與規定",
+     "u": "https://reserve.oddle.me/zh_TW/veatalia"
+    },
+    {
+     "t": "Threads：2026年12月冬季菜單公告",
+     "u": "https://www.threads.com/@veatalia2022?hl=zh-tw"
+    },
+    {
+     "t": "Tatler：開幕介紹",
+     "u": "https://www.tatlerasia.com/dining/food/veatalia"
+    },
+    {
+     "t": "Foodelicious：食記",
+     "u": "https://globalfoodelicious.com/veatalia-restaurant/"
+    },
+    {
+     "t": "食尚玩家：店家資訊",
+     "u": "https://supertaste.tvbs.com.tw/infocard/25534"
+    }
+   ],
+   "unsure": [
+    "菜色與評論多來自2022至2023年的試吃或合作文，近期的獨立食記很少；店家每季換菜，2026年12月16日起是冬季菜單。"
+   ]
+  }
+ ]
+}

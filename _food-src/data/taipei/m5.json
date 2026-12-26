@@ -1,0 +1,1889 @@
+{
+ "items": [
+  {
+   "id": "latelier-de-joel-robuchon",
+   "mid": "550759",
+   "status": "open",
+   "reason": "",
+   "name": "侯布雄",
+   "en": "L'ATELIER de Joël Robuchon Taipei",
+   "dist": "信義區",
+   "addr": "信義區松仁路28號5樓（寶麗廣場）",
+   "tel": "02-8729-2628",
+   "web": "https://www.bellavita.com.tw/dining/Latelierdejoelrobuchontaipei.php",
+   "ig": "https://www.instagram.com/latelier_robuchon_taipei/",
+   "fb": "https://www.facebook.com/LatelierdeJoelRobuchonTaipei/",
+   "type": "法國料理",
+   "cuisine": "時尚法國菜",
+   "form": [
+    "套餐",
+    "板前",
+    "可單點"
+   ],
+   "one": "32席吧台圍著開放廚房，現任主廚是台灣人梁維維",
+   "awards": [],
+   "price": {
+    "lunch": [
+     2080,
+     3880
+    ],
+    "dinner": [
+     4980,
+     6980
+    ],
+    "note": "晚間套餐4,980元，6,980元多一道蟹肉魚子醬（2026年11月菜單）。午餐是2026年4月食記的平日價，分2,080、2,880、3,880元。酒搭2杯1,380元起。",
+    "svc": 10,
+    "asof": "2026-11",
+    "src": "https://www.bellavita.com.tw/dining/Latelierdejoelrobuchontaipei.php"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "二": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "三": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "四": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ],
+    "五": [
+     "11:30-14:30",
+     "18:00-22:00"
+    ],
+    "六": [
+     "11:30-14:30",
+     "18:00-22:00"
+    ],
+    "日": [
+     "11:30-14:30",
+     "18:00-21:30"
+    ]
+   },
+   "hours_note": "假日前夕晚餐也到22:00。米其林頁面寫每天到21:30。",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-MWTh4C8p24ICmxRZ3Re:inline-live-2/-MWTh4M_ZsH7lkVv7_qf",
+    "note": "想看廚師做菜，訂位時註明要吧台座位。"
+   },
+   "seats": "吧台32席，另有桌位",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "梁維維",
+   "story": "法國名廚侯布雄的吧台餐廳品牌，台北店在寶麗廣場5樓。2018年拿下米其林一星，2021年升為二星並維持至今。梁維維曾在巴黎的侯布雄餐廳工作，2022年加入台北店當副主廚，2026年以主廚身分帶隊維持二星，是品牌第一位台籍主廚。",
+   "food": "以法式技法做精緻小份的菜，紅黑色調的吧台可以直接看廚師擺盤。晚間套餐道次固定，主菜二選一。另有一份可自選前菜、主菜、甜點的菜單，龍蝦、菲力等要加380到1,180元。馬鈴薯泥是品牌招牌。",
+   "dishes": [
+    "經典蟹肉魚子醬",
+    "魔鬼蛋鑲牡丹蝦",
+    "北海道干貝佐海藻奶油",
+    "鰆魚佐馬拉巴胡椒醬",
+    "澳洲菲力與羊肚菌",
+    "馬鈴薯泥"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.2,
+     "n": 2464,
+     "asof": "2026-12"
+    },
+    "good": [
+     "前菜與擺盤細緻",
+     "薯泥和甜點常被稱讚",
+     "坐吧台可看出菜過程",
+     "多則評論提到服務周到"
+    ],
+    "bad": [
+     "有食客覺得主菜份量小",
+     "加價後午餐近5,000元，有人覺得不值",
+     "有人反映上菜說明不夠清楚"
+    ],
+    "src": [
+     "https://ordinarypatrons.com/2026/04/05/latelier-robuchon-taipei-review/",
+     "https://wanderlog.com/place/details/1405845"
+    ]
+   },
+   "src": [
+    {
+     "t": "寶麗廣場：侯布雄餐廳頁與11月菜單",
+     "u": "https://www.bellavita.com.tw/dining/Latelierdejoelrobuchontaipei.php"
+    },
+    {
+     "t": "知新聞：梁維維首摘二星",
+     "u": "https://www.knews.com.tw/news/DCBE4A9E8AD0D6E1F4FF51C2EA410DD9"
+    },
+    {
+     "t": "經濟日報：梁維維專訪",
+     "u": "https://money.udn.com/money/story/123668/9005637"
+    },
+    {
+     "t": "Ordinary Patrons：2026年4月食記",
+     "u": "https://ordinarypatrons.com/2026/04/05/latelier-robuchon-taipei-review/"
+    }
+   ],
+   "unsure": [
+    "午餐價格來自2026年4月食記，現在的午間價格訂位前請再問。",
+    "包廂、兒童與開瓶規定沒有查到官方說明。"
+   ]
+  },
+  {
+   "id": "paris-1930",
+   "mid": "1187944",
+   "status": "open",
+   "reason": "",
+   "name": "巴黎廳1930x高山英紀",
+   "en": "Paris 1930 de Hideki Takayama",
+   "dist": "中山區",
+   "addr": "中山區民權東路二段41號2樓（亞都麗緻大飯店）",
+   "tel": "02-2597-1234",
+   "web": "https://taipei.landishotelsresorts.com/dining-detail/paris1930-de-hideki-takayama",
+   "ig": "https://www.instagram.com/thelandistaipei",
+   "fb": "https://www.facebook.com/landistaipei",
+   "type": "法國料理",
+   "cuisine": "時尚法國菜",
+   "form": [
+    "套餐"
+   ],
+   "one": "飯店裡的老牌法式餐廳，日本名廚高山英紀掌菜單，台灣茶入菜",
+   "awards": [
+    "米其林一星 2022–2025"
+   ],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     4800,
+     8800
+    ],
+    "note": "秋季套餐4,800、6,800、8,800元，到2027年1月3日；6,800元套餐選龍蝦加1,000元。耶誕跨年檔期為6,800、8,800、12,800元。",
+    "svc": 10,
+    "asof": "2026-11",
+    "src": "https://taipei.landishotelsresorts.com/bucket/239"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [
+     "18:00-22:30"
+    ],
+    "四": [
+     "18:00-22:30"
+    ],
+    "五": [
+     "18:00-22:30"
+    ],
+    "六": [
+     "18:00-22:30"
+    ],
+    "日": [
+     "18:00-22:30"
+    ]
+   },
+   "hours_note": "最後點餐19:30，只做晚餐。",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-M9XmQ7eq_iWxLa2sIdI:inline-live-1/-MA9Ysq5fUFKtUHZaKJq?language=zh-tw",
+    "note": "訂金每人2,000元，忌口請在3天前告知。用餐約3到3.5小時。"
+   },
+   "seats": "60席",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "不接待8歲以下孩童",
+   "dress": "優雅便服，避免短褲、拖鞋、涼鞋",
+   "cork": "葡萄酒1,500元、烈酒2,000元；點一瓶可抵一瓶",
+   "park": "",
+   "chef": "廚藝總監高山英紀、料理長信近正行",
+   "story": "亞都麗緻大飯店的法式餐廳，2019年起與日本主廚高山英紀合作，店名也放上他的名字。高山在日本芦屋主持法式餐廳，拿過博古斯世界廚藝大賽亞太區冠軍與世界第五名。餐廳2022到2025年是米其林一星，2026年改列入選。2026年12月由與高山共事近20年的信近正行接任料理長。",
+   "food": "法式技法加上日本人對季節的講究，菜單一季一換，也常用到台灣茶。招牌蔬菜千層以蔬菜層層疊起。2026年秋季菜單有角蝦、牛肝菌、鹿肉與法國藍龍蝦，甜點用柿子配東方美人茶。",
+   "dishes": [
+    "蔬菜千層（招牌）",
+    "角蝦與毛豆（秋）",
+    "牛肝菌戚風蛋糕（秋）",
+    "紐西蘭鹿肉（秋）",
+    "法國藍龍蝦（秋）",
+    "柿子慕斯東方美人茶（秋）"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.7,
+     "n": 781,
+     "asof": "2026-12"
+    },
+    "good": [
+     "服務細心，會詳細介紹餐點",
+     "桌邊演出有儀式感",
+     "酒單與礦泉水選擇多"
+    ],
+    "bad": [
+     "有食客覺得價格比同級餐廳高",
+     "有人覺得裝潢樸素、室內偏吵",
+     "有人認為酒搭偏貴、份量少"
+    ],
+    "src": [
+     "https://wanderlog.com/place/details/1552152",
+     "https://travel.yam.com/article/134770"
+    ]
+   },
+   "src": [
+    {
+     "t": "亞都麗緻：巴黎廳餐廳頁",
+     "u": "https://taipei.landishotelsresorts.com/dining-detail/paris1930-de-hideki-takayama"
+    },
+    {
+     "t": "亞都麗緻：秋季菜單",
+     "u": "https://taipei.landishotelsresorts.com/bucket/239"
+    },
+    {
+     "t": "亞都麗緻：耶誕跨年菜單",
+     "u": "https://taipei.landishotelsresorts.com/bucket/292"
+    },
+    {
+     "t": "品味生活：新任料理長信近正行",
+     "u": "https://www.savorlifestyle.com/20261224-4/"
+    },
+    {
+     "t": "PChome新聞：信近正行接任",
+     "u": "https://news.pchome.com.tw/living/meganews/20261222/index-79795279782741335009.html"
+    },
+    {
+     "t": "Tatler：巴黎廳與高山英紀合作",
+     "u": "https://www.tatlerasia.com/dining/food/paris-1930-de-hideki-takayama-2021"
+    }
+   ],
+   "unsure": [
+    "料理長剛換人，2027年1月後的菜單與價格可能不同。",
+    "招牌蔬菜千層沒有列在2026年秋季菜單上，想吃請先問。"
+   ]
+  },
+  {
+   "id": "frassi",
+   "mid": "1210661",
+   "status": "open",
+   "reason": "",
+   "name": "FRASSI",
+   "en": "FRASSI",
+   "dist": "中山區",
+   "addr": "中山區樂群三路299號1樓",
+   "tel": "02-8502-6383",
+   "web": "https://www.frassi.com.tw",
+   "ig": "https://www.instagram.com/frassi_tw/",
+   "fb": "https://www.facebook.com/Frassi-107452045612142",
+   "type": "義大利料理",
+   "cuisine": "時尚義大利菜",
+   "form": [
+    "套餐",
+    "板前"
+   ],
+   "one": "托斯卡尼主廚主理，每日手工麵包與手工麵，擅長熟成與發酵",
+   "awards": [
+    "Tatler Best Taiwan 2026 Best 20餐廳",
+    "Gambero Rosso 2026 兩叉",
+    "Wine Spectator 2025 Award of Excellence"
+   ],
+   "price": {
+    "lunch": [
+     2880,
+     2880
+    ],
+    "dinner": [
+     4280,
+     4280
+    ],
+    "note": "午餐只有週五、週六。水資另計。晚餐酒搭1,380到1,880元，無酒精1,180元。",
+    "svc": 10,
+    "asof": "2026-07",
+    "src": "https://mygini.co/r/frassi"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "18:00-22:00"
+    ],
+    "三": [
+     "18:00-22:00"
+    ],
+    "四": [
+     "18:00-22:00"
+    ],
+    "五": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "六": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "日": []
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "線上",
+     "電話",
+     "Email"
+    ],
+    "url": "https://inline.app/booking/-NH3TY-pyviX9hVd7tOw:inline-live-3/-NH3TYFeNEchG4s4-NJ6?language=zh-tw",
+    "note": "訂金每人2,000元，3個工作日前可免費取消。包廂用Email詢問。"
+   },
+   "seats": "弧形吧台與桌位",
+   "room": "有",
+   "roomn": "8人、12人各一間，低消未公布",
+   "kids": "不接待12歲以下孩童",
+   "dress": "半正式休閒，避免短褲、拖鞋",
+   "cork": "750ml葡萄酒500元，第4瓶起1,000元；烈酒1,000元；點一瓶抵一瓶",
+   "park": "",
+   "chef": "Iacopo Frassi",
+   "story": "主廚Iacopo Frassi是義大利托斯卡尼人，待過義大利的Il Pellicano、倫敦的Alain Ducasse，也在天津四季與台北文華東方酒店工作過。2023年2月在大直開了以自己姓氏命名的餐廳，2025年首次拿到米其林一星，2026年維持。",
+   "food": "以義大利菜為底，加入發酵、熟成與台灣食材。餐前麵包每天現做，搭配不同風味的奶油；手工麵和熟成鴨是常見主軸。菜單按季節更換，坐弧形吧台可以看主廚在面前完成擺盤。",
+   "dishes": [
+    "兔肉寬扁麵",
+    "龍蝦燉飯",
+    "熟成玫瑰玉露鴨",
+    "手搓粗圓麵與烏魚子（春夏）",
+    "鹿肉與菊苣（春夏）",
+    "橄欖油菸草咖啡冰淇淋（春夏）"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.6,
+     "n": 304,
+     "asof": "2026-07"
+    },
+    "good": [
+     "麵包與風味奶油受歡迎",
+     "手工麵口感好",
+     "酒搭與服務評價佳"
+    ],
+    "bad": [
+     "有食客覺得菜單主軸不明顯",
+     "有人覺得部分菜偏淡或偏乾"
+    ],
+    "src": [
+     "https://wanderlog.com/place/details/8823083/frassi",
+     "https://globalfoodelicious.com/frassi-taipei-2025/"
+    ]
+   },
+   "src": [
+    {
+     "t": "FRASSI官網",
+     "u": "https://www.frassi.com.tw"
+    },
+    {
+     "t": "Gini：FRASSI價格與包廂",
+     "u": "https://mygini.co/r/frassi"
+    },
+    {
+     "t": "500輯：FRASSI報導",
+     "u": "https://500times.udn.com/wtimes/story/122412/8676205"
+    },
+    {
+     "t": "Tatler：2026台灣Best 20",
+     "u": "https://www.tatlerasia.com/dining/food/tatler-best-taiwan-2026-zh-hant"
+    },
+    {
+     "t": "KKTL：FRASSI訂位須知",
+     "u": "https://kktl.com.tw/booking/frassi/"
+    },
+    {
+     "t": "Tatler：FRASSI 2026春夏菜單",
+     "u": "https://www.tatlerasia.com/dining/food/frassi-2026-spring-summer-menu-zh-hant"
+    },
+    {
+     "t": "EnPrimeur Club：FRASSI獲獎紀錄",
+     "u": "https://www.enprimeurclub.com/restaurants/frassi-taipei-restaurant"
+    }
+   ],
+   "unsure": [
+    "價格是2026年5到7月的資料，冬季菜單是否調價沒有查到。"
+   ]
+  },
+  {
+   "id": "inita",
+   "mid": "1204755",
+   "status": "open",
+   "reason": "",
+   "name": "INITA",
+   "en": "INITA",
+   "dist": "松山區",
+   "addr": "松山區八德路三段12巷52弄1號1樓",
+   "tel": "02-2577-0886",
+   "web": "https://www.inita.tw/",
+   "ig": "https://www.instagram.com/inita.tw/",
+   "fb": "https://www.facebook.com/inita.tw/",
+   "type": "義大利料理",
+   "cuisine": "日義台融合",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "大阪主廚在吧台邊做菜邊演出，一晚一輪，十道以上",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     4980,
+     4980
+    ],
+    "note": "含礦泉水或氣泡水。酒搭半杯1,200元、全杯1,800元。",
+    "svc": 10,
+    "asof": "2026-08",
+    "src": "https://mygini.co/r/inita"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "18:45-22:00"
+    ],
+    "三": [
+     "18:45-22:00"
+    ],
+    "四": [
+     "18:45-22:00"
+    ],
+    "五": [
+     "18:45-22:00"
+    ],
+    "六": [
+     "18:45-22:00"
+    ],
+    "日": []
+   },
+   "hours_note": "18:45入座，19:00全場同時開餐。",
+   "book": {
+    "how": [
+     "線上"
+    ],
+    "url": "https://www.tablecheck.com/zh-TW/shops/inita/reserve",
+    "note": "每月第一個週日中午12點開放隔月，最多4人。訂金2,500元，3天內要付；用餐前一週內取消不退。"
+   },
+   "seats": "吧台12席，包廂4人",
+   "room": "有",
+   "roomn": "1間4人，低消21,000元，用Email預約",
+   "kids": "8歲以上",
+   "dress": "半正式休閒",
+   "cork": "750ml 1,000元，大瓶或烈酒1,500元",
+   "park": "",
+   "chef": "萩本郡大 Kunihiro Hagimoto",
+   "story": "店名取自義大利、日本、台灣三個地名。主廚萩本郡大來自大阪，做義大利菜超過20年，在義大利工作8年，曾隨米蘭一星餐廳來台快閃，因此認識太太Joyce。兩人2022年7月開了INITA，2023年起獲米其林一星。",
+   "food": "全場同時開餐，主廚在開放廚房一邊料理一邊說故事，套餐十道以上。菜色把義大利菜和日本、台灣的記憶混在一起，例如做成銅鑼燒的生牛肉、像披薩味道的壽司。現桿手工麵可以續，份量不少。",
+   "dishes": [
+    "生牛肉韃靼銅鑼燒",
+    "披薩風味壽司",
+    "自製豆皮佐鮮魚",
+    "現桿手工義大利麵",
+    "北海道和牛"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.8,
+     "n": 250,
+     "asof": "2026-12"
+    },
+    "good": [
+     "主廚說戲，氣氛歡樂",
+     "手工麵好吃又能續",
+     "日義台風味融合得平衡",
+     "份量足，接待親切"
+    ],
+    "bad": [
+     "名額少，不容易訂",
+     "有人覺得酒搭選得太冷門",
+     "有人覺得肉與甜點較沒記憶點"
+    ],
+    "src": [
+     "https://wanderlog.com/place/details/5114930",
+     "https://fufoodtour.pixnet.net/blog/posts/17344831809",
+     "https://anikofoodie.com/inita/"
+    ]
+   },
+   "src": [
+    {
+     "t": "INITA官網",
+     "u": "https://www.inita.tw/"
+    },
+    {
+     "t": "TableCheck：INITA訂位須知",
+     "u": "https://www.tablecheck.com/zh-TW/shops/inita/reserve"
+    },
+    {
+     "t": "Gini：INITA價格",
+     "u": "https://mygini.co/r/inita"
+    },
+    {
+     "t": "艾妮可：INITA食記",
+     "u": "https://anikofoodie.com/inita/"
+    }
+   ],
+   "unsure": [
+    "價格是2026年8月的資料，訂位時請再確認。",
+    "店家不供應素食，多數忌口無法調整，訂位前請先確認。"
+   ]
+  },
+  {
+   "id": "tutto-bello",
+   "mid": "550908",
+   "status": "open",
+   "reason": "",
+   "name": "Tutto Bello",
+   "en": "Tutto Bello",
+   "dist": "中山區",
+   "addr": "中山區雙城街25巷15號1樓",
+   "tel": "02-2592-3355",
+   "web": "https://www.tuttobello.com.tw",
+   "ig": "",
+   "fb": "",
+   "type": "義大利料理",
+   "cuisine": "義大利菜",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "1996年開業的義大利餐廳，老闆自己掌廚，招牌是奶油松露手工寬麵",
+   "awards": [],
+   "price": {
+    "lunch": [
+     3800,
+     3800
+    ],
+    "dinner": [
+     3800,
+     7800
+    ],
+    "note": "2022年8月食記的套餐價，已偏舊；2024年4月食記的套餐是4,200元。也可單點，現價請向店家確認。",
+    "svc": 10,
+    "asof": "2022",
+    "src": "https://www.walkerland.com.tw/article/view/334455"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "12:00-14:30",
+     "18:00-22:30"
+    ],
+    "三": [
+     "12:00-14:30",
+     "18:00-22:30"
+    ],
+    "四": [
+     "12:00-14:30",
+     "18:00-22:30"
+    ],
+    "五": [
+     "12:00-14:30",
+     "18:00-22:30"
+    ],
+    "六": [
+     "12:00-14:30",
+     "18:00-22:30"
+    ],
+    "日": [
+     "12:00-14:30",
+     "18:00-22:30"
+    ]
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "",
+    "note": "舊食記提到訂金每人500元，目前規定請電話確認。"
+   },
+   "seats": "",
+   "room": "不詳",
+   "roomn": "2022年食記提到約6人的半開放小包廂",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "梅文宇 Samson",
+   "story": "1996年開業，2026年滿30年，是台北資歷很深的義大利餐廳，位在雙城街巷內。老闆梅文宇自己掌廚，也喜歡葡萄酒，酒單豐富。2026年仍是米其林指南的入選餐廳。店面裝潢偏老派，上菜步調較慢，適合時間充裕的聚餐。",
+   "food": "路線是傳統義大利菜配高級食材，松露、龍蝦、和牛都常出現，醬汁和湯是強項。可以點套餐，也可以單點幾道分著吃。餐前麵包附鮪魚醬與松露奶油，套餐份量偏多，有食客建議兩人合點再加單點。",
+   "dishes": [
+    "奶油松露手工寬麵",
+    "黑松露炒蛋",
+    "煎干貝佐白龍蝦高湯",
+    "熊本和牛紐約客",
+    "慢燉和牛尾",
+    "脆鱗馬頭魚"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.3,
+     "n": 1263,
+     "asof": "2026-12"
+    },
+    "good": [
+     "松露料理評價高",
+     "龍蝦熟度與湯汁好",
+     "侍酒與服務受肯定"
+    ],
+    "bad": [
+     "價格高，有人覺得不划算",
+     "上菜慢，晚餐可能要三小時",
+     "有人覺得裝潢與甜點較普通"
+    ],
+    "src": [
+     "https://wanderlog.com/place/details/1405847/tutto-bello",
+     "https://kuni.pixnet.net/blog/posts/9569311664",
+     "https://sushigraffiti.com/2022-10-15-1153/",
+     "https://globalfoodelicious.com/tutto-bello-taipei/"
+    ]
+   },
+   "src": [
+    {
+     "t": "窩客島：Tutto Bello食記",
+     "u": "https://www.walkerland.com.tw/article/view/334455"
+    },
+    {
+     "t": "Kuni：Tutto Bello食記",
+     "u": "https://kuni.pixnet.net/blog/posts/9569311664"
+    },
+    {
+     "t": "愛食記：Tutto Bello",
+     "u": "https://ifoodie.tw/restaurant/559de01ec03a103ee86cb8bb-TUTTO-BELLO"
+    },
+    {
+     "t": "痞客邦2017年食記：開業年份",
+     "u": "https://ccll9cc.pixnet.net/blog/posts/9460699853"
+    },
+    {
+     "t": "工商時報：TUTTO BELLO夏季松露菜單",
+     "u": "https://www.ctee.com.tw/news/20260630700394-430901"
+    },
+    {
+     "t": "波波黛莉：2024年食記",
+     "u": "https://www.popdaily.com.tw/forum/food/1494905"
+    }
+   ],
+   "unsure": [
+    "查不到2025年以後的菜單價格，頁面數字是2022年的，實際可能更高。",
+    "包廂與訂金規定只有舊食記的說法，請打電話確認。"
+   ]
+  },
+  {
+   "id": "embers",
+   "mid": "1193631",
+   "status": "open",
+   "reason": "",
+   "name": "EMBERS",
+   "en": "EMBERS",
+   "dist": "大安區",
+   "addr": "大安區仁愛路四段122巷24號",
+   "tel": "02-7751-5598",
+   "web": "https://www.embersdining.com",
+   "ig": "",
+   "fb": "",
+   "type": "台菜",
+   "cuisine": "時尚台灣菜",
+   "form": [
+    "套餐",
+    "板前"
+   ],
+   "one": "以一整年的研究主題寫菜單，雜魚學專做少見的台灣漁獲",
+   "awards": [
+    "金點設計獎2025年度最佳設計（雜魚學）",
+    "金點設計獎2020年度最佳設計（吧台空間）"
+   ],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     3500,
+     4500
+    ],
+    "note": "9道短套餐3,500元、13道完整套餐4,500元，為訂位平台列價，菜單與價格可能調整。",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://www.opentable.com/r/embers-taipei-city"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [
+     "18:00-22:30"
+    ],
+    "四": [
+     "18:00-22:30"
+    ],
+    "五": [
+     "18:00-22:30"
+    ],
+    "六": [
+     "18:00-22:30"
+    ],
+    "日": [
+     "18:00-22:30"
+    ]
+   },
+   "hours_note": "只做晚餐，用餐約3小時。",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/embers/embersdining",
+    "note": "開放40天內訂位。用餐約3小時，請預留時間。"
+   },
+   "seats": "弧形木作吧台",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "750ml 1,000元；自帶蛋糕每人100元",
+   "park": "",
+   "chef": "郭庭瑋 Wes Kuo",
+   "story": "主廚郭庭瑋2020年開店，店內用大量木料做出像山林獵寮的空間。餐廳2022年拿到米其林綠星，2026年名單仍有它；綠星是給永續餐飲的獎項，2026年底停辦。菜單以研究主題來寫，做過以台灣植物為主的全植料理，2025到2026年是研究台灣海洋物種的雜魚學。",
+   "food": "菜單像一堂台灣食材課。雜魚學找來市場上少見或價格低的魚種，用發酵、煙燻、熬湯做成套餐，還附上魚種圖樣的菜單紙。調味以酸、鮮、發酵味為主，和一般台菜的樣子差很多，適合想嘗新的人。",
+   "dishes": [
+    "藤壺配酒粕麵包",
+    "盲鰻料理",
+    "北門蚵",
+    "青鱗魚清湯",
+    "東方玻璃蝦冰淇淋"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.2,
+     "n": 323,
+     "asof": "2026-12"
+    },
+    "good": [
+     "說故事與菜單紙有巧思",
+     "能吃到少見的台灣漁獲",
+     "木質空間有特色"
+    ],
+    "bad": [
+     "發酵味重，不是人人習慣",
+     "有人覺得道次和酒搭編排混亂",
+     "有人反映酒搭上得太慢"
+    ],
+    "src": [
+     "https://wanderlog.com/place/details/5201153/embers",
+     "https://choosychou.com/en/embers_michelin_green_star_taipei/",
+     "https://celiawinetravel.co/embers-taipei-taiwan/"
+    ]
+   },
+   "src": [
+    {
+     "t": "EMBERS：料理理念網站",
+     "u": "https://manifesto.embersdining.com/"
+    },
+    {
+     "t": "米其林指南：EMBERS與永續海鮮",
+     "u": "https://guide.michelin.com/tw/zh_TW/article/sustainable-gastronomy/sustainable-fishing-sea-resources-embers"
+    },
+    {
+     "t": "Tatler：EMBERS餐廳頁",
+     "u": "https://www.tatlerasia.com/dining/embers-tatler-zh-hant"
+    },
+    {
+     "t": "Célia Wine Travel：雜魚學食記",
+     "u": "https://celiawinetravel.co/embers-taipei-taiwan/"
+    },
+    {
+     "t": "OpenTable：EMBERS套餐與價格",
+     "u": "https://www.opentable.com/r/embers-taipei-city"
+    },
+    {
+     "t": "Country & Town House：米其林綠星停辦",
+     "u": "https://www.countryandtownhouse.com/food-and-drink/green-michelin-stars/"
+    }
+   ],
+   "unsure": [
+    "店家預告下一個主題叫野域，何時換菜單沒有查到，訂位時請問現在供應哪一套。",
+    "頁面列的菜色取自2025年食記，屬於雜魚學主題。"
+   ]
+  },
+  {
+   "id": "hosu",
+   "mid": "1204773",
+   "status": "open",
+   "reason": "",
+   "name": "好嶼",
+   "en": "HoSu",
+   "dist": "大安區",
+   "addr": "大安區仁愛路四段300巷20弄17號",
+   "tel": "",
+   "web": "https://www.hosutaiwan.com/",
+   "ig": "https://www.instagram.com/hosu_tw/",
+   "fb": "https://www.facebook.com/hosutaiwan/",
+   "type": "台菜",
+   "cuisine": "時尚台灣菜",
+   "form": [
+    "套餐",
+    "板前"
+   ],
+   "one": "用台灣節慶、族群與家族故事編菜單，一季一章，米其林一星",
+   "awards": [],
+   "price": {
+    "lunch": [
+     3880,
+     3880
+    ],
+    "dinner": [
+     3880,
+     3880
+    ],
+    "note": "章節套餐3,880元起，另收水資150元、茶資200元；酒搭4杯1,500元、7杯2,400元，無酒精1,400元。",
+    "svc": 10,
+    "asof": "2026-07",
+    "src": "https://mygini.co/r/hosu"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "18:30-22:00"
+    ],
+    "三": [
+     "18:30-22:00"
+    ],
+    "四": [
+     "18:30-22:00"
+    ],
+    "五": [
+     "18:30-22:00"
+    ],
+    "六": [
+     "12:00-15:00",
+     "18:30-22:00"
+    ],
+    "日": []
+   },
+   "hours_note": "晚餐分18:30、19:30兩個入座時段，週六午餐12:00或12:30入座。官網寫晚餐18:00起。",
+   "book": {
+    "how": [
+     "線上"
+    ],
+    "url": "https://inline.app/booking/-LHWCGzZcr-qryZU_zAs/-LHWCGzZcr-qryZU_zAt",
+    "note": "每月15日開放訂位，需綁信用卡，3日內取消收全額。沒有電話。"
+   },
+   "seats": "吧台6席、桌位14席、包廂8人",
+   "room": "有",
+   "roomn": "1間8人，至少6人使用",
+   "kids": "不接待12歲以下孩童",
+   "dress": "避免短褲、拖鞋",
+   "cork": "750ml以內1,000元，以上1,200元",
+   "park": "",
+   "chef": "李易晏 Ian Lee",
+   "story": "主廚李易晏以台灣的節慶、族群和土地為題做菜。餐廳原本在忠孝東路四段巷內，2023年9月結束舊址營業，2024年底在仁愛路重新開張，第一套菜單叫起家宴。2026年同時獲米其林一星與綠星；綠星是永續餐飲獎項，2026年底停辦。",
+   "food": "菜單以章節推出，2026年初是以歸寧宴為題的頭轉客，春夏是以媽祖遶境為題的媽祖生，現在官網列的是第五章團圓，寫主廚與團隊的成長經歷和家族故事。食材多來自台灣各地，無酒精搭配也有完整規劃。",
+   "dishes": [
+    "芋頭飛魚鬼頭刀（媽祖生）",
+    "魚麵淡菜牡蠣（媽祖生）",
+    "黑豬與根芹（媽祖生）",
+    "三款米飯（媽祖生）",
+    "台東比目魚（媽祖生）"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.5,
+     "n": 287,
+     "asof": "2026-12"
+    },
+    "good": [
+     "主題故事清楚，籤詩有儀式感",
+     "在地食材運用豐富",
+     "無酒精搭配受好評"
+    ],
+    "bad": [
+     "一般桌聽不到主廚講解",
+     "有人覺得吧台後段有油煙味",
+     "有人遇到收碗太急"
+    ],
+    "src": [
+     "https://choosychou.com/en/hosu-taipei-review/",
+     "https://wanderlog.com/place/details/5060428"
+    ]
+   },
+   "src": [
+    {
+     "t": "Gini：好嶼價格與訂位",
+     "u": "https://mygini.co/r/hosu"
+    },
+    {
+     "t": "KKTL：好嶼訂位須知",
+     "u": "https://kktl.com.tw/booking/hosu/"
+    },
+    {
+     "t": "蕃新聞：好嶼新址開幕",
+     "u": "https://n.yam.com/Article/20241203814052"
+    },
+    {
+     "t": "NOWnews：2026米其林名單",
+     "u": "https://www.nownews.com/news/6858846"
+    },
+    {
+     "t": "好嶼官網：第五章菜單",
+     "u": "https://www.hosutaiwan.com/menu"
+    },
+    {
+     "t": "Choosy Chou：2026年7月食記",
+     "u": "https://choosychou.com/en/hosu-taipei-review/"
+    }
+   ],
+   "unsure": [
+    "官網已換到第五章團圓，菜色內容沒有查到，頁面列的是上一章媽祖生的菜。",
+    "開放訂位的時間說法不一：官網寫60天內，其他整理寫每月15日開放30天內，以訂位頁為準。",
+    "官網寫不能帶外來飲料，其他整理則列有開瓶費，自帶酒請先問。",
+    "對海鮮、麩質、乳、蛋、五辛忌口者店家不接待，請先確認。"
+   ]
+  },
+  {
+   "id": "tairroir",
+   "mid": "550898",
+   "status": "open",
+   "reason": "",
+   "name": "態芮",
+   "en": "Taïrroir",
+   "dist": "中山區",
+   "addr": "中山區樂群三路299號6樓",
+   "tel": "02-8501-5500",
+   "web": "https://tairroir.com/",
+   "ig": "https://www.instagram.com/tairroir/",
+   "fb": "https://www.facebook.com/tairroir/",
+   "type": "台菜",
+   "cuisine": "時尚台灣菜",
+   "form": [
+    "套餐"
+   ],
+   "one": "第一家以台灣料理拿到米其林三星的餐廳，用法式手法做台灣味",
+   "awards": [
+    "世界名廚美食協會（大公雞指南）會員",
+    "Tatler Best Taiwan 2026 Best 20餐廳"
+   ],
+   "price": {
+    "lunch": [
+     5880,
+     6880
+    ],
+    "dinner": [
+     8880,
+     9880
+    ],
+    "note": "平時午5,880、晚8,880元起；12月19至31日節慶菜單午6,880、晚9,880元。",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://tairroir.com/dinner"
+   },
+   "hours": {
+    "一": [
+     "12:00-14:30",
+     "18:30-22:30"
+    ],
+    "二": [],
+    "三": [],
+    "四": [
+     "18:30-22:30"
+    ],
+    "五": [
+     "12:00-14:30",
+     "18:30-22:30"
+    ],
+    "六": [
+     "12:00-14:30",
+     "18:30-22:30"
+    ],
+    "日": [
+     "12:00-14:30",
+     "18:30-22:30"
+    ]
+   },
+   "hours_note": "最後入座12:30、19:30。12/28休、12/29至31營業，1/1至1/3休、1/4只有晚餐、1/5至1/7營業、1/8休；1月下旬也有調整，請看官網。",
+   "book": {
+    "how": [
+     "線上",
+     "電話",
+     "Email"
+    ],
+    "url": "https://tairroir.com/reservation",
+    "note": "開放30日內訂位，2到5人。兩日內取消收午3,000、晚5,000元。包廂請電話或Email。"
+   },
+   "seats": "",
+   "room": "有",
+   "roomn": "用電話或Email預約，低消未公布",
+   "kids": "8歲以上",
+   "dress": "半正式休閒",
+   "cork": "750ml葡萄酒1,000元，第4瓶起2,000元；烈酒1,500元，第3瓶起3,000元",
+   "park": "",
+   "chef": "何順凱 Kai Ho",
+   "story": "店名把台灣和法文的風土合在一起。主廚何順凱是台中人，中餐出身，到新加坡的Guy Savoy與JAAN學法國菜，2016年開了態芮。餐廳2023年升上米其林三星，是第一家以台灣料理得到三星的餐廳，之後每年維持。",
+   "food": "把大家熟悉的台灣菜拆開重做，例如芋泥鴨、蔬菜包子、鵝肉三吃，調味還是台灣味，做法和擺盤是法式。中午的套餐叫澎派，晚上叫手路菜。麵包可以續，甜點以推車端到桌邊。",
+   "dishes": [
+    "迷魂香芋泥鴨",
+    "栗的蔬包",
+    "香蟹大道",
+    "嘉義黑棕鵝三吃",
+    "白玉青龍（龍蝦山茼蒿）"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.2,
+     "n": 1771,
+     "asof": "2026-12"
+    },
+    "good": [
+     "服務與解說流暢",
+     "鴨與鵝料理受好評",
+     "麵包可續，甜點車討喜"
+    ],
+    "bad": [
+     "有食客覺得近萬元驚喜不夠",
+     "有人覺得部分菜偏鹹",
+     "有人希望侍酒建議更主動"
+    ],
+    "src": [
+     "https://wanderlog.com/place/details/436770",
+     "https://kuni.pixnet.net/blog/posts/9577733780"
+    ]
+   },
+   "src": [
+    {
+     "t": "態芮官網：晚餐菜單",
+     "u": "https://tairroir.com/dinner"
+    },
+    {
+     "t": "態芮官網：午餐菜單",
+     "u": "https://tairroir.com/lunch"
+    },
+    {
+     "t": "態芮官網：訂位須知",
+     "u": "https://tairroir.com/reservation"
+    },
+    {
+     "t": "聯合新聞網：態芮加入大公雞指南",
+     "u": "https://udn.com/news/story/7270/9835100"
+    },
+    {
+     "t": "米其林指南：何順凱專訪",
+     "u": "https://guide.michelin.com/tw/zh_TW/article/people/first-taiwanese-cuisine-3-michelin-star-tairroir-kai-ho"
+    }
+   ],
+   "unsure": [
+    "包廂的人數與低消沒有查到官方數字。"
+   ]
+  },
+  {
+   "id": "ban-bo",
+   "mid": "1207602",
+   "status": "open",
+   "reason": "",
+   "name": "斑泊",
+   "en": "Ban Bo",
+   "dist": "中山區",
+   "addr": "中山區樂群二路265巷38號",
+   "tel": "02-8502-9168",
+   "web": "",
+   "ig": "https://www.instagram.com/banbo_restaurant/",
+   "fb": "https://www.facebook.com/banborestaurant/",
+   "type": "台菜",
+   "cuisine": "時尚台灣菜",
+   "form": [
+    "套餐"
+   ],
+   "one": "用下酒菜、廟口、合菜等台灣場景編成一套法式技法的套餐",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     4500,
+     4500
+    ],
+    "note": "主廚套餐單一價，酒水搭配與水資另計。",
+    "svc": 10,
+    "asof": "2026-07",
+    "src": "https://mygini.co/r/ban-bo"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "18:00-22:30"
+    ],
+    "三": [
+     "18:00-22:30"
+    ],
+    "四": [
+     "18:00-22:30"
+    ],
+    "五": [
+     "18:00-22:30"
+    ],
+    "六": [
+     "18:00-22:30"
+    ],
+    "日": []
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "線上"
+    ],
+    "url": "https://inline.app/booking/-NEozxUDoGKu0On5iDj7:inline-live-1/-NEozxiz7i9djWcHVoaO",
+    "note": "每月1日中午12點開放下個月，不接受電話或社群訂位。3個工作日內取消扣50%。"
+   },
+   "seats": "約20席",
+   "room": "有",
+   "roomn": "1間8人，低消35,000元",
+   "kids": "不接待12歲以下孩童",
+   "dress": "正式服裝，避免拖鞋、涼鞋、短褲",
+   "cork": "葡萄酒1,000元、烈酒2,000元",
+   "park": "",
+   "chef": "蘇品瑞",
+   "story": "主廚蘇品瑞在澳洲學藝，待過雪梨的Quay、英國的The Fat Duck和大阪的Hajime。2023年初他與負責外場的李澄一起開了斑泊，開幕約8個月就拿到米其林一星，本人同時獲頒年輕主廚大獎。",
+   "food": "套餐用台灣生活場景當章節，2026年春天有下酒、緣溪、離島、獵場、聚、幽谷等段落，再以法式技法重做，合菜那一段會端上多樣菜分著吃。菜單隨季節更換，酒水與無酒精調飲都有搭配方案，整套份量偏多。",
+   "dishes": [
+    "下酒（赤貝、麻油、蒸蛋）",
+    "緣溪（炸香魚、炸海參）",
+    "蜂巢奶油與臘肉費南雪",
+    "獵場（羔羊與甜菜根醬）",
+    "聚（合菜）",
+    "幽谷（五葉松冰淇淋）"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.6,
+     "n": 221,
+     "asof": "2026-12"
+    },
+    "good": [
+     "台灣意象好懂又有趣",
+     "酒水搭配評價好",
+     "器皿與空間有質感"
+    ],
+    "bad": [
+     "有人覺得部分菜偏油、甜點偏甜",
+     "主要用餐區在2樓，沒有電梯",
+     "有人覺得訂位資訊不夠清楚"
+    ],
+    "src": [
+     "https://tutufoodaholic.tw/banborestaurant/",
+     "https://sammytsai0621.pixnet.net/blog/posts/16103878508"
+    ]
+   },
+   "src": [
+    {
+     "t": "Gini：斑泊價格與包廂",
+     "u": "https://mygini.co/r/ban-bo"
+    },
+    {
+     "t": "Tatler：斑泊餐廳頁",
+     "u": "https://www.tatlerasia.com/dining/ban-bo-zh-hant?listId=437"
+    },
+    {
+     "t": "KKTL：斑泊訂位須知",
+     "u": "https://kktl.com.tw/booking/banbo/"
+    },
+    {
+     "t": "數位時代：斑泊開幕8個月摘星",
+     "u": "https://www.bnext.com.tw/article/76734/michillin-one-star-"
+    },
+    {
+     "t": "蘇小鹿：2026年4月食記",
+     "u": "https://vocus.cc/article/6abe63acfd8978000188ba98"
+    }
+   ],
+   "unsure": [
+    "價格是2026年7月的資料，訂位時請再確認。",
+    "菜色取自2026年4月食記，現在的季節菜單可能已更換。"
+   ]
+  },
+  {
+   "id": "nobuo",
+   "mid": "1213317",
+   "status": "open",
+   "reason": "",
+   "name": "NOBUO",
+   "en": "NOBUO",
+   "dist": "中正區",
+   "addr": "中正區泰安街8號1樓",
+   "tel": "",
+   "web": "https://nobuo.tw",
+   "ig": "https://www.instagram.com/nobuo_lee/",
+   "fb": "https://www.facebook.com/p/NOBUO-61554912380958/",
+   "type": "創新料理",
+   "cuisine": "法式技法與日式風味",
+   "form": [
+    "套餐"
+   ],
+   "one": "台北出生、東京長大的主廚，16席小店，2026年升米其林二星",
+   "awards": [
+    "Tatler Best Taiwan 2026 Best 20餐廳"
+   ],
+   "price": {
+    "lunch": [
+     3280,
+     4680
+    ],
+    "dinner": [
+     4680,
+     4680
+    ],
+    "note": "7道午間套餐3,280元，10道主廚套餐4,680元，午晚都有。酒搭3杯1,300元、5杯1,900元，水資150元。",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://nobuo.tw/menu"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [
+     "18:00-22:00"
+    ],
+    "四": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "五": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "六": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "日": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ]
+   },
+   "hours_note": "官網寫最後點餐為午餐12:45、晚餐19:00。",
+   "book": {
+    "how": [
+     "線上"
+    ],
+    "url": "https://inline.app/booking/nobuo/nobuo",
+    "note": "開放30天內訂位，1到4人，需綁信用卡，臨時取消會收費。沒有電話。"
+   },
+   "seats": "16席",
+   "room": "無",
+   "roomn": "",
+   "kids": "13歲以上",
+   "dress": "半正式休閒",
+   "cork": "不收開瓶費，洗杯費每個200元",
+   "park": "",
+   "chef": "李信男 Nobu Lee",
+   "story": "主廚李信男在台北出生、東京長大，17歲在紐西蘭從洗碗做起，後來在當地拿過廚師帽獎項。2019年回台擔任蘭餐廳主廚，2024年1月開了NOBUO，當年獲米其林一星，2026年升二星。店裡沒有招牌，只掛家徽。",
+   "food": "以法式技法處理台灣食材，味道帶日本家庭菜的影子，調味清爽、擺盤簡潔。帆立貝是店裡的經典，最後的李氏咖哩是主廚家裡的味道，常被食客記住。菜單隨季節換，不接受素食等客製需求。",
+   "dishes": [
+    "李氏咖哩飯",
+    "帆立貝（店裡經典）",
+    "北寄貝（秋）",
+    "綠竹筍（秋）",
+    "金時鯛（秋）",
+    "和牛與鮑魚（加價600元）"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.5,
+     "n": 343,
+     "asof": "2026-07"
+    },
+    "good": [
+     "李氏咖哩很有記憶點",
+     "羊肉料理受好評",
+     "桌距舒適，環境安靜"
+    ],
+    "bad": [
+     "風格內斂，有人覺得不夠驚喜",
+     "有人覺得咖哩奶味偏重",
+     "沒有招牌，第一次去不好找"
+    ],
+    "src": [
+     "https://thudadai.pixnet.net/blog/posts/5071408200",
+     "https://sammytsai0621.pixnet.net/blog/posts/16124034518",
+     "https://anikofoodie.com/nobuo/"
+    ]
+   },
+   "src": [
+    {
+     "t": "NOBUO官網：菜單",
+     "u": "https://nobuo.tw/menu"
+    },
+    {
+     "t": "NOBUO官網：營業時間",
+     "u": "https://nobuo.tw/about"
+    },
+    {
+     "t": "鏡週刊：NOBUO報導",
+     "u": "https://www.mirrormedia.mg/story/20260721food007"
+    },
+    {
+     "t": "Gini：NOBUO訂位規定",
+     "u": "https://mygini.co/r/nobuo"
+    },
+    {
+     "t": "艾妮可：2026年秋季食記",
+     "u": "https://anikofoodie.com/nobuo/"
+    }
+   ],
+   "unsure": [
+    "米其林頁面列了週三午餐，但官網說明週三中午休息，這裡以官網為準。"
+   ]
+  },
+  {
+   "id": "molino-de-urdaniz",
+   "mid": "1190910",
+   "status": "open",
+   "reason": "",
+   "name": "渥達尼斯磨坊",
+   "en": "Molino de Urdániz",
+   "dist": "中山區",
+   "addr": "中山區建國北路一段61號1樓（慕舍酒店）",
+   "tel": "02-2500-6832",
+   "web": "https://hotelmvsa.com/dining/molino-de-urdaniz/",
+   "ig": "https://www.instagram.com/molinodeurdaniz_taiwan/",
+   "fb": "",
+   "type": "歐陸料理",
+   "cuisine": "時尚西班牙菜",
+   "form": [
+    "套餐"
+   ],
+   "one": "西班牙納瓦拉二星餐廳的海外分店，用西班牙技法做台灣海鮮",
+   "awards": [],
+   "price": {
+    "lunch": [
+     3280,
+     5980
+    ],
+    "dinner": [
+     3280,
+     5980
+    ],
+    "note": "主廚套餐5,980元，蔬食套餐3,280元；蔬食2027年1月1日起調為3,880元。",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://hotelmvsa.com/dining/molino-de-urdaniz/"
+   },
+   "hours": {
+    "一": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "二": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "三": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "四": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "五": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "六": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "日": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ]
+   },
+   "hours_note": "最後點餐為午餐13:00、晚餐20:00。另供應早餐07:00-10:30。",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/Molino/deUrdaniz",
+    "note": "2026年食記提到訂金為午餐1,800、晚餐2,800元。"
+   },
+   "seats": "",
+   "room": "有",
+   "roomn": "需預約並達低消，金額請洽餐廳",
+   "kids": "8歲以上；8歲以下需訂包廂並達低消",
+   "dress": "正式服裝，避免短褲、背心、涼鞋、拖鞋",
+   "cork": "葡萄酒1,000元、烈酒1,500元",
+   "park": "",
+   "chef": "",
+   "story": "本店在西班牙北部納瓦拉，主廚是David Yárnoz，為米其林二星餐廳。2019年11月在台北慕舍酒店開出分店。台北店2020年拿到米其林一星，2023年升為二星，之後維持。午晚餐都是主廚套餐，另有蔬食套餐。",
+   "food": "菜單約十二道，前段是一口大小的精緻小點，中段以海鮮為主，最後上和牛。後院這道用醃黃瓜捲配牡蠣奶醬，是店裡的經典。做法是西班牙式的，也用米麴、海苔等食材，冷菜比例較高。",
+   "dishes": [
+    "焦糖臘腸捲",
+    "後院（醃黃瓜與牡蠣奶醬）",
+    "斜陽（蟹肉杏仁醬）",
+    "山澤（干貝米麴奶油醬）",
+    "翠礁（小牛胸腺魚子醬）",
+    "赤嶺（和牛松露甜菜根）"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.2,
+     "n": 904,
+     "asof": "2026-12"
+    },
+    "good": [
+     "擺盤與創意受肯定",
+     "西班牙技法搭台灣海鮮",
+     "不少人稱讚服務親切"
+    ],
+    "bad": [
+     "有人覺得份量小、冷菜多",
+     "有人覺得套餐與酒搭偏貴",
+     "服務評價不一"
+    ],
+    "src": [
+     "https://wanderlog.com/place/details/5288343",
+     "https://jzhappylifeday.com/molino/"
+    ]
+   },
+   "src": [
+    {
+     "t": "慕舍酒店：渥達尼斯磨坊餐廳頁",
+     "u": "https://hotelmvsa.com/dining/molino-de-urdaniz/"
+    },
+    {
+     "t": "慕舍酒店：2026年12月主廚套餐菜單",
+     "u": "https://hotelmvsa.com/wp-content/uploads/sites/72/2026/12/5980-CHEF-MENU-with-price2.pdf"
+    },
+    {
+     "t": "Navarra Capital：總店在台開分店",
+     "u": "https://navarracapital.es/origen-de-molino-de-urdaniz-abre-una-replica-en-taiwan/"
+    },
+    {
+     "t": "JZ Happy Life：2026年食記",
+     "u": "https://jzhappylifeday.com/molino/"
+    }
+   ],
+   "unsure": [
+    "2024年底左右的報導寫駐店主廚是兩位西班牙人Govinda與Adrian，現在是否仍在店裡沒有查到。",
+    "2026年8月食記還有3,980元的午間套餐，飯店現在的中文頁已沒有列，想省預算可先問。"
+   ]
+  },
+  {
+   "id": "tien-hsiang-lo",
+   "mid": "551804",
+   "status": "open",
+   "reason": "",
+   "name": "天香樓",
+   "en": "Tien Hsiang Lo",
+   "dist": "中山區",
+   "addr": "中山區民權東路二段41號B1（亞都麗緻大飯店）",
+   "tel": "02-2597-1234",
+   "web": "https://taipei.landishotelsresorts.com/dining-detail/tien-hsiang-lo",
+   "ig": "https://www.instagram.com/thelandistaipei",
+   "fb": "https://www.facebook.com/landistaipei",
+   "type": "其他中菜",
+   "cuisine": "杭州菜",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "米其林一星杭州菜，龍井蝦仁和東坡肉有名，有台灣茶搭餐",
+   "awards": [],
+   "price": {
+    "lunch": [
+     2280,
+     8880
+    ],
+    "dinner": [
+     2880,
+     8880
+    ],
+    "note": "2,280元套餐限週二到週五中午；其他套餐2,880元起，蔬食2,880、3,680元。茶搭5杯1,280元。官網寫平均每人約1,200到2,000元。",
+    "svc": 10,
+    "asof": "2026-11",
+    "src": "https://taipei.landishotelsresorts.com/bucket/set-menu"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "三": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "四": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "五": [
+     "12:00-14:30",
+     "17:30-21:30"
+    ],
+    "六": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ],
+    "日": [
+     "11:30-14:30",
+     "17:30-21:30"
+    ]
+   },
+   "hours_note": "最後點餐為午餐14:00、晚餐21:00。",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-M9XmQ7eq_iWxLa2sIdI:inline-live-1/-M9XmQPkceh43AjzsRA4?language=zh-tw",
+    "note": "訂金每人1,000元；7日內取消扣30%、3日內扣50%、當天全扣。鴨湯提前1天、富貴土雞提前2天訂。"
+   },
+   "seats": "80席",
+   "room": "有",
+   "roomn": "10人包廂與6至8人半開放空間，低消請電話詢問",
+   "kids": "",
+   "dress": "請勿穿拖鞋",
+   "cork": "葡萄酒1,500元、烈酒2,000元；點一瓶可抵一瓶",
+   "park": "",
+   "chef": "路凱源",
+   "story": "亞都麗緻大飯店的杭州菜餐廳，菜系傳自香港天香樓，源頭在杭州。空間取材宋代文人生活與西湖十景。2018年台北有米其林指南以來，每年都拿到一星。2024年6月由路凱源接任主廚，他待過六福皇宮留園與香港的杭州菜餐廳，蟹宴也加入江南其他地方的做法。",
+   "food": "杭州菜口味清雅，重食材原味。龍井蝦仁用茶葉提香，宋嫂魚圓羹細滑，東坡肉軟而不散。可以一個人吃套餐，也適合多人點桌菜分享。茶搭餐一套五杯，費工的砂鍋鴨湯和富貴土雞要提前預訂。",
+   "dishes": [
+    "龍井蝦仁",
+    "宋嫂魚圓羹",
+    "天香東坡肉",
+    "西湖醋魚",
+    "富貴土雞（預訂）",
+    "神仙砂鍋鴨湯（預訂）"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.5,
+     "n": 1814,
+     "asof": "2026-08"
+    },
+    "good": [
+     "龍井蝦仁與東坡肉評價高",
+     "服務與出餐節奏穩定",
+     "西湖主題環境典雅"
+    ],
+    "bad": [
+     "在地下室沒有窗，有人覺得壓迫",
+     "價位偏高",
+     "有人覺得東坡肉偏甜"
+    ],
+    "src": [
+     "https://wanderlog.com/place/details/3066525",
+     "https://nash.tw/tien-hsiang-lo/"
+    ]
+   },
+   "src": [
+    {
+     "t": "亞都麗緻：天香樓餐廳頁",
+     "u": "https://taipei.landishotelsresorts.com/dining-detail/tien-hsiang-lo"
+    },
+    {
+     "t": "亞都麗緻：天香樓套餐菜單",
+     "u": "https://taipei.landishotelsresorts.com/bucket/set-menu"
+    },
+    {
+     "t": "Gini：天香樓",
+     "u": "https://mygini.co/r/tien-hsiang-lo"
+    },
+    {
+     "t": "鏡週刊：新主廚路凱源與蟹宴",
+     "u": "https://www.mirrormedia.mg/story/20241112food001"
+    },
+    {
+     "t": "蕃新聞：2025年黃魚宴",
+     "u": "https://n.yam.com/Article/20250928343748"
+    }
+   ],
+   "unsure": [
+    "主廚路凱源的資料最近只查到2025年秋天，現在是否有異動請以餐廳為準。",
+    "包廂低消沒有查到近期數字，請直接問餐廳。"
+   ]
+  },
+  {
+   "id": "pei-full",
+   "mid": "1218252",
+   "status": "open",
+   "reason": "",
+   "name": "北馥樓",
+   "en": "Pei Full",
+   "dist": "大安區",
+   "addr": "大安區光復南路200號2樓（國聯大飯店）",
+   "tel": "02-2773-1515",
+   "web": "https://www.unitedhotel.com.tw/dining/page/1",
+   "ig": "https://www.instagram.com/united_hotel_tw/",
+   "fb": "https://www.facebook.com/UnitedHotelTW",
+   "type": "其他中菜",
+   "cuisine": "上海江浙菜",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "國聯大飯店的老派上海菜，桂花烤鴨要3天前預訂",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1200,
+     1550
+    ],
+    "dinner": [
+     1200,
+     1550
+    ],
+    "note": "人均估計，用四人餐4,880元起、六人餐7,480元起換算。另有每套2,080、3,080、4,080元的套餐，素食1,680元起。茶資每人90元。",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://www.unitedhotel.com.tw/uploads/dining/1/321443c39e2e5b4b9c4f154060fa7315.pdf"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:30",
+     "17:30-21:00"
+    ],
+    "二": [
+     "11:30-14:30",
+     "17:30-21:00"
+    ],
+    "三": [
+     "11:30-14:30",
+     "17:30-21:00"
+    ],
+    "四": [
+     "11:30-14:30",
+     "17:30-21:00"
+    ],
+    "五": [
+     "11:30-14:30",
+     "17:30-21:00"
+    ],
+    "六": [
+     "11:30-14:30",
+     "17:30-21:00"
+    ],
+    "日": [
+     "11:30-14:30",
+     "17:30-21:00"
+    ]
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-NlT5pNogVVIWE0bZbiX:inline-live-3?language=zh-tw",
+    "note": "開放30天內訂位。桂花烤鴨請3天前預訂，想吃鴨皮壽司也要先說。"
+   },
+   "seats": "用餐區26位、吧台6位、包廂4間",
+   "room": "有",
+   "roomn": "4間可打通，約10到90人；宴席每桌十人16,800元起",
+   "kids": "",
+   "dress": "",
+   "cork": "葡萄酒、烈酒750ml每瓶1,000元",
+   "park": "附近有國父紀念館、大巨蛋收費停車場",
+   "chef": "古來文（行政主廚）",
+   "story": "國聯大飯店花3億元整修後，2024年秋天以北馥樓的名字推出上海菜餐廳，空間用紅綠色調做出復古感。行政主廚古來文做中菜40多年，擅長江浙菜與上海菜。2025年首次入選米其林指南，2026年再度入選。",
+   "food": "主打現在少見的老派上海菜，像兩面黃、百頁包肉、響油韭黃鱔糊，鱔糊會在桌邊澆熱油。招牌是桂花片皮烤鴨，可以加價多吃幾種做法。菜色適合多人分著吃，四人或六人套餐比較好點。",
+   "dishes": [
+    "桂花片皮烤鴨（預訂）",
+    "煙燻梅子鰻",
+    "響油韭黃鱔糊",
+    "東坡肉",
+    "清燉獅子頭",
+    "兩面黃"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "烤鴨皮脆肉不柴",
+     "梅子鰻與東坡肉受好評",
+     "有隱密包廂，適合聚餐"
+    ],
+    "bad": [
+     "有食客覺得上海菜飯偏軟濕",
+     "有食客遇到烤鴨上色不均"
+    ],
+    "src": [
+     "https://www.mecocute.com/unitedhoteltw/",
+     "https://lemonadellen.pixnet.net/blog/posts/49755744"
+    ]
+   },
+   "src": [
+    {
+     "t": "國聯大飯店：北馥樓餐廳頁",
+     "u": "https://www.unitedhotel.com.tw/dining/page/1"
+    },
+    {
+     "t": "國聯大飯店：2026年12月菜單",
+     "u": "https://www.unitedhotel.com.tw/uploads/dining/1/321443c39e2e5b4b9c4f154060fa7315.pdf"
+    },
+    {
+     "t": "鏡週刊：北馥樓翻新報導",
+     "u": "https://www.mirrormedia.mg/story/20241005food001"
+    },
+    {
+     "t": "美可：北馥樓食記",
+     "u": "https://www.mecocute.com/unitedhoteltw/"
+    },
+    {
+     "t": "火星人：北馥樓訂位與酒水規定",
+     "u": "https://marsfood.tw/unitedhoteltw/"
+    },
+    {
+     "t": "貓大爺：北馥樓2026年食記",
+     "u": "https://lordcat.net/archives/147472"
+    }
+   ],
+   "unsure": [
+    "菜單上以每套計價的套餐，從菜色看像一人份，訂位時請確認。",
+    "單點烤鴨3,280元起，加上海鮮後每人花費會高於頁面估計。",
+    "包廂低消沒有查到公開數字。"
+   ]
+  },
+  {
+   "id": "chaud-doux",
+   "mid": "1247950",
+   "status": "open",
+   "reason": "",
+   "name": "Chaud Doux",
+   "en": "Chaud Doux",
+   "dist": "松山區",
+   "addr": "松山區民生東路三段113巷6弄11號",
+   "tel": "02-2715-5133",
+   "web": "",
+   "ig": "https://www.instagram.com/chaud.doux/",
+   "fb": "",
+   "type": "法國料理",
+   "cuisine": "法式小館",
+   "form": [
+    "可單點"
+   ],
+   "one": "態芮主廚何順凱監製的法式小館，全單點，招牌是馬賽魚湯",
+   "awards": [
+    "500盤2026五盤",
+    "500盤2026年度躍進獎"
+   ],
+   "price": {
+    "lunch": [
+     900,
+     1500
+    ],
+    "dinner": [
+     1600,
+     2200
+    ],
+    "note": "單點，人均估計。每人低消午餐900元、晚餐1,600元，比剛開幕時的1,500、2,200元低。主菜約580到1,680元，酒搭3杯1,200元。",
+    "svc": 10,
+    "asof": "2026-07",
+    "src": "https://money.udn.com/money/story/123669/9599888"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "18:00-21:30"
+    ],
+    "三": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "四": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "五": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "六": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "日": []
+   },
+   "hours_note": "依米其林頁面與2026年6月食記。7月報導寫最後點餐13:00、20:00。",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/Chaud-Doux/Chaud-Doux",
+    "note": "開放30日內訂位，當天、隔天請打電話。訂金午800、晚1,200元，兩日內取消不退。限時120分鐘。"
+   },
+   "seats": "",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "8歲以上",
+   "dress": "半正式休閒，避免拖鞋、運動短褲",
+   "cork": "750ml葡萄酒800元、烈酒1,200元；自帶蛋糕每人100元",
+   "park": "",
+   "chef": "林庭右 Leo Lin",
+   "story": "2025年9月27日開幕，由態芮主廚何順凱監製，林庭右掌廚。林庭右在法國里昂的保羅博古斯學院學藝，待過法國的米其林餐廳，回台後曾任松菸Island 133主廚。定位是里昂人日常吃的小館。2026年入選米其林指南，並在500盤評選拿到五盤與年度躍進獎。",
+   "food": "菜單全是單點，做的是傳統法國家常菜，用上不少台灣食材。鄉村肉派、馬賽魚湯、鴨胸佐苦橙醬都是常見選擇，甜點有無花果千層。菜色隨季節換，黑板上另有當天的菜。份量適合兩到四人分著吃。",
+   "dishes": [
+    "馬賽魚湯",
+    "鴨胸佐苦橙醬",
+    "鮮牡蠣細扁麵",
+    "紅酒蘇格蘭蛋",
+    "鄉村肉派",
+    "無花果千層"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "馬賽魚湯鮮味足，鴨胸皮脆多汁",
+     "無花果千層酥脆，常被推薦",
+     "服務親切，氣氛輕鬆"
+    ],
+    "bad": [
+     "有人覺得座位間距太近",
+     "有人覺得脆皮泡芙的冰沙太酸",
+     "有人覺得和牛臀肉偏硬、麵包普通"
+    ],
+    "src": [
+     "https://globalfoodelicious.com/chaud-doux-taipei/",
+     "https://wendychangblog.com/chaud-doux-taipei-french-bistro/",
+     "https://www.yilan.com.tw/article/cjaycontent2/3927",
+     "https://www.threads.com/@olivia_food_blog/post/DZziD2aFGVc/"
+    ]
+   },
+   "src": [
+    {
+     "t": "經濟日報：2026年7月新菜與低消",
+     "u": "https://money.udn.com/money/story/123669/9599888"
+    },
+    {
+     "t": "聯合新聞網：500盤2026報導",
+     "u": "https://udn.com/news/story/7270/9768855"
+    },
+    {
+     "t": "500輯：年度躍進獎",
+     "u": "https://500times.udn.com/wtimes/story/122412/9768255"
+    },
+    {
+     "t": "米其林指南：Chaud Doux",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/chaud-doux"
+    },
+    {
+     "t": "KKTL：Chaud Doux訂位須知",
+     "u": "https://kktl.com.tw/booking/chaud-doux/"
+    },
+    {
+     "t": "工商時報：林庭右經歷",
+     "u": "https://www.ctee.com.tw/news/20230419700347-430901"
+    }
+   ],
+   "unsure": [
+    "營業日說法不一：2026年7月報導寫週四到週日有午餐、週日也營業，米其林頁面與6月食記則寫週日公休、週三到週六有午餐，訂位前請確認。",
+    "訂金與開瓶費來自較早的整理，低消調降後是否一起改沒有查到。",
+    "座位數與包廂沒有查到資料。"
+   ]
+  }
+ ]
+}

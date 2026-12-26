@@ -1,0 +1,1883 @@
+{
+ "items": [
+  {
+   "id": "sugimura",
+   "mid": "1217222",
+   "status": "open",
+   "reason": "",
+   "name": "天婦羅 杉村",
+   "en": "Tempura Sugimura",
+   "dist": "中山區",
+   "addr": "中山區樂群二路199號2樓（台北萬豪酒店）",
+   "tel": "02-8501-1157",
+   "web": "",
+   "ig": "",
+   "fb": "",
+   "type": "天婦羅",
+   "cuisine": "江戶前天婦羅",
+   "form": [
+    "無菜單",
+    "板前"
+   ],
+   "one": "靜岡天婦羅老店的海外首店，由創辦人杉村裕史唯一的徒弟主炸",
+   "awards": [
+    "500盤 2026 一盤"
+   ],
+   "price": {
+    "lunch": [
+     3980,
+     4980
+    ],
+    "dinner": [
+     4980,
+     4980
+    ],
+    "note": "2024 年開幕時午 3,980、晚 4,980；2025 年 5 月食記的午餐已是 4,980。2026 年價格未查到",
+    "svc": 10,
+    "asof": "2025-05",
+    "src": "https://y79815.pixnet.net/blog/post/407223193"
+   },
+   "hours": {
+    "一": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "二": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "三": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "四": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "五": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "六": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ],
+    "日": [
+     "12:00-15:00",
+     "18:00-22:00"
+    ]
+   },
+   "hours_note": "飯店官網與米其林都列每日營業；2025 年初有食記寫週四、週五休，訂位時可再確認。",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-NveVCFhEOrwEkxtUv7D:inline-live-3/-NveVCRbtnmIj4pllofu",
+    "note": "採預約制，可用 inline 訂位。"
+   },
+   "seats": "板前 10 席",
+   "room": "有",
+   "roomn": "1 間，可坐 8 人，低消 25,000 元起（2024 年資料）",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "陳威翰",
+   "story": "靜岡「天婦羅杉村」的第一間海外店，由橘焱胡同集團引進，2024 年 6 月 6 日開幕。主廚陳威翰原本做壽司，往返靜岡受訓約半年，是創辦人杉村裕史唯一的徒弟。開幕時店方說杉村每個月會來台灣一起討論菜單，2024 年 6 月也有客人吃到他親自下手炸。",
+   "food": "用玉米油混白胡麻油，依食材把油溫調在 170 到 210 度之間，麵衣薄。先上蒸蛋、生魚片等小菜，再一道一道炸海鮮、蔬菜，最後以天丼收尾。海鮮多由日本空運，蔬菜以台灣當季為主，沾料有天婦羅醬汁、咖哩鹽和其他調味鹽。",
+   "dishes": [
+    "紫蘇海膽",
+    "宜蘭香魚（夏季）",
+    "穴子",
+    "玉米夾烏魚子",
+    "和牛菲力",
+    "天丼"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "炸物清爽不油膩，吸油紙常換",
+     "蔬菜類表現突出",
+     "服務人員解說仔細",
+     "價位比同類名店低一些"
+    ],
+    "bad": [
+     "有人覺得食材不夠頂級",
+     "有人仍偏好牡丹的表現"
+    ],
+    "src": [
+     "https://www.ptt.cc/bbs/Food/M.1739934141.A.D3C.html",
+     "https://www.ptt.cc/bbs/Food/M.1718891439.A.F35.html",
+     "https://y79815.pixnet.net/blog/post/407223193",
+     "https://thudadai.pixnet.net/blog/post/71221291"
+    ]
+   },
+   "src": [
+    {
+     "t": "米其林指南：天婦羅 杉村",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/tempura-sugimura"
+    },
+    {
+     "t": "食力：杉村海外首店開幕",
+     "u": "https://www.foodnext.net/news/industry/paper/5111954419"
+    },
+    {
+     "t": "美麗佳人：杉村開幕與價格",
+     "u": "https://www.marieclaire.com.tw/lifestyle/taste/79822"
+    },
+    {
+     "t": "PTT Food：杉村食記（2025）",
+     "u": "https://www.ptt.cc/bbs/Food/M.1739934141.A.D3C.html"
+    },
+    {
+     "t": "ETtoday：杉村價格與包廂（2024）",
+     "u": "https://travel.ettoday.net/article/2752368.htm"
+    },
+    {
+     "t": "500輯：2026 500盤名單",
+     "u": "https://500times.udn.com/wtimes/story/122412/9754110"
+    }
+   ],
+   "unsure": [
+    "2025 年初有食記寫週四、週五休，但飯店官網與米其林都列每日營業。",
+    "包廂說法不一：開幕報導說有 1 間 8 人包廂，2025 年有食記寫沒有包廂。",
+    "沒有查到 2026 年的公開價格，表列是 2024 到 2025 年的價格。"
+   ]
+  },
+  {
+   "id": "mudan",
+   "mid": "569919",
+   "status": "open",
+   "reason": "",
+   "name": "牡丹．極上 天ぷら",
+   "en": "Mudan Tempura",
+   "dist": "大安區",
+   "addr": "大安區四維路52巷17號",
+   "tel": "02-2706-8699",
+   "web": "https://mudantempura.com",
+   "ig": "https://www.instagram.com/mudantempura/",
+   "fb": "https://www.facebook.com/mudantempura",
+   "type": "天婦羅",
+   "cuisine": "江戶前天婦羅",
+   "form": [
+    "無菜單",
+    "板前"
+   ],
+   "one": "二星天婦羅專門店，約 20 道，每種食材用不同油溫炸",
+   "awards": [
+    "500盤 2026 五盤",
+    "500盤 2025 七盤"
+   ],
+   "price": {
+    "lunch": [
+     7500,
+     7500
+    ],
+    "dinner": [
+     7500,
+     7500
+    ],
+    "note": "套餐 7,500 元起，午晚同價；水資每位 100 元",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://mudantempura.com/reservation"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "12:30-15:00",
+     "18:30-21:30"
+    ],
+    "三": [
+     "12:30-15:00",
+     "18:30-21:30"
+    ],
+    "四": [
+     "12:30-15:00",
+     "18:30-21:30"
+    ],
+    "五": [
+     "12:30-15:00",
+     "18:30-21:30"
+    ],
+    "六": [
+     "12:30-15:00",
+     "18:30-21:30"
+    ],
+    "日": [
+     "12:30-15:00",
+     "18:30-21:30"
+    ]
+   },
+   "hours_note": "午餐 12:00、晚餐 18:00 開門。週一與假日休，每月另有店休日，公布在官網。",
+   "book": {
+    "how": [
+     "線上"
+    ],
+    "url": "https://inline.app/booking/-LDdongnxCYYPUTVhhmL/-LDdongnxCYYPUTVhhmM?language=zh-tw",
+    "note": "訂位後 3 天內要綁信用卡；14 天內取消收 50%、7 天內 70%、24 小時內全額；訂好後不能改人數。"
+   },
+   "seats": "兩個板前空間（2019 年報導為 11 席與 15 席）",
+   "room": "有",
+   "roomn": "包場：小間 11 人起、大間 14 人",
+   "kids": "不接待 10 歲以下",
+   "dress": "正式或時尚休閒，不可穿拖鞋、背心",
+   "cork": "葡萄酒每瓶（750ml）1,000 元，烈酒 2,000 元；自帶蛋糕收清潔費 500 元",
+   "park": "",
+   "chef": "劉燿榮（料理長）",
+   "story": "2018 年 6 月開幕的天婦羅專門店，官網列出 2023 到 2026 年都是米其林二星。除了四維路這間本店，信義區逸仙路另有分店「逸仙」，兩邊的地址、店休與訂位頁都分開，訂位時要看清楚選的是哪一間。",
+   "food": "一套約 20 道，全程 2.5 到 3 小時。師傅依海鮮、蔬菜各自的水分調整油溫，麵衣薄。除了海膽、香魚、白鰻這些主角，也會用排翅、松露等較少見的天婦羅食材，甜點配東方美人茶。店方不提供素食或無海鮮菜單。",
+   "dishes": [
+    "赤海膽大葉",
+    "松露醬金絲透排翅",
+    "員山小香魚",
+    "卷海老雙溫炸",
+    "雲林白鰻",
+    "黑糖蕨餅"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "炸工穩定，吸油紙幾乎沒有油",
+     "海膽與排翅讓人印象深",
+     "當季蔬菜甜味明顯"
+    ],
+    "bad": [
+     "吃到後段略覺得膩",
+     "有人覺得酒水搭配不太合",
+     "有人覺得少了點意外驚喜"
+    ],
+    "src": [
+     "https://roakuo.com/2026/09/mudantempura.html",
+     "https://www.ptt.cc/bbs/Food/M.1740405705.A.EA1.html"
+    ]
+   },
+   "src": [
+    {
+     "t": "官網：牡丹 訂位說明",
+     "u": "https://mudantempura.com/reservation"
+    },
+    {
+     "t": "官網：牡丹 常見問題與店休",
+     "u": "https://mudantempura.com/the-faqs"
+    },
+    {
+     "t": "米其林指南：牡丹",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/mudan"
+    },
+    {
+     "t": "TVBS：2025 500盤名單",
+     "u": "https://news.tvbs.com.tw/life/2996034"
+    },
+    {
+     "t": "食記：roakuo（2026-09）",
+     "u": "https://roakuo.com/2026/09/mudantempura.html"
+    },
+    {
+     "t": "聯合新聞網：牡丹 500盤 2026 五盤與料理長",
+     "u": "https://udn.com/news/story/7270/9768641"
+    }
+   ],
+   "unsure": [
+    "板前席數來自早年報導，現況可能不同。",
+    "官網寫假日公休，但沒有說明是否包含週末以外的國定假日，連假前請看官網店休表。"
+   ]
+  },
+  {
+   "id": "mizue",
+   "mid": "1244470",
+   "status": "open",
+   "reason": "",
+   "name": "Mizue",
+   "en": "Mizue",
+   "dist": "松山區",
+   "addr": "松山區敦化北路139號2樓（台北嘉佩樂酒店）",
+   "tel": "02-7709-6868",
+   "web": "https://capellahotels.com/zh-tc/capella-taipei/dining/mizue",
+   "ig": "",
+   "fb": "",
+   "type": "壽司",
+   "cuisine": "江戶前壽司與熟食",
+   "form": [
+    "無菜單",
+    "板前"
+   ],
+   "one": "主廚曾跟金澤小松彌助的森田一夫八年，每貫壽司只輕握一次",
+   "awards": [
+    "500盤 2025 三盤"
+   ],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     9000,
+     9000
+    ],
+    "note": "2026 年 7 月起的報導與食記都寫每位 9,000 元，開幕時是 8,000 元；酒水與加點另計。午餐是否同價未查到",
+    "svc": 10,
+    "asof": "2026-09",
+    "src": "https://anikofoodie.com/mizue/"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [
+     "18:30-22:00"
+    ],
+    "四": [
+     "18:30-22:00"
+    ],
+    "五": [
+     "11:30-15:00",
+     "18:30-22:00"
+    ],
+    "六": [
+     "11:30-15:00",
+     "18:30-22:00"
+    ],
+    "日": [
+     "11:30-15:00",
+     "18:30-22:00"
+    ]
+   },
+   "hours_note": "午餐 12:00、晚餐 19:00 準時開餐。",
+   "book": {
+    "how": [
+     "線上",
+     "電話",
+     "Email"
+    ],
+    "url": "https://www.tablecheck.com/zh-TW/capella-taipei-mizue/reserve/landing",
+    "note": "開放兩個月內訂位，要先付款或信用卡預授權，常很快額滿；取消 7 天前免費、4–6 天收 50%、1–3 天 75%、24 小時內全額。"
+   },
+   "seats": "板前 14 席、包廂 2 間",
+   "room": "有",
+   "roomn": "2 間，每間約 6 人，可打通成 12 人；板前每組最多 5 位",
+   "kids": "需滿 12 歲",
+   "dress": "商務便裝，不可穿背心、涼鞋、拖鞋",
+   "cork": "葡萄酒、清酒每瓶 1,500 元，烈酒 2,500 元；自帶蛋糕收清潔費 1,000 元",
+   "park": "",
+   "chef": "原克德（Hara Katsunori）",
+   "story": "台北嘉佩樂酒店的日本料理店，2025 年春天隨飯店開幕，2026 年第一次進米其林就拿下二星。主廚原克德是千葉人，曾在台灣的「磯勢」工作，之後回日本，在金澤的壽司名店「小松彌助」跟森田一夫學了八年，再回台北掌廚。",
+   "food": "以握壽司為主，中間穿插熟食。握壽司講求少碰米飯，讓飯粒之間留有空氣；花枝先片成三片再切細絲，醋飯裡藏芝麻。海鮮多來自日本，也用澎湖龍蝦。店方不提供全熟或素食菜單。套餐之外可以加點主廚拿手的鮪魚蔥花卷。",
+   "dishes": [
+    "金澤甜蝦握",
+    "花枝薄切握",
+    "鰻魚小黃瓜卷",
+    "炭烤紅喉",
+    "鮪魚蔥花卷（加點）",
+    "毛蟹昆布煮（季節）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "刀工與花枝握受稱讚",
+     "可近看主廚處理海鮮",
+     "服務親切，空間安靜"
+    ],
+    "bad": [
+     "價位偏高"
+    ],
+    "src": [
+     "https://anikofoodie.com/mizue/",
+     "https://www.ctee.com.tw/news/20250412700180-439902",
+     "https://www.bella.tw/articles/travel&foodies/52293/mizue-taipei-omakase-capella"
+    ]
+   },
+   "src": [
+    {
+     "t": "官網：嘉佩樂 Mizue",
+     "u": "https://capellahotels.com/zh-tc/capella-taipei/dining/mizue"
+    },
+    {
+     "t": "TableCheck：Mizue 訂位與取消規定",
+     "u": "https://www.tablecheck.com/zh-TW/capella-taipei-mizue/reserve/landing"
+    },
+    {
+     "t": "工商時報：Mizue（2026-07）",
+     "u": "https://www.ctee.com.tw/news/20260721701407-430901"
+    },
+    {
+     "t": "Tatler：Mizue 夏季菜單（2025）",
+     "u": "https://www.tatlerasia.com/dining/food/capella-mizue-spring-menu-zh-hant"
+    },
+    {
+     "t": "食記：ANIKO Mizue（2026-09）",
+     "u": "https://anikofoodie.com/mizue/"
+    },
+    {
+     "t": "知新聞：Mizue 價格與二星（2026）",
+     "u": "https://www.knews.com.tw/news/B22C66A7ADA6376612248021730C94DB"
+    }
+   ],
+   "unsure": [
+    "2026 年 7 月有報導仍寫 8,000 元，但同月其他報導與 9 月食記都是 9,000 元，請以訂位頁為準。",
+    "沒有查到午餐是否與晚餐同價。",
+    "包廂人數官網與訂位頁寫法略有不同（6 位或 6 到 8 位）。"
+   ]
+  },
+  {
+   "id": "koichiro",
+   "mid": "1244473",
+   "status": "open",
+   "reason": "",
+   "name": "亘一郎",
+   "en": "KOICHIRO",
+   "dist": "中山區",
+   "addr": "中山區樂群三路301號5樓",
+   "tel": "02-8501-5808",
+   "web": "https://koichiro.com.tw/",
+   "ig": "https://www.instagram.com/koichiro.tw/",
+   "fb": "",
+   "type": "壽司",
+   "cuisine": "江戶前壽司與季節料理",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "壽司台放在餐廳中央，客人坐桌邊，自己替壽司刷醬油",
+   "awards": [
+    "500盤 2026 一盤"
+   ],
+   "price": {
+    "lunch": [
+     3900,
+     4800
+    ],
+    "dinner": [
+     7600,
+     7600
+    ],
+    "note": "週三至五午 板前江戶前鮨 3,900（12 貫）；六日午 御膳 4,800（9–11 品）；晚間御膳 7,600（13–15 品）",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://koichiro.com.tw/"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "18:00-22:00"
+    ],
+    "三": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "四": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "五": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "六": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "日": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ]
+   },
+   "hours_note": "週一固定休，另有不定期店休。",
+   "book": {
+    "how": [
+     "線上",
+     "電話",
+     "Email"
+    ],
+    "url": "https://inline.app/booking/-OTQmgR0EEjY5FfgzHO3:inline-live-3/-OTQmgfutHGslI45ESp1?language=zh-tw",
+    "note": "6 人以上或當日訂位請打電話或寫信，電話接聽 15:00–17:00；平日午間板前只有 5 席。"
+   },
+   "seats": "座席約 32 席；平日午間另開板前 5 席",
+   "room": "有",
+   "roomn": "官網有包廂照片，人數與低消請洽店家",
+   "kids": "需滿 13 歲並點完整套餐",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "押野亘一郎",
+   "story": "主廚押野亘一郎是山形人，入行近四十年，在新加坡工作約 15 年，曾在萊佛士酒店開「Oshino」，拿過米其林一星。2025 年 8 月 20 日由赫士盟集團邀來台北，開在原本祥雲龍吟的店址，太太素子在外場擔任女將。2026 年 4 月起平日中午加開板前壽司。",
+   "food": "和一般板前壽司不同，師傅在餐廳中央的壽司台現握，再用木盒送到桌邊，客人自己刷醬油。桌席的醋飯用兩種赤醋加米醋，平日中午的板前只用赤醋；米是山形的艷姬。晚間御膳 13 到 15 品，除了壽司還有烤物、炸物與蟹料理；想坐板前要選平日中午。",
+   "dishes": [
+    "白蝦海膽握",
+    "海膽丼",
+    "毛蟹西京味噌焗",
+    "小肌握",
+    "星鰻淡雪鹽",
+    "宜蘭香魚（夏季）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "自己刷醬油的方式有互動感",
+     "份量充足",
+     "女將與外場待客親切"
+    ],
+    "bad": [
+     "道數多，食量小的人容易太飽"
+    ],
+    "src": [
+     "https://www.mirrormedia.mg/story/20250818food001",
+     "https://www.marieclaire.com.tw/lifestyle/taste/92412",
+     "https://udn.com/news/story/7270/8940649"
+    ]
+   },
+   "src": [
+    {
+     "t": "官網：亘一郎 菜單與訂位",
+     "u": "https://koichiro.com.tw/"
+    },
+    {
+     "t": "鏡週刊：亘一郎開幕試吃",
+     "u": "https://www.mirrormedia.mg/story/20250818food001"
+    },
+    {
+     "t": "工商時報：午間板前（2026-03）",
+     "u": "https://www.ctee.com.tw/news/20260323700311-430901"
+    },
+    {
+     "t": "美麗佳人：亘一郎",
+     "u": "https://www.marieclaire.com.tw/lifestyle/taste/92412"
+    },
+    {
+     "t": "500輯：2026 500盤名單",
+     "u": "https://500times.udn.com/wtimes/story/122412/9754110"
+    }
+   ],
+   "unsure": [
+    "目前只找到媒體試吃報導，沒有找到一般客人的完整食記。"
+   ]
+  },
+  {
+   "id": "wamaki",
+   "mid": "1199142",
+   "status": "open",
+   "reason": "",
+   "name": "和蒔炭火割烹",
+   "en": "Wamaki",
+   "dist": "中山區",
+   "addr": "中山區長安東路二段36巷1號",
+   "tel": "02-2542-7700",
+   "web": "",
+   "ig": "",
+   "fb": "",
+   "type": "割烹懷石",
+   "cuisine": "炭火割烹",
+   "form": [
+    "無菜單",
+    "板前"
+   ],
+   "one": "阿美族料理長把馬告等原住民香料放進炭火割烹，招牌是牛舌釜飯",
+   "awards": [],
+   "price": {
+    "lunch": [
+     2000,
+     2000
+    ],
+    "dinner": [
+     3000,
+     3000
+    ],
+    "note": "午 2,000、晚 3,000 為 2024 年食記的價格；2026 年價格未查到",
+    "svc": 10,
+    "asof": "2024-03",
+    "src": "https://ifoodie.tw/post/66020c537be9c30330eefe5a"
+   },
+   "hours": {
+    "一": [
+     "12:00-14:00",
+     "18:00-22:00"
+    ],
+    "二": [
+     "12:00-14:00",
+     "18:00-22:00"
+    ],
+    "三": [
+     "12:00-14:00",
+     "18:00-22:00"
+    ],
+    "四": [
+     "12:00-14:00",
+     "18:00-22:00"
+    ],
+    "五": [
+     "12:00-14:00",
+     "18:00-22:00"
+    ],
+    "六": [
+     "12:00-14:00",
+     "18:00-22:00"
+    ],
+    "日": []
+   },
+   "hours_note": "部分食記寫中午 11:30 起。",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-NLUxuUDgcQX7h0UQbYv:inline-live-3/-NLUxufbKP8F6WMV_RtG",
+    "note": "可用 inline 線上訂位。"
+   },
+   "seats": "板前座位，另有 4 人小包廂",
+   "room": "有",
+   "roomn": "4 人方桌，以布簾隔開",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "阿仁",
+   "story": "料理長阿仁是台東長濱的阿美族人，把家鄉的米和香料帶進日式割烹。店原本開在林森北路 119 巷，後來搬到現在的長安東路二段。2022 年第一次獲米其林入選，2026 年仍在名單上，至今維持無菜單的形式。",
+   "food": "以備長炭燒烤為主，也用稻草燒魚，套餐裡沒有握壽司。調味鹽加入馬告等原住民常用香料，釜飯用長濱米，鋪上牛舌、和牛肉燥與鵪鶉溫泉蛋。套餐會穿插野生鱸鰻、透抽、天婦羅等，菜色隨食材調整。",
+   "dishes": [
+    "牛舌釜飯",
+    "稻草燒鰹魚或馬頭魚",
+    "米果炸明蝦",
+    "備長炭烤透抽",
+    "馬告鹽天婦羅",
+    "和牛燈籠果"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "原住民香料鹽有記憶點",
+     "牛舌釜飯最常被稱讚",
+     "炭火香氣明顯"
+    ],
+    "bad": [
+     "有回訪的人覺得菜色變化不多"
+    ],
+    "src": [
+     "https://travel.yam.com/article/128592",
+     "https://www.ptt.cc/bbs/Food/M.1659275024.A.4C0.html",
+     "https://angelababy0822.com/wamaki-omakase/",
+     "https://globalfoodelicious.com/wamaki-taipei/"
+    ]
+   },
+   "src": [
+    {
+     "t": "米其林指南：和蒔炭火割烹",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/wamaki"
+    },
+    {
+     "t": "蕃薯藤旅遊：和蒔",
+     "u": "https://travel.yam.com/article/128592"
+    },
+    {
+     "t": "愛食記：和蒔食記（2024-03）",
+     "u": "https://ifoodie.tw/post/66020c537be9c30330eefe5a"
+    },
+    {
+     "t": "食記：Sylvia 和蒔訂位與價格",
+     "u": "https://sylvia128.com/post-590590517/"
+    },
+    {
+     "t": "PTT Food：和蒔（2022）",
+     "u": "https://www.ptt.cc/bbs/Food/M.1659275024.A.4C0.html"
+    }
+   ],
+   "unsure": [
+    "沒有查到 2025 年以後的公開價格，表列是 2024 年的價格；有訂餐平台把人均標到 3,300 元，現價可能較高。",
+    "近一年的食記不多，仍在營業的依據是米其林 2026 名單。",
+    "網路上舊食記多寫林森北路 119 巷的舊址，請以長安東路二段的地址為準。",
+    "料理長只查到「阿仁」這個稱呼，沒有全名。"
+   ]
+  },
+  {
+   "id": "sushiyoshi",
+   "mid": "1191642",
+   "status": "open",
+   "reason": "",
+   "name": "壽司芳",
+   "en": "Sushiyoshi Taipei",
+   "dist": "大安區",
+   "addr": "大安區忠孝東路四段216巷19弄12號",
+   "tel": "02-2721-5560",
+   "web": "",
+   "ig": "",
+   "fb": "",
+   "type": "壽司",
+   "cuisine": "創作壽司",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "大阪創作壽司店的台北分店，用法式技法和台灣水果做壽司料理",
+   "awards": [],
+   "price": {
+    "lunch": [
+     3800,
+     5500
+    ],
+    "dinner": [
+     6800,
+     8500
+    ],
+    "note": "2025 年 4 月公布的套餐價；2026 年 11 月另推過大閘蟹套餐 10,800 元",
+    "svc": 10,
+    "asof": "2025-04",
+    "src": "https://www.marieclaire.com.tw/lifestyle/taste/85861"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "三": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "四": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "五": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "六": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "日": []
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/sushiyoshi/tp?language=zh-tw",
+    "note": "可用 inline 訂位。早年食記提到用餐前 5 天要付訂金，現行規定請看訂位頁。"
+   },
+   "seats": "板前座位，另有包廂",
+   "room": "有",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "中之上公起（Hiroki）主理",
+   "story": "大阪「壽司芳」由中之上公起創立，他從小在父親的壽司店學藝，後來到法國的米其林餐廳工作。台北店 2020 年 4 月開幕，2022 年起連續五年拿米其林一星。Hiroki 會不定期來台設計菜單並親自下廚，平常由駐店主廚負責。",
+   "food": "不是傳統江戶前壽司，而是把法式醬汁、冰品和水果放進壽司套餐，例如牡蠣配奇異果與蒜苗冰淇淋。2025 年春季菜單也加入豆瓣醬等中式調味。握壽司、小菜和甜點交錯上桌，擺盤花俏，菜單會隨季節更換。",
+   "dishes": [
+    "松葉蟹檸檬飯（季節）",
+    "海膽軍艦",
+    "鮪魚卷",
+    "山藥玉子燒",
+    "大閘蟹套餐（秋季）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "創意與擺盤有驚喜",
+     "師傅健談，氣氛輕鬆",
+     "玉子燒與海膽受好評"
+    ],
+    "bad": [
+     "有人覺得清酒單偏貴",
+     "有人訂午餐被安排在包廂而非板前"
+    ],
+    "src": [
+     "https://nurseilife.cc/sushiyoshi/",
+     "https://www.ptt.cc/bbs/Food/M.1667149746.A.A15.html",
+     "https://www.ptt.cc/bbs/Food/M.1725160857.A.43A.html"
+    ]
+   },
+   "src": [
+    {
+     "t": "米其林指南：壽司芳",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/sushiyoshi"
+    },
+    {
+     "t": "美麗佳人：2025 春季菜單與價格",
+     "u": "https://www.marieclaire.com.tw/lifestyle/taste/85861"
+    },
+    {
+     "t": "美麗佳人：大閘蟹套餐（2026-11）",
+     "u": "https://www.marieclaire.com.tw/lifestyle/taste/96828"
+    },
+    {
+     "t": "Tatler：壽司芳 2023 春季菜單",
+     "u": "https://www.tatlerasia.com/dining/food/sushiyoshi-taipei-2023-spring-menu"
+    },
+    {
+     "t": "儂儂：壽司芳夏季菜單",
+     "u": "https://www.bella.tw/articles/travel&foodies/40722"
+    }
+   ],
+   "unsure": [
+    "一般套餐只查到 2025 年 4 月的價格，2026 年可能已調整。",
+    "2023 年的駐店主廚是橋本和弘，現在是否仍是他沒有查到。"
+   ]
+  },
+  {
+   "id": "yu-kapo",
+   "mid": "1198592",
+   "status": "open",
+   "reason": "",
+   "name": "彧割烹",
+   "en": "Yu Kapo",
+   "dist": "松山區",
+   "addr": "松山區三民路9之1號",
+   "tel": "02-2503-0303",
+   "web": "",
+   "ig": "",
+   "fb": "https://www.facebook.com/yugepeng",
+   "type": "割烹懷石",
+   "cuisine": "日式割烹",
+   "form": [
+    "無菜單",
+    "板前"
+   ],
+   "one": "三位祥雲龍吟出身的師傅合開，招牌是皮肉分開處理的鰻魚釜飯",
+   "awards": [
+    "500盤 2026 一盤",
+    "500盤 2025 三盤"
+   ],
+   "price": {
+    "lunch": [
+     4500,
+     6000
+    ],
+    "dinner": [
+     6000,
+     8000
+    ],
+    "note": "午餐 4,500／6,000；晚餐 6,000；特殊套餐 8,000（2026 年 7 月食記）",
+    "svc": 10,
+    "asof": "2026-07",
+    "src": "https://yuhhuey1.pixnet.net/blog/posts/915397539549224474"
+   },
+   "hours": {
+    "一": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "二": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "三": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "四": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "五": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "六": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "日": []
+   },
+   "hours_note": "2026 年 7 月食記寫每月第 1、3 個週一也休，米其林則列週一營業，訂位時請看清楚。",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-NTCRH8LpFE3o54UPpzM:inline-live-3/-NTCRHM5u-yDKmVei0f6",
+    "note": "只接預約，憑密碼進門。2023 年食記寫每月 1 日 14:30 開放次月、需綁信用卡，8 人以上請打電話。不好訂。"
+   },
+   "seats": "板前 12 席、包廂 5 間",
+   "room": "有",
+   "roomn": "5 間（2023 年資料）",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "鐘正芳（Masa）",
+   "story": "主廚鐘正芳 1985 年生，2014 年進祥雲龍吟負責烤台，也曾被派到東京龍吟受訓。他和兩位祥雲龍吟的同事合開這間店，「彧」有豐盛的意思，字裡的三把刀代表三個合夥人。店原本在中山區合江街，後來搬到三民路；2022 年拿下一星，2025 年升為二星。",
+   "food": "以割烹套餐為主，椀物、炸物、烤物和釜飯是重點。鰻魚釜飯把鰻魚的皮和肉分開處理，皮烤得香脆、肉保持軟嫩。套餐也會出現海膽紫蘇天婦羅、真丈椀物和烤紅喉，菜色隨季節更換。不想吃生魚片的人，有食記提到可以事先請店家換成熟食。",
+   "dishes": [
+    "鰻魚釜飯",
+    "紫蘇海膽天婦羅",
+    "真丈椀物",
+    "烤紅喉佐銀杏（秋季）",
+    "水梨手指檸檬（季節）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "鰻魚釜飯是多數人的最愛",
+     "椀物湯頭受稱讚",
+     "服務細心"
+    ],
+    "bad": [
+     "訂位困難",
+     "有人覺得生魚片較沒有驚喜",
+     "有回訪的人覺得菜單變化不大"
+    ],
+    "src": [
+     "https://yuhhuey1.pixnet.net/blog/posts/915397539549224474",
+     "https://www.ptt.cc/bbs/Food/M.1724563460.A.48E.html",
+     "https://thudadai.pixnet.net/blog/post/69900578",
+     "https://blog.aifian.com/2023/10/14/2023-taipei-michelin-one-star-restaurant-yukappo/"
+    ]
+   },
+   "src": [
+    {
+     "t": "米其林指南：彧割烹",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/yu-kapo-1198592"
+    },
+    {
+     "t": "米其林指南：主廚談鰻魚釜飯",
+     "u": "https://guide.michelin.com/tw/zh_TW/article/dining-out/my-signature-dish-yu-kapo-masa-unagi-kamameshi"
+    },
+    {
+     "t": "PTT Food：彧割烹（2024）",
+     "u": "https://www.ptt.cc/bbs/Food/M.1724563460.A.48E.html"
+    },
+    {
+     "t": "食記：彧割烹 2026 新菜單（2026-07）",
+     "u": "https://yuhhuey1.pixnet.net/blog/posts/915397539549224474"
+    },
+    {
+     "t": "Taipei Walker：彧割烹專訪",
+     "u": "https://taipeiwalker.walkerland.com.tw/articles/view/1737"
+    }
+   ],
+   "unsure": [
+    "價格來自 2026 年 7 月的食記，不是店家公告，請以訂位頁為準。",
+    "週一是否每週都營業，食記與米其林寫法不同。",
+    "店門口在健康路 264 號旁，第一次去請預留找路時間。"
+   ]
+  },
+  {
+   "id": "kiku",
+   "mid": "1216129",
+   "status": "open",
+   "reason": "",
+   "name": "掬・Kiku",
+   "en": "Kiku",
+   "dist": "大安區",
+   "addr": "大安區安和路一段135巷4號1樓",
+   "tel": "02-2700-2701",
+   "web": "",
+   "ig": "",
+   "fb": "",
+   "type": "割烹懷石",
+   "cuisine": "台灣食材割烹",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "主廚用屏東乳鴿、甲魚和發酵食材做割烹，2026 年首次摘星",
+   "awards": [
+    "500盤 2026 一盤"
+   ],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     3980,
+     6000
+    ],
+    "note": "2026 秋季菜單：9 品 3,980、14 品 6,000；水資 100；配酒 3 杯 1,980、5 杯 3,300。冬季價格未查到",
+    "svc": 10,
+    "asof": "2026-09",
+    "src": "https://www.bella.tw/articles/travel&foodies/59686/kiku-michelin-one-star-kevin-autumn-menu-2026"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "18:30-22:00"
+    ],
+    "三": [
+     "18:30-22:00"
+    ],
+    "四": [
+     "18:30-22:00"
+    ],
+    "五": [
+     "18:30-22:00"
+    ],
+    "六": [
+     "12:00-14:30",
+     "18:30-22:00"
+    ],
+    "日": []
+   },
+   "hours_note": "米其林列週六有午餐，其他資料多寫只做晚餐；也有資料寫 18:00 開始，請以訂位頁為準。",
+   "book": {
+    "how": [
+     "線上"
+    ],
+    "url": "https://inline.app/booking/-NVScHqmglSARMeSs4zQ:inline-live-3/-NVScI37-X-YAx9U3Azi?language=zh-tw",
+    "note": "用 inline 訂位；2024 年食記寫每月 1 日與 15 日開放次月。乳鴿主菜可在訂位時先預訂。"
+   },
+   "seats": "板前 8 席，另有包廂",
+   "room": "有",
+   "roomn": "至少可坐 5 人",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "Kevin",
+   "story": "主廚 Kevin 沒有到日本受訓，料理都在台灣學成，曾在祥雲龍吟工作五年半，做到副料理長。2023 年開了這間自己的第一家店，用台灣食材做割烹。2026 年第一次拿到米其林一星，秋季也推出摘星後的新菜單。",
+   "food": "晚餐分 9 品與 14 品兩種套餐，隨季節換菜。日式割烹的架構裡加入台灣食材與發酵調味，例如屏東乳鴿配青花椒與蒜苗、甘鯛配發酵番茄。最後以土鍋鰻魚飯收尾，米用北海道七星米，以日本土鍋炊煮；配酒有 3 杯和 5 杯兩種組合。",
+   "dishes": [
+    "屏東乳鴿佐青花椒蒜苗",
+    "松葉蟹冷麵（季節）",
+    "黑喉米果炸",
+    "甘鯛發酵番茄",
+    "鰻魚土鍋飯",
+    "甲魚茶碗蒸（秋季）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "乳鴿外皮焦脆、肉多汁",
+     "松葉蟹冷麵醬汁濃郁受好評",
+     "鰻魚釜飯與附湯受稱讚",
+     "有長短兩種套餐可依食量選"
+    ],
+    "bad": [
+     "有人覺得秋季蟹套餐價位偏高"
+    ],
+    "src": [
+     "https://yuhhuey1.pixnet.net/blog/posts/879887841094079057",
+     "https://ubiquitously.pixnet.net/blog/posts/7122501483",
+     "https://www.bella.tw/articles/travel&foodies/59686/kiku-michelin-one-star-kevin-autumn-menu-2026",
+     "https://www.marieclaire.com.tw/lifestyle/taste/95496"
+    ]
+   },
+   "src": [
+    {
+     "t": "米其林指南：掬",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/kiku-1216129"
+    },
+    {
+     "t": "儂儂：掬 2026 秋季菜單",
+     "u": "https://www.bella.tw/articles/travel&foodies/59686/kiku-michelin-one-star-kevin-autumn-menu-2026"
+    },
+    {
+     "t": "美麗佳人：掬",
+     "u": "https://www.marieclaire.com.tw/lifestyle/taste/95496"
+    },
+    {
+     "t": "米其林指南：大安區五間日本料理",
+     "u": "https://guide.michelin.com/tw/zh_TW/article/dining-out/5-michelin-listed-japanese-restaurant-in-daan-district-in-taipei"
+    },
+    {
+     "t": "食記：掬 長短套餐（2026-03）",
+     "u": "https://yuhhuey1.pixnet.net/blog/posts/879887841094079057"
+    },
+    {
+     "t": "500輯：2026 500盤名單",
+     "u": "https://500times.udn.com/wtimes/story/122412/9754110"
+    }
+   ],
+   "unsure": [
+    "週六中午有沒有營業，各處說法不同。",
+    "表列是秋季菜單價格，供應到 11 月 28 日；同年 3 月也是 3,980 與 6,000 元，冬季價格沒有查到。"
+   ]
+  },
+  {
+   "id": "tsukiyoiwa",
+   "mid": "1194356",
+   "status": "open",
+   "reason": "",
+   "name": "月夜岩 蟹懷石",
+   "en": "Tsukiyoiwa",
+   "dist": "中山區",
+   "addr": "中山區雙城街25巷9號1樓",
+   "tel": "02-2585-9221",
+   "web": "https://tsukiyoiwa.com/",
+   "ig": "",
+   "fb": "https://www.facebook.com/tsukiyoiwa",
+   "type": "割烹懷石",
+   "cuisine": "活蟹懷石",
+   "form": [
+    "套餐"
+   ],
+   "one": "以活鱈場蟹、松葉蟹為主角的懷石，9,800 元以上套餐由師傅到包廂現場處理",
+   "awards": [
+    "500盤 2026 一盤",
+    "500盤 2025 一盤"
+   ],
+   "price": {
+    "lunch": [
+     4500,
+     4500
+    ],
+    "dinner": [
+     6800,
+     13800
+    ],
+    "note": "午間限定蟹御膳 4,500；活體蟹懷石 6,800；鱈場蟹或松葉蟹懷石 9,800；雙蟹 12,800；加伊勢龍蝦 13,800。水資 150 元",
+    "svc": 10,
+    "asof": "2026-11",
+    "src": "https://tsukiyoiwa.com/menu.html"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:00",
+     "18:00-22:00"
+    ],
+    "二": [
+     "11:30-14:00",
+     "18:00-22:00"
+    ],
+    "三": [
+     "11:30-14:00",
+     "18:00-22:00"
+    ],
+    "四": [
+     "11:30-14:00",
+     "18:00-22:00"
+    ],
+    "五": [
+     "11:30-14:00",
+     "18:00-22:00"
+    ],
+    "六": [
+     "11:30-14:00",
+     "18:00-22:00"
+    ],
+    "日": []
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-Oiq-JtaD2EKbR7btjs4:inline-live-4/-Oiq-K-2qrxH6FZKz9b_",
+    "note": "至少 3 天前預約、2 人以上；每人訂金 3,000 元。2–4 人要在 3 天前 16:30 前更改或取消，逾期不退訂金。"
+   },
+   "seats": "包廂 12 間",
+   "room": "有",
+   "roomn": "本館 10 間各 2–4 人，別館 2 間各 6–8 人，可併成 16–20 人",
+   "kids": "",
+   "dress": "",
+   "cork": "2026 年 12 月起：葡萄酒、清酒每瓶 1,500 元，烈酒 2,000 元（1 公升以下）",
+   "park": "",
+   "chef": "福島隆史",
+   "story": "約 2019 年開幕，由日本商人投資，料理長福島隆史待過東京與京都的料亭。店裡有兩層樓、12 間包廂，由穿和服的服務人員送菜和分菜。媒體稱它是台灣少見以活體鱈場蟹為主題的懷石餐廳，至今仍在米其林入選名單上。",
+   "food": "套餐照懷石的順序走，主角是每週從日本空運的活鱈場蟹與松葉蟹，做成刺身、汆燙、炭火燒、甲羅燒和天婦羅，蟹肉由服務人員拆好。9,800 元以上的套餐，師傅會到包廂現場處理活蟹；6,800 元的套餐不能指定蟹種。一餐大約 3 到 4 小時。",
+   "dishes": [
+    "松葉蟹刺身（冬季）",
+    "汆燙松葉蟹（冬季）",
+    "鱈場蟹炭火燒",
+    "甲羅燒",
+    "蟹肉天婦羅"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "蟹新鮮，一次吃到多種做法",
+     "服務人員拆蟹，不沾手",
+     "包廂隱私好，適合宴客"
+    ],
+    "bad": [
+     "價格偏高",
+     "有人覺得包廂隔音普通",
+     "有人反映人數與蟹量的分配不夠清楚"
+    ],
+    "src": [
+     "https://www.ptt.cc/bbs/Food/M.1733733523.A.07C.html",
+     "https://www.ptt.cc/bbs/Food/M.1702606536.A.C8F.html",
+     "https://nurseilife.cc/tsukiyoiwa/"
+    ]
+   },
+   "src": [
+    {
+     "t": "工商時報：月夜岩開店報導（2019）",
+     "u": "https://www.ctee.com.tw/news/20191220700295-430901"
+    },
+    {
+     "t": "PTT Food：月夜岩（2024）",
+     "u": "https://www.ptt.cc/bbs/Food/M.1733733523.A.07C.html"
+    },
+    {
+     "t": "官網：月夜岩 菜單與價格",
+     "u": "https://tsukiyoiwa.com/menu.html"
+    },
+    {
+     "t": "官網：月夜岩 調價與酒水公告",
+     "u": "https://tsukiyoiwa.com/news.html"
+    },
+    {
+     "t": "米其林指南：月夜岩",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/tsuki-yo-iwa"
+    }
+   ],
+   "unsure": [
+    "官網菜單頁與公告頁的價格不完全一致，2026 年 11 月起部分套餐已調價，訂位時請再問一次。",
+    "米其林提到有板前座位，但其他報導都說全是包廂，想坐板前請先問。"
+   ]
+  },
+  {
+   "id": "chuan",
+   "mid": "1193644",
+   "status": "open",
+   "reason": "",
+   "name": "筌 壽司割烹",
+   "en": "Chuan",
+   "dist": "大安區",
+   "addr": "大安區安和路一段78巷37號",
+   "tel": "02-2700-8779",
+   "web": "",
+   "ig": "",
+   "fb": "https://www.facebook.com/筌-壽司割烹-1173040079374831/",
+   "type": "壽司",
+   "cuisine": "壽司割烹",
+   "form": [
+    "無菜單",
+    "板前"
+   ],
+   "one": "板前用 600 年香杉，壽司用赤醋、白醋兩種飯，中間穿插炭火熟食",
+   "awards": [],
+   "price": {
+    "lunch": [
+     4000,
+     4000
+    ],
+    "dinner": [
+     5000,
+     6000
+    ],
+    "note": "2024 年 2 月食記：午餐 4,000 元起，晚餐約 5,000 元是食客估計；2021 年已有食記付 6,000 元。現價請問店家",
+    "svc": null,
+    "asof": "2024-02",
+    "src": "https://sushigraffiti.com/quan-sushi-kappo-02/"
+   },
+   "hours": {
+    "一": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "二": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "三": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "四": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "五": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "六": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "日": []
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://www.opentable.com.tw/restaurant/profile/186695",
+    "note": "2021 年食記提到每人訂金 1,000 元；多位食客說比同級壽司店好訂。"
+   },
+   "seats": "板前座位，另有包廂",
+   "room": "有",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "馮淯筌",
+   "story": "主廚是馮淯筌。早年在安東街開店，停業幾年後，2016 年在現在的安和路巷內重新開張。店裡的板前用樹齡 600 年的香杉製成。多年來一直在米其林入選名單上，2026 年仍入選，米其林也在 2026 年的大安區日本料理文章裡介紹過它。",
+   "food": "壽司與熟食並重。師傅依魚料選用赤醋或白醋飯，魚放在冰室保存。熟食以炭火燒烤為主，常見紅喉、蛇腹等油脂多的部位，也會做海膽玉米羹這類小菜，最後可能以黑鯥釜飯收尾，午餐和晚餐都是無菜單。",
+   "dishes": [
+    "炭燒紅喉",
+    "炭燒鮪魚蛇腹",
+    "鯖魚棒壽司",
+    "海膽玉米羹",
+    "黑鯥釜飯",
+    "竹筴魚握"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "醋飯與魚料搭配得好",
+     "炭火熟食受稱讚",
+     "比同級壽司店容易訂到"
+    ],
+    "bad": [
+     "有人覺得醋飯偏硬、酸味偏重",
+     "有人覺得部分調味偏鹹偏重",
+     "老客人提到價格漲了不少"
+    ],
+    "src": [
+     "https://sushigraffiti.com/quan-sushi-kappo-02/",
+     "https://yuhhuey1.pixnet.net/blog/posts/12225567707",
+     "https://www.ptt.cc/bbs/Food/M.1668159354.A.D99.html",
+     "https://caocaoluveat.net/2022/01/taipei-chuan-sushi-kapou/"
+    ]
+   },
+   "src": [
+    {
+     "t": "米其林指南：筌",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/uke"
+    },
+    {
+     "t": "米其林指南：大安區五間日本料理",
+     "u": "https://guide.michelin.com/tw/zh_TW/article/dining-out/5-michelin-listed-japanese-restaurant-in-daan-district-in-taipei"
+    },
+    {
+     "t": "PTT Food：筌（2022）",
+     "u": "https://www.ptt.cc/bbs/Food/M.1668159354.A.D99.html"
+    },
+    {
+     "t": "食記：筌壽司割烹（2022）",
+     "u": "https://caocaoluveat.net/2022/01/taipei-chuan-sushi-kapou/"
+    },
+    {
+     "t": "食記：筌壽司割烹（2024-02）",
+     "u": "https://sushigraffiti.com/quan-sushi-kappo-02/"
+    },
+    {
+     "t": "食記：筌壽司新址（2016）",
+     "u": "https://kuni.pixnet.net/blog/posts/9447300518"
+    }
+   ],
+   "unsure": [
+    "價格是 2024 年初的食記，晚餐只是食客估計，訂位時請先問。",
+    "近兩年的客人食記很少，仍在營業的依據是米其林 2026 名單。",
+    "沒有查到現在是否收服務費與訂金。"
+   ]
+  },
+  {
+   "id": "ken-an-ho",
+   "mid": "550737",
+   "status": "open",
+   "reason": "",
+   "name": "謙安和",
+   "en": "Ken Anho",
+   "dist": "大安區",
+   "addr": "大安區安和路一段127巷4號",
+   "tel": "02-2700-8128",
+   "web": "",
+   "ig": "",
+   "fb": "",
+   "type": "割烹懷石",
+   "cuisine": "日式割烹與握壽司",
+   "form": [
+    "無菜單",
+    "板前"
+   ],
+   "one": "中午以握壽司為主，晚上改做割烹，同一位料理長兩種吃法",
+   "awards": [],
+   "price": {
+    "lunch": [
+     4800,
+     5200
+    ],
+    "dinner": [
+     7200,
+     7200
+    ],
+    "note": "2021 年 8 月報導：午間握壽司 4,800、午間熟食套餐 5,200、晚餐 7,200。現價請問店家",
+    "svc": 10,
+    "asof": "2021-08",
+    "src": "https://tw.appledaily.com/supplement/20210825/SKUQ3YJ2OJH3NNTQUFYPCN4U24/"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "三": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "四": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "五": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "六": [
+     "12:00-14:30",
+     "18:00-21:30"
+    ],
+    "日": []
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://www.opentable.com.tw/restaurant/profile/188900",
+    "note": "可用 OpenTable 或電話訂位。"
+   },
+   "seats": "板前 8 席、包廂 3 間（2022 年資料）",
+   "room": "有",
+   "roomn": "4–6 人 2 間、地下一樓 12 人 1 間（2022 年資料）",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "和知軍雄",
+   "story": "料理長和知軍雄師承東京「神田」的神田裕行，來台後曾在西華飯店的 KOUMA 小馬掌廚。2016 年 5 月開了謙安和，屬於東允餐飲集團。2018 年台北有米其林指南以來一直是一星，2026 年仍保有這顆星。",
+   "food": "中午是握壽司套餐，壽司約 9 貫，加上小菜與熟食約 20 道；晚上以割烹為主，椀物、烤物和炸物比重高，想吃熟食建議選晚餐。椀物高湯是常被提到的強項。魚料多來自日本，菜單依當天到店的食材決定。",
+   "dishes": [
+    "真丈椀物",
+    "紅喉握",
+    "炸鮑魚",
+    "鱈魚白子天婦羅（冬季）",
+    "宇治金時最中",
+    "粽子（端午前後）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "椀物高湯清澈有味",
+     "中午道數多，吃得飽",
+     "服務細心，漬物補得勤"
+    ],
+    "bad": [
+     "有人覺得板前座位略擠",
+     "有人提到主廚會在客人面前糾正員工"
+    ],
+    "src": [
+     "https://www.ptt.cc/bbs/Food/M.1645977058.A.3BF.html",
+     "https://www.ptt.cc/bbs/Food/M.1540889243.A.40B.html",
+     "http://eggie.tw/blog/post/231878506",
+     "https://thudadai.pixnet.net/blog/post/68630498"
+    ]
+   },
+   "src": [
+    {
+     "t": "米其林指南：謙安和",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/ken-an-ho"
+    },
+    {
+     "t": "Tatler：謙安和",
+     "u": "https://www.tatlerasia.com/dining/food/謙安和"
+    },
+    {
+     "t": "米其林指南：大安區五間日本料理",
+     "u": "https://guide.michelin.com/tw/zh_TW/article/dining-out/5-michelin-listed-japanese-restaurant-in-daan-district-in-taipei"
+    },
+    {
+     "t": "PTT Food：謙安和（2021-12 用餐）",
+     "u": "https://www.ptt.cc/bbs/Food/M.1645977058.A.3BF.html"
+    },
+    {
+     "t": "蘋果新聞網：謙安和套餐與價格（2021）",
+     "u": "https://tw.appledaily.com/supplement/20210825/SKUQ3YJ2OJH3NNTQUFYPCN4U24/"
+    }
+   ],
+   "unsure": [
+    "沒有查到近年的公開價格，表列是 2021 年的數字；有整理文寫套餐 4,500 到 9,200 元，但沒有註明年份。",
+    "座位與包廂數來自 2022 年食記，現況可能不同。",
+    "近兩年的客人食記很少，評價多來自 2018 到 2022 年。"
+   ]
+  },
+  {
+   "id": "dasuke",
+   "mid": "1215886",
+   "status": "open",
+   "reason": "",
+   "name": "季肴酒 駄介",
+   "en": "Dasuke by Sakemaru",
+   "dist": "大安區",
+   "addr": "大安區四維路375之2號1樓",
+   "tel": "02-2700-0375",
+   "web": "https://tw.sakemaru.me/pages/dasuke",
+   "ig": "",
+   "fb": "",
+   "type": "割烹懷石",
+   "cuisine": "新潟料理配清酒",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "清酒公司開的割烹，單杯清酒可達 60 種，菜色帶新潟家鄉味",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     3880,
+     5880
+    ],
+    "note": "精選日台雙饗 3,880、新潟旬味饗宴 5,880；5 款清酒搭配 1,500，只限搭配無菜單料理",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://tw.sakemaru.me/pages/dasuke"
+   },
+   "hours": {
+    "一": [
+     "18:00-23:00"
+    ],
+    "二": [
+     "18:00-23:00"
+    ],
+    "三": [
+     "18:00-23:00"
+    ],
+    "四": [
+     "18:00-23:00"
+    ],
+    "五": [
+     "18:00-23:00"
+    ],
+    "六": [
+     "18:00-23:00"
+    ],
+    "日": [
+     "18:00-23:00"
+    ]
+   },
+   "hours_note": "最後點餐 22:00。官網沒有寫公休日，米其林列每日營業，較早食記寫週一休。",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-N_CWWhISrC4CtP-12Jx:inline-live-3/-N_CWXAIGjP-uu0LbutT",
+    "note": "可用 inline 訂位，有食客說一個人也好訂。"
+   },
+   "seats": "板前與高腳吧檯，另有包廂",
+   "room": "有",
+   "roomn": "8–10 人，低消 25,000 元",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "",
+   "story": "老闆阿部太一來自新潟十日町，經營日本酒品牌 Sakemaru，2023 年在四維路開了這間以清酒配料理為主題的店。開幕時的主廚高橋優介是他的新潟同鄉，在家鄉也經營割烹店。早期吧檯可以單點，米其林現在寫只供應無菜單料理。",
+   "food": "只做晚餐，套餐以新潟鄉土菜和台灣食材組成，約兩個月換一次菜單。常見的有新潟的能平煮、土鍋炊飯，以及日式漢堡，甜點也會用酒粕。每道菜都可以配清酒，不想自己選的話可以加點 5 款搭配。",
+   "dishes": [
+    "駄斯漢堡",
+    "能平煮",
+    "土鍋炊飯",
+    "和牛芯芯",
+    "酒粕冰淇淋最中"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "清酒搭配替菜色加分",
+     "漢堡讓人有記憶點",
+     "一個人用餐也自在"
+    ],
+    "bad": [
+     "有人覺得整套少了高潮",
+     "2023 年有人反映吧檯區人手少",
+     "有人覺得個別菜調味偏淡"
+    ],
+    "src": [
+     "https://www.ptt.cc/bbs/Food/M.1723990103.A.E94.html",
+     "https://globalfoodelicious.com/dasuke-by-sakemaru/",
+     "https://iamcloudfoodie.com/2024/04/06/dasuke_sakemaru/"
+    ]
+   },
+   "src": [
+    {
+     "t": "官網：駄介 套餐與營業時間",
+     "u": "https://tw.sakemaru.me/pages/dasuke"
+    },
+    {
+     "t": "米其林指南：駄介",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/dasuke"
+    },
+    {
+     "t": "鏡週刊：駄介開店報導（2023）",
+     "u": "https://www.mirrormedia.mg/story/20230928wine002"
+    },
+    {
+     "t": "PTT Food：駄介（2024）",
+     "u": "https://www.ptt.cc/bbs/Food/M.1723990103.A.E94.html"
+    }
+   ],
+   "unsure": [
+    "週一是否公休各處寫法不同，去之前請看訂位頁。",
+    "開幕時的主廚是高橋優介，現任主廚沒有查到，所以留空。"
+   ]
+  },
+  {
+   "id": "touryuumon",
+   "mid": "1207353",
+   "status": "open",
+   "reason": "",
+   "name": "鮨天本 登龍門",
+   "en": "Sushi Touryuumon",
+   "dist": "大安區",
+   "addr": "大安區忠孝東路四段216巷27弄16號",
+   "tel": "",
+   "web": "",
+   "ig": "",
+   "fb": "",
+   "type": "割烹懷石",
+   "cuisine": "割烹與壽司",
+   "form": [
+    "無菜單",
+    "板前"
+   ],
+   "one": "「鮨天本」的二店，由天本昇吾的弟子掌板前，以割烹為主、壽司為輔",
+   "awards": [],
+   "price": {
+    "lunch": [
+     3000,
+     3000
+    ],
+    "dinner": [
+     3000,
+     3000
+    ],
+    "note": "3,000 元是 2025 年 3 月食記的價格；之後菜單改以割烹為主，現價請看訂位頁",
+    "svc": 10,
+    "asof": "2025-03",
+    "src": "https://www.ptt.cc/bbs/Food/M.1754092357.A.A23.html"
+   },
+   "hours": {
+    "一": [
+     "12:00-14:30",
+     "18:30-21:30"
+    ],
+    "二": [
+     "18:30-21:30"
+    ],
+    "三": [],
+    "四": [
+     "18:30-21:30"
+    ],
+    "五": [
+     "12:00-14:30",
+     "18:30-21:30"
+    ],
+    "六": [
+     "12:00-14:30",
+     "18:30-21:30"
+    ],
+    "日": []
+   },
+   "hours_note": "依米其林 2026 資料；2025 年食記寫晚餐分 17:45 與 20:00 兩輪。",
+   "book": {
+    "how": [
+     "線上"
+    ],
+    "url": "https://inline.app/booking/-NEtvsiYkAIimSDADRbN:inline-live-1/-NEtvsyEO_4F0SZSQsXk",
+    "note": "每月 1 日 12:00 開放次月訂位，需綁信用卡；更改要在 3 天前，逾期收 50%，當日取消收全額。"
+   },
+   "seats": "板前 12 席",
+   "room": "無",
+   "roomn": "",
+   "kids": "需滿 10 歲，且能吃生食",
+   "dress": "",
+   "cork": "2022 年資料為不開放自帶酒",
+   "park": "",
+   "chef": "",
+   "story": "「鮨天本」的天本昇吾在 2022 年 12 月 18 日開的第二間店，用意是給弟子站上板前的機會，由弟子負責料理台，價位也比本店親民，不是熟客也能訂。開幕時以壽司為主，後來調整成割烹為主、壽司為輔。2026 年仍在米其林入選名單上。",
+   "food": "午晚都是無菜單，全店只有板前座位。依米其林 2026 年的介紹，現在熟食道數比剛開幕時多，壽司退為配角，每個月換一款釜飯。較早的食記常提到松前壽司、鰻魚天婦羅和玉子燒，有時會有需要加價的季節菜。",
+   "dishes": [
+    "每月更換的釜飯",
+    "松前壽司",
+    "鰻魚天婦羅",
+    "玉子燒",
+    "鮭魚卵蛋黃飯"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "玉子燒與鰻魚天婦羅受好評",
+     "以這個價位來說划算",
+     "訂不到本店時的替代選擇"
+    ],
+    "bad": [
+     "開幕期有人覺得握壽司不穩定",
+     "有人吃到帶筋的鮪魚大腹"
+    ],
+    "src": [
+     "https://www.ptt.cc/bbs/Food/M.1754092357.A.A23.html",
+     "https://thudadai.pixnet.net/blog/post/70310592",
+     "https://www.ptt.cc/bbs/Food/M.1671383848.A.CDF.html"
+    ]
+   },
+   "src": [
+    {
+     "t": "米其林指南：鮨天本 登龍門",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/sushi-touryuumon"
+    },
+    {
+     "t": "米其林指南：大安區五間日本料理",
+     "u": "https://guide.michelin.com/tw/zh_TW/article/dining-out/5-michelin-listed-japanese-restaurant-in-daan-district-in-taipei"
+    },
+    {
+     "t": "PTT Food：登龍門（2025-03 用餐）",
+     "u": "https://www.ptt.cc/bbs/Food/M.1754092357.A.A23.html"
+    },
+    {
+     "t": "鏡週刊：登龍門開幕（2022）",
+     "u": "https://www.mirrormedia.mg/story/20221214food001"
+    },
+    {
+     "t": "美麗佳人：登龍門開幕",
+     "u": "https://www.marieclaire.com.tw/lifestyle/taste/70105"
+    }
+   ],
+   "unsure": [
+    "菜單改以割烹為主後的價格沒有查到，可能高於 3,000 元。",
+    "評價多半寫於改菜單之前，只能當參考。",
+    "現在由哪位弟子主理沒有查到。",
+    "沒有查到對外公開的電話。"
+   ]
+  },
+  {
+   "id": "t-plus-t",
+   "mid": "1193698",
+   "status": "open",
+   "reason": "",
+   "name": "T+T",
+   "en": "T+T",
+   "dist": "松山區",
+   "addr": "松山區敦化北路165巷11號",
+   "tel": "02-2719-9191",
+   "web": "",
+   "ig": "",
+   "fb": "",
+   "type": "創新料理",
+   "cuisine": "法式技法亞洲菜",
+   "form": [
+    "套餐"
+   ],
+   "one": "一星餐廳裡少見的 2,680 元套餐，把亞洲小吃改成法式小份料理",
+   "awards": [
+    "Tatler Best Taiwan 2026 Best 20"
+   ],
+   "price": {
+    "lunch": [
+     2680,
+     2680
+    ],
+    "dinner": [
+     2680,
+     2680
+    ],
+    "note": "午晚同價（2026 春夏菜單），水資另計；2025 年和牛主餐加 600，配酒 4 杯 1,280、7 杯 1,680",
+    "svc": 10,
+    "asof": "2026-06",
+    "src": "https://www.tatlerasia.com/dining/food/tplust-new-spring-summer-menu-zh-hant"
+   },
+   "hours": {
+    "一": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "二": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "三": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "四": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "五": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "六": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ],
+    "日": [
+     "12:00-14:30",
+     "18:00-22:00"
+    ]
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "電話",
+     "線上"
+    ],
+    "url": "",
+    "note": "可打電話訂位；線上訂位需信用卡授權，連結請看店家社群。"
+   },
+   "seats": "一般桌席與高腳椅區，另有包廂",
+   "room": "有",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "chef": "蔡元善（Johnny）、蔡宇翔（Daniel）",
+   "story": "主廚蔡元善 2018 年開的店，店名取自 Tapas 與 Tasting。2021 年起拿到米其林一星，之後連年保有。2025 年由李至正擔任主廚，2026 年換成蔡宇翔，他上任前到馬來西亞、新加坡和韓國走了近一個月，把見聞放進新菜單。",
+   "food": "用法式技法重做亞洲街頭小吃和家常菜，每幾個月換一次菜單，午晚同一套。車輪餅造型的小點是固定班底，內餡隨季節換。2026 年春夏菜單有亞參魚、福建蝦麵，以及用鵝肝和香蘭葉做的咖椰吐司，主菜可加價換和牛。",
+   "dishes": [
+    "車輪餅（內餡隨季節換）",
+    "皮酥羊鞍",
+    "麵線生蠔（2025 秋）",
+    "鵝肝香蘭葉椰子（2026 夏）",
+    "福建蝦麵（2026 夏）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "在一星餐廳裡價格親民",
+     "把小吃做成法式料理有巧思",
+     "羊鞍受好評"
+    ],
+    "bad": [
+     "有人覺得整套表現不平均",
+     "加價和牛份量偏小",
+     "有人覺得飯類香料味單一"
+    ],
+    "src": [
+     "https://twfoodgirl.com/tplust/",
+     "https://globalfoodelicious.com/tt-taipei/",
+     "https://www.ptt.cc/bbs/Food/M.1739327260.A.348.html"
+    ]
+   },
+   "src": [
+    {
+     "t": "Tatler：T+T 2026 春夏菜單與價格",
+     "u": "https://www.tatlerasia.com/dining/food/tplust-new-spring-summer-menu-zh-hant"
+    },
+    {
+     "t": "台灣英文新聞：新主廚蔡宇翔（2026）",
+     "u": "https://www.taiwannews.com.tw/zh/news/6391228"
+    },
+    {
+     "t": "米其林指南：T+T",
+     "u": "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/t-t"
+    },
+    {
+     "t": "工商時報：T+T（2025-05）",
+     "u": "https://www.ctee.com.tw/news/20250527700410-430901"
+    },
+    {
+     "t": "PTT Food：T+T（2025）",
+     "u": "https://www.ptt.cc/bbs/Food/M.1739327260.A.348.html"
+    }
+   ],
+   "unsure": [
+    "價格是 2026 年春夏菜單，冬季菜單的價格沒有查到。",
+    "和牛加價是 2025 年的資料，現在是否加價請再問。",
+    "包廂的人數與低消沒有查到。"
+   ]
+  }
+ ]
+}
