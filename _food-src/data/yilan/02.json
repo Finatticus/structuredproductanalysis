@@ -1,0 +1,1206 @@
+{
+ "items": [
+  {
+   "id": "ishikawa-yilan",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "石川手作料理",
+   "en": "",
+   "dist": "員山鄉",
+   "addr": "員山鄉隘界六路68號",
+   "tel": "03-923-3255",
+   "web": "",
+   "ig": "",
+   "fb": "",
+   "type": "割烹懷石",
+   "cuisine": "日式海鮮無菜單",
+   "form": [
+    "無菜單",
+    "套餐"
+   ],
+   "one": "員山的兩層玻璃屋，邊看庭園山景邊吃海鮮為主的無菜單，依預算分級",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1000,
+     3000
+    ],
+    "dinner": [
+     1000,
+     3000
+    ],
+    "note": "每人 1,000 元起，另有 1,500、2,000、2,500、3,000 元；五人以上可選每人 600 元方案",
+    "svc": 10,
+    "asof": "2023-07",
+    "src": "https://tw.trip.com/moments/detail/yilan-1383-119458736/"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:00",
+     "17:30-20:30"
+    ],
+    "二": [],
+    "三": [
+     "11:30-14:00",
+     "17:30-20:30"
+    ],
+    "四": [
+     "11:30-14:00",
+     "17:30-20:30"
+    ],
+    "五": [
+     "11:30-14:00",
+     "17:30-20:30"
+    ],
+    "六": [
+     "11:30-14:00",
+     "17:30-20:30"
+    ],
+    "日": [
+     "11:30-14:00",
+     "17:30-20:30"
+    ]
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "電話"
+    ],
+    "url": "",
+    "note": "建議先打電話訂位，週末更要提早"
+   },
+   "seats": "一樓近庭園，二樓可看山，靠窗最好",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "go": "在員山鄉郊區，建議開車或從宜蘭車站搭計程車",
+   "chef": "",
+   "story": "2019 年在員山開幕的玻璃屋餐廳，食材部分是自己種的，也向附近小農買。2025 年 8 月、2026 年 6 月都還有人寫用餐心得。主廚姓名沒有查到。",
+   "food": "無菜單，海鮮分量重，先上大盤生魚片，再來有清蒸龍蝦、石板烤肉、海鮮牛奶鍋和雞湯。擺盤浮誇，適合一家人分著吃。帳單另加一成服務費。預算不同，菜色也會跟著調整。",
+   "dishes": [
+    "生魚片海鮮大拼盤",
+    "小卷米粉湯",
+    "清蒸龍蝦蒜蓉粉絲",
+    "石板烤牛小排、豬肋排",
+    "德國豬腳",
+    "牛奶南瓜海鮮鍋"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "玻璃屋採光和山景好拍",
+     "生魚片擺盤漂亮，份量夠吃飽",
+     "適合家庭聚餐"
+    ],
+    "bad": [
+     "調味普通，少了創意",
+     "人多時偏吵"
+    ],
+    "src": [
+     "https://ifoodie.tw/post/632576197cc7fc35857c2b5b",
+     "https://www.twosevenths.com/en/service/restaurant-yilan-ishikawa.md",
+     "https://roxfungkimo.pixnet.net/blog/posts/903900690953549591"
+    ]
+   },
+   "src": [
+    {
+     "t": "愛食記：2022 食記",
+     "u": "https://ifoodie.tw/post/632576197cc7fc35857c2b5b"
+    },
+    {
+     "t": "Two Sevenths：2025-08 到訪",
+     "u": "https://www.twosevenths.com/en/service/restaurant-yilan-ishikawa.md"
+    },
+    {
+     "t": "愛食記：石川手作料理",
+     "u": "https://ifoodie.tw/restaurant/5dba789e226139119f8dc4eb-%E7%9F%B3%E5%B7%9D%E6%89%8B%E4%BD%9C%E6%96%99%E7%90%86"
+    },
+    {
+     "t": "寶小銘：2026-06 食記",
+     "u": "https://roxfungkimo.pixnet.net/blog/posts/903900690953549591"
+    },
+    {
+     "t": "Trip.com：2023-07 價格",
+     "u": "https://tw.trip.com/moments/detail/yilan-1383-119458736/"
+    }
+   ],
+   "unsure": [
+    "1,000 元起的各檔價格是 2022 到 2023 年的，現價請打電話問",
+    "2026 年 6 月的食記登記每人約 660 元，可能是 600 元的多人方案加一成服務費"
+   ]
+  },
+  {
+   "id": "formosa-pearl",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "掌上明珠會館",
+   "en": "Formosa Pearl",
+   "dist": "壯圍鄉",
+   "addr": "壯圍鄉大福路二段102號",
+   "tel": "03-930-8988",
+   "web": "https://www.formosapearl.com/",
+   "ig": "",
+   "fb": "",
+   "type": "割烹懷石",
+   "cuisine": "日式創意懷石",
+   "form": [
+    "無菜單",
+    "套餐"
+   ],
+   "one": "壯圍的庭園會館，每月換菜的懷石風套餐，屋裡擺滿主人收藏的古董家具",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1900,
+     3500
+    ],
+    "dinner": [
+     1900,
+     3500
+    ],
+    "note": "葷食 1,900、2,600、3,500 元；素食 1,450 元、兒童餐 600 元；2,600 元以上要先付五成訂金；只收現金",
+    "svc": 10,
+    "asof": "2024-05",
+    "src": "https://anise.tw/265670"
+   },
+   "hours": {
+    "一": [
+     "11:00-15:00",
+     "17:00-21:30"
+    ],
+    "二": [
+     "11:00-15:00",
+     "17:00-21:30"
+    ],
+    "三": [
+     "11:00-15:00",
+     "17:00-21:30"
+    ],
+    "四": [
+     "11:00-15:00",
+     "17:00-21:30"
+    ],
+    "五": [
+     "11:00-15:00",
+     "17:00-21:30"
+    ],
+    "六": [
+     "11:00-15:00",
+     "17:00-21:30"
+    ],
+    "日": [
+     "11:00-15:00",
+     "17:00-21:30"
+    ]
+   },
+   "hours_note": "預約制；午餐 11:30、晚餐 17:30 開始供餐，可提早半小時入園",
+   "book": {
+    "how": [
+     "電話"
+    ],
+    "url": "",
+    "note": "平日約 1 週前、假日約 1 個月前訂；7 人以上或滿 1 萬元先付三成訂金"
+   },
+   "seats": "庭園會館，二樓有茶館",
+   "room": "有",
+   "roomn": "有大小不同的包廂，低消沒有查到",
+   "kids": "6–11 歲兒童餐 600 元",
+   "dress": "",
+   "cork": "",
+   "park": "附設免費停車場",
+   "go": "在壯圍鄉田間，建議開車或從宜蘭車站搭計程車",
+   "chef": "",
+   "story": "2012 年就有食記的老牌庭園餐廳，主人從中國各地收集古董家具，把餐廳、茶館和藝術收藏放在一起，院子還養鳥。多年來一直是宜蘭人帶長輩或外地客人吃飯的地方。",
+   "food": "照懷石的順序上菜，從珍味、生魚片、烤物、醋物、蒸物，到主食和甜點，每月換一次。海鮮以野生漁獲為主，味道清淡，也有完整的素食套餐。同桌葷食最多選兩種價位。",
+   "dishes": [
+    "胡麻黑豆腐",
+    "煎烤紅喉",
+    "清蒸波士頓龍蝦",
+    "澳洲牛小排",
+    "哈密瓜紅豆奶酪"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.7,
+     "n": 3083,
+     "asof": "2026-10"
+    },
+    "good": [
+     "庭園、鳥園和古董收藏很有看頭",
+     "海鮮新鮮，擺盤精緻",
+     "素食者也能調整套餐"
+    ],
+    "bad": [
+     "價位在宜蘭偏高",
+     "只收現金，訂金規定較多"
+    ],
+    "src": [
+     "https://wanderlog.com/place/details/1320032",
+     "https://anise.tw/265670",
+     "https://bjsmile.tw/post-30780762/"
+    ]
+   },
+   "src": [
+    {
+     "t": "紫色微笑：掌上明珠會館",
+     "u": "https://bjsmile.tw/post-30780762/"
+    },
+    {
+     "t": "愛食記：掌上明珠會館",
+     "u": "https://ifoodie.tw/restaurant/5594c93ec03a10074185c684-%E6%8E%8C%E4%B8%8A%E6%98%8E%E7%8F%A0%E6%9C%83%E9%A4%A8"
+    },
+    {
+     "t": "Wanderlog：Google 評論（最近 2026-10）",
+     "u": "https://wanderlog.com/place/details/1320032"
+    },
+    {
+     "t": "愛吃鬼芸芸：2024-05 食記",
+     "u": "https://anise.tw/265670"
+    },
+    {
+     "t": "會館官網：供餐時間",
+     "u": "https://www.formosapearl.com/contacts-zh-tw.html"
+    }
+   ],
+   "unsure": [
+    "1,900 元等價格是 2024 年 5 月食記寫的，2026 年 6 月更新的部落格寫法相同，但沒有店家公告可以對照"
+   ]
+  },
+  {
+   "id": "calma-yilan",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "宜自若",
+   "en": "CALMA Private Kitchen by DN",
+   "dist": "壯圍鄉",
+   "addr": "壯圍鄉大福路三段47巷6號",
+   "tel": "0909-849-937",
+   "web": "",
+   "ig": "https://www.instagram.com/calma_yilan/",
+   "fb": "https://www.facebook.com/p/%E5%AE%9C%E8%87%AA%E8%8B%A5-CALMA-Private-Kitchen-by-DN-61552300928656/",
+   "type": "歐陸料理",
+   "cuisine": "西班牙私廚",
+   "form": [
+    "無菜單",
+    "套餐"
+   ],
+   "one": "隱丹廚的西班牙主廚搬到壯圍開的私廚，一天只接一組客人",
+   "awards": [],
+   "price": {
+    "lunch": [
+     2000,
+     2000
+    ],
+    "dinner": [
+     2500,
+     3000
+    ],
+    "note": "2024 年 12 月報導：午餐每人 2,000 元，晚餐 2,500–3,000 元，菜單依客人需求設計；最低人數沒有查到",
+    "svc": null,
+    "asof": "2024-12",
+    "src": "https://www.tatlerasia.com/dining/food/taiwan-fine-dining-trends-tatler-dining-zh-hant"
+   },
+   "hours": null,
+   "hours_note": "一天只做一餐、只接一組，日期和時間要和店家約",
+   "book": {
+    "how": [
+     "電話",
+     "IG"
+    ],
+    "url": "",
+    "note": "一天只接一組，想去的日期請提早問"
+   },
+   "seats": "一次一組，最多約 12 人",
+   "room": "有",
+   "roomn": "整間只接一組，最多約 12 人",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "go": "在壯圍鄉田間，建議開車或從宜蘭車站搭計程車",
+   "chef": "Daniel Negreira",
+   "story": "主廚 Daniel Negreira 來自西班牙，在台北開過 El Toro、DN Innovación、Hidden by DN（隱丹廚）等餐廳。他結束台北事業後搬到宜蘭，2024 年 11 月和太太 Terri 開了這間私廚，太太負責外場。",
+   "food": "沒有固定菜單，主廚先了解客人的喜好，再用宜蘭當天的魚和蔬菜做西班牙、地中海風味的套餐。因為一次只做一組，可以直接和主廚聊菜，忌口和想吃的東西也能事先說。",
+   "dishes": [
+    "鮮魚三重奏",
+    "宜蘭漁獲地中海料理",
+    "依客人設計的套餐"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "一次一組，安靜又能和主廚聊天",
+     "宜蘭食材配西班牙做法，很少見",
+     "女主人上菜節奏好，解說細心"
+    ],
+    "bad": [
+     "一天一組，日期不好約"
+    ],
+    "src": [
+     "https://www.businesstoday.com.tw/article/category/183031/post/202606100085/",
+     "https://www.threads.com/@__dear__sean/post/DT4tQnKEj2q/"
+    ]
+   },
+   "src": [
+    {
+     "t": "今周刊：韓良憶寫宜自若",
+     "u": "https://www.businesstoday.com.tw/article/category/183031/post/202606100085/"
+    },
+    {
+     "t": "Tatler Dining：台灣餐飲動態",
+     "u": "https://www.tatlerasia.com/dining/food/taiwan-fine-dining-trends-tatler-dining-zh-hant"
+    },
+    {
+     "t": "愛心商城：CALMA 宜自若",
+     "u": "https://www.cherishnlove.com/blog/17090"
+    },
+    {
+     "t": "Threads：客人 2026-01 用餐心得",
+     "u": "https://www.threads.com/@__dear__sean/post/DT4tQnKEj2q/"
+    }
+   ],
+   "unsure": [
+    "價格是 2024 年 12 月剛開幕時的，現在多少請直接問",
+    "有的寫每晚一組，有的寫一天只做一餐，午餐能不能訂請先確認"
+   ]
+  },
+  {
+   "id": "songwu",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "嵩屋會館",
+   "en": "",
+   "dist": "大同鄉",
+   "addr": "大同鄉松羅村玉蘭20號（逢春園渡假別墅）",
+   "tel": "03-980-1942",
+   "web": "https://fengchunvilla.com.tw/",
+   "ig": "",
+   "fb": "",
+   "type": "創新料理",
+   "cuisine": "宜蘭食材無菜單",
+   "form": [
+    "無菜單",
+    "套餐"
+   ],
+   "one": "太平山腳下民宿裡的預約制餐廳，民宿第二代學藍帶廚藝，用宜蘭食材做套餐",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1050,
+     1050
+    ],
+    "dinner": [
+     1100,
+     1100
+    ],
+    "note": "外客午餐 1,050 元起、晚餐 1,100 元；部分湯品和加點另外計價。2026 年 12 月的整理文寫平均每人 1,000–1,200 元",
+    "svc": 10,
+    "asof": "2025-02",
+    "src": "https://fengchunvilla.com.tw/2025/02/20/%E5%B5%A9%E5%B1%8B%E9%A4%90%E5%BB%B3%E5%8D%88%E9%A4%90%E4%BE%9B%E6%87%89%E6%99%82%E9%96%93/"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:30",
+     "18:00-20:00"
+    ],
+    "二": [
+     "18:00-20:00"
+    ],
+    "三": [
+     "18:00-20:00"
+    ],
+    "四": [
+     "11:30-14:30",
+     "18:00-20:00"
+    ],
+    "五": [
+     "11:30-14:30",
+     "18:00-20:00"
+    ],
+    "六": [
+     "11:30-14:30",
+     "18:00-20:00"
+    ],
+    "日": [
+     "11:30-14:30",
+     "18:00-20:00"
+    ]
+   },
+   "hours_note": "採農業部網站 2026 年 12 月的時段；店家官網寫午餐週二至六 12:00 或 12:30 入座、晚餐週三至日 18:00 入座，訂位時務必確認",
+   "book": {
+    "how": [
+     "線上",
+     "電話",
+     "LINE",
+     "Email"
+    ],
+    "url": "https://inline.app/booking/-MoC-8ik3JewBpvC6tur:inline-live-2/-MoC-8tVZyugTADVyEBq",
+    "note": "一定要先訂，外客也能訂；外客晚餐在用餐前兩天才確認有沒有位子"
+   },
+   "seats": "座位有限，數量未查到",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "go": "在往太平山方向的玉蘭茶區，離車站遠，建議開車",
+   "chef": "林嵩浩（Howard）",
+   "story": "逢春園渡假別墅的餐廳，原本只做住宿客的餐點。疫情期間原主廚離開，第二代林嵩浩接手廚房，把舊農家廚房改成新餐廳，也開放外客訂位。他後來到高雄的藍帶學校進修，2023 年底結業。",
+   "food": "無菜單套餐，菜色跟著季節換，部分前菜、湯和主菜可以選。常用五結鴨賞、壯圍花生、大溪吻仔魚、龜山島透抽和文山包種茶。最固定的一道是細肉燥飯，最後是和菓子與水果。",
+   "dishes": [
+    "細肉燥飯",
+    "炙燒櫻桃鴨賞最中餅",
+    "花生豆腐配豆腐乳泡沫",
+    "包種茶牛肉湯",
+    "吻仔魚嫩蒸蛋",
+    "龜山島透抽"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "細肉燥飯和包種茶牛肉湯常被稱讚",
+     "擺盤細緻，在地食材用得巧",
+     "看得到蘭陽平原山景"
+    ],
+    "bad": [
+     "回訪客覺得鱸魚不如第一次",
+     "地點在山腳，沒開車難到"
+    ],
+    "src": [
+     "https://margaret.tw/yilan-fengchunvilla-cuisine/",
+     "https://ezgo.ardswc.gov.tw/zh-tw/tianmama/7125/"
+    ]
+   },
+   "src": [
+    {
+     "t": "農業易遊網：嵩屋餐廳",
+     "u": "https://ezgo.ardswc.gov.tw/zh-tw/tianmama/7125/"
+    },
+    {
+     "t": "商周：田媽媽報導（2026-12）",
+     "u": "https://www.businessweekly.com.tw/business/indep/1008262"
+    },
+    {
+     "t": "逢春園官網：供餐時間與價格",
+     "u": "https://fengchunvilla.com.tw/2025/02/20/%E5%B5%A9%E5%B1%8B%E9%A4%90%E5%BB%B3%E5%8D%88%E9%A4%90%E4%BE%9B%E6%87%89%E6%99%82%E9%96%93/"
+    },
+    {
+     "t": "瑪格：嵩屋會館三訪",
+     "u": "https://margaret.tw/yilan-fengchunvilla-cuisine/"
+    },
+    {
+     "t": "卡夫卡愛旅行：宜蘭無菜單料理",
+     "u": "https://kafu.tw/yilan-no-menu-restaurant/"
+    },
+    {
+     "t": "逢春園官網：供餐公告",
+     "u": "https://fengchunvilla.com.tw/special-offers/?lang=en"
+    }
+   ],
+   "unsure": [
+    "價格是店家 2025 年 2 月公告的，官網目前還是這個價，訂位時請再確認",
+    "午餐與晚餐開哪幾天，官網和農業部網站寫法不同"
+   ]
+  },
+  {
+   "id": "red-lantern-yilan",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "紅樓中餐廳",
+   "en": "Red Lantern",
+   "dist": "宜蘭市",
+   "addr": "宜蘭市民權路二段36號6樓（蘭城晶英酒店）",
+   "tel": "03-910-1011",
+   "web": "https://www.silksplace-yilan.com.tw/n/food_red_lantern.aspx",
+   "ig": "",
+   "fb": "",
+   "type": "其他中菜",
+   "cuisine": "櫻桃鴨、中餐",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "蘭城晶英的中餐廳，招牌是一隻櫻桃鴨做五吃，鴨肉握壽司最出名",
+   "awards": [
+    "500盤 2024 一盤"
+   ],
+   "price": {
+    "lunch": [
+     1450,
+     1950
+    ],
+    "dinner": [
+     1450,
+     1950
+    ],
+    "note": "人均估計：四人套餐 5,800 元、平日單點五吃 3,888 元（兩人分）；2027/1/1 起為 6,000 與 3,999 元；假日至少點四人套餐",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://picnicstory.tw/silks-place-yilan-red-lantern-duck/"
+   },
+   "hours": {
+    "一": [
+     "11:00-15:00",
+     "17:00-21:00"
+    ],
+    "二": [
+     "11:00-15:00",
+     "17:00-21:00"
+    ],
+    "三": [
+     "11:00-15:00",
+     "17:00-21:00"
+    ],
+    "四": [
+     "11:00-15:00",
+     "17:00-21:00"
+    ],
+    "五": [
+     "11:00-15:00",
+     "17:00-21:00"
+    ],
+    "六": [
+     "11:00-15:00",
+     "17:00-21:00"
+    ],
+    "日": [
+     "11:00-15:00",
+     "17:00-21:00"
+    ]
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://booking.silksplace-yilan.com.tw/redlantern/redlantern_c.aspx",
+    "note": "全預約制，開放 3 個月內；每桌訂金 1,000 元，3 天前可取消"
+   },
+   "seats": "每桌最多 10 人",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "葡萄酒每瓶 500 元、烈酒每瓶 1,000 元",
+   "park": "飯店地下停車場，消費滿額可折抵",
+   "go": "",
+   "chef": "林瑞勇",
+   "story": "蘭城晶英酒店 6 樓的中餐廳，因為把宜蘭櫻桃鴨做成一鴨五吃而出名，很多人專程來宜蘭吃。飯店行政總主廚林瑞勇是這套鴨料理的推手。沒有住宿也能訂位，2024 年得過 500盤。",
+   "food": "重點是約 5 公斤的櫻桃鴨，師傅片皮後做成握壽司、三星蔥餅捲鴨、滷味、鴨骨料理和白菜鴨湯。套餐再配小菜、海鮮、主廚菜和甜點。平日兩人可只點一份五吃。",
+   "dishes": [
+    "櫻桃鴨握壽司",
+    "片皮鴨捲三星蔥餅",
+    "慢火白菜煲鴨湯",
+    "香滷鴨小拼",
+    "紅樓小滿漢"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "鴨肉握壽司幾乎人人推薦",
+     "蔥餅皮薄，鴨皮香",
+     "飯店停車方便"
+    ],
+    "bad": [
+     "假日一定要點四人套餐",
+     "白飯另外算錢，湊人數才划算"
+    ],
+    "src": [
+     "https://vivianguide.tw/silksplace-yilan-red-lantern/",
+     "https://picnicstory.tw/silks-place-yilan-red-lantern-duck/",
+     "https://ifoodie.tw/restaurant/5594c138c03a10074185c24f-%E7%B4%85%E6%A8%93%E4%B8%AD%E9%A4%90%E5%BB%B3"
+    ]
+   },
+   "src": [
+    {
+     "t": "PicnicStory：紅樓菜單價格",
+     "u": "https://picnicstory.tw/silks-place-yilan-red-lantern-duck/"
+    },
+    {
+     "t": "Vivian：紅樓中餐廳食記",
+     "u": "https://vivianguide.tw/silksplace-yilan-red-lantern/"
+    },
+    {
+     "t": "凱渡廣場酒店：宜蘭餐廳推薦",
+     "u": "https://www.archipelago.com.tw/news-detail/recommended-restaurants-in-yilan/"
+    },
+    {
+     "t": "500輯：2024 500盤名單",
+     "u": "https://500times.udn.com/wtimes/story/122412/8238716"
+    },
+    {
+     "t": "蘭城晶英官網：紅樓中餐廳",
+     "u": "https://www.silksplace-yilan.com.tw/n/food_red_lantern.aspx"
+    }
+   ],
+   "unsure": [
+    "春節（2027/2/6–2/10）只賣特餐，四人 6,800 元起"
+   ]
+  },
+  {
+   "id": "dana-restaurant",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "DANA Restaurant 刺蔥餐廳",
+   "en": "DANA Restaurant",
+   "dist": "宜蘭市",
+   "addr": "宜蘭市嵐峰路一段109號",
+   "tel": "0921-519-033",
+   "web": "https://www.danarestaurants.com/",
+   "ig": "https://www.instagram.com/_danarestaurant_/",
+   "fb": "https://www.facebook.com/people/DANA-Restaurant/61567041482167/",
+   "type": "創新料理",
+   "cuisine": "炭烤熟成西餐",
+   "form": [
+    "可單點"
+   ],
+   "one": "台東長濱原住民主廚開的炭烤餐廳，招牌是熟成 14 天的宜蘭櫻桃鴨胸",
+   "awards": [],
+   "price": {
+    "lunch": null,
+    "dinner": [
+     1800,
+     2000
+    ],
+    "note": "單點，人均估計：2026 年 10 月的整理文寫 2,000 元以上，愛食記登記約 1,830 元；訂位頁寫每人低消 800 元",
+    "svc": 10,
+    "asof": "2026-10",
+    "src": "https://www.archipelago.com.tw/news-detail/recommended-restaurants-in-yilan/"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [
+     "11:30-16:00",
+     "17:00-21:00"
+    ],
+    "四": [
+     "11:30-16:00",
+     "17:00-21:00"
+    ],
+    "五": [
+     "11:30-16:00",
+     "17:00-21:00"
+    ],
+    "六": [
+     "11:30-16:00",
+     "17:00-21:00"
+    ],
+    "日": [
+     "11:30-16:00",
+     "17:00-21:00"
+    ]
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-OAHOC6sUNFJjRR85rBB:inline-live-3/-OAHOCEIRFrrd60sjaiT",
+    "note": "可線上訂位，用餐時間約 2 小時；可包場客製菜單"
+   },
+   "seats": "一樓正餐區，二樓賣早午餐與甜點",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "有兒童椅",
+   "dress": "",
+   "cork": "",
+   "park": "無專屬停車場，可停運動公園旁白線",
+   "go": "在宜蘭運動公園旁，從宜蘭車站搭計程車或開車較方便",
+   "chef": "林楚瑜（Sky）",
+   "story": "創辦人林楚瑜來自台東長濱，是原住民主廚，做餐飲超過 13 年，待過米其林一星餐廳。搬到宜蘭後，2025 年農曆年間開了這間店。Dana 是原住民語的刺蔥，店名就從這個香料來。",
+   "food": "主打炭火直烤和熟成，用宜蘭大溪漁港的魚、龜山島的蝦和在地櫻桃鴨，加上原住民香料。菜以單點分享為主，從熟成生魚片、炭烤章魚到牛排，甜點有巴斯克蛋糕。",
+   "dishes": [
+    "炭烤熟成 14 天櫻桃鴨胸",
+    "乾式熟成生魚片",
+    "炭烤 Prime 熟成肋眼",
+    "炭烤宜蘭章魚腳",
+    "巴斯克蛋糕（季節口味）"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "鴨胸和熟成生魚片最受推薦",
+     "開放廚房看得到炭烤過程",
+     "環境有質感，適合約會聚餐"
+    ],
+    "bad": [
+     "沒有專屬停車場"
+    ],
+    "src": [
+     "https://kafu.tw/dana/",
+     "https://happytravel.tw/dana-restaurant/"
+    ]
+   },
+   "src": [
+    {
+     "t": "DANA 官網：關於我們",
+     "u": "https://www.danarestaurants.com/%E9%97%9C%E6%96%BC%E6%88%91%E5%80%91"
+    },
+    {
+     "t": "卡夫卡愛旅行：DANA",
+     "u": "https://kafu.tw/dana/"
+    },
+    {
+     "t": "黑皮的旅遊筆記：DANA 食記",
+     "u": "https://happytravel.tw/dana-restaurant/"
+    },
+    {
+     "t": "凱渡廣場酒店：宜蘭餐廳推薦",
+     "u": "https://www.archipelago.com.tw/news-detail/recommended-restaurants-in-yilan/"
+    },
+    {
+     "t": "Yahoo 新聞：2026-10 報導",
+     "u": "https://tw.news.yahoo.com/%E5%AE%9C%E8%98%AD%E9%A4%90%E9%A3%B2%E7%BE%8E%E5%AD%B8%E6%96%B0%E7%AF%87%E7%AB%A0-dana%E5%88%BA%E8%94%A5%E9%A4%90%E5%BB%B3-%E5%8E%9F%E6%B0%91%E9%A2%A8%E5%9C%9F%E7%95%B6%E4%BB%A3%E6%96%99%E7%90%86%E9%87%8D%E6%96%B0%E8%A9%AE%E9%87%8B-133057867.html"
+    },
+    {
+     "t": "愛食記：DANA Restaurant",
+     "u": "https://ifoodie.tw/restaurant/68288cfd927f8058f7b01b94-DANA-Restaurant"
+    }
+   ],
+   "unsure": [
+    "官網菜單是圖片，單道價格沒有查到，人均是別人整理的估計",
+    "公休日官網寫週一、週二，有部落格寫週日、週一，這裡採官網"
+   ]
+  },
+  {
+   "id": "duxiaoyue-yilan",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "渡小月餐廳",
+   "en": "",
+   "dist": "宜蘭市",
+   "addr": "宜蘭市復興路三段58號",
+   "tel": "03-932-4414",
+   "web": "https://www.do1968.com/",
+   "ig": "https://www.instagram.com/dofamily1968/",
+   "fb": "https://www.facebook.com/dofamily1968",
+   "type": "台菜",
+   "cuisine": "宜蘭手路菜",
+   "form": [
+    "套餐",
+    "可單點"
+   ],
+   "one": "開業超過五十年的宜蘭菜老店，糕渣和西魯肉是必點，菜曾上過國宴",
+   "awards": [],
+   "price": {
+    "lunch": [
+     400,
+     600
+    ],
+    "dinner": [
+     800,
+     1100
+    ],
+    "note": "人均估計。官網桌菜每桌 6,800–30,000 元；8,800、10,800 元兩檔以 10 人算，每人約 880–1,080 元。酒水、白飯另計",
+    "svc": 10,
+    "asof": "2026-12",
+    "src": "https://www.do1968.com/pages/banquet"
+   },
+   "hours": {
+    "一": [
+     "11:30-14:00",
+     "17:00-20:00"
+    ],
+    "二": [
+     "11:30-14:00",
+     "17:00-20:00"
+    ],
+    "三": [
+     "11:30-14:00",
+     "17:00-20:00"
+    ],
+    "四": [
+     "11:30-14:00",
+     "17:00-20:00"
+    ],
+    "五": [
+     "11:30-14:00",
+     "17:00-20:00"
+    ],
+    "六": [
+     "11:30-14:00",
+     "17:00-20:00"
+    ],
+    "日": [
+     "11:30-14:00",
+     "17:00-20:00"
+    ]
+   },
+   "hours_note": "晚餐也有 17:30-20:30 的寫法",
+   "book": {
+    "how": [
+     "電話",
+     "LINE",
+     "FB"
+    ],
+    "url": "",
+    "note": "要先訂位；桌菜先付兩成訂金，請提早說明人數和預算"
+   },
+   "seats": "小桌區、二樓宴會廳、三樓包廂",
+   "room": "有",
+   "roomn": "三樓有主題包廂，人數與低消未查到",
+   "kids": "有兒童高腳椅",
+   "dress": "",
+   "cork": "",
+   "park": "免費停車場",
+   "go": "",
+   "chef": "陳兆麟",
+   "story": "宜蘭市的台菜老店，2020 年辦過 50 週年慶，由陳家經營，傳到第四代總舖師陳兆麟手上。他常上美食節目推廣台菜，也把宜蘭家鄉菜帶進國宴。店裡至今同時做家庭聚餐、宴席和外帶。",
+   "food": "賣的是宜蘭傳統宴席菜。糕渣外表看起來不燙，裡面是滾燙的高湯凍；西魯肉是大白菜、肉絲和蛋酥的燴菜。人多點合菜，人少可選個人套餐，最後常以杏仁豆腐收尾。",
+   "dishes": [
+    "糕渣",
+    "西魯肉",
+    "海鮮炒麵",
+    "龍蝦壽司捲",
+    "杏仁豆腐"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "吃得到傳統宜蘭菜",
+     "杏仁豆腐等甜點受好評",
+     "有包廂和停車場，適合長輩聚餐"
+    ],
+    "bad": [
+     "有人覺得宴席菜色一般、不值價錢",
+     "二樓像婚宴場地，氣氛普通"
+    ],
+    "src": [
+     "https://bjsmile.tw/post-30324152/",
+     "https://ifoodie.tw/restaurant/5594bf61c03a10074185c136-%E6%B8%A1%E5%B0%8F%E6%9C%88%E9%A4%90%E5%BB%B3"
+    ]
+   },
+   "src": [
+    {
+     "t": "紫色微笑：宜蘭渡小月餐廳",
+     "u": "https://bjsmile.tw/post-30324152/"
+    },
+    {
+     "t": "渡小月官網",
+     "u": "https://www.do1968.com/pages/menu"
+    },
+    {
+     "t": "愛食記：渡小月餐廳",
+     "u": "https://ifoodie.tw/restaurant/5594bf61c03a10074185c136-%E6%B8%A1%E5%B0%8F%E6%9C%88%E9%A4%90%E5%BB%B3"
+    },
+    {
+     "t": "渡小月官網：桌菜價格",
+     "u": "https://www.do1968.com/pages/banquet"
+    },
+    {
+     "t": "渡小月 LINE 官方帳號",
+     "u": "https://page.line.me/146sgupw"
+    },
+    {
+     "t": "渡小月官網：少人用餐",
+     "u": "https://www.do1968.com/blogs/news/small-group-dining-duxiaoyue"
+    }
+   ],
+   "unsure": [
+    "個人套餐的現價沒有查到，舊食記寫 600 到 1,000 元不等，請打電話問",
+    "午餐人均是部落格的估計",
+    "對宴席的負評多是 2020 年的"
+   ]
+  },
+  {
+   "id": "hatsumono",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "初物 輕懷石料理",
+   "en": "",
+   "dist": "宜蘭市",
+   "addr": "宜蘭市公園路489號",
+   "tel": "03-925-5860",
+   "web": "",
+   "ig": "",
+   "fb": "https://www.facebook.com/hatumono.taiwan/",
+   "type": "割烹懷石",
+   "cuisine": "輕懷石",
+   "form": [
+    "套餐",
+    "板前"
+   ],
+   "one": "宜蘭運動公園旁的小店，1,380 元吃八道輕懷石，也能預訂客製套餐",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1380,
+     2500
+    ],
+    "dinner": [
+     1380,
+     2500
+    ],
+    "note": "套餐 1,380、2,500 元；客製 3,000–5,000 元要 5 天前訂；週三至週五中午另有 380–880 元定食；不收服務費、不能刷卡",
+    "svc": null,
+    "asof": "2026-08",
+    "src": "https://kafu.tw/hatumono/"
+   },
+   "hours": {
+    "一": [],
+    "二": [],
+    "三": [
+     "12:00-14:30",
+     "18:00-21:00"
+    ],
+    "四": [
+     "12:00-14:30",
+     "18:00-21:00"
+    ],
+    "五": [
+     "12:00-14:30",
+     "18:00-21:00"
+    ],
+    "六": [
+     "12:00-14:30",
+     "18:00-21:00"
+    ],
+    "日": [
+     "12:00-14:30",
+     "18:00-21:00"
+    ]
+   },
+   "hours_note": "",
+   "book": {
+    "how": [
+     "線上",
+     "電話"
+    ],
+    "url": "https://inline.app/booking/-MpdNN4VkAKkt4Yl1scd:inline-live-2/-MpdNNNEIX2QlJy4NQ9y",
+    "note": "座位少，務必先訂；餐點也要在訂位時一起選好，可指定板前"
+   },
+   "seats": "板前座位與少數桌位",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "有兒童椅",
+   "dress": "",
+   "cork": "",
+   "park": "路邊停車",
+   "go": "在宜蘭運動公園旁，從宜蘭車站搭計程車或開車較方便",
+   "chef": "小林師傅",
+   "story": "約 2020 年開在宜蘭運動公園旁。小林師傅做日本料理 17 年，待過台北的高級日料店、飯店和私人招待所，也去日本進修過，回宜蘭開了這間以套餐為主的小店。",
+   "food": "1,380 元套餐有八道，從前菜、生魚片、茶碗蒸、海膽鮭魚卵小缽，到石板牛或海鮮主菜、土鍋飯和甜點。用當季魚，調味清淡。捕得到南澳鰹魚時，會做稻草燒。",
+   "dishes": [
+    "赤海膽鮭魚卵冷缽",
+    "鰹魚稻草燒（限季節）",
+    "石板牛",
+    "黑松露土鍋飯",
+    "金殼甜蝦"
+   ],
+   "rev": {
+    "score": {
+     "g": 4.6,
+     "n": 494,
+     "asof": "2026-11"
+    },
+    "good": [
+     "魚新鮮，調味清淡吃得到原味",
+     "師傅用心，器皿也講究",
+     "不收服務費"
+    ],
+    "bad": [
+     "座位少，沒訂很難吃到",
+     "不能刷卡",
+     "有人覺得燈光太亮、上菜太快"
+    ],
+    "src": [
+     "https://kafu.tw/hatumono/",
+     "https://footinder.app/places/64269567ab69f2bdc8de14da",
+     "https://en.footinder.app/places/64269567ab69f2bdc8de14da"
+    ]
+   },
+   "src": [
+    {
+     "t": "卡夫卡愛旅行：初物輕懷石",
+     "u": "https://kafu.tw/hatumono/"
+    },
+    {
+     "t": "卡夫卡愛旅行：宜蘭約會餐廳",
+     "u": "https://kafu.tw/yilan-dating/"
+    },
+    {
+     "t": "愛食記：初物 輕懷石料理",
+     "u": "https://ifoodie.tw/restaurant/5e324be68c906d1fce93376c-%E5%88%9D%E7%89%A9%20%E8%BC%95%E6%87%B7%E7%9F%B3%E6%96%99%E7%90%86"
+    },
+    {
+     "t": "卡夫卡愛旅行：宜蘭日本料理",
+     "u": "https://kafu.tw/yilan-japanese-food/"
+    },
+    {
+     "t": "FooTinder：初物評論",
+     "u": "https://footinder.app/places/64269567ab69f2bdc8de14da"
+    }
+   ],
+   "unsure": [
+    "2026 年的價格和營業資料都來自同一個部落格，其他人有日期的評論最近只到 2023 年，去之前請先聯絡",
+    "價格請在訂位時確認"
+   ]
+  },
+  {
+   "id": "xin-er-san",
+   "mich": "",
+   "michhist": {},
+   "status": "open",
+   "reason": "",
+   "name": "信二三 日本料理",
+   "en": "",
+   "dist": "宜蘭市",
+   "addr": "宜蘭市文昌路38號",
+   "tel": "03-936-0021",
+   "web": "",
+   "ig": "",
+   "fb": "https://www.facebook.com/p/%E4%BF%A1%E4%BA%8C%E4%B8%89-%E6%97%A5%E6%9C%AC%E6%96%99%E7%90%86-100064049790221/",
+   "type": "割烹懷石",
+   "cuisine": "日式無菜單",
+   "form": [
+    "無菜單",
+    "套餐",
+    "板前"
+   ],
+   "one": "每天只接 8 席的小店，1,280 或 1,800 元，老闆看當天食材邊聊邊出菜",
+   "awards": [],
+   "price": {
+    "lunch": [
+     1280,
+     1800
+    ],
+    "dinner": [
+     1280,
+     1800
+    ],
+    "note": "1,280 元約 14 道，不接受忌口生食；1,800 元多了黑鮪魚、生蠔、海膽等；不收服務費",
+    "svc": null,
+    "asof": "2026",
+    "src": "https://hk.trip.com/moments/theme/destination-yilan-city-2015964-restaurants-993134/"
+   },
+   "hours": {
+    "一": [],
+    "二": [
+     "12:00-14:00",
+     "18:00-21:30"
+    ],
+    "三": [
+     "12:00-14:00",
+     "18:00-21:30"
+    ],
+    "四": [
+     "12:00-14:00",
+     "18:00-21:30"
+    ],
+    "五": [
+     "12:00-14:00",
+     "18:00-21:30"
+    ],
+    "六": [
+     "12:00-14:00",
+     "18:00-21:30"
+    ],
+    "日": [
+     "12:00-14:00",
+     "18:00-21:30"
+    ]
+   },
+   "hours_note": "預約制，每餐只做一輪；有食記寫只開晚上、最晚 20:00 入場，訂位時請確認",
+   "book": {
+    "how": [
+     "LINE",
+     "FB",
+     "IG",
+     "電話"
+    ],
+    "url": "",
+    "note": "一定要先訂，每天限 8 席；電話沒人接就私訊粉專或 LINE"
+   },
+   "seats": "每天限 8 席，以板前座位為主",
+   "room": "不詳",
+   "roomn": "",
+   "kids": "",
+   "dress": "",
+   "cork": "",
+   "park": "",
+   "go": "",
+   "chef": "",
+   "story": "宜蘭市文昌路上的小型日本料理店，老闆在台北工作多年後回宜蘭開店，自己站板前，喜歡和客人聊天。早期中午也賣平價定食，後來改成預約制無菜單。2026 年 12 月店家發文說重新開席，並換了新的 IG 帳號。",
+   "food": "沒有菜單，可以先說想吃什麼，也可以全部交給老闆。菜偏下酒，有生魚片、醃漬小菜、炸物、燒烤和煮物，最後用雜炊和葛粉甜點收尾，店裡也有幾款日本酒可以搭。",
+   "dishes": [
+    "當日生魚片（赤鯮、黃雞魚等）",
+    "鴨油煎干貝",
+    "稻草煙燻鴨",
+    "酥炸馬頭魚",
+    "雜炊"
+   ],
+   "rev": {
+    "score": null,
+    "good": [
+     "海鮮新鮮，做法變化多",
+     "老闆親切，氣氛輕鬆",
+     "坐板前可看師傅做菜"
+    ],
+    "bad": [
+     "上菜慢，等候時間長",
+     "有人覺得量少、炸物偏多"
+    ],
+    "src": [
+     "https://www.walkerland.com.tw/article/view/418241",
+     "https://footinder.com.tw/%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%AE%9C%E8%98%AD%E5%B8%82/1653/",
+     "https://hk.trip.com/moments/theme/destination-yilan-city-2015964-restaurants-993134/",
+     "https://en.footinder.app/places/642694b4ab69f2bdc8de10a8"
+    ]
+   },
+   "src": [
+    {
+     "t": "窩客島：信二三日本料理",
+     "u": "https://www.walkerland.com.tw/article/view/418241"
+    },
+    {
+     "t": "紫色微笑：信二三",
+     "u": "https://bjsmile.tw/post-46510956/"
+    },
+    {
+     "t": "FooTinder：信二三評論",
+     "u": "https://footinder.com.tw/%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%AE%9C%E8%98%AD%E5%B8%82/1653/"
+    },
+    {
+     "t": "店家 Threads：2026-12 重新開席",
+     "u": "https://www.threads.com/@wu_adonis/post/DgoC7hpBukk/"
+    },
+    {
+     "t": "Trip.com：1,280 與 1,800 元套餐",
+     "u": "https://hk.trip.com/moments/theme/destination-yilan-city-2015964-restaurants-993134/"
+    },
+    {
+     "t": "AI Fine Dining：營業時間（2026-12 更新）",
+     "u": "https://ai-finedining.com/restaurants/%E5%AE%9C%E8%98%AD%E6%97%A5%E6%9C%AC%E6%96%99%E7%90%86-%E4%BF%A1%E4%BA%8C%E4%B8%89-%EF%BC%88%E9%A0%90%E7%B4%84%E5%88%B6%E8%A8%82%E4%BD%8D%E8%AB%8B%E5%8A%A0line%E3%80%81%E7%A7%81%E8%A8%8Afb-ig/"
+    }
+   ],
+   "unsure": [
+    "店家 2026 年 12 月說「重新開席」，之前是否停業過沒有說明，去前務必先聯絡",
+    "1,280 元套餐是七週年時推出的，現在還有沒有請先問",
+    "中午有沒有開，各處寫法不同"
+   ]
+  }
+ ]
+}

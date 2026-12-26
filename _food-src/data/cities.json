@@ -124,7 +124,9 @@
    12
   ],
   "area": "北部",
-  "sh": 2
+  "sh": 2,
+  "ready": true,
+  "checked": "2026-12-27"
  },
  {
   "id": "miaoli",
@@ -351,7 +353,9 @@
    12.5
   ],
   "area": "東部",
-  "sh": 0
+  "sh": 0,
+  "ready": true,
+  "checked": "2026-12-27"
  },
  {
   "id": "taitung",
@@ -368,6 +372,8 @@
    12
   ],
   "area": "東部",
-  "sh": 2
+  "sh": 2,
+  "ready": true,
+  "checked": "2026-12-27"
  }
 ]
