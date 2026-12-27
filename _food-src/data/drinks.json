@@ -1,0 +1,3388 @@
+{
+"agri-taifong": {
+"l": [
+{
+"n": "餐酒搭配",
+"p": [
+1800,
+3200
+],
+"k": "wine"
+}
+],
+"t": "有 1,800、2,500、3,200 元三種。",
+"as": "2026-12",
+"u": "https://agri.tw/wine/"
+},
+"roof-chiayi": {
+"l": [
+{
+"n": "無酒精 3 杯",
+"p": null,
+"k": "na",
+"inc": 1
+}
+],
+"t": "B 套餐含 3 杯無酒精飲品，不另外加價；A 套餐含 1 杯。",
+"as": "2026-12",
+"u": "https://margaret.tw/roof-chiayi/"
+},
+"eureka-home": {
+"l": [
+{
+"n": "三杯清酒",
+"p": [
+800,
+800
+],
+"k": "sake"
+},
+{
+"n": "四杯清酒",
+"p": [
+1100,
+1100
+],
+"k": "sake"
+},
+{
+"n": "五杯清酒",
+"p": [
+1300,
+1300
+],
+"k": "sake"
+}
+],
+"as": "2025-11",
+"u": "https://nigi33.tw/eureka-home/"
+},
+"yushao": {
+"l": [
+{
+"n": "三杯",
+"p": [
+1080,
+1080
+],
+"k": "wine"
+}
+],
+"t": "這是 2023 年的價格。",
+"as": "2023-03",
+"u": "https://yeh0410.com/yushao/"
+},
+"sabi": {
+"l": [
+{
+"n": "三杯",
+"p": [
+1180,
+1180
+],
+"k": "wine"
+},
+{
+"n": "五杯",
+"p": [
+1880,
+1880
+],
+"k": "wine"
+},
+{
+"n": "無酒精五杯",
+"p": [
+1380,
+1380
+],
+"k": "na"
+}
+],
+"as": "2026-12",
+"u": "https://www.sabi.com.tw/menu.html"
+},
+"hoya": {
+"l": [
+{
+"n": "三杯",
+"p": [
+1050,
+1050
+],
+"k": "wine"
+},
+{
+"n": "無酒精四杯",
+"p": [
+980,
+980
+],
+"k": "na"
+}
+],
+"as": "2026-12",
+"u": "https://hoyayakiniku.com/"
+},
+"li-yueh": {
+"l": [
+{
+"n": "五杯自然酒",
+"p": [
+2500,
+2500
+],
+"k": "wine"
+},
+{
+"n": "八杯自然酒",
+"p": [
+3200,
+3200
+],
+"k": "wine"
+},
+{
+"n": "三杯清酒",
+"p": [
+2500,
+2500
+],
+"k": "sake"
+},
+{
+"n": "五杯清酒",
+"p": [
+3200,
+3200
+],
+"k": "sake"
+}
+],
+"t": "這是 2023 年二樓板前的價格。",
+"as": "2023-10",
+"u": "https://travel.yam.com/article/132568"
+},
+"zena": {
+"l": [
+{
+"n": "三杯",
+"p": [
+1200,
+1200
+],
+"k": "wine"
+}
+],
+"as": "2026",
+"u": "https://inline.app/booking/-Nv18ytWanmt66hV6_-J:inline-live-3/-Nv18z5G5xVNOzJyXGUZ?language=en"
+},
+"fujo": {
+"l": [
+{
+"n": "餐酒搭配",
+"p": null,
+"k": "mix"
+}
+],
+"t": "會用在地的青草茶、地瓜酒等調酒搭餐。",
+"as": "2024-07",
+"u": "https://www.gvm.com.tw/article/113865"
+},
+"la-derive": {
+"l": [
+{
+"n": "餐酒搭配",
+"p": null,
+"k": "wine"
+}
+],
+"t": "2023 年的食記寫可以加點。",
+"as": "2023-02",
+"u": "https://tutufoodaholic.tw/la-derive/"
+},
+"j-parc": {
+"l": [
+{
+"n": "四杯",
+"p": [
+1680,
+1680
+],
+"k": "wine"
+},
+{
+"n": "六杯",
+"p": [
+2400,
+2400
+],
+"k": "wine"
+},
+{
+"n": "無酒精四杯",
+"p": [
+1480,
+1480
+],
+"k": "na"
+}
+],
+"as": "2025-06",
+"u": "https://nigi33.tw/j-parc-3/"
+},
+"haili": {
+"l": [
+{
+"n": "精選三杯",
+"p": [
+2380,
+2380
+],
+"k": "wine"
+},
+{
+"n": "綜合六杯",
+"p": [
+1980,
+1980
+],
+"k": "wine"
+},
+{
+"n": "五杯葡萄酒",
+"p": [
+1800,
+1800
+],
+"k": "wine"
+},
+{
+"n": "三杯清酒",
+"p": [
+1200,
+1200
+],
+"k": "sake"
+},
+{
+"n": "無酒精四杯",
+"p": [
+1200,
+1200
+],
+"k": "na"
+}
+],
+"as": "2026-12",
+"u": "https://hai-li.tw/"
+},
+"habu": {
+"l": [
+{
+"n": "含酒搭配",
+"p": [
+1400,
+1400
+],
+"k": "wine"
+},
+{
+"n": "無酒精搭配",
+"p": [
+1400,
+1400
+],
+"k": "na"
+}
+],
+"as": "2026-05",
+"u": "https://nigi33.tw/habu/"
+},
+"buyan-cuisine": {
+"l": [
+{
+"n": "五杯清酒",
+"p": [
+1200,
+1200
+],
+"k": "sake"
+}
+],
+"t": "這是 2024 年的價格。",
+"as": "2024-10",
+"u": "https://hoolee.tw/buyan-cuisine/"
+},
+"the-front-house": {
+"l": [
+{
+"n": "五杯",
+"p": [
+2180,
+2180
+],
+"k": "wine"
+}
+],
+"as": "2026-10",
+"u": "https://www.mirrormedia.mg/story/20261023food001"
+},
+"nibbon": {
+"l": [
+{
+"n": "六杯",
+"p": [
+2980,
+2980
+],
+"k": "wine"
+},
+{
+"n": "六杯（半量）",
+"p": [
+1980,
+1980
+],
+"k": "wine"
+},
+{
+"n": "無酒精三杯",
+"p": [
+980,
+980
+],
+"k": "na"
+}
+],
+"as": "2026-10",
+"u": "https://twfoodgirl.com/nibbon/"
+},
+"li-nu": {
+"l": [
+{
+"n": "餐酒搭配",
+"p": null,
+"k": "wine"
+},
+{
+"n": "無酒精搭配",
+"p": null,
+"k": "na"
+}
+],
+"t": "酒款平均 3 到 7 天調整一次。",
+"as": "2026-05",
+"u": "https://nigi33.tw/li-nu2/"
+},
+"mikoshi-yakiniku": {
+"l": [
+{
+"n": "五杯無酒精特調",
+"p": [
+680,
+680
+],
+"k": "na"
+}
+],
+"t": "另加一成服務費。",
+"as": "2026-07",
+"u": "https://mandynotes.tw/mikoshi-yakiniku-3/"
+},
+"hishou-sushi": {
+"l": [
+{
+"n": "清酒搭配",
+"p": null,
+"k": "sake"
+}
+],
+"t": "料理長有國際唎酒師資格，壽司搭酒要另外加點，價格問店家。",
+"as": "2026-04",
+"u": "https://www.nownews.com/news/6803108"
+},
+"me-teppanyaki": {
+"l": [
+{
+"n": "三杯",
+"p": [
+1500,
+1500
+],
+"k": "wine"
+}
+],
+"t": "3,500 元套餐加價 1,500 元；也可直接點含餐酒的 5,000 元套餐。這是 2024 年的價格。",
+"as": "2024-04",
+"u": "https://www.mirrormedia.mg/story/20240408food002"
+},
+"ailav": {
+"l": [
+{
+"n": "三杯",
+"p": [
+900,
+900
+],
+"k": "wine"
+},
+{
+"n": "四杯",
+"p": [
+1100,
+1100
+],
+"k": "wine"
+}
+],
+"as": "2026-12",
+"u": "https://www.ailav.com.tw/"
+},
+"sho": {
+"l": [
+{
+"n": "三杯",
+"p": [
+900,
+900
+],
+"k": "wine"
+},
+{
+"n": "五杯",
+"p": [
+1500,
+1500
+],
+"k": "wine"
+},
+{
+"n": "三杯茶搭",
+"p": [
+900,
+900
+],
+"k": "na"
+},
+{
+"n": "五杯茶搭",
+"p": [
+1500,
+1500
+],
+"k": "na"
+}
+],
+"t": "另加一成服務費。",
+"as": "2026-12",
+"u": "https://www.sho.com.tw/reservation.php"
+},
+"thomas-chien": {
+"l": [
+{
+"n": "三杯",
+"p": [
+1600,
+1600
+],
+"k": "wine"
+},
+{
+"n": "五杯",
+"p": [
+2200,
+2200
+],
+"k": "wine"
+}
+],
+"as": "2026-12",
+"u": "https://www.thomaschien.com/menu"
+},
+"xiantaosu": {
+"l": [
+{
+"n": "四杯無酒精特調",
+"p": [
+880,
+880
+],
+"k": "na"
+},
+{
+"n": "四杯無酒精葡萄酒",
+"p": [
+1280,
+1280
+],
+"k": "na"
+}
+],
+"t": "另加一成服務費。",
+"as": "2025-12",
+"u": "https://nigi33.tw/xiantaosu/"
+},
+"kaori-sushi": {
+"l": [
+{
+"n": "三杯清酒",
+"p": [
+600,
+600
+],
+"k": "sake"
+}
+],
+"t": "2025 年 1 月試營運時的價格。",
+"as": "2025-01",
+"u": "https://nigi33.tw/kaori/"
+},
+"cho": {
+"l": [
+{
+"n": "四杯無酒精特調",
+"p": [
+1280,
+1280
+],
+"k": "na"
+}
+],
+"t": "也可以只點單杯。",
+"as": "2026-09",
+"u": "https://nigi33.tw/cho-2/"
+},
+"ukai-tei-kaohsiung": {
+"l": [
+{
+"n": "三杯",
+"p": null,
+"k": "wine"
+},
+{
+"n": "五杯",
+"p": null,
+"k": "wine"
+}
+],
+"t": "也可單杯點；不喝酒的人有冷萃茶可選。",
+"as": "2026-08",
+"u": "https://nigi33.tw/ukai-tei-dinner/"
+},
+"sushi-mikoshi": {
+"l": [
+{
+"n": "搭餐酒",
+"p": null,
+"k": "wine"
+}
+],
+"t": "2022 年的食記提到有，現在是否提供請問店家。",
+"as": "2022-05",
+"u": "https://dacodie.tw/shinwashokumikoshi/"
+},
+"ukai-kaiseki": {
+"l": [
+{
+"n": "四杯清酒",
+"p": [
+1000,
+1000
+],
+"k": "sake"
+}
+],
+"t": "每杯約 60 毫升。這是 2020 年的價格。",
+"as": "2020-07",
+"u": "https://nigi33.tw/ukai-kaiseki/"
+},
+"the-seasons-hilai": {
+"l": [
+{
+"n": "餐酒搭配",
+"p": null,
+"k": "wine"
+}
+],
+"t": "官網寫有餐酒搭配服務，沒有列價格。",
+"as": "2026-12",
+"u": "https://sunmoonlake.grand-hilai.com.tw/dining/"
+},
+"natural-tea-manor": {
+"no": [
+"al"
+],
+"t": "店內禁菸酒，只喝茶。",
+"u": "https://www.taiwanfarm.org.tw/zh-TW/Front/Farm/Detail/224"
+},
+"le-son": {
+"l": [
+{
+"n": "三杯搭餐酒",
+"p": [
+1200,
+1200
+],
+"k": "wine"
+},
+{
+"n": "五杯搭餐酒",
+"p": [
+1580,
+1580
+],
+"k": "wine"
+},
+{
+"n": "三杯無酒精搭配",
+"p": [
+1200,
+1200
+],
+"k": "na"
+},
+{
+"n": "五杯無酒精搭配",
+"p": [
+1580,
+1580
+],
+"k": "na"
+}
+],
+"t": "酒精或無酒精同價。",
+"as": "2025-02",
+"u": "https://dearshunshun.tw/p-14222979591/"
+},
+"sur": {
+"l": [
+{
+"n": "四杯搭餐酒",
+"p": [
+1500,
+1500
+],
+"k": "wine"
+},
+{
+"n": "四杯無酒精搭配",
+"p": [
+1500,
+1500
+],
+"k": "na"
+}
+],
+"as": "2026-11",
+"u": "https://www.surcuisine.com/sur/menu"
+},
+"enpure": {
+"l": [
+{
+"n": "茶搭（午餐）",
+"p": [
+600,
+600
+],
+"k": "na"
+},
+{
+"n": "茶搭（晚餐）",
+"p": [
+900,
+900
+],
+"k": "na"
+},
+{
+"n": "茶酒混搭（午餐）",
+"p": [
+1050,
+1050
+],
+"k": "mix"
+},
+{
+"n": "茶酒混搭（晚餐）",
+"p": [
+1400,
+1400
+],
+"k": "mix"
+}
+],
+"as": "2026",
+"u": "https://inline.app/booking/-NSJP1_fnmg-xBJRVzLs:inline-live-3/-NSJP1mG8vy3rnx1dZ9U?language=zh-tw"
+},
+"daruma-yakitori": {
+"l": [
+{
+"n": "四杯清酒",
+"p": [
+1080,
+1080
+],
+"k": "sake"
+},
+{
+"n": "四杯茶搭",
+"p": [
+680,
+680
+],
+"k": "na"
+}
+],
+"t": "另加一成服務費。",
+"as": "2026-08",
+"u": "https://lyes.tw/daruma-yakitori/"
+},
+"saku-tempura-kappo": {
+"l": [
+{
+"n": "香檳搭配",
+"p": null,
+"k": "wine"
+}
+],
+"t": "香檳可單杯或整瓶點；2026 年 6 月開幕時是三杯清酒 880 元。",
+"as": "2026-11",
+"u": "https://www.marieclaire.com.tw/lifestyle/taste/97075"
+},
+"yakiniku-tenno-kappo": {
+"l": [
+{
+"n": "紅白酒搭配",
+"p": [
+1750,
+1750
+],
+"k": "wine"
+},
+{
+"n": "清酒搭配",
+"p": [
+1500,
+1500
+],
+"k": "sake"
+},
+{
+"n": "茶搭",
+"p": [
+1500,
+1500
+],
+"k": "na"
+}
+],
+"as": "2025-09",
+"u": "https://money.udn.com/money/story/5635/9003003"
+},
+"ushihana-taichung": {
+"l": [
+{
+"n": "五杯混搭",
+"p": null,
+"k": "wine"
+},
+{
+"n": "四杯清酒",
+"p": null,
+"k": "sake"
+},
+{
+"n": "三杯水果酒",
+"p": null,
+"k": "mix"
+}
+],
+"t": "混搭有氣泡白酒、紅酒和清酒；價格沒查到。",
+"as": "2026-06",
+"u": "https://www.nownews.com/news/6845335"
+},
+"una-verse": {
+"l": [
+{
+"n": "三杯葡萄酒",
+"p": [
+1200,
+1200
+],
+"k": "wine"
+},
+{
+"n": "無酒精搭配",
+"p": null,
+"k": "na",
+"inc": 1
+}
+],
+"t": "葡萄酒搭配是 2024 年的價格。",
+"as": "2026",
+"u": "https://inline.app/booking/-Noz0yVs3Sokk1uKUjRf:inline-live-3/-Noz0yhd0TxcIgqUDuHX?language=zh-tw"
+},
+"inflorescence": {
+"l": [
+{
+"n": "五杯酒搭",
+"p": [
+2500,
+2500
+],
+"k": "wine"
+},
+{
+"n": "五杯茶搭",
+"p": [
+2000,
+2000
+],
+"k": "na"
+},
+{
+"n": "三杯酒加兩杯茶",
+"p": [
+2500,
+2500
+],
+"k": "wine"
+}
+],
+"t": "這是 2024 年的價格。",
+"as": "2024-04",
+"u": "https://flyblog.cc/inflorescence/"
+},
+"firns": {
+"l": [
+{
+"n": "三杯葡萄酒",
+"p": [
+1180,
+1180
+],
+"k": "wine"
+},
+{
+"n": "五杯葡萄酒",
+"p": [
+1880,
+1880
+],
+"k": "wine"
+},
+{
+"n": "三杯無酒精",
+"p": [
+980,
+980
+],
+"k": "na"
+},
+{
+"n": "五杯無酒精",
+"p": [
+1380,
+1380
+],
+"k": "na"
+}
+],
+"t": "無酒精以自家發酵的康普茶為主。",
+"as": "2026-12",
+"u": "https://www.firnstw.com/en/menu"
+},
+"hon-oomata": {
+"l": [
+{
+"n": "三杯茶搭",
+"p": [
+188,
+188
+],
+"k": "na"
+}
+],
+"t": "三杯現沖冰茶，分段上。",
+"as": "2026-06",
+"u": "https://fooddailytw.com/food-notes/hon-oomata/"
+},
+"baho-taichung": {
+"l": [
+{
+"n": "三杯酒搭",
+"p": [
+880,
+880
+],
+"k": "wine"
+},
+{
+"n": "四杯無酒精",
+"p": [
+750,
+750
+],
+"k": "na"
+}
+],
+"as": "2025-11",
+"u": "https://niniandblue.com/blog/post/baho"
+},
+"le-plein": {
+"l": [
+{
+"n": "四杯葡萄酒",
+"p": [
+1480,
+1480
+],
+"k": "wine"
+},
+{
+"n": "三杯葡萄酒",
+"p": [
+1080,
+1080
+],
+"k": "wine"
+}
+],
+"t": "三杯只在平日中午。",
+"as": "2025-12",
+"u": "https://travel.udn.com/travel/story/7193/9224093"
+},
+"le-jardin": {
+"l": [
+{
+"n": "紅白酒兩杯",
+"p": [
+399,
+399
+],
+"k": "wine"
+}
+],
+"t": "紅、白酒各一杯；另有無酒精茶香檳可單點。",
+"as": "2026-10",
+"u": "https://kikifunlife.com/lejardin/"
+},
+"yuenji": {
+"l": [
+{
+"n": "佐餐茶",
+"p": null,
+"k": "na"
+}
+],
+"t": "茶師配合上菜順序泡茶。",
+"as": "2025-11",
+"u": "https://www.ctee.com.tw/news/20251129700303-430901"
+},
+"hailang-sushi": {
+"l": [
+{
+"n": "三杯清酒",
+"p": [
+600,
+600
+],
+"k": "sake"
+}
+],
+"t": "甘口、中口、辛口各一杯，每杯 60ml。",
+"as": "2026-03",
+"u": "https://goldenmac.pixnet.net/blog/posts/865067033184530065"
+},
+"lart-de-vivre": {
+"l": [
+{
+"n": "三杯葡萄酒",
+"p": [
+950,
+950
+],
+"k": "wine"
+},
+{
+"n": "五杯葡萄酒",
+"p": [
+1500,
+1500
+],
+"k": "wine"
+},
+{
+"n": "三杯無酒精",
+"p": [
+650,
+650
+],
+"k": "na"
+},
+{
+"n": "五杯無酒精",
+"p": [
+1000,
+1000
+],
+"k": "na"
+}
+],
+"t": "官網這頁沒標日期，訂位時再確認價格。",
+"as": "2026-12",
+"u": "https://lartdevivre.tw/note/"
+},
+"yakitori-cian-shyun": {
+"l": [
+{
+"n": "五杯調酒",
+"p": null,
+"k": "mix"
+}
+],
+"t": "有幾杯可二選一；含不含在餐費裡要問店家。",
+"as": "2026-03",
+"u": "https://sushigraffiti.com/yakitori-cian-shyun-01/"
+},
+"il-limone": {
+"l": [
+{
+"n": "五杯葡萄酒",
+"p": [
+1888,
+1888
+],
+"k": "wine"
+},
+{
+"n": "三杯葡萄酒",
+"p": [
+1388,
+1388
+],
+"k": "wine"
+},
+{
+"n": "三杯茶搭",
+"p": [
+588,
+588
+],
+"k": "na"
+}
+],
+"t": "訂位時可加購。",
+"as": "2026-12",
+"u": "https://www.tablecheck.com/en/intercontinental-taichung-il-limone/reserve/landing"
+},
+"jl-studio": {
+"l": [
+{
+"n": "三杯或五杯酒搭",
+"p": [
+1600,
+2200
+],
+"k": "wine"
+},
+{
+"n": "無酒精搭配",
+"p": null,
+"k": "na"
+}
+],
+"t": "這是 2023 年舊址的價格，現價請問店家。",
+"as": "2023-09",
+"u": "https://travelsforstars.com/blog/2023/09/23/jl-studio-taichung"
+},
+"lafete": {
+"l": [
+{
+"n": "三杯葡萄酒",
+"p": [
+880,
+880
+],
+"k": "wine"
+}
+],
+"t": "這是 2024 年的價格。",
+"as": "2024-05",
+"u": "https://flyblog.cc/lafete/"
+},
+"senshitsu-ten": {
+"l": [
+{
+"n": "清酒搭配",
+"p": null,
+"k": "sake"
+}
+],
+"t": "杯數和價格沒查到。",
+"as": "2026-05",
+"u": "https://money.udn.com/money/story/124067/9533804"
+},
+"tu-pang": {
+"l": [
+{
+"n": "四杯酒搭",
+"p": [
+1200,
+1200
+],
+"k": "wine"
+},
+{
+"n": "五杯酒搭",
+"p": [
+1450,
+1450
+],
+"k": "wine"
+},
+{
+"n": "六杯酒搭",
+"p": [
+1700,
+1700
+],
+"k": "wine"
+},
+{
+"n": "三杯無酒精",
+"p": [
+900,
+900
+],
+"k": "na"
+},
+{
+"n": "四杯無酒精",
+"p": [
+1100,
+1100
+],
+"k": "na"
+}
+],
+"t": "酒搭含礦泉水和氣泡水喝到飽。",
+"as": "2026-12",
+"u": "https://tupang.com.tw/"
+},
+"huist": {
+"l": [
+{
+"n": "三杯酒搭",
+"p": null,
+"k": "wine"
+},
+{
+"n": "三杯無酒精",
+"p": null,
+"k": "na"
+}
+],
+"t": "價格沒查到。",
+"as": "2026-08",
+"u": "https://lemonadellen.pixnet.net/blog/posts/933654400663283110"
+},
+"shineyu": {
+"l": [
+{
+"n": "四杯搭酒",
+"p": [
+1880,
+1880
+],
+"k": "mix"
+}
+],
+"as": "2026-06",
+"u": "https://blog.udn.com/maywang1999/190543678"
+},
+"longfu-tempura": {
+"l": [
+{
+"n": "四杯",
+"p": [
+1200,
+1200
+],
+"k": "mix"
+}
+],
+"as": "2025-03",
+"u": "https://www.mirrormedia.mg/story/20250307food004"
+},
+"smith-wollensky-taichung": {
+"l": [
+{
+"n": "三杯",
+"p": [
+1580,
+1580
+],
+"k": "wine"
+}
+],
+"t": "店家選好的三杯葡萄酒組。",
+"as": "2026-12",
+"u": "https://www.smithandwollensky.com.tw/zh_TW/menu/taichung"
+},
+"principe-tainan": {
+"l": [
+{
+"n": "四杯",
+"p": [
+1800,
+1800
+],
+"k": "wine"
+}
+],
+"t": "只用法國葡萄酒。",
+"as": "2026-12",
+"u": "https://www.principetainan.com/menu-1"
+},
+"yudao": {
+"l": [
+{
+"n": "餐酒搭配",
+"p": null,
+"k": "wine",
+"inc": 1
+},
+{
+"n": "無酒精搭配",
+"p": null,
+"k": "na",
+"inc": 1
+}
+],
+"t": "套餐 5,880 元已含其中一種，不另加價。",
+"as": "2026-04",
+"u": "https://twfoodgirl.com/yudao/"
+},
+"ristorante-mo": {
+"l": [
+{
+"n": "餐酒搭配",
+"p": [
+3500,
+3500
+],
+"k": "wine"
+},
+{
+"n": "茶搭",
+"p": [
+2200,
+2200
+],
+"k": "na"
+}
+],
+"as": "2026-08",
+"u": "https://pboss.tw/mo/"
+},
+"lumiere-houbi": {
+"l": [
+{
+"n": "三杯",
+"p": [
+1100,
+1100
+],
+"k": "wine"
+},
+{
+"n": "五杯",
+"p": [
+1800,
+1800
+],
+"k": "wine"
+}
+],
+"t": "這是 2024 年的價格，按客人需求調整，價錢會浮動。",
+"as": "2024",
+"u": "https://www.marieclaire.com.tw/lifestyle/taste/81936"
+},
+"sol-tainan": {
+"l": [
+{
+"n": "餐酒搭配",
+"p": null,
+"k": "wine"
+}
+],
+"t": "官網只寫有葡萄酒搭配，沒列價格。",
+"as": "2026-12",
+"u": "https://www.sol-restaurant.com/"
+},
+"sushi-zen": {
+"l": [
+{
+"n": "三杯清酒與果酒",
+"p": [
+750,
+750
+],
+"k": "sake"
+}
+],
+"t": "清酒兩杯、水果酒一杯，午餐時點的。",
+"as": "2026-09",
+"u": "https://choosychou.com/tainan-sushi-zen-omakase-lunch/"
+},
+"nephi": {
+"l": [
+{
+"n": "三杯",
+"p": null,
+"k": "wine"
+}
+],
+"t": "2024 年有客人點過三杯搭餐酒，價格請問店家。",
+"as": "2024-04",
+"u": "https://wanderlog.com/place/details/3497175/nephi"
+},
+"ka-restaurant": {
+"l": [
+{
+"n": "三杯",
+"p": [
+1080,
+1080
+],
+"k": "wine"
+}
+],
+"as": "2026-12",
+"u": "https://inline.app/booking/-OhD17fD3hznL-O-AvVc:inline-live-4/-OhD17lAjDjBhtpm0Gyr"
+},
+"lab-10": {
+"l": [
+{
+"n": "四杯",
+"p": [
+1880,
+1880
+],
+"k": "wine"
+},
+{
+"n": "四杯茶搭",
+"p": [
+600,
+600
+],
+"k": "na"
+}
+],
+"as": "2026-12",
+"u": "https://www.tablecheck.com/zh-TW/yms-by-onefifteen-lab-10/reserve/landing"
+},
+"wang-sheng-yuan": {
+"l": [
+{
+"n": "清酒搭配",
+"p": [
+1200,
+1200
+],
+"k": "sake"
+}
+],
+"as": "2026-05",
+"u": "https://sosense.tw/wang-sheng-yuan-zhongshan/"
+},
+"toriki-taipei": {
+"l": [
+{
+"n": "三杯清酒",
+"p": [
+880,
+880
+],
+"k": "sake"
+}
+],
+"t": "搭配晚間秋季套餐的加購價。",
+"as": "2026-12",
+"u": "https://www.mirrormedia.mg/story/20261213food004"
+},
+"circum": {
+"l": [
+{
+"n": "三杯",
+"p": [
+1280,
+1280
+],
+"k": "wine"
+},
+{
+"n": "五杯",
+"p": [
+1880,
+1880
+],
+"k": "wine"
+},
+{
+"n": "三杯無酒精",
+"p": [
+800,
+800
+],
+"k": "na"
+}
+],
+"t": "晚餐的搭配，另加一成。",
+"as": "2026-12",
+"u": "https://inline.app/booking/-NemBiZ4Jql9Uvpdq6t8%3Ainline-live-3/-NemBikqGZ7A4Fi9Lp4d"
+},
+"hugh-dessert-dining": {
+"l": [
+{
+"n": "三杯",
+"p": [
+700,
+700
+],
+"k": "wine"
+},
+{
+"n": "五杯",
+"p": [
+1200,
+1200
+],
+"k": "wine"
+}
+],
+"t": "這是 2024 年的價格；五杯在 2025 年 3 月仍是 1,200 元。",
+"as": "2024-06",
+"u": "https://connie740829.pixnet.net/blog/posts/17345402496"
+},
+"impromptu": {
+"l": [
+{
+"n": "七杯",
+"p": [
+3680,
+3680
+],
+"k": "wine"
+},
+{
+"n": "五杯清酒",
+"p": [
+2580,
+2580
+],
+"k": "sake"
+},
+{
+"n": "六杯調酒",
+"p": [
+1980,
+1980
+],
+"k": "mix"
+},
+{
+"n": "六杯無酒精",
+"p": [
+1280,
+1280
+],
+"k": "na"
+}
+],
+"as": "2026-03",
+"u": "https://www.mirrormedia.mg/story/20260327food001"
+},
+"wok-by-obond": {
+"l": [
+{
+"n": "調酒搭配",
+"p": null,
+"k": "mix"
+}
+],
+"t": "也可以單點調酒，一杯 450 元。",
+"as": "2026-10",
+"u": "https://rankedfood.com/restaurant/wok-by-obond/"
+},
+"ecru-cuisine-tobi": {
+"l": [
+{
+"n": "三杯",
+"p": [
+1500,
+1500
+],
+"k": "wine"
+},
+{
+"n": "四杯",
+"p": [
+1950,
+1950
+],
+"k": "wine"
+},
+{
+"n": "五杯",
+"p": [
+2350,
+2350
+],
+"k": "wine"
+},
+{
+"n": "四杯無酒精",
+"p": [
+980,
+980
+],
+"k": "na"
+}
+],
+"t": "2026 年夏季菜單的價格，主廚 9 月底卸任後可能調整。",
+"as": "2026-07",
+"u": "https://www.marieclaire.com.tw/lifestyle/taste/94636"
+},
+"amaze": {
+"l": [
+{
+"n": "八杯",
+"p": [
+2200,
+2200
+],
+"k": "wine"
+},
+{
+"n": "五杯茶搭",
+"p": [
+1280,
+1280
+],
+"k": "na"
+}
+],
+"as": "2026-12",
+"u": "https://www.marieclaire.com.tw/lifestyle/taste/97773"
+},
+"aleisha": {
+"l": [
+{
+"n": "四杯",
+"p": [
+1680,
+1680
+],
+"k": "wine"
+}
+],
+"as": "2026-05",
+"u": "https://jzhappylifeday.com/aleisha/"
+},
+"zea": {
+"l": [
+{
+"n": "三杯",
+"p": [
+1480,
+1480
+],
+"k": "wine"
+},
+{
+"n": "五杯",
+"p": [
+2180,
+2180
+],
+"k": "wine"
+},
+{
+"n": "七杯",
+"p": [
+2780,
+2780
+],
+"k": "wine"
+},
+{
+"n": "六杯無酒精",
+"p": [
+1800,
+1800
+],
+"k": "na"
+}
+],
+"as": "2026-08",
+"u": "https://kktl.com.tw/booking/zea/"
+},
+"dasuke": {
+"l": [
+{
+"n": "五杯清酒",
+"p": [
+1500,
+1500
+],
+"k": "sake"
+}
+],
+"t": "只能搭配無菜單料理。",
+"as": "2026-12",
+"u": "https://tw.sakemaru.me/pages/dasuke"
+},
+"t-plus-t": {
+"l": [
+{
+"n": "四杯",
+"p": [
+1280,
+1280
+],
+"k": "wine"
+},
+{
+"n": "七杯",
+"p": [
+1680,
+1680
+],
+"k": "wine"
+},
+{
+"n": "三杯無酒精",
+"p": [
+680,
+680
+],
+"k": "na"
+}
+],
+"as": "2026-10",
+"u": "https://twfoodgirl.com/tplust/"
+},
+"logy": {
+"l": [
+{
+"n": "五杯酒搭",
+"p": [
+2300,
+2300
+],
+"k": "wine"
+},
+{
+"n": "七杯葡萄酒",
+"p": [
+4750,
+4750
+],
+"k": "wine"
+},
+{
+"n": "無酒精搭配",
+"p": [
+1800,
+1800
+],
+"k": "na"
+}
+],
+"as": "2026-12",
+"u": "https://logy.tw/reservation"
+},
+"eika": {
+"l": [
+{
+"n": "五杯葡萄酒",
+"p": [
+3000,
+3000
+],
+"k": "wine"
+},
+{
+"n": "五杯清酒",
+"p": [
+3000,
+3000
+],
+"k": "sake"
+},
+{
+"n": "七杯綜合",
+"p": [
+4500,
+4500
+],
+"k": "wine"
+},
+{
+"n": "五杯無酒精",
+"p": [
+2000,
+2000
+],
+"k": "na"
+}
+],
+"as": "2026-12",
+"u": "https://eika.tw/information"
+},
+"ad-astra": {
+"l": [
+{
+"n": "餐酒搭配",
+"p": [
+2380,
+2380
+],
+"k": "wine"
+},
+{
+"n": "無酒精或茶搭",
+"p": [
+1980,
+1980
+],
+"k": "na"
+}
+],
+"t": "網站整理的價格，不是官網公布。",
+"as": "2026-07",
+"u": "https://www.gliserland.com/%E7%B1%B3%E5%85%B6%E6%9E%97%E6%8C%87%E5%8D%97-%E5%8F%B0%E5%8C%97-2026-%E5%8F%B0%E5%8C%97-%E7%B1%B3%E5%85%B6%E6%9E%97%E6%98%9F%E7%B4%9A%E9%A4%90%E5%BB%B3-%E5%AE%8C%E6%95%B447%E9%96%93%E6%94%BB%E7%95%A5/"
+},
+"la-vie-thomas-buhner": {
+"l": [
+{
+"n": "四杯",
+"p": [
+2400,
+2400
+],
+"k": "wine"
+},
+{
+"n": "六杯",
+"p": [
+4800,
+4800
+],
+"k": "wine"
+},
+{
+"n": "無酒精搭配",
+"p": [
+1600,
+2400
+],
+"k": "na"
+}
+],
+"t": "價格依套餐道數不同。",
+"as": "2026-12",
+"u": "https://www.laviebythomasbuehner.com/en/menu"
+},
+"mume": {
+"l": [
+{
+"n": "半杯量",
+"p": [
+1480,
+1480
+],
+"k": "wine"
+},
+{
+"n": "整杯量",
+"p": [
+2280,
+2280
+],
+"k": "wine"
+},
+{
+"n": "無酒精調飲",
+"p": null,
+"k": "na"
+}
+],
+"as": "2025-06",
+"u": "https://www.marieclaire.com.tw/lifestyle/taste/86417/mume-2025"
+},
+"brise": {
+"l": [
+{
+"n": "三杯",
+"p": [
+1180,
+1180
+],
+"k": "wine"
+},
+{
+"n": "五杯",
+"p": [
+1980,
+1980
+],
+"k": "wine"
+},
+{
+"n": "三杯無酒精",
+"p": [
+980,
+980
+],
+"k": "na"
+},
+{
+"n": "五杯無酒精",
+"p": [
+1480,
+1480
+],
+"k": "na"
+}
+],
+"as": "2026-03",
+"u": "https://www.ctee.com.tw/news/20260326701970-431401"
+},
+"xiang-se": {
+"l": [
+{
+"n": "五杯",
+"p": [
+1680,
+1680
+],
+"k": "wine"
+},
+{
+"n": "五杯無酒精",
+"p": [
+1380,
+1380
+],
+"k": "na"
+}
+],
+"t": "2026 年夏季菜單的價格。",
+"as": "2026-07",
+"u": "https://www.marieclaire.com.tw/lifestyle/taste/94798"
+},
+"restaurant-a": {
+"l": [
+{
+"n": "酒搭",
+"p": null,
+"k": "wine",
+"inc": 1
+},
+{
+"n": "無酒精搭配",
+"p": null,
+"k": "na",
+"inc": 1
+}
+],
+"t": "已含在套餐價裡，午餐 3 杯、晚餐 5 杯，酒精或無酒精選一種。",
+"as": "2026-03",
+"u": "https://kktl.com.tw/booking/restaurant-a/"
+},
+"lin-restaurant": {
+"l": [
+{
+"n": "Semi Pairing",
+"p": [
+1980,
+1980
+],
+"k": "wine"
+},
+{
+"n": "Full Pairing",
+"p": [
+2980,
+2980
+],
+"k": "wine"
+}
+],
+"as": "2026-08",
+"u": "https://www.marieclaire.com.tw/lifestyle/taste/95453"
+},
+"sens": {
+"l": [
+{
+"n": "三杯",
+"p": [
+1880,
+1880
+],
+"k": "wine"
+},
+{
+"n": "五杯",
+"p": [
+2580,
+2580
+],
+"k": "wine"
+}
+],
+"t": "原址 2026 年 9 月底停業前的價格。",
+"as": "2026-09",
+"u": "https://www.senstw.com/tw/menu"
+},
+"frassi": {
+"l": [
+{
+"n": "午餐酒搭",
+"p": [
+980,
+980
+],
+"k": "wine"
+},
+{
+"n": "晚餐半杯量",
+"p": [
+1380,
+1380
+],
+"k": "wine"
+},
+{
+"n": "晚餐整杯量",
+"p": [
+1880,
+1880
+],
+"k": "wine"
+},
+{
+"n": "午餐無酒精",
+"p": [
+680,
+680
+],
+"k": "na"
+},
+{
+"n": "晚餐無酒精",
+"p": [
+1180,
+1180
+],
+"k": "na"
+}
+],
+"as": "2026-07",
+"u": "https://mygini.co/r/frassi"
+},
+"embers": {
+"l": [
+{
+"n": "四杯無酒精",
+"p": null,
+"k": "na"
+}
+],
+"as": "2025-08",
+"u": "https://choosychou.com/en/embers_michelin_green_star_taipei/"
+},
+"hosu": {
+"l": [
+{
+"n": "四杯",
+"p": [
+1500,
+1500
+],
+"k": "wine"
+},
+{
+"n": "七杯",
+"p": [
+2400,
+2400
+],
+"k": "wine"
+},
+{
+"n": "四杯無酒精",
+"p": [
+1400,
+1400
+],
+"k": "na"
+}
+],
+"as": "2026-07",
+"u": "https://mygini.co/r/hosu"
+},
+"ban-bo": {
+"l": [
+{
+"n": "四杯葡萄酒",
+"p": [
+1780,
+1780
+],
+"k": "wine"
+},
+{
+"n": "四杯調酒",
+"p": [
+1580,
+1580
+],
+"k": "mix"
+},
+{
+"n": "七杯調酒加葡萄酒",
+"p": [
+2500,
+2500
+],
+"k": "mix"
+},
+{
+"n": "四杯無酒精",
+"p": [
+1580,
+1580
+],
+"k": "na"
+}
+],
+"t": "這是 2024 年的價格。",
+"as": "2024-08",
+"u": "https://tutufoodaholic.tw/banborestaurant/"
+},
+"restaurant-12": {
+"l": [
+{
+"n": "五杯葡萄酒",
+"p": [
+2980,
+2980
+],
+"k": "wine"
+},
+{
+"n": "五杯高階葡萄酒",
+"p": [
+6800,
+6800
+],
+"k": "wine"
+},
+{
+"n": "五杯調酒",
+"p": [
+2280,
+2280
+],
+"k": "mix"
+},
+{
+"n": "五杯無酒精",
+"p": [
+1680,
+1680
+],
+"k": "na"
+}
+],
+"as": "2026-12",
+"u": "https://www.tablecheck.com/zh-TW/yms-by-onefifteen-restaurant-12/reserve/landing"
+},
+"fumee": {
+"l": [
+{
+"n": "五杯清酒",
+"p": [
+1880,
+1880
+],
+"k": "sake"
+}
+],
+"as": "2025-06",
+"u": "https://choosychou.com/en/fumee-yakitori-taipei/"
+},
+"earnestos": {
+"l": [
+{
+"n": "餐酒搭配",
+"p": null,
+"k": "wine"
+},
+{
+"n": "茶搭",
+"p": null,
+"k": "na"
+}
+],
+"as": "2025-04",
+"u": "https://janetfoodhunt.com/2025/04/06/%E5%8F%B0%E5%8C%97%E5%A4%A7%E5%AE%89%EF%BD%9C%E6%96%B0%E5%8A%A0%E5%9D%A1%E6%96%99%E7%90%86-fine-dining%E6%8E%A8%E8%96%A6%EF%BC%81earnestos/"
+},
+"lopfait": {
+"l": [
+{
+"n": "五杯葡萄酒",
+"p": [
+2280,
+2280
+],
+"k": "wine"
+}
+],
+"t": "這是 2024 年的價格。",
+"as": "2024-12",
+"u": "https://choosychou.com/en/lopfait-taipei-fine-dining/"
+},
+"li-lin-li": {
+"l": [
+{
+"n": "酒類搭配",
+"p": null,
+"k": "mix"
+},
+{
+"n": "咖啡搭配",
+"p": null,
+"k": "na"
+}
+],
+"as": "2026-12",
+"u": "https://kktl.com.tw/booking/lilinli/"
+},
+"wasabi-omakase": {
+"l": [
+{
+"n": "三到四杯",
+"p": null,
+"k": "mix"
+}
+],
+"t": "食記寫晚餐 3,600 元附 3 到 4 杯搭餐酒，是否固定附上請先問店家。",
+"as": "2026-09",
+"u": "https://gzifood.com/wasabi-omakase/"
+},
+"birdy-yakitori": {
+"l": [
+{
+"n": "四杯",
+"p": [
+1580,
+1580
+],
+"k": "mix"
+}
+],
+"as": "2025-08",
+"u": "https://anikofoodie.com/birdy-yakitori/"
+},
+"clover-bellavita": {
+"l": [
+{
+"n": "三道搭配",
+"p": [
+1800,
+1800
+],
+"k": "wine"
+},
+{
+"n": "六道搭配",
+"p": [
+3200,
+3200
+],
+"k": "wine"
+}
+],
+"t": "搭主廚推薦季節套餐或蔬食套餐。",
+"as": "2026-12",
+"u": "https://www.bellavita.com.tw/dining/cloverbellavita.php"
+},
+"inita": {
+"l": [
+{
+"n": "半杯份",
+"p": [
+1200,
+1200
+],
+"k": "wine"
+},
+{
+"n": "全杯份",
+"p": [
+1800,
+1800
+],
+"k": "wine"
+}
+],
+"as": "2026-08",
+"u": "https://mygini.co/r/inita"
+},
+"kappou-roku": {
+"l": [
+{
+"n": "三杯",
+"p": [
+1200,
+1200
+],
+"k": "mix"
+}
+],
+"t": "這是 2024 年的價格。",
+"as": "2024-12",
+"u": "https://globalfoodelicious.com/kappou-roku/"
+},
+"sushi-chian": {
+"l": [
+{
+"n": "茶搭",
+"p": null,
+"k": "na",
+"inc": 1
+}
+],
+"t": "茶搭已含在餐費裡，不另收錢。",
+"as": "2026-06",
+"u": "https://gurunews.tw/sushi-chian/"
+},
+"ushihana": {
+"l": [
+{
+"n": "五杯",
+"p": [
+1800,
+1800
+],
+"k": "mix"
+}
+],
+"as": "2025-07",
+"u": "https://nowhot01.com/ushihana-wagyu-yakiniku/"
+},
+"latelier-de-joel-robuchon": {
+"l": [
+{
+"n": "兩杯",
+"p": [
+1380,
+1380
+],
+"k": "wine"
+},
+{
+"n": "三杯",
+"p": [
+1980,
+1980
+],
+"k": "wine"
+},
+{
+"n": "四杯",
+"p": [
+2680,
+2680
+],
+"k": "wine"
+}
+],
+"as": "2026-11",
+"u": "https://www.bellavita.com.tw/dining/Latelierdejoelrobuchontaipei.php"
+},
+"tairroir": {
+"l": [
+{
+"n": "三杯（午餐）",
+"p": [
+1980,
+1980
+],
+"k": "wine"
+},
+{
+"n": "五杯（晚餐）",
+"p": [
+3580,
+3580
+],
+"k": "wine"
+}
+],
+"t": "價格是起價。",
+"as": "2026-12",
+"u": "https://tairroir.com/dinner"
+},
+"sushi-amamoto": {
+"l": [
+{
+"n": "四杯清酒",
+"p": [
+1200,
+1200
+],
+"k": "sake"
+},
+{
+"n": "六杯清酒",
+"p": [
+1800,
+1800
+],
+"k": "sake"
+},
+{
+"n": "茶搭",
+"p": null,
+"k": "na"
+}
+],
+"as": "2026-10",
+"u": "https://twfoodgirl.com/sushi-amamoto-winter-menu/"
+},
+"lawrys": {
+"l": [
+{
+"n": "三杯葡萄酒",
+"p": [
+1290,
+1290
+],
+"k": "wine"
+},
+{
+"n": "無酒精葡萄酒搭配",
+"p": [
+1090,
+1090
+],
+"k": "na"
+}
+],
+"as": "2026-12",
+"u": "https://stancylife.com/en/lawrys-lunch/"
+},
+"set": {
+"l": [
+{
+"n": "五杯",
+"p": [
+1920,
+1920
+],
+"k": "wine"
+}
+],
+"as": "2025-03",
+"u": "https://choosychou.com/en/set-taipei-michelin/"
+},
+"ephernite": {
+"l": [
+{
+"n": "葡萄酒搭配",
+"p": null,
+"k": "wine"
+}
+],
+"as": "2024-07",
+"u": "https://g4gary.blogspot.com/2024/10/ephernite.html?m=1"
+},
+"paris-1930": {
+"l": [
+{
+"n": "餐酒搭配",
+"p": null,
+"k": "wine"
+}
+],
+"as": "2026-12",
+"u": "https://taipei.landishotelsresorts.com/dining-detail/paris1930-de-hideki-takayama"
+},
+"nobuo": {
+"l": [
+{
+"n": "三杯葡萄酒",
+"p": [
+1300,
+1300
+],
+"k": "wine"
+},
+{
+"n": "五杯葡萄酒",
+"p": [
+1900,
+1900
+],
+"k": "wine"
+},
+{
+"n": "四杯果汁茶搭",
+"p": [
+1300,
+1300
+],
+"k": "na"
+}
+],
+"as": "2026-09",
+"u": "https://anikofoodie.com/nobuo/"
+},
+"molino-de-urdaniz": {
+"l": [
+{
+"n": "七杯葡萄酒",
+"p": null,
+"k": "wine"
+}
+],
+"t": "只在顧客評論看到，請先問店家。",
+"as": "2026-07",
+"u": "https://wanderlog.com/place/details/5288343"
+},
+"blu-koi": {
+"l": [
+{
+"n": "清酒加白酒",
+"p": [
+1680,
+1680
+],
+"k": "sake"
+},
+{
+"n": "茶搭",
+"p": [
+880,
+880
+],
+"k": "na"
+}
+],
+"t": "這是 2024 年的價格。",
+"as": "2024-09",
+"u": "https://www.tatlerasia.com/dining/food/taipei-blu-koi-omakase-zh-hant"
+},
+"mixology-omakase": {
+"l": [
+{
+"n": "壽司套餐搭配",
+"p": [
+600,
+600
+],
+"k": "mix"
+},
+{
+"n": "季節套餐搭配",
+"p": [
+1080,
+1080
+],
+"k": "mix"
+}
+],
+"as": "2026-09",
+"u": "https://sylvia128.com/mixologyomakase/"
+},
+"no-code-taipei": {
+"l": [
+{
+"n": "三杯",
+"p": [
+1280,
+1280
+],
+"k": "mix"
+},
+{
+"n": "五杯",
+"p": [
+1800,
+1800
+],
+"k": "mix"
+},
+{
+"n": "三杯無酒精",
+"p": [
+880,
+880
+],
+"k": "na"
+},
+{
+"n": "五杯無酒精",
+"p": [
+1280,
+1280
+],
+"k": "na"
+}
+],
+"as": "2026-07",
+"u": "https://udn.com/news/story/7270/9656638"
+},
+"mirei": {
+"l": [
+{
+"n": "五杯",
+"p": [
+1880,
+1880
+],
+"k": "mix"
+},
+{
+"n": "五杯無酒精",
+"p": [
+1380,
+1380
+],
+"k": "na"
+}
+],
+"as": "2026-09",
+"u": "https://www.marieclaire.com.tw/lifestyle/taste/95448"
+},
+"the-tavernist": {
+"l": [
+{
+"n": "三杯葡萄酒",
+"p": [
+1180,
+1180
+],
+"k": "wine"
+},
+{
+"n": "三款調酒",
+"p": [
+1380,
+1380
+],
+"k": "mix"
+}
+],
+"t": "葡萄酒可自選三杯。",
+"as": "2026-12",
+"u": "https://www.thetavernist.com/wp-content/uploads/2026/12/2026-THE-TAVERNIST_A4-Beverage-Menu_Customer.pdf"
+},
+"yamazaki": {
+"l": [
+{
+"n": "葡萄酒與清酒搭配",
+"p": null,
+"k": "mix"
+}
+],
+"as": "2026-05",
+"u": "https://www.tatlerasia.com/dining/food/yamazaki-kappo-grand-opening-zh-hant"
+},
+"kiku": {
+"l": [
+{
+"n": "三杯",
+"p": [
+1980,
+1980
+],
+"k": "mix"
+},
+{
+"n": "五杯",
+"p": [
+3300,
+3300
+],
+"k": "mix"
+}
+],
+"as": "2026-09",
+"u": "https://www.marieclaire.com.tw/lifestyle/taste/95496"
+},
+"dannys-steakhouse": {
+"l": [
+{
+"n": "三杯葡萄酒",
+"p": [
+990,
+990
+],
+"k": "wine"
+}
+],
+"as": "2026-03",
+"u": "https://www.dannycompany.com.tw/home/dannys-steakhouse/"
+},
+"de-nuit": {
+"l": [
+{
+"n": "晚餐六杯",
+"p": [
+3000,
+3000
+],
+"k": "wine"
+},
+{
+"n": "晚餐六杯（半杯份）",
+"p": [
+2400,
+2400
+],
+"k": "wine"
+},
+{
+"n": "午餐三杯",
+"p": [
+1800,
+1800
+],
+"k": "wine"
+},
+{
+"n": "晚餐六杯無酒精",
+"p": [
+1800,
+1800
+],
+"k": "na"
+},
+{
+"n": "午餐三杯無酒精",
+"p": [
+1200,
+1200
+],
+"k": "na"
+}
+],
+"as": "2026-12",
+"u": "https://www.denuit.com.tw/zh/cuisine.html"
+},
+"komboi": {
+"l": [
+{
+"n": "四杯葡萄酒",
+"p": [
+1580,
+1580
+],
+"k": "wine"
+},
+{
+"n": "五杯葡萄酒",
+"p": [
+1880,
+1880
+],
+"k": "wine"
+}
+],
+"as": "2025-04",
+"u": "https://choosychou.com/en/komboi-taipei-fine-dining-michelin/"
+},
+"sushi-amamoto-363": {
+"l": [
+{
+"n": "茶搭",
+"p": null,
+"k": "na"
+}
+],
+"as": "2025-08",
+"u": "https://nowhot01.com/sushi-amamoto-taipei/"
+},
+"showei": {
+"l": [
+{
+"n": "酒水搭配",
+"p": null,
+"k": "mix"
+}
+],
+"as": "2026-10",
+"u": "https://www.marieclaire.com.tw/lifestyle/taste/96704"
+},
+"la-brasserie": {
+"l": [
+{
+"n": "三杯葡萄酒",
+"p": [
+1280,
+1280
+],
+"k": "wine"
+}
+],
+"t": "12/24 到 1/1 佳節套餐的搭配價。",
+"as": "2026-12",
+"u": "https://taipei.landishotelsresorts.com/"
+},
+"xuxu-omakase": {
+"l": [
+{
+"n": "酒水搭配",
+"p": null,
+"k": "mix"
+}
+],
+"as": "2025-03",
+"u": "https://globalfoodelicious.com/xu-xu-omakase-taipei/"
+},
+"eoi": {
+"l": [
+{
+"n": "搭餐酒",
+"p": null,
+"k": "wine"
+},
+{
+"n": "無酒精搭配",
+"p": null,
+"k": "na"
+}
+],
+"t": "開幕時的報導，沒寫價格。",
+"as": "2025-06",
+"u": "https://www.mirrormedia.mg/story/20250630food001"
+},
+"smith-wollensky": {
+"l": [
+{
+"n": "三杯葡萄酒",
+"p": [
+1190,
+1190
+],
+"k": "wine"
+}
+],
+"as": "2026-12",
+"u": "https://www.smithandwollensky.com.tw/zh_TW/menu/taipei"
+},
+"da-wan": {
+"l": [
+{
+"n": "搭餐酒",
+"p": null,
+"k": "wine"
+}
+],
+"t": "2024 年食記提到，會先送一杯生啤酒；沒寫價格。",
+"as": "2024-05",
+"u": "https://blog.udn.com/uppu/180534666"
+},
+"cuihuo-yakiniku": {
+"l": [
+{
+"n": "搭餐酒",
+"p": null,
+"k": "wine"
+}
+],
+"t": "三種套餐都可加價搭配，沒寫價格。",
+"as": "2026-07",
+"u": "https://tenjo.tw/cuihuoyakiniku/"
+},
+"motoichi": {
+"l": [
+{
+"n": "四杯搭餐酒",
+"p": null,
+"k": "mix",
+"inc": 1
+},
+{
+"n": "茶搭",
+"p": null,
+"k": "na",
+"inc": 1
+}
+],
+"t": "2025 年夏天的午間套餐內含，酒或茶二選一；現在是否還有請先問店家。",
+"as": "2025-07",
+"u": "https://www.marieclaire.com.tw/lifestyle/taste/87451"
+},
+"mudan": {
+"l": [
+{
+"n": "葡萄酒搭配",
+"p": null,
+"k": "wine"
+},
+{
+"n": "清酒搭配",
+"p": null,
+"k": "sake"
+}
+],
+"t": "官網寫有提供，價格要問店家。",
+"as": "2026-12",
+"u": "https://mudantempura.com/reservation"
+},
+"tien-hsiang-lo": {
+"l": [
+{
+"n": "五杯茶搭",
+"p": [
+1280,
+1280
+],
+"k": "na"
+}
+],
+"t": "6,680 元以上的套餐已含茶搭。",
+"as": "2026-12",
+"u": "https://taipei.landishotelsresorts.com/bucket/set-menu"
+},
+"chaud-doux": {
+"l": [
+{
+"n": "三杯葡萄酒",
+"p": [
+1200,
+1200
+],
+"k": "wine"
+}
+],
+"as": "2026-07",
+"u": "https://money.udn.com/money/story/123669/9599888"
+},
+"bahe-yakiniku": {
+"l": [
+{
+"n": "搭餐酒",
+"p": null,
+"k": "mix"
+},
+{
+"n": "無酒精搭配",
+"p": null,
+"k": "na"
+}
+],
+"t": "報導寫有提供，沒寫價格。",
+"as": "2025-10",
+"u": "https://www.nownews.com/news/6745840"
+},
+"a-cut": {
+"l": [
+{
+"n": "三杯葡萄酒",
+"p": [
+1500,
+1500
+],
+"k": "wine"
+}
+],
+"as": "2026-02",
+"u": "https://mayawang.site/14879"
+},
+"sushi-momo": {
+"l": [
+{
+"n": "四杯清酒",
+"p": null,
+"k": "sake"
+},
+{
+"n": "五杯清酒",
+"p": null,
+"k": "sake"
+}
+],
+"t": "2024 年食記提到，沒寫價格。",
+"as": "2024-03",
+"u": "https://edentravel.tw/zhongzheng04/"
+},
+"villa32-the-restaurant": {
+"l": [
+{
+"n": "三杯葡萄酒",
+"p": [
+1500,
+1500
+],
+"k": "wine"
+},
+{
+"n": "五杯葡萄酒",
+"p": [
+2500,
+2500
+],
+"k": "wine"
+}
+],
+"as": "2025-10",
+"u": "https://money.udn.com/money/story/5637/9101972"
+},
+"marco-polo": {
+"l": [
+{
+"n": "兩杯搭餐酒",
+"p": [
+880,
+880
+],
+"k": "wine"
+},
+{
+"n": "三杯搭餐酒",
+"p": [
+1388,
+1388
+],
+"k": "wine"
+}
+],
+"t": "這是 2026 年聖誕跨年套餐的搭配價。",
+"as": "2026-12",
+"u": "https://tpe.fareasternhotel.com.tw/tc/news-detail/2026-MPR-Christmas-Set-Menu/"
+},
+"season-artisan-patissier": {
+"l": [
+{
+"n": "酒搭",
+"p": null,
+"k": "wine",
+"inc": 1
+},
+{
+"n": "茶搭",
+"p": null,
+"k": "na",
+"inc": 1
+},
+{
+"n": "咖啡搭",
+"p": null,
+"k": "na",
+"inc": 1
+}
+],
+"t": "套餐已含，三種選一種，每種約 3 款。",
+"as": "2026-11",
+"u": "https://www.tatlerasia.com/dining/food/dining-weekly-1129-tatler-news-zh-hant"
+},
+"kanpai-classic-qingcheng": {
+"l": [
+{
+"n": "三杯葡萄酒",
+"p": [
+680,
+680
+],
+"k": "wine"
+},
+{
+"n": "三杯清酒加紅酒",
+"p": [
+780,
+780
+],
+"k": "mix"
+}
+],
+"t": "酒單上的三杯組，另加一成服務費。",
+"as": "2026-06",
+"u": "https://www.kanpaiclassic.com.tw/zh/menu/%E9%85%92%E6%B0%B4%E9%A3%B2%E5%93%81"
+},
+"wagyu-47": {
+"l": [
+{
+"n": "五款葡萄酒",
+"p": [
+1680,
+1680
+],
+"k": "wine"
+},
+{
+"n": "五款清酒",
+"p": [
+1680,
+1680
+],
+"k": "sake"
+}
+],
+"t": "另加一成服務費。",
+"as": "2026-12",
+"u": "https://www.wagyu47.com.tw/zh/menu/%E9%85%92%E6%B0%B4%E8%8F%9C%E5%96%AE"
+},
+"baho-dunbei": {
+"l": [
+{
+"n": "搭餐酒",
+"p": null,
+"k": "mix"
+},
+{
+"n": "無酒精搭配",
+"p": null,
+"k": "na"
+}
+],
+"t": "報導寫品牌有提供，沒寫價格與分店。",
+"as": "2025-10",
+"u": "https://www.nownews.com/news/6745840"
+},
+"mudan-yixian": {
+"l": [
+{
+"n": "葡萄酒搭配",
+"p": null,
+"k": "wine"
+},
+{
+"n": "清酒搭配",
+"p": null,
+"k": "sake"
+}
+],
+"t": "官網寫有提供，價格要問店家。",
+"as": "2026-12",
+"u": "https://www.mudantempura.com/reservation"
+},
+"fon-ce": {
+"l": [
+{
+"n": "三杯搭餐酒",
+"p": [
+1280,
+1280
+],
+"k": "wine"
+},
+{
+"n": "四杯搭餐酒",
+"p": [
+1580,
+1580
+],
+"k": "wine"
+},
+{
+"n": "五杯搭餐酒",
+"p": [
+1880,
+1880
+],
+"k": "wine"
+},
+{
+"n": "無酒精搭配",
+"p": null,
+"k": "na"
+}
+],
+"t": "這是 2025 年開幕時的價格；無酒精搭配沒查到價格。",
+"as": "2025-06",
+"u": "https://www.tatlerasia.com/dining/food/latin-american-restaurant-fon-ce-taipei-zh-hant"
+},
+"junto": {
+"l": [
+{
+"n": "兩杯葡萄酒（午餐）",
+"p": [
+599,
+599
+],
+"k": "wine"
+},
+{
+"n": "三杯葡萄酒（晚餐）",
+"p": [
+799,
+799
+],
+"k": "wine"
+}
+],
+"t": "另加一成服務費。",
+"as": "2026-04",
+"u": "https://www.juntorestaurant.com/dinner-2026sep"
+},
+"mountain-and-sea-house": {
+"l": [
+{
+"n": "三杯台灣地酒",
+"p": [
+1280,
+1280
+],
+"k": "wine"
+},
+{
+"n": "三杯無酒精調飲",
+"p": [
+780,
+780
+],
+"k": "na"
+}
+],
+"t": "台灣地酒有兩種組合，含白酒、清酒或威士忌和荔枝酒；另加一成。",
+"as": "2026-12",
+"u": "https://www.mountain-n-seahouse.com/zh-hant/drink_genre/wine-pairing/"
+},
+"nove": {
+"l": [
+{
+"n": "餐酒搭配",
+"p": null,
+"k": "wine"
+}
+],
+"as": "2026",
+"u": "https://www.mirrormedia.mg/story/20260323food001"
+},
+"seasons-by-olivier-e": {
+"l": [
+{
+"n": "三杯葡萄酒",
+"p": [
+1088,
+1288
+],
+"k": "wine"
+},
+{
+"n": "五杯葡萄酒",
+"p": [
+1888,
+1888
+],
+"k": "wine"
+}
+],
+"t": "2026 年節慶套餐的加價，另加一成；五杯只配八道式套餐。",
+"as": "2026-12",
+"u": "https://www.ctee.com.tw/news/20261202700726-431401"
+},
+"pure-beitou": {
+"l": [
+{
+"n": "三杯葡萄酒",
+"p": [
+1080,
+1380
+],
+"k": "wine"
+}
+],
+"t": "搭配套餐 1,080 元，沒點套餐 1,380 元，另加一成。",
+"as": "2026-12",
+"u": "https://www.hotelroyal.com.tw/zh-tw/beitou/dining/1483"
+},
+"mediterranean-steak-house": {
+"l": [
+{
+"n": "三杯葡萄酒",
+"p": [
+800,
+800
+],
+"k": "wine"
+}
+],
+"t": "侍酒師選酒，套餐菜單可加購，另加一成。",
+"as": "2026-11",
+"u": "https://www.rivierataipei.com/wp-content/uploads/sites/98/2026/10/地中海菜單晚中英.pdf"
+},
+"marks-teppanyaki": {
+"l": [
+{
+"n": "三國佳釀三杯",
+"p": [
+450,
+450
+],
+"k": "mix"
+},
+{
+"n": "三國佳茗茶搭三杯",
+"p": [
+450,
+450
+],
+"k": "na"
+}
+],
+"t": "點套餐可加購，450 元起，另加一成；這是週年活動，三國和牛宴賣到 2027 年 1 月底。",
+"as": "2026-12",
+"u": "https://www.1111.com.tw/news/jobns/168753"
+},
+"wills-teppanyaki": {
+"l": [
+{
+"n": "餐酒搭配",
+"p": null,
+"k": "wine"
+}
+],
+"t": "2025 年底五週年菜單推出，由侍酒師張鴻亮選酒，有威士忌、白酒、清酒和紅酒；價格沒公布。",
+"as": "2025-12",
+"u": "https://www.tatlerasia.com/dining/food/wills-teppanyaki-fifth-anniversary-menu-zh-hant"
+},
+"t-home-courtyard": {
+"l": [
+{
+"n": "料理長選酒一套",
+"p": null,
+"k": "mix",
+"inc": 1
+}
+],
+"t": "含一套選酒的套餐每人 4,500 元，另加一成；這是 2023 年的價格。",
+"as": "2023-06",
+"u": "https://thomecourtyard.com/652.html"
+},
+"tsukishiro-taipei": {
+"l": [
+{
+"n": "五杯",
+"p": [
+1000,
+1000
+],
+"k": "mix"
+}
+],
+"t": "每月選五款配菜的酒，加價就能喝。",
+"as": "2025-07",
+"u": "https://travel.ettoday.net/article/3004026.htm"
+},
+"xin-premium": {
+"l": [
+{
+"n": "五杯",
+"p": [
+1080,
+1580
+],
+"k": "wine"
+}
+],
+"t": "有 1,080 元和 1,580 元兩種。",
+"as": "2025-06",
+"u": "https://tenjo.tw/xin-premium/"
+},
+"les-potes": {
+"l": [
+{
+"n": "三杯",
+"p": [
+850,
+850
+],
+"k": "wine"
+}
+],
+"as": "2026-07",
+"u": "https://lespotes189.com/menu/"
+},
+"yugen-taiwan": {
+"l": [
+{
+"n": "清酒搭配",
+"p": null,
+"k": "sake"
+}
+],
+"t": "2022 年食記提到有搭餐清酒，沒寫價格，現在還有沒有請先問店家。",
+"as": "2022-08",
+"u": "https://lemonadellen.pixnet.net/blog/posts/48332356"
+},
+"archi": {
+"l": [
+{
+"n": "三杯",
+"p": [
+1280,
+1280
+],
+"k": "wine"
+},
+{
+"n": "五杯",
+"p": [
+1980,
+1980
+],
+"k": "wine"
+},
+{
+"n": "無酒精三杯",
+"p": [
+600,
+600
+],
+"k": "na"
+}
+],
+"t": "這是 2023 年的價格，無酒精為 600 元起；另加一成服務費。",
+"as": "2023-11",
+"u": "https://www.tatlerasia.com/dining/food/archi-the-archipelago-andre-chiang-yilan-zh-hant"
+},
+"yefu-chuiyan": {
+"l": [
+{
+"n": "四杯",
+"p": [
+880,
+1180
+],
+"k": "wine"
+}
+],
+"t": "四杯一組，分 880 和 1,180 元兩種。",
+"as": "2026-12",
+"u": "https://kafu.tw/wild-smoke-restaurant/"
+},
+"zen-garden": {
+"l": [
+{
+"n": "餐酒搭配",
+"p": null,
+"k": "wine"
+}
+],
+"t": "2023 年報導說有餐酒搭配的選單，沒寫價格，請先問餐廳。",
+"as": "2023-08",
+"u": "https://www.ctee.com.tw/news/20230814700253-430901"
+}
+}

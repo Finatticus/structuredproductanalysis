@@ -10,7 +10,7 @@ const PRICES=[['0','1,000 元以下',0,1000],['1','1,000–1,500 元',1000,1500]
 const MEALS={noon:'午餐',night:'晚餐',late:'晚上十點後'};
 const MICH=[['3','三星'],['2','二星'],['1','一星'],['sel','入選'],['bib','必比登'],['green','綠星'],['ex','曾獲星'],['was','曾入選']];
 const FORMS=['無菜單','套餐','板前','可單點'];
-const BOOKS=[['web','可線上訂位'],['tel','可電話訂位'],['room','有包廂']];
+const BOOKS=[['web','可線上訂位'],['tel','可電話訂位'],['room','有包廂'],['wine','有搭餐酒'],['na','有無酒精搭配']];
 const GROUPS={dist:'行政區',type:'料理',price:'價位',none:'不分組'}, SORTS={mich:'米其林',low:'價格低',high:'價格高',name:'店名'};
 let DUP=new Set(), ALL=[], ABOUT='', PACK={}, RAILS={}, CITY=null, DATA=[], GEO=null, BYID={}, MAP=null, lastFocus=null;
 let saved=new Set(); try{saved=new Set(JSON.parse(localStorage.getItem('seat.saved')||'[]'))}catch(e){}
@@ -58,7 +58,7 @@ function pass(r,s,skip){
   if(skip!=='w'&&(s.day!==''||s.meal)&&!opens(r,s.day,s.meal)) return false;
   if(skip!=='m'&&s.m.length&&!s.m.some(k=>isM(r,k))) return false;
   if(s.f.length&&!s.f.every(k=>r.form.includes(k))) return false;
-  if(s.b.length&&!s.b.every(k=>k==='web'?r.book.how.includes('線上'):k==='tel'?r.book.how.includes('電話'):r.room==='有')) return false;
+  if(s.b.length&&!s.b.every(k=>k==='web'?r.book.how.includes('線上'):k==='tel'?r.book.how.includes('電話'):k==='wine'?!!(r.dk&&r.dk.l&&r.dk.l.some(x=>x.k!=='na')):k==='na'?!!(r.dk&&r.dk.l&&r.dk.l.some(x=>x.k==='na')):r.room==='有')) return false;
   if(s.q){const q=s.q.toLowerCase().replace(/臺/g,'台');if(!q.split(/\s+/).every(w=>r._s.includes(w))) return false;}
   return true;
 }
@@ -104,22 +104,22 @@ function opt(k,v,label,on,n,mark){return `<button class="o${on?' on':''}" data-k
 /* 城市依地區排列，點地區名可一次選整區 */
 const AREAS=()=>[...new Set(ALL.map(c=>c.area))], ready=a=>ALL.filter(c=>c.ready&&(!a||c.area===a)).map(c=>c.id), allOn=ids=>ids.length>0&&ids.every(i=>S.c.includes(i));
 const areaBtn=(a,l)=>{const ids=ready(a);return ids.length?`<button class="o ar${allOn(ids)?' on':''}" data-area="${a}" aria-pressed="${allOn(ids)}"><span>${l}</span></button>`:`<span class="o ar soon"><span>${l}</span></span>`};
-const cityOpts=()=>`<div class="ch"><h2>城市，可以選多個</h2>${areaBtn('','全部')}</div>${AREAS().map(a=>`<div class="reg">${areaBtn(a,a)}<div class="opts c3">${ALL.filter(c=>c.area===a).map(c=>c.ready?opt('c',c.id,c.name,S.c.includes(c.id),c.n):`<span class="o soon"><span>${c.name}</span><small>準備中</small></span>`).join('')}</div></div>`).join('')}`;
+const cityOpts=()=>`<div class="ch"><h2>城市，可以選多個</h2>${areaBtn('','全部')}</div>${AREAS().map(a=>`<div class="reg">${areaBtn(a,a)}<div class="opts col3">${ALL.filter(c=>c.area===a).map(c=>c.ready?opt('c',c.id,c.name,S.c.includes(c.id),c.n):`<span class="o soon"><span>${c.name}</span><small>準備中</small></span>`).join('')}</div></div>`).join('')}`;
 const cityFold=()=>`<details class="cf"${cfOpen?' open':''}><summary>城市：<b>${esc(CITY.name)}</b><span>更換</span></summary>${cityOpts()}</details>`;
 let cfOpen=false;
 function popBody(k){
   if(k==='c') return cityOpts();
   if(k==='d'){
     const ln=GEO.mrt, near={}; DATA.forEach(r=>r.near.forEach(x=>{if(x[2]<=1000)near[x[0]]=(near[x[0]]||0)+1}));
-    return `${S.v?cityFold():''}${CITY.on.map(c=>`<h2>${CITY.on.length>1?c.name:''}行政區</h2><div class="opts c3">${PACK[c.id].geo.districts.filter(d=>DATA.some(r=>r.d===d.name)).map(d=>opt('d',d.name,d.n,S.d.includes(d.name),DATA.filter(r=>pass(r,S,'d')&&r.d===d.name).length)).join('')}</div>`).join('')}
+    return `${S.v?cityFold():''}${CITY.on.map(c=>`<h2>${CITY.on.length>1?c.name:''}行政區</h2><div class="opts col3">${PACK[c.id].geo.districts.filter(d=>DATA.some(r=>r.d===d.name)).map(d=>opt('d',d.name,d.n,S.d.includes(d.name),DATA.filter(r=>pass(r,S,'d')&&r.d===d.name).length)).join('')}</div>`).join('')}
     <h2>捷運與台鐵站，步行約 1 公里內</h2><div class="lines">${ln.map(l=>{const st=GEO.stations.filter(s=>s.lines.includes(l.id)&&near[s.name]);return st.length?`<div class="mline" style="--lc:${l.color}"><b>${l.name}</b><p>${st.map(s=>opt('st',s.name,s.name,S.st===s.name)).join('')}</p></div>`:''}).join('')}</div>`;
   }
-  if(k==='t') return `<h2>料理</h2><div class="opts c3">${TYPES.map(([m,n])=>{const c=DATA.filter(r=>pass(r,S,'t')&&r.t===n).length;return DATA.some(r=>r.t===n)?opt('t',n,n,S.t.includes(n),c,m):''}).join('')}</div>`;
-  if(k==='p') return `<h2>每人價格${S.meal==='noon'?'（午餐）':'（晚餐）'}</h2><div class="opts c1">${PRICES.map(p=>{const c=DATA.filter(r=>{const q=priceOf(r,S.meal);return pass(r,S,'p')&&q&&q[0]>=p[2]&&q[0]<p[3]}).length;return opt('p',p[0],p[1],S.p.includes(p[0]),c)}).join('')}</div><p class="hint">以最低套餐價或人均估算，多數餐廳另加一成服務費。</p>`;
-  if(k==='w') return `<h2>哪一天</h2><div class="opts days">${opt('day','today','今天',S.day==='today')}${[...WD].map((c,i)=>opt('day',String(i),c,S.day===String(i))).join('')}</div><h2>哪一餐</h2><div class="opts c3">${Object.entries(MEALS).map(([a,b])=>opt('meal',a,b,S.meal===a)).join('')}</div><p class="hint">依平日固定營業時間判斷，國定假日與臨時公休請看店家公告。</p>`;
-  if(k==='o') return `<h2>米其林</h2><div class="opts c3">${MICH.map(([a,b])=>{const c=DATA.filter(r=>pass(r,S,'m')&&isM(r,a)).length;return DATA.some(r=>isM(r,a))?opt('m',a,b,S.m.includes(a),c):''}).join('')}</div><h2>用餐形式</h2><div class="opts c2">${FORMS.map(f=>opt('f',f,f,S.f.includes(f),cnt('',{f:[...new Set([...S.f,f])]}))).join('')}</div><h2>訂位與空間</h2><div class="opts c2">${BOOKS.map(([a,b])=>opt('b',a,b,S.b.includes(a),cnt('',{b:[...new Set([...S.b,a])]}))).join('')}</div>`;
-  if(k==='g') return `<h2>分組</h2><div class="opts c2">${Object.entries(GROUPS).map(([a,b])=>opt('g',a,b,S.g===a)).join('')}</div>`;
-  if(k==='s') return `<h2>排列</h2><div class="opts c2">${Object.entries(SORTS).map(([a,b])=>opt('s',a,b,S.s===a)).join('')}</div>`;
+  if(k==='t') return `<h2>料理</h2><div class="opts col3">${TYPES.map(([m,n])=>{const c=DATA.filter(r=>pass(r,S,'t')&&r.t===n).length;return DATA.some(r=>r.t===n)?opt('t',n,n,S.t.includes(n),c,m):''}).join('')}</div>`;
+  if(k==='p') return `<h2>每人價格${S.meal==='noon'?'（午餐）':'（晚餐）'}</h2><div class="opts col1">${PRICES.map(p=>{const c=DATA.filter(r=>{const q=priceOf(r,S.meal);return pass(r,S,'p')&&q&&q[0]>=p[2]&&q[0]<p[3]}).length;return opt('p',p[0],p[1],S.p.includes(p[0]),c)}).join('')}</div><p class="hint">以最低套餐價或人均估算，多數餐廳另加一成服務費。</p>`;
+  if(k==='w') return `<h2>哪一天</h2><div class="opts days">${opt('day','today','今天',S.day==='today')}${[...WD].map((c,i)=>opt('day',String(i),c,S.day===String(i))).join('')}</div><h2>哪一餐</h2><div class="opts col3">${Object.entries(MEALS).map(([a,b])=>opt('meal',a,b,S.meal===a)).join('')}</div><p class="hint">依平日固定營業時間判斷，國定假日與臨時公休請看店家公告。</p>`;
+  if(k==='o') return `<h2>米其林</h2><div class="opts col3">${MICH.map(([a,b])=>{const c=DATA.filter(r=>pass(r,S,'m')&&isM(r,a)).length;return DATA.some(r=>isM(r,a))?opt('m',a,b,S.m.includes(a),c):''}).join('')}</div><h2>用餐形式</h2><div class="opts col2">${FORMS.map(f=>opt('f',f,f,S.f.includes(f),cnt('',{f:[...new Set([...S.f,f])]}))).join('')}</div><h2>訂位、空間與酒水</h2><div class="opts col2">${BOOKS.map(([a,b])=>opt('b',a,b,S.b.includes(a),cnt('',{b:[...new Set([...S.b,a])]}))).join('')}</div>`;
+  if(k==='g') return `<h2>分組</h2><div class="opts col2">${Object.entries(GROUPS).map(([a,b])=>opt('g',a,b,S.g===a)).join('')}</div>`;
+  if(k==='s') return `<h2>排列</h2><div class="opts col2">${Object.entries(SORTS).map(([a,b])=>opt('s',a,b,S.s===a)).join('')}</div>`;
   return '';
 }
 const pop=$('#pop'); let popK='';
@@ -352,20 +352,65 @@ function sheet(r){
   <div><h2>訂位</h2><p>${cant?'查不到公開的訂位方式。':r.book.how.map(x=>HOW[x]||esc(x)).join('、')}</p><p>${esc(r.book.note||'')}</p><p class="bt">${r.book.url?ext(r.book.url,'前往訂位','cta'):''}${r.tel?`<a class="lk" href="tel:${esc(r.tel.replace(/[^+\d]/g,''))}">${esc(r.tel)}</a>`:''}</p></div></section>
   <section><h2>營業時間</h2>${hoursChart(r)}</section>
   ${r.food||r.dishes.length?`<section><h2>料理</h2><p>${esc(r.food)}</p>${r.dishes.length?`<ul class="dish">${r.dishes.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}</section>`:''}
-  ${r.story||r.chef||years(r)?`<section><h2>來歷</h2>${r.chef?`<p class="chef">主廚　<b>${esc(r.chef)}</b></p>`:''}<p>${esc(r.story)}</p>${years(r)}${r.aw.length?`<p>其他獎項：${r.aw.map(esc).join('、')}</p>`:''}</section>`:''}
+  ${drinks(r)}
+  ${r.story||r.chef||r.gp?`<section><h2>來歷</h2>${chefs(r)}<p>${esc(r.story)}</p>${r.aw.length?`<p>其他獎項：${r.aw.map(esc).join('、')}</p>`:''}</section>`:''}
+  ${years(r)}
   <section><h2>評價整理</h2>${rv.g?`<p class="goo"><b>${rv.g}</b> <span>${rv.by?ext(rv.u,rv.by):'Google'} 評分${rv.n?`，約 ${nf(rv.n)} 則`:''}${rv.asof?`（${esc(rv.asof)}）`:''}</span></p>`:''}${rv.good.length||rv.bad.length?`<div class="gb2">${rv.good.length?`<div><h3>常被稱讚</h3><ul>${rv.good.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}${rv.bad.length?`<div><h3>常見意見</h3><ul>${rv.bad.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}</div>`:'<p>公開評價太少，沒有整理。</p>'}${rv.src.length?`<p class="sm">整理自 ${rv.src.map((u,k)=>ext(u,host(u))).join('、')}</p>`:''}</section>
   <section><h2>位置</h2><p>${esc(adr)}</p><ul class="near">${r.near.slice(0,3).map(x=>`<li>${dots(lineOf(x[0]))}<b>${esc(x[0])}</b>${x[1]?' '+esc(/^\d|^[A-Z]/.test(x[1])?x[1]+' 號出口':x[1]):''}，${away(x)}</li>`).join('')}</ul>${r.go?`<p>${esc(r.go)}</p>`:''}${r.ll?'<div id="mini"></div>':''}${r.ap?'<p class="sm">圖上是推估的大概位置，出發前請用 Google 地圖確認。</p>':''}<p class="bt">${ext(nav,'大眾運輸路線','lk')}${ext(gm,'Google 地圖','lk')}${r.ll?`<a class="lk" data-big href="#">在大地圖看</a>`:''}</p></section>
-  <section><h2>其他資訊</h2><dl>${f('座位',esc(r.seats))}${f('包廂',r.room&&r.room!=='不詳'?esc(r.room)+(r.roomn?'，'+esc(r.roomn):''):'')}${f('服裝',esc(r.dress))}${f('兒童',esc(r.kids))}${f('自帶酒',esc(r.cork))}${f('停車',esc(r.park))}${f('官方連結',[r.web?ext(r.web,'官網'):'',r.ig?ext(r.ig,'Instagram'):'',r.fb?ext(r.fb,'Facebook'):'',r.mu?ext(r.mu,'米其林指南'):''].filter(Boolean).join('　'))}</dl></section>
+  <section><h2>其他資訊</h2><dl>${f('座位',esc(r.seats))}${f('包廂',r.room&&r.room!=='不詳'?esc(r.room)+(r.roomn?'，'+esc(r.roomn):''):'')}${f('服裝',esc(r.dress))}${f('兒童',esc(r.kids))}${f('停車',esc(r.park))}${f('官方連結',[r.web?ext(r.web,'官網'):'',r.ig?ext(r.ig,'Instagram'):'',r.fb?ext(r.fb,'Facebook'):'',r.mu?ext(r.mu,'米其林指南'):''].filter(Boolean).join('　'))}</dl></section>
   ${r.unsure.length?`<section><h2>待確認</h2><ul class="uns">${r.unsure.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></section>`:''}
   <section class="srcs"><h2>資料來源</h2><ul>${r.src.map(s=>`<li>${ext(s.u,esc(s.t||host(s.u)))}</li>`).join('')}</ul><p class="sm">查核日期 ${esc(r.chk)}</p></section>`;
   if(MINI){MINI.remove();MINI=null}
   if(r.ll){ MINI=makeMap($('#mini'),{scrollWheelZoom:false}); const g=L.layerGroup().addTo(MINI); const pts=[r.ll]; const x=r.near[0],s=x&&!far(x)&&GEO.stations.find(y=>y.name===x[0]); if(s){const e=s.exits.find(y=>y[0]===x[1]&&x[1]);pts.push(e?[e[1],e[2]]:s.p);} route2(MINI,Object.assign({},r,{near:r.near.slice(0,1)}),g); L.marker(r.ll,{icon:L.divIcon({className:'pin star',html:`<span>${svgPin(r)}</span>`,iconSize:[0,0]}),alt:r.n}).addTo(MINI); MINI.fitBounds(L.latLngBounds(pts),{padding:[46,46],maxZoom:17,animate:false}); MINI._z(); }
 }
-function years(r){
-  const h=r.mh||{}, note='<p class="sm">入選名單查得到的不完整，2023 年尤其少；沒有標示不代表當年沒入選。星級則年年齊全。</p>';
-  if(!Object.values(h).some(v=>+v>0)){const y=k=>Object.keys(h).filter(x=>(h[x]==='bib')===k).join('、'); return Object.keys(h).length?`<p>${y(false)?'米其林入選年份：'+y(false):''}${y(false)&&y(true)?'；':''}${y(true)?'必比登年份：'+y(true):''}</p>${note}`:'';}
-  return `<div class="yrs" role="img" aria-label="米其林歷年：${Object.entries(h).map(([y,v])=>y+' 年'+(+v>0?'一二三'[v-1]+'星':v==='bib'?'必比登':'入選')).join('、')}">${[2018,2019,2020,2021,2022,2023,2024,2025,2026].filter(y=>y>=(PACK[r.c].city.my||2018)).map(y=>{const v=h[y];return `<span class="${+v>0?'on':''}"><i>${+v>0?star.repeat(+v):v==='bib'?'必比登':v?'入選':'–'}</i>${y}</span>`}).join('')}</div>${note}`;
+/* 米其林歷年：星級每年都查得到，入選名單 2023 年起才完整 */
+const LV=['','一星','二星','三星'];
+function yearsOf(r){
+  const h=r.mh||{}, k=Object.keys(h); if(!k.length) return [];
+  const from=Math.min(PACK[r.c].city.my||2018,...k.map(Number)); let p=0, ever=0; const o=[];
+  for(let y=from;y<=2026;y++){const v=h[y], s=+v>0?+v:0; let e='';
+    if(s>p) e=p?`升${LV[s]}`:ever?'重新摘星':'摘星'; else if(s<p) e=s?`降${LV[s]}`:v?'掉星':'未上榜';
+    o.push({y,v,s,e}); p=s; ever=ever||s;}
+  return o;
 }
+function years(r){
+  const a=yearsOf(r); if(!a.length) return '';
+  const nm=x=>x.s?LV[x.s]:x.v==='bib'?'必比登':x.v?'入選':'–', old=a[0].y<2023;
+  return `<section><h2>米其林歷年</h2><ol class="yrs" style="--n:${a.length}">${a.map(x=>`<li class="${x.s?'on':x.v?'in':'no'}${x.e==='掉星'||x.e==='未上榜'||x.e[0]==='降'?' dn':''}"><em>${x.e}</em><i aria-hidden="true">${x.s?star.repeat(x.s):'<b></b>'}</i><strong>${nm(x)}</strong><small>${x.y}</small></li>`).join('')}</ol><p class="sm">年份是米其林指南的版本年。${old?'星級每年都查得到；入選和必比登在 2022 年以前可能有缺，「–」不代表當年沒入選。':''}</p></section>`;
+}
+/* 酒水 */
+function drinks(r){
+  const d=r.dk; if(!d&&!r.cork) return '';
+  const yes=(d&&d.l)||[], none=d&&d.no, row=(k,l,nx)=>`<div><dt>${k}</dt><dd>${l.length?l.map(x=>`<p>${x.n&&!/^(餐酒搭配|搭餐酒|酒搭|無酒精搭配|無酒精)$/.test(x.n)?esc(x.n)+'　':''}<b>${x.p?(x.p[0]===x.p[1]?nf(x.p[0]):nf(x.p[0])+'–'+nf(x.p[1]))+' 元':x.inc?'已含在套餐':'價格未公布'}</b></p>`).join(''):nx?'沒有提供':'查不到'}</dd></div>`;
+  return `<section><h2>酒水</h2><dl class="dk">${row('搭餐酒',yes.filter(x=>x.k!=='na'),none&&none.includes('al'))}${row('無酒精搭配',yes.filter(x=>x.k==='na'),none&&none.includes('na'))}${r.cork?`<div><dt>自帶酒</dt><dd>${esc(r.cork)}</dd></div>`:''}</dl>${d&&d.t?`<p>${esc(d.t)}</p>`:''}${d&&(d.as||d.u)?`<p class="sm">${d.as?`酒水資料時間：${esc(d.as)}。`:''}${d.u?ext(d.u,'酒水出處'):''}</p>`:''}</section>`;
+}
+/* 主廚與師承：點名字展開 */
+let WHO=null; const whoLoad=()=>WHO?Promise.resolve(WHO):j('data/people.json').then(x=>WHO=x);
+const shopA=i=>{const s=WHO.shops[i];return s?`<a href="#/list?c=${s[1]}&r=${encodeURIComponent(i)}">${esc(s[0])}</a><small>${esc(ALL.find(c=>c.id===s[1]).name)}，${esc(s[2])}</small>`:''};
+function chefs(r){
+  const w=r.ch||[]; if(!w.length) return (r.chef?`<p class="chef">主廚　<b>${esc(r.chef)}</b></p>`:'')+(r.gp?`<p class="chef">集團　<button class="lk" data-who="g:${esc(r.gp)}" aria-expanded="false">${esc(r.gp)}</button></p><div class="who" hidden></div>`:'');
+  const bt=x=>`<button class="lk" data-who="${esc(x)}" aria-expanded="false">${esc(x)}</button>`; let c=esc(r.chef||''); const rest=[];
+  w.forEach((x,i)=>{const e=esc(x);c.includes(e)?c=c.replace(e,`\u0001${i}\u0002`):rest.push(bt(x));}); c=c.replace(/\u0001(\d+)\u0002/g,(_,i)=>bt(w[+i]));
+  return `<p class="chef">主廚　${[c,...rest].filter(Boolean).join('、')}${r.gp?`　集團　<button class="lk" data-who="g:${esc(r.gp)}" aria-expanded="false">${esc(r.gp)}</button>`:''}</p><div class="who" hidden></div>`;
+}
+function whoBody(k,me){
+  const ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`, grp=g=>{const a=(WHO.groups[g]||[]).filter(i=>i!==me&&WHO.shops[i]);return a.length?`<h3>${esc(g)}的其他店</h3>${ul(a.map(shopA))}`:''};
+  if(k.startsWith('g:')) return grp(k.slice(2))||'<p>本站沒有收錄同集團的其他店。</p>';
+  const p=WHO.people[k]; if(!p) return '<p>查不到更多公開資料。</p>';
+  const now=p.now.filter(i=>i!==me&&WHO.shops[i]);
+  const peers=(p.past||[]).map(x=>[x[0],(WHO.places[x[0]]||[]).filter(n=>n!==k&&WHO.people[n]&&WHO.people[n].now.some(i=>WHO.shops[i]))]).filter(x=>x[1].length);
+  return `${p.past&&p.past.length?`<h3>待過的店</h3>${ul(p.past.map(x=>`${x[2]&&WHO.shops[x[2]]&&x[2]!==me?shopA(x[2]).replace(/<small>.*/,''):esc(x[0])}${x[1]?`<small>${esc(x[1])}</small>`:''}`))}`:''}${p.by?`<p>師承　${esc(p.by)}</p>`:''}
+  ${now.length?`<h3>${esc(k)}的其他店</h3>${ul(now.map(shopA))}`:''}
+  ${peers.length?`<h3>同門的店</h3>${peers.map(([a,b])=>`<p class="sm">也待過${esc(a)}</p>${ul(b.flatMap(n=>WHO.people[n].now.filter(i=>i!==me&&WHO.shops[i]).map(i=>`${shopA(i)}<small>${esc(n)}</small>`)))}`).join('')}`:''}
+  ${BYID[me]&&BYID[me].gp?grp(BYID[me].gp):''}${p.u?`<p class="sm">${ext(p.u,'經歷出處')}</p>`:''}`;
+}
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('[data-who]'); if(!b) return;
+  const box=b.closest('.chef').nextElementSibling, open=b.getAttribute('aria-expanded')==='true'; $$('[data-who]',b.closest('.chef')).forEach(x=>x.setAttribute('aria-expanded','false'));
+  if(open){box.hidden=true;return;}
+  try{await whoLoad();box.innerHTML=whoBody(b.dataset.who,S.r)||'<p>查不到更多公開資料。</p>';}catch(x){box.innerHTML='<p>資料讀取失敗，請重新整理。</p>';}
+  box.hidden=false; b.setAttribute('aria-expanded','true');
+});
 const host=u=>{if(/google\.[^/]+\/maps/.test(u))return 'Google 地圖';try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return '來源'}};
 const wrap=$('#sheetwrap');
 function closeSheet(){go({r:''});}

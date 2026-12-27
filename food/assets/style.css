@@ -118,7 +118,7 @@ h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
 #pop{position:fixed;z-index:60;width:min(440px,calc(100vw - 24px));background:var(--ink);color:var(--bg);box-shadow:0 18px 50px #0004;border-radius:min(var(--mkr),4px)}
 #pop .pb{max-height:min(62vh,560px);overflow:auto;padding:1.100rem 1.300rem .6rem;scrollbar-color:var(--sub) transparent}
 #pop h2{font-size:.85rem;font-weight:500;opacity:.72;margin:.2rem 0 .35rem}#pop h2:not(:first-child){margin-top:1.100rem}
-.opts{display:grid;gap:.1rem .9rem}.c3{grid-template-columns:repeat(3,1fr)}.c2{grid-template-columns:1fr 1fr}.days{display:flex;flex-wrap:wrap;gap:.2rem 1.050rem}
+.opts{display:grid;gap:.1rem .9rem}.col3{grid-template-columns:repeat(3,1fr)}.col2{grid-template-columns:1fr 1fr}.days{display:flex;flex-wrap:wrap;gap:.2rem 1.050rem}
 .o{display:flex;align-items:center;gap:.45rem;padding:.42rem 0;text-align:left;white-space:nowrap;border-bottom:2px solid transparent}
 .o .mk{width:1.550rem;height:1.550rem;font-size:1rem;border-width:1px}.o small{opacity:.6;font-size:.78rem}.o[data-zero]{opacity:.45}
 .o:hover span{text-decoration:underline;text-underline-offset:.3em}
@@ -180,7 +180,19 @@ h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
 .hrs{border-collapse:collapse;width:100%}.hrs th{width:2.200em;text-align:left;font-weight:400}.hrs td,.hrs th{padding:.16rem 0}.bars{position:relative;width:46%}.bars::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px solid var(--line)}.bars i{position:absolute;top:50%;height:9px;translate:0 -50%;background:var(--ink)}.hrs .now th,.hrs .now .tx{font-weight:700}.hrs .now .bars i{background:var(--ac)}.tx{padding-left:1.200rem!important;font-variant-numeric:tabular-nums}
 .tx span{white-space:nowrap}
 .dish{margin-top:.6rem;columns:2;column-gap:2.600rem}.dish li{break-inside:avoid;padding:.35rem 0;border-bottom:1px dotted var(--sub)}
-.yrs{display:grid;grid-template-columns:repeat(9,1fr);margin:.8rem 0 .4rem;border-top:1px solid var(--ink);font-size:.8rem;text-align:center;color:var(--sub);font-variant-numeric:tabular-nums}.yrs span{padding-top:.25rem}.yrs i{font-style:normal;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-height:3.300em;padding-bottom:.2em}.yrs .on{color:var(--ink);font-weight:700}.yrs svg{width:1rem;height:1rem;fill:var(--ac)}
+/* 米其林歷年 */
+.yrs{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));max-width:calc(var(--n)*92px);margin:.4rem 0 .5rem;text-align:center;font-size:.86rem;line-height:1.300;font-variant-numeric:tabular-nums}
+.yrs li{position:relative;display:flex;flex-direction:column;align-items:center;color:var(--sub)}
+.yrs em{font-style:normal;font-weight:700;color:var(--ac);height:1.400em;white-space:nowrap}.yrs .dn em{color:var(--ink)}
+.yrs i{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:2.200em}
+.yrs i::before{content:"";position:absolute;top:50%;left:-50%;width:100%;border-top:2px solid var(--line)}.yrs li:first-child i::before{display:none}
+.yrs .on+.on i::before{border-color:var(--ac)}
+.yrs i b{position:relative;width:11px;height:11px;border-radius:50%;background:var(--ink)}.yrs .no i b{width:7px;height:7px;background:var(--line)}
+.yrs svg{position:relative;width:1.050rem;height:1.050rem;margin:0 -1px;fill:var(--ac);background:var(--bg);border-radius:50%}
+.yrs strong{font-weight:400}.yrs .on strong{font-weight:700;color:var(--ink)}.yrs .in strong{color:var(--ink)}.yrs small{font-size:.8rem}
+/* 酒水、主廚 */
+#sheet dl.dk{grid-template-columns:1fr}#sheet dl.dk div{grid-template-columns:7em 1fr}.dk b{font-weight:500;white-space:nowrap}.dk+p{margin-top:.6rem}
+.who{margin:.6rem 0 1rem;padding:.2rem 0 .3rem 1.100rem;border-left:3px solid var(--ac)}.who h3{margin:.8rem 0 .2rem}.who h3:first-child{margin-top:0}.who li{padding:.22rem 0}.who small{color:var(--sub);margin-left:.7em}.who a{text-decoration:underline;text-underline-offset:.2em}
 .chef{color:var(--sub)}.chef b{color:var(--ink)}
 .goo b{font-size:1.750rem;font-weight:500;margin-right:.4rem}.gb2{display:grid;grid-template-columns:1fr 1fr;gap:1rem 2.600rem;margin:.3rem 0 .6rem}.gb2 li,.uns li{position:relative;padding-left:1em}.gb2 li::before,.uns li::before{content:"";position:absolute;left:0;top:.75em;width:.45em;height:2px;background:var(--ac)}
 .near{margin:.4rem 0 .8rem}.near li{padding:.1rem 0}#mini{height:300px;border:var(--rule) solid var(--ink);z-index:0}

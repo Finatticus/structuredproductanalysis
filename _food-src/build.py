@@ -30,7 +30,7 @@ def near(ll):
     o.sort(key=lambda x:x[2]); return [x for x in o if x[2]<=2500][:3] or [x for x in o[:1] if x[2]<=6000]
 err=[];warn=[]
 def bad(r,m): err.append(f"{r.get('name')}: {m}")
-gc=J('geocode.json',{}); mich={m['id']:m for m in J('michelin.json')}; fixes=J('fixes.json',{}); hist=J('michelin_history.json',{}); ifs=J('ifscore.json',{}); mman=J('michelin_manual.json',{})
+gc=J('geocode.json',{}); mich={m['id']:m for m in J('michelin.json')}; fixes=J('fixes.json',{}); hist=J('michelin_history.json',{}); ifs=J('ifscore.json',{}); mman=J('michelin_manual.json',{}); dk=J('drinks.json',{}); CH=J('chefs.json',{'people':{},'shops':{},'groups':{},'places':{}}); gof={i:g for g,L in CH['groups'].items() for i in L}
 def score(i,g):
     x=ifs.get(i)
     if g.get('g') and not(x and str(g.get('asof') or '')[:4]!='2026'): return dict(g=g['g'],n=g.get('n'),asof=g.get('asof') or '')  # 今年以前的 Google 分數，有愛食記就改用愛食記
@@ -91,7 +91,7 @@ for city,r in rows():
         items.append(dict(id=r['id'],c=city,n=r['name'],en=r.get('en') or '',d=r['dist'],a=r['addr'],ll=ll,ap=1 if (gc.get(r['id']) or {}).get('q') in('鄰近','約略') else 0,near=[] if (gc.get(r['id']) or {}).get('q')=='約略' else [x for x in near(ll) if not (r['dist']=='八里區' and STN[x[0]][1]>121.42 and STN[x[0]][0]>25.11)] if ll else [],t=r['type'],cu=r.get('cuisine') or r['type'],form=[x for x in FORMS if x in r.get('form',[])],one=r.get('one') or '',m=star,mh=hist.get(r['id']) or dict(sorted({**{y:v for y,v in (r.get('michhist') or {}).items() if v},**({'2026':str(star)} if star else {})}.items())),gs=1 if r.get('green') or m and m['green'] not in('','False') else 0,mu='https://guide.michelin.com'+m['href'] if m else mm.get('u',''),aw=r.get('awards') or [],
             pl=p.get('lunch'),pd=p.get('dinner'),pn=p.get('note') or '',svc=p.get('svc'),pas=p.get('asof') or '',ps=p.get('src') or '',h=hh,hn=r.get('hours_note') or '',
             book=dict(how=b.get('how',[]),url=b.get('url') or '',note=b.get('note') or ''),tel=r.get('tel') or '',web=r.get('web') or '',ig=r.get('ig') or '',fb=r.get('fb') or '',
-            seats=str(r.get('seats') or ''),room=r.get('room') or '',roomn=r.get('roomn') or '',kids=r.get('kids') or '',dress=r.get('dress') or '',cork=r.get('cork') or '',park=r.get('park') or '',go=r.get('go') or '',chef=r.get('chef') or '',story=r.get('story') or '',food=r.get('food') or '',dishes=r.get('dishes') or [],
+            seats=str(r.get('seats') or ''),room=r.get('room') or '',roomn=r.get('roomn') or '',kids=r.get('kids') or '',dress=r.get('dress') or '',cork=r.get('cork') or '',park=r.get('park') or '',go=r.get('go') or '',chef=r.get('chef') or '',ch=CH['shops'].get(r['id']) or [],gp=gof.get(r['id']) or '',dk=dk.get(r['id']),story=r.get('story') or '',food=r.get('food') or '',dishes=r.get('dishes') or [],
             rev=dict(**score(r['id'],g),good=rv.get('good') or [],bad=rv.get('bad') or [],src=rv.get('src') or []),src=r.get('src') or [],unsure=r.get('unsure') or [],warn=r.get('warn') or '',wt=r.get('wt') or '',chk=r.get('chk') or CHECKED))
 print(len(items),'間',collections.Counter(i['d'] for i in items).most_common()); print(collections.Counter(i['t'] for i in items).most_common()); print(collections.Counter(str(i['m']) for i in items))
 for w in warn[:60]: print('提醒',w)
@@ -118,4 +118,20 @@ for c in CITIES:
     print(c['name'],len(L),'間',os.path.getsize(os.path.join(OUT,c['id']+'.json'))//1024,'KB')
 # 不同縣市同名的行政區，網站內部會加城市名區分
 nm=collections.Counter(d['name'] for c in CITIES if os.path.exists(os.path.join(H,'data',f"geo-{c['id']}.json")) for d in J(f"geo-{c['id']}.json")['districts'])
+# 主廚與師承：places 記「待過的店」對到本站哪一間；同門只列本站有收錄的主廚
+live={i['id']:i for i in items}; pl=CH['places']; PO={}; back=collections.defaultdict(list)
+for n,x in CH['people'].items():
+    now=[i for i in live if n in live[i]['ch']]
+    if not now: continue
+    past=[[a[0],a[1] if len(a)>1 else '']+([pl[a[0]]] if pl.get(a[0]) in live else []) for a in x.get('past',[])]
+    PO[n]={k:v for k,v in dict(now=now,past=past,by=x.get('by') or '',u=x.get('u') or '').items() if v}
+    for a in past:
+        if n not in back[a[0]]: back[a[0]].append(n)
+for i in items:
+    for n in i['ch']:
+        if n not in PO: print('錯誤 主廚沒有資料',i['n'],n)
+for i in list(dk)+[x for L in CH['groups'].values() for x in L]+list(CH['shops']):
+    if i not in live and '--all' not in sys.argv and not DRAFT: print('提醒 找不到店',i)
+W('people.json',dict(people=PO,places={k:v for k,v in back.items() if len(v)>1},groups=CH['groups'],shops={i['id']:[i['n'],i['c'],i['cu']] for i in items if i['ch'] or i['gp'] or i['id'] in pl.values()}))
+print('主廚',len(PO),'人；集團',len(CH['groups']),'；酒水',len(dk))
 W('cities.json',dict(all=CITIES,about=about,dup=sorted(n for n,k in nm.items() if k>1)))
