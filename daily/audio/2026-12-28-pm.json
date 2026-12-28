@@ -1,0 +1,38 @@
+{
+ "voice": "zh-TW-HsiaoChenNeural",
+ "duration": 585.29,
+ "chapters": [
+  {
+   "title": "開場與今天重點",
+   "start": 0.0
+  },
+  {
+   "title": "台股盤勢",
+   "start": 56.09
+  },
+  {
+   "title": "籌碼",
+   "start": 144.37
+  },
+  {
+   "title": "觀點有沒有變",
+   "start": 207.18
+  },
+  {
+   "title": "台股個股大立光",
+   "start": 278.1
+  },
+  {
+   "title": "美股個股蘋果",
+   "start": 359.95
+  },
+  {
+   "title": "其他市場與新聞",
+   "start": 441.58
+  },
+  {
+   "title": "明天看什麼",
+   "start": 543.03
+  }
+ ]
+}
