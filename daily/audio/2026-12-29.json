@@ -1,0 +1,46 @@
+{
+ "voice": "zh-TW-HsiaoChenNeural",
+ "duration": 631.98,
+ "chapters": [
+  {
+   "title": "開場與今天重點",
+   "start": 0.0
+  },
+  {
+   "title": "專題一：美軍打擊古巴",
+   "start": 58.01
+  },
+  {
+   "title": "專題二：晶片法案倒數",
+   "start": 156.39
+  },
+  {
+   "title": "專題三：年底利率與公債標售",
+   "start": 235.55
+  },
+  {
+   "title": "台股",
+   "start": 290.06
+  },
+  {
+   "title": "美股",
+   "start": 369.31
+  },
+  {
+   "title": "其他市場",
+   "start": 417.1
+  },
+  {
+   "title": "總經",
+   "start": 466.88
+  },
+  {
+   "title": "其他新聞",
+   "start": 518.41
+  },
+  {
+   "title": "行事曆與收尾",
+   "start": 584.08
+  }
+ ]
+}
