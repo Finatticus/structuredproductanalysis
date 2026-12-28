@@ -5092,5 +5092,245 @@
 "n": 1029,
 "id": "65673ca3927f80ed75cbe11d",
 "name": "脂本燒肉 ZHIBEN YKNK 員林店"
+},
+"edamame-jianguo": {
+"g": 4.9,
+"n": 89,
+"id": "691f69f1eb74c4df47e9a8e2",
+"name": "枝豆えだまめ"
+},
+"cook-calendar": {
+"g": 5,
+"n": 99,
+"id": "6518e6e0c905993ab385445e",
+"name": "好食曆食堂"
+},
+"chanson-bistro": {
+"g": 4.4,
+"n": 1424,
+"id": "5835dbaf2756dd4996cca2d9",
+"name": "香頌私宅會館"
+},
+"jianyi-shokudo": {
+"g": 4.5,
+"n": 1281,
+"id": "559d4d83c03a103ee86c601b",
+"name": "建一食堂"
+},
+"jingdong-yakiniku-songjiang": {
+"g": 4.6,
+"n": 1152,
+"id": "559d101ec03a103ee86c3935",
+"name": "京東洋食燒烤"
+},
+"newluxe-beef-dazhi": {
+"g": 4.6,
+"n": 278,
+"id": "68516c0e927f8058f6e25b83",
+"name": "牛琅溫體牛火鍋 春大直店 New Luxe Fresh Beef Hot Pot"
+},
+"iron-chef-teppanyaki-wine": {
+"g": 4.6,
+"n": 464,
+"id": "602a83542756dd0493a02e9a",
+"name": "鐵板教父 Iron Chef Teppanyaki"
+},
+"zhao-haizhen": {
+"g": 4.5,
+"n": 253,
+"id": "661942907be9c306b1236056",
+"name": "趙海真私廚"
+},
+"grand-steak-house": {
+"g": 4.4,
+"n": 889,
+"id": "57330d5f699b6e1d6f07f8b0",
+"name": "圓山牛排館"
+},
+"itamae-zhongshan-north": {
+"g": 4.8,
+"n": 8138,
+"id": "63d5362777b9e90aacb83fa5",
+"name": "阪前和牛鐵板燒"
+},
+"itamae-anhe": {
+"g": 4.8,
+"n": 1691,
+"id": "67b7ff557be9c300f3d5e78f",
+"name": "阪前和牛鐵板燒 台北安和店"
+},
+"sszz-huashan": {
+"g": 4.6,
+"n": 14574,
+"id": "64968426cb88155f3235d938",
+"name": "山上走走 日式無菜單燒肉專門店"
+},
+"kanpai-classic-xinyi": {
+"g": 4.4,
+"n": 2186,
+"id": "559daba4c03a103ee86c986b",
+"name": "老乾杯"
+},
+"sea-to-sky": {
+"g": 4.2,
+"n": 1136,
+"id": "604062ea7cc7fc2af50e0ae9",
+"name": "SEA TO SKY Taipei"
+},
+"shiling-shabu-101": {
+"g": 4.7,
+"n": 3082,
+"id": "5f0fd39b02935e219f6c90e5",
+"name": "食令shabu"
+},
+"le-gout-nanshan": {
+"g": 4.6,
+"n": 1234,
+"id": "65d74a2a927f8005d2e50841",
+"name": "樂葵法式鐵板燒"
+},
+"le-gout-chengde": {
+"g": 5,
+"n": 455,
+"id": "69bfebb0927f807ca422e580",
+"name": "樂葵法式鐵板燒-承德店 | Le Goût Teppanyaki"
+},
+"chuyu-teppan-taishun": {
+"g": 4.3,
+"n": 1509,
+"id": "5cbcab3bf5246851f0afa4b2",
+"name": "初魚鐵板燒"
+},
+"ippiki-taipei-dome": {
+"g": 4.6,
+"n": 63,
+"id": "6b213ffbec95c841f2882697",
+"name": "IPPIKI熟成魚鍋物 遠東Garden City大巨蛋店"
+},
+"ren-sushi-neihu": {
+"g": 4.6,
+"n": 511,
+"id": "61231bd27cc7fc743ad6f66f",
+"name": "仁壽司"
+},
+"hamura-nangang": {
+"g": 4.1,
+"n": 217,
+"id": "55c8ef0a2756dd6313d5dbd1",
+"name": "羽村日本料理"
+},
+"mondsee-tianmu": {
+"g": 4.4,
+"n": 521,
+"id": "589374b72756dd0c587d66d8",
+"name": "月湖歐式餐廳"
+},
+"jokichi-yanji": {
+"g": 4.8,
+"n": 2154,
+"id": "5d1cb9e92756dd4ea5804889",
+"name": "上吉燒肉"
+},
+"ichinabe-dongfeng": {
+"g": 4.5,
+"n": 280,
+"id": "59eb8c202756dd291cc601eb",
+"name": "鮨一的鍋"
+},
+"chuyu-sushi-taishun": {
+"g": 4.5,
+"n": 1865,
+"id": "5703ca2a699b6e5e09ac4f43",
+"name": "初魚 鮨"
+},
+"ittouya": {
+"g": 4.1,
+"n": 858,
+"id": "559d0374c03a103ee86c337e",
+"name": "一頭也黑毛和牛專門店"
+},
+"a-dong-kichijo-sushi": {
+"g": 4.2,
+"n": 439,
+"id": "5e3ec7f38c906d778b399ba7",
+"name": "阿東師"
+},
+"itamae-banqiao": {
+"g": 4.8,
+"n": 867,
+"id": "6896d915927f804a2304f3aa",
+"name": "阪前鐵板燒 板橋民生店"
+},
+"you-zhi": {
+"g": 4.5,
+"n": 534,
+"id": "590233132756dd5ad165dad4",
+"name": "酉志"
+},
+"injoy-so-good": {
+"g": 4.6,
+"n": 2608,
+"id": "567d85d12756dd3feea2028d",
+"name": "囍聚精緻鍋物"
+},
+"amber-hill-xinyi": {
+"g": 4.5,
+"n": 11,
+"id": "6a66683feb74c4ce57b5e852",
+"name": "Amber Hill 信義新天地 A9"
+},
+"mingshuiran-le-songyan": {
+"g": 4.8,
+"n": 2191,
+"id": "61a44a65873d79521e9df0ef",
+"name": "明水然・樂"
+},
+"mingshuiran-le-a13": {
+"g": 4.7,
+"n": 2853,
+"id": "648c4931faabb470373c582e",
+"name": "明水然・樂"
+},
+"mosun-guting": {
+"g": 5,
+"n": 498,
+"id": "67ed399b927f80bfb72671ad",
+"name": "墨賞新鐵板料理(古亭店)"
+},
+"senju-taipei": {
+"g": 4.2,
+"n": 296,
+"id": "56382b1d699b6e4b80597412",
+"name": "千壽日本料理"
+},
+"xin-sushi-kappo": {
+"g": 4.4,
+"n": 843,
+"id": "5fcf83e802935e7d306c703a",
+"name": "忻鮨壽司割烹"
+},
+"wilsonpark": {
+"g": 4.7,
+"n": 759,
+"id": "62e8df66cd99573d4e48cdd0",
+"name": "WilsonPark 威爾森公園"
+},
+"yudangjia": {
+"g": 4.6,
+"n": 327,
+"id": "5d55344dd6895d7cd5ebfcad",
+"name": "漁當家食堂"
+},
+"towada-teppanyaki": {
+"g": 4.7,
+"n": 129,
+"id": "67d0389c927f8046d6d5afbc",
+"name": "十和田鐵板燒餐廳"
+},
+"ile-taiwan": {
+"g": 4.6,
+"n": 282,
+"id": "5d23515e2756dd7622eedeba",
+"name": "ÎLE 島嶼法式海鮮"
 }
 }

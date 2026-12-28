@@ -3790,6 +3790,186 @@
 ],
 "by": "",
 "u": "https://www.mirrormedia.mg/story/20260427food004"
+},
+"趙海真": {
+"past": [
+[
+"海真私房菜",
+""
+],
+[
+"海真音樂坊",
+""
+]
+],
+"by": "",
+"u": "https://lordcat.net/archives/169801"
+},
+"單淳義": {
+"past": [
+[
+"君悅飯店寶艾西餐廳",
+""
+]
+],
+"by": "",
+"u": "https://n.yam.com/Article/20240731333339"
+},
+"周書慶": {
+"past": [
+[
+"PH7",
+"開設"
+],
+[
+"Woosa",
+"經營"
+]
+],
+"by": "",
+"u": "https://www.marieclaire.com.tw/lifestyle/taste/96822"
+},
+"林明健": {
+"past": [
+[
+"LONGTAIL",
+"創辦人"
+]
+],
+"by": "",
+"u": "https://beauty-school.marieclaire.com.tw/lifestyle/taste/96283"
+},
+"蕭力升": {
+"past": [
+[
+"三形酒田",
+"副料理長"
+],
+[
+"華國大飯店",
+"日本料理副料理長"
+],
+[
+"君品酒店",
+"日本料理"
+],
+[
+"寒舍艾美酒店探索廚房",
+"日本料理副主廚"
+],
+[
+"華國大飯店但馬屋",
+"料理長"
+],
+[
+"板橋凱撒卡拉拉",
+"主廚"
+]
+],
+"by": "",
+"u": "https://www.thehubnews.net/archives/685036"
+},
+"吳昌騰": {
+"past": [
+[
+"新都里懷石料理",
+""
+],
+[
+"醉心懷石料理",
+"料理長"
+],
+[
+"台塑招待所",
+"日料私廚"
+],
+[
+"東街日本料理",
+"板前長"
+],
+[
+"饗食天堂",
+"副主廚"
+]
+],
+"by": "",
+"u": "https://www.thehubnews.net/archives/685036"
+},
+"賀文儀": {
+"past": [
+[
+"香港遊艇俱樂部",
+"掌廚"
+],
+[
+"香港警官會所",
+"掌廚"
+]
+],
+"by": "",
+"u": "https://www.tcetva.tw/Upload/201707191631121335460.pdf"
+},
+"Oliver Zhu": {
+"past": [
+[
+"The Flow",
+"主廚"
+]
+],
+"by": "",
+"u": "https://www.threads.com/@jamieliu126/post/DSmxGk-Ep7T/"
+},
+"袁育銓": {
+"past": [
+[
+"八王子",
+""
+],
+[
+"天天富鑼",
+""
+]
+],
+"by": "",
+"u": "https://www.chinatimes.com/realtimenews/20201231002053-260405"
+},
+"Akira Back": {
+"past": [
+[
+"Yellowtail（拉斯維加斯）",
+"2008 年開的第一家店"
+]
+],
+"by": "",
+"u": "https://www.mirrormedia.mg/story/20261106food002"
+},
+"Wilson": {
+"past": [
+[
+"寒舍艾美酒店",
+"掌廚"
+]
+],
+"by": "",
+"u": "https://www.walkerland.com.tw/article/view/400526"
+},
+"林曉彤": {
+"past": [
+[
+"Frenchie（巴黎）",
+"資深副主廚"
+],
+[
+"Lazare（巴黎）",
+"副主廚"
+],
+[
+"Coast（溫哥華）",
+""
+]
+],
+"by": "",
+"u": "https://ilady.life/ile-female-chef-lin-eva/"
 }
 },
 "shops": {
@@ -4585,6 +4765,41 @@
 ],
 "i-france": [
 "戴豪均"
+],
+"zhao-haizhen": [
+"趙海真"
+],
+"sea-to-sky": [
+"單淳義"
+],
+"ippiki-taipei-dome": [
+"周書慶"
+],
+"the-tide-hotpot": [
+"林明健"
+],
+"aoyama-linkou": [
+"蕭力升",
+"吳昌騰"
+],
+"sabatini-cucina": [
+"賀文儀"
+],
+"monte-taipei": [
+"Oliver Zhu"
+],
+"xin-sushi-kappo": [
+"袁育銓"
+],
+"akira-back-taipei": [
+"Akira Back",
+"Bill Hong"
+],
+"wilsonpark": [
+"Wilson"
+],
+"ile-taiwan": [
+"林曉彤"
 ]
 },
 "groups": {
@@ -4617,7 +4832,8 @@
 "kanpai-classic-qingcheng",
 "wagyu-47",
 "kanpai-classic-taimall",
-"kanpai-classic-chungmao"
+"kanpai-classic-chungmao",
+"kanpai-classic-xinyi"
 ],
 "晶華國際酒店集團": [
 "infinity-silks-tainan",
@@ -4642,7 +4858,9 @@
 "minsuizenraku-taichung",
 "minsuizen-raku-xingxiang",
 "minsuizen-qingcheng",
-"minsuizenraku-jiaoxi"
+"minsuizenraku-jiaoxi",
+"mingshuiran-le-songyan",
+"mingshuiran-le-a13"
 ],
 "豊漁餐飲集團": [
 "chuyu-teppan-hanshin-chenggong",
@@ -4654,7 +4872,11 @@
 "chuyu-skm-zhonggang",
 "chuyu-teppan-tainan",
 "impromptu",
-"chuyu-sushi-regent"
+"chuyu-sushi-regent",
+"chuyu-teppan-a9",
+"chuyu-teppan-taishun",
+"chuyu-sushi-taishun",
+"chuyu-taipei-101"
 ],
 "老爺酒店集團": [
 "nakayama-hsinchu",
@@ -4713,7 +4935,9 @@
 "le-gout-kaohsiung",
 "le-gout-chongde",
 "le-gout-longfu",
-"takumi-shabu-wenxin"
+"takumi-shabu-wenxin",
+"le-gout-nanshan",
+"le-gout-chengde"
 ],
 "御盟集團": [
 "cho",
@@ -4734,7 +4958,8 @@
 "amber-hill",
 "dannys-steakhouse-101",
 "dannys-steakhouse",
-"top-cap-steakhouse"
+"top-cap-steakhouse",
+"amber-hill-xinyi"
 ],
 "雲朗觀光集團": [
 "ken-can",
@@ -5040,7 +5265,11 @@
 ],
 "王品集團": [
 "itamae-wenxin",
-"itamae-taimall"
+"itamae-taimall",
+"itamae-zhongshan-north",
+"itamae-anhe",
+"itamae-sogo-zhongxiao",
+"itamae-banqiao"
 ],
 "敘禾": [
 "xuzhi-courtyard",

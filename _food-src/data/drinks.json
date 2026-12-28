@@ -3384,5 +3384,49 @@
 "t": "2023 年報導說有餐酒搭配的選單，沒寫價格，請先問餐廳。",
 "as": "2023-08",
 "u": "https://www.ctee.com.tw/news/20230814700253-430901"
+},
+"iron-chef-teppanyaki-wine": {
+"l": [
+{
+"n": "四杯搭餐酒",
+"p": [
+1980,
+1980
+],
+"k": "wine"
+}
+],
+"t": "侍酒師 Jin Chu 依當季菜單挑酒。",
+"as": "2025-12",
+"u": "https://www.tatlerasia.com/dining/food/iron-chef-teppanyaki-wine-tatler-zh-hant"
+},
+"monte-taipei": {
+"l": [
+{
+"n": "四杯葡萄酒",
+"p": [
+1600,
+1600
+],
+"k": "wine"
+}
+],
+"as": "2026-12",
+"u": "https://inline.app/booking/-O_kNmSuEYybwsPRg_7U:inline-live-3/-O_kNmZUtsMWC9VxE4WZ"
+},
+"wilsonpark": {
+"l": [
+{
+"n": "三杯葡萄酒",
+"p": [
+1080,
+1080
+],
+"k": "wine"
+}
+],
+"t": "另有單杯酒 320 元起。",
+"as": "2026-12",
+"u": "https://www.wilsonparkbistro.com/cocktalks-wine"
 }
 }

@@ -5,7 +5,7 @@
   "full": "台北市",
   "ready": true,
   "rail": "rail-north",
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "view": [
    25.052,
    121.542,
@@ -23,7 +23,7 @@
   "name": "新北",
   "full": "新北市",
   "rail": "rail-north",
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "ready": true,
   "at": [
    24.93,
