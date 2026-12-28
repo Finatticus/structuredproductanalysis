@@ -1,40 +1,36 @@
 <!DOCTYPE html>
-<html lang="zh-Hant-TW">
+<html lang="zh-Hant-TW" data-root="">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>結構型商品｜投資與稅務資訊站</title>
-<meta name="description" content="結構型商品專區準備中，先看相關的稅務說明。">
-<link rel="icon" href="../tax/assets/icon.svg" type="image/svg+xml">
-<style>
-
-:root{--bg:#fff;--ink:#17231f;--ink2:#50605a;--line:#d5dedb;--ac:#0b6650;--on:#fff;--off:#eef3f1;--offm:#a9beb6;--f:"Noto Sans TC","PingFang TC","Microsoft JhengHei UI","Microsoft JhengHei",system-ui,sans-serif;color-scheme:light}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101715;--ink:#e6eeeb;--ink2:#a2b3ad;--line:#2f3d38;--ac:#6fcdb1;--on:#0c1a16;--off:#18211e;--offm:#4a5f57;color-scheme:dark}}
-:root[data-theme=dark]{--bg:#101715;--ink:#e6eeeb;--ink2:#a2b3ad;--line:#2f3d38;--ac:#6fcdb1;--on:#0c1a16;--off:#18211e;--offm:#4a5f57;color-scheme:dark}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 var(--f)}
-main{max-width:760px;margin:0 auto;padding:clamp(24px,6vh,64px) 20px 48px}
-:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
-a{color:var(--ac);text-underline-offset:3px}
-.row{display:flex;justify-content:space-between;align-items:center}
-#theme{width:44px;height:44px;border:0;background:none;border-radius:8px;cursor:pointer;display:grid;place-items:center}
-#theme i{width:18px;height:18px;border-radius:50%;border:2px solid var(--ink);background:linear-gradient(90deg,var(--ink) 50%,transparent 50%)}
-h1{font-size:clamp(2rem,1.4rem + 2.4vw,3rem);line-height:1.2;margin:1.2rem 0 .6rem}
-.lead{font-size:1.12rem;color:var(--ink2);margin:0}
-h2{font-size:1.25rem;margin:2.6rem 0 .4rem}
-ul{list-style:none;margin:0;padding:0}
-li a{display:block;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:650}
-li a:hover{text-decoration:underline}
-li span{display:block;color:var(--ink2);font-weight:400;font-size:.95rem}
-</style>
+<title>首頁｜2027 結構型商品手冊</title>
+<meta name="description" content="2027 年（民國 116 年）台灣結構型商品整理與試算工具">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=1ba658cb">
 <script>try{var t=localStorage.getItem('tax-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
-<body><main>
-<div class="row"><a href="../">回主頁</a><button id="theme" aria-label="切換深淺色"><i></i></button></div>
-<h1>結構型商品</h1>
-<p class="lead">這一區還在準備中。和結構型商品有關的稅務說明已經寫好，可以先看。</p>
-<h2>先看這些</h2>
-<ul><li><a href="../tax/invest/structured/">結構型商品怎麼課稅<span>看是台灣的銀行、券商發行，還是境外機構發行。</span></a></li><li><a href="../tax/overseas/amt/">海外所得怎麼課<span>境外發行的商品，獲利會算進這裡。</span></a></li><li><a href="../tax/tools/amt/">最低稅負試算<span>看海外獲利會不會多繳稅。</span></a></li></ul>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="top">
+<button class="ib menu" id="menu" aria-label="開啟目錄" aria-expanded="false" aria-controls="nav"><i></i></button>
+<a class="brand" href="./"><b>2027</b>結構型商品手冊</a><a class="up" href="../">回主頁</a>
+<button class="find" id="find"><span>搜尋商品、條款、情境</span><kbd>/</kbd></button>
+<a class="tl" href="tools/">試算工具</a>
+<button class="ib theme" id="theme" aria-label="切換深淺色"><i></i></button>
+</header>
+<div class="frame">
+<nav id="nav" aria-label="目錄"><details><summary>基礎觀念</summary><ul><li><a href="basics/what/">結構型商品是什麼</a></li><li><a href="basics/parts/">票息從哪裡來</a></li><li><a href="basics/players/">誰發行、誰保證、誰銷售</a></li><li><a href="basics/protect/">保本和不保本</a></li><li><a href="basics/types/">商品種類一覽</a></li><li><a href="basics/compare/">和股票、債券、定存的差別</a></li><li><a href="basics/price/">隱含成本</a></li><li><a href="basics/docs/">產品說明書怎麼看</a></li></ul></details><details><summary>條款</summary><ul><li><a href="terms/strike/">期初價與履約價</a></li><li><a href="terms/ki/">下限價（KI）</a></li><li><a href="terms/ko/">提前出場（KO）與記憶式</a></li><li><a href="terms/guarantee/">保證配息期與觀察日</a></li><li><a href="terms/worst/">最差標的（Worst-of）</a></li><li><a href="terms/coupon/">年息和實際拿到的利息</a></li><li><a href="terms/dates/">重要日期</a></li><li><a href="terms/physical/">現金交割與實物交割</a></li><li><a href="terms/call/">發行機構提前買回</a></li><li><a href="terms/adjust/">股票分割、除息、下市</a></li></ul></details><details><summary>FCN</summary><ul><li><a href="fcn/how/">FCN 怎麼運作</a></li><li><a href="fcn/scenarios/">FCN 的四種結局</a></li><li><a href="fcn/trade/">票息和條件怎麼互換</a></li><li><a href="fcn/stepdown/">逐期降低出場價（Stepdown）</a></li><li><a href="fcn/bullet/">一次給息（Bullet）</a></li><li><a href="fcn/dran/">每日計息（DRAN）</a></li><li><a href="fcn/mistakes/">常見的誤解</a></li></ul></details><details><summary>其他股權商品</summary><ul><li><a href="equity/eln/">ELN（股權連結商品）</a></li><li><a href="equity/ben/">BEN（紅利加參與）</a></li><li><a href="equity/dcn/">DCN（達標領固定紅利）</a></li><li><a href="equity/booster/">Booster（放大漲幅）</a></li><li><a href="equity/superbull/">SuperBull（一次出場機會）</a></li><li><a href="equity/lookback/">回顧型起點（Lookback）</a></li><li><a href="equity/twinwin/">不保本 Twin-win</a></li><li><a href="equity/accumulator/">累積買進（Accumulator）</a></li><li><a href="equity/decumulator/">分批賣出（Decumulator）</a></li></ul></details><details><summary>保本型</summary><ul><li><a href="protected/how/">保本怎麼做到</a></li><li><a href="protected/superben/">Super BEN（保本、會提前出場）</a></li><li><a href="protected/callable/">Callable BEN（保本、可買回）</a></li><li><a href="protected/twinwin/">保本 Twin-win</a></li><li><a href="protected/sharkfin/">鯊魚鰭（Sharkfin）</a></li><li><a href="protected/pgn/">台灣的保本型商品</a></li></ul></details><details><summary>匯率、利率與信用</summary><ul><li><a href="rates/dci/">雙元貨幣（DCI）</a></li><li><a href="rates/range/">區間計息（Range Accrual）</a></li><li><a href="rates/steepener/">利差型（Steepener）</a></li><li><a href="rates/inverse/">反浮動型（Inverse Floater）</a></li><li><a href="rates/callable/">可買回的固定利率商品</a></li><li><a href="rates/cln/">信用連結（CLN）</a></li><li><a href="rates/bln/">債券連結（BLN）</a></li></ul></details><details><summary>風險</summary><ul><li><a href="risk/market/">標的下跌的風險</a></li><li><a href="risk/issuer/">發行機構風險</a></li><li><a href="risk/liquidity/">提前賣出的風險</a></li><li><a href="risk/fx/">匯率風險</a></li><li><a href="risk/concentration/">集中的風險</a></li><li><a href="risk/reinvest/">提前結束與再投資</a></li><li><a href="risk/leverage/">借錢投資結構型商品</a></li></ul></details><details><summary>購買與規定</summary><ul><li><a href="buy/channels/">境內和境外商品</a></li><li><a href="buy/professional/">專業投資人</a></li><li><a href="buy/hnw/">高資產客戶</a></li><li><a href="buy/general/">一般投資人可以買什麼</a></li><li><a href="buy/process/">下單流程與審閱期</a></li><li><a href="buy/fees/">費用和報酬</a></li><li><a href="buy/checklist/">下單前的檢查</a></li><li><a href="buy/tax/">稅怎麼算</a></li><li><a href="buy/dispute/">申訴與求償</a></li></ul></details><details><summary>持有與到期</summary><ul><li><a href="hold/track/">持有期間要看什麼</a></li><li><a href="hold/early/">提前贖回</a></li><li><a href="hold/stock/">接到股票之後</a></li><li><a href="hold/basis/">接股票的成本怎麼算</a></li><li><a href="hold/after-ko/">提前出場之後</a></li></ul></details><details><summary>案例</summary><ul><li><a href="cases/lehman/">雷曼連動債（2008）</a></li><li><a href="cases/koda/">香港累計期權（2008）</a></li><li><a href="cases/trf/">TRF（2014～2016）</a></li><li><a href="cases/els/">韓國 ELS（2024）</a></li><li><a href="cases/cs/">瑞士信貸（2023）</a></li><li><a href="cases/crash/">個股大跌與 FCN</a></li><li><a href="cases/pitch/">銷售時常聽到的說法</a></li></ul></details><a class="nl" href="tools/">試算工具（13）</a><a class="nl" href="glossary/">名詞解釋</a><a class="nl" href="about/">資料來源與說明</a></nav>
+<main id="main">
+<section class="hero"><h1>2027 結構型商品</h1>
+<p>FCN、ELN、保本型、雙元貨幣與利率連結商品的條款、到期結果、風險、購買資格和稅。</p></section>
+<section class="kn" aria-label="常用數字"><header><h2>常用數字</h2><a href="buy/professional/">專業投資人是什麼</a></header><div><a href="buy/professional/"><span>專業投資人財力</span><b>3,000<i>萬</i></b><small>自然人，另要有知識、經驗並簽名</small></a><a href="buy/hnw/"><span>高資產客戶財力</span><b>1<i>億</i></b><small>可投資資產加保險價值</small></a><a href="buy/general/"><span>一般人買境外商品</span><b>100<i>%</i></b><small>封閉式商品到期保本率下限</small></a><a href="buy/process/"><span>境外商品審閱期</span><b>7<i>天</i></b><small>一般投資人，專業投資人 3 天</small></a><a href="buy/tax/"><span>境內商品的稅</span><b>10<i>%</i></b><small>給付時先扣，不用再申報</small></a><a href="buy/tax/"><span>海外所得門檻</span><b>100<i>萬</i></b><small>全戶一年達到就全部計入</small></a><a href="buy/tax/"><span>最低稅負扣除額</span><b>750<i>萬</i></b><small>2027 年所得適用</small></a><a href="buy/dispute/"><span>申請評議期限</span><b>60<i>天</i></b><small>業者答覆或期限過後起算</small></a></div></section>
+<section class="sit"><h2>常見情境</h2><div class="sg"><div><h3>還沒買</h3><ul><li><a href="fcn/how/">FCN 是什麼</a></li><li><a href="basics/parts/">票息為什麼這麼高</a></li><li><a href="buy/general/">我可以買哪些</a></li><li><a href="cases/pitch/">理專的說法可信嗎</a></li></ul></div><div><h3>正在比較報價</h3><ul><li><a href="basics/docs/">報價單怎麼看</a></li><li><a href="fcn/trade/">兩個報價怎麼比</a></li><li><a href="buy/checklist/">下單前要問什麼</a></li><li><a href="terms/coupon/">年息 12% 會拿到多少</a></li></ul></div><div><h3>已經買了</h3><ul><li><a href="terms/ki/">跌破下限價會怎樣</a></li><li><a href="hold/early/">想提前賣掉</a></li><li><a href="hold/stock/">接到股票怎麼辦</a></li><li><a href="hold/after-ko/">提前出場後做什麼</a></li></ul></div><div><h3>稅與爭議</h3><ul><li><a href="buy/tax/">獲利怎麼繳稅</a></li><li><a href="hold/basis/">接到股票的報稅成本</a></li><li><a href="risk/issuer/">發行機構倒了</a></li><li><a href="buy/dispute/">覺得被誤導</a></li></ul></div></div></section>
+<section><h2>按主題看</h2><ul class="cards"><li><a href="basics/"><b>基礎觀念</b><span>商品的組成、誰欠你錢、保本的條件，以及說明書怎麼看。</span><small>8 篇</small></a></li><li><a href="terms/"><b>條款</b><span>履約價、下限價、提前出場、最差標的，每一項怎麼影響結果。</span><small>10 篇</small></a></li><li><a href="fcn/"><b>FCN</b><span>固定配息、連結股票的商品，四種結局和常見變化。</span><small>7 篇</small></a></li><li><a href="equity/"><b>其他股權商品</b><span>ELN、BEN、Booster、累積買進等，各在什麼情況獲利和虧損。</span><small>9 篇</small></a></li><li><a href="protected/"><b>保本型</b><span>本金到期拿回的商品，代價是什麼、什麼時候沒有收益。</span><small>6 篇</small></a></li><li><a href="rates/"><b>匯率、利率與信用</b><span>雙元貨幣、區間計息、利差型、信用連結等商品。</span><small>7 篇</small></a></li><li><a href="risk/"><b>風險</b><span>發行機構、標的下跌、變現、匯率、集中和借錢投資。</span><small>7 篇</small></a></li><li><a href="buy/"><b>購買與規定</b><span>境內外差別、購買資格、流程、費用、稅和申訴。</span><small>9 篇</small></a></li><li><a href="hold/"><b>持有與到期</b><span>持有期間看什麼、提前贖回、接到股票和出場之後怎麼做。</span><small>5 篇</small></a></li><li><a href="cases/"><b>案例</b><span>過去發生過的大額虧損，以及銷售時常聽到的說法。</span><small>7 篇</small></a></li></ul></section>
+<section><header class="hh"><h2>常用試算</h2><a href="tools/">全部 13 個工具</a></header><div class="tg"><a class="tc" href="tools/fcn/"><b>FCN 到期試算</b><span>輸入條件和到期股價，看含息賺賠，並和直接買股票比較。</span></a><a class="tc" href="tools/ko/"><b>提前出場與記憶式</b><span>填兩檔股票每月底的價格，看哪個月出場、最後拿到什麼。</span></a><a class="tc" href="tools/odds/"><b>接股票的比例（模擬）</b><span>改變檔數、波動和條件，看提前出場與接股票的比例怎麼變。</span></a><a class="tc" href="tools/dci/"><b>雙元貨幣試算</b><span>到期匯率不同時，拿到哪一種貨幣、換回來剩多少。</span></a><a class="tc" href="tools/protect/"><b>保本型商品和定存比較</b><span>標的要漲多少，才會贏過把錢放定存。</span></a><a class="tc" href="tools/annual/"><b>票息換算</b><span>年息和整筆票息，提前出場後實際拿到多少。</span></a><a class="tc" href="tools/convert/"><b>接到股票的成本</b><span>換到幾股、每股成本、股價要漲多少才回本。</span></a></div></section>
+<footer><p>內容依 2026 年 12 月 28 日 前公布的法規與資料整理，供一般了解使用，不是投資建議，也不推薦特定機構或商品。例題和試算的條件都是示意，實際以產品說明書為準。</p></footer>
 </main>
-<script>document.getElementById("theme").onclick=function(){var r=document.documentElement,k=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=k?"light":"dark";try{localStorage.setItem("tax-theme",r.dataset.theme)}catch(e){}}</script>
+</div>
+<div class="scrim" id="scrim" hidden></div>
+<dialog id="sd" aria-label="搜尋" data-none="找不到，換個說法試試，例如「配息」改成「票息」，「敲入」改成「下限價」。"><form method="dialog"><input id="sq" type="search" placeholder="例如：FCN、下限價、接股票" autocomplete="off"><button aria-label="關閉">關閉</button></form><ul id="sr"></ul></dialog>
+<script src="assets/app.js?v=1ba658cb" defer></script>
 </body></html>

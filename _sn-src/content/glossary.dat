@@ -1,0 +1,49 @@
+結構型商品|固定收益加上衍生性商品的組合，報酬跟著連結標的變動。|basics/what
+境外結構型商品|在台灣以外發行、在台灣銷售的結構型商品，有專門的管理規則。|buy/channels
+發行機構|發行商品、負責還錢的公司。|basics/players
+保證機構|發行機構付不出來時負責償還的公司，多半是母公司。|basics/players
+計算代理人|負責決定價格、判斷條件有沒有達成的單位，多半和發行機構同一集團。|basics/players
+連結標的（Underlying）|決定報酬的股票、指數、匯率、利率或公司信用。|basics/types
+期初價（Initial Price）|商品開始計算的價格。|terms/strike
+履約價（Strike）|接股票時的買進價格，通常是期初價的一個比例。|terms/strike
+下限價（Knock-In，KI）|跌破之後，本金的保護就消失的價位。|terms/ki
+AKI|期間內每天觀察的下限價。|terms/ki
+EKI|只看最後評價日的下限價。|terms/ki
+提前出場價（Knock-Out，KO）|達到之後，商品自動結束的價位。|terms/ko
+記憶式（Memory）|每一檔標的只要曾經達到出場價就記住，不用同一天達到。|terms/ko
+保證配息期|這段時間不會提前出場，至少領到這段利息。|terms/guarantee
+最差標的（Worst-of）|連結多檔時，只看表現最差的一檔。|terms/worst
+p.a.|年息，持有不滿一年就按時間比例計算。|terms/coupon
+flat|整筆，不管持有多久都是這個比例。|terms/coupon
+最後評價日|決定到期結果的那一天。|terms/dates
+實物交割|用約定價格換成股票，而不是給現金。|terms/physical
+現金交割|直接以市價計算，給現金。|terms/physical
+提前買回（Issuer Call）|發行機構有權提前結束商品，投資人不能要求。|terms/call
+FCN|Fixed Coupon Note，固定配息、連結股票、不保本的商品。|fcn/how
+Stepdown|提前出場價一期比一期低的 FCN。|fcn/stepdown
+Bullet|利息在第一個配息日一次給完的 FCN。|fcn/bullet
+DRAN|Daily Range Accrual Note，股價符合條件的日子才計息。|fcn/dran
+ELN|股權連結商品，用折價買進，到期拿回面額或股票。|equity/eln
+BEN|到期沒低於履約價就拿紅利，漲幅超過紅利時跟著漲。|equity/ben
+DCN|到期達標就領固定紅利，不跟漲。|equity/dcn
+Booster|上漲時漲幅乘上參與率的商品。|equity/booster
+SuperBull|中途只有一次出場機會，到期以履約價當起點計算漲幅。|equity/superbull
+回顧型（Lookback）|用一段期間的最低價當作期初價。|equity/lookback
+Twin-win|沒碰到界線時，漲跌都算獲利的商品。|protected/twinwin
+累積買進（Accumulator）|每天用折扣價買進固定股數，下跌時常要買兩倍。|equity/accumulator
+分批賣出（Decumulator）|每天用較高的約定價賣出固定股數。|equity/decumulator
+參與率|標的漲 1%，你拿到幾 %。|protected/how
+保本率|到期至少拿回本金的比例。|basics/protect
+鯊魚鰭（Sharkfin）|收益隨標的變大，碰到界線就改領固定金額。|protected/sharkfin
+雙元貨幣（DCI）|到期可能換成另一種貨幣的商品，不保本，也不是存款。|rates/dci
+區間計息（Range Accrual）|標的落在區間內的日子才計息。|rates/range
+利差型（Steepener）|利息看長短天期利率的差距。|rates/steepener
+反浮動型（Inverse Floater）|市場利率越低、利息越高的商品。|rates/inverse
+SOFR|美元隔夜擔保融資利率，取代 LIBOR 的美元基準利率。|rates/inverse
+CMS|固定期限交換利率，例如每天公布的 10 年期交換利率。|rates/range
+信用連結（CLN）|本金會受參考公司違約影響的商品。|rates/cln
+債券連結（BLN）|連結債券，跌破約定價就買進債券。|rates/bln
+選擇權|付出或收取權利金，約定未來用某個價格買賣的權利。|basics/parts
+權利金|買選擇權付的錢，也是賣選擇權收的錢。|basics/parts
+波動率|價格起伏的程度，越大代表漲跌越激烈。|fcn/trade
+信用違約交換（CDS）|替公司違約買的保險，價格上升代表市場認為風險變高。|risk/issuer

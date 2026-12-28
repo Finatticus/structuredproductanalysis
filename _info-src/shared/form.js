@@ -20,14 +20,14 @@ var FORM = (function () {
     });
     h += '<g class="hv" visibility="hidden"><line y1="' + T + '" y2="' + (H - B) + '"/>' + c.s.map(function (q, i) { return '<circle class="d' + i + '" r="4.5"/>'; }).join("") + "</g>";
     var fig = document.createElement("figure"); fig.className = "ch";
-    fig.innerHTML = "<figcaption>" + c.s.map(function (q, i) { return '<span><i class="k' + i + '"></i>' + q[0] + "</span>"; }).join("") + "<small>單位：" + c.unit + "，橫軸：第幾" + c.xl + '</small></figcaption><svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="' + c.s.map(function (q) { return q[0]; }).join("與") + '逐年變化">' + h + '</svg><div class="tp" hidden></div>';
+    fig.innerHTML = "<figcaption>" + c.s.map(function (q, i) { return '<span><i class="k' + i + '"></i>' + q[0] + "</span>"; }).join("") + "<small>單位：" + c.unit + "，" + (c.xt || "橫軸：第幾" + c.xl) + '</small></figcaption><svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="' + c.s.map(function (q) { return q[0]; }).join("與") + (c.al || "逐年變化") + '">' + h + '</svg><div class="tp" hidden></div>';
     var svg = fig.querySelector("svg"), hv = fig.querySelector(".hv"), tp = fig.querySelector(".tp");
     svg.onpointermove = svg.onpointerdown = function (ev) {
       var b = svg.getBoundingClientRect(), m = (ev.clientX - b.left) / b.width * W, j = 0;
       c.x.forEach(function (z, i) { if (Math.abs(X(z) - m) < Math.abs(X(c.x[j]) - m)) j = i; });
       hv.setAttribute("visibility", "visible"); var px = X(c.x[j]), ln = hv.querySelector("line"); ln.setAttribute("x1", px); ln.setAttribute("x2", px);
       hv.querySelectorAll("circle").forEach(function (q, i) { q.setAttribute("cx", px); q.setAttribute("cy", Y(c.s[i][1][j])); });
-      tp.hidden = false; tp.innerHTML = "<b>第 " + c.x[j] + " " + c.xl + "</b>" + c.s.map(function (q, i) { return '<span><i class="k' + i + '"></i>' + q[0] + " <em>" + f(q[1][j], 1) + "</em></span>"; }).join("");
+      tp.hidden = false; tp.innerHTML = "<b>" + (c.xf ? c.xf(c.x[j]) : "第 " + c.x[j] + " " + c.xl) + "</b>" + c.s.map(function (q, i) { return '<span><i class="k' + i + '"></i>' + q[0] + " <em>" + f(q[1][j], 1) + "</em></span>"; }).join("");
       var right = px > W / 2; tp.style.left = right ? "auto" : px / W * 100 + 3 + "%"; tp.style.right = right ? 100 - px / W * 100 + 3 + "%" : "auto";
     };
     svg.onpointerleave = function () { hv.setAttribute("visibility", "hidden"); tp.hidden = true; };
