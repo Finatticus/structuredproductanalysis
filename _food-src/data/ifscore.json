@@ -5332,5 +5332,65 @@
 "n": 282,
 "id": "5d23515e2756dd7622eedeba",
 "name": "ÎLE 島嶼法式海鮮"
+},
+"joyce-east": {
+"g": 4.2,
+"n": 748,
+"id": "559d66e4c03a103ee86c70c9",
+"name": "JOYCEEAST餐廳"
+},
+"longbaochi": {
+"g": 4.3,
+"n": 308,
+"id": "5b0ee82f2756dd1ced764ffa",
+"name": "龍鮑翅魚翅餐廳"
+},
+"steak-inn-dazhi": {
+"g": 4.3,
+"n": 2180,
+"id": "5fc839d62261395821212995",
+"name": "雅室牛排"
+},
+"summer-flowers": {
+"g": 4.7,
+"n": 251,
+"id": "655cb06c927f800bfbd9e2be",
+"name": "夏花餐室Summer Flowers Dining Room"
+},
+"rou-by-t-ham": {
+"g": 4.4,
+"n": 382,
+"id": "57e9645b2756dd606545baff",
+"name": "肉 RÒU by T-HAM"
+},
+"jimmys-garden": {
+"g": 4.8,
+"n": 1984,
+"id": "5fd1873f226139274c688b83",
+"name": "沾美藝術庭苑 Jimmy’s Garden"
+},
+"bouillon-taipei": {
+"g": 4.5,
+"n": 202,
+"id": "66f0197f927f803fa84bb1a7",
+"name": "Bouillon 布雍家"
+},
+"3927": {
+"g": 4.6,
+"n": 679,
+"id": "668a961f927f80c933b610dc",
+"name": "叁酒弍沏-忠孝寓所 三九二七 3927"
+},
+"seafood-and-meat": {
+"g": 4.1,
+"n": 1079,
+"id": "5c17068c22613953a6abc88f",
+"name": "Seafood & Meat 波波海鮮市集"
+},
+"ong-lab": {
+"g": 4.7,
+"n": 200,
+"id": "67d972fa927f8046d7eeb6f5",
+"name": "王匯所 Ong Lab"
 }
 }
