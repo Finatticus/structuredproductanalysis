@@ -1,0 +1,38 @@
+{
+ "voice": "zh-TW-HsiaoChenNeural",
+ "duration": 602.19,
+ "chapters": [
+  {
+   "title": "開場與今天重點",
+   "start": 0.0
+  },
+  {
+   "title": "台股盤勢",
+   "start": 49.78
+  },
+  {
+   "title": "籌碼",
+   "start": 143.77
+  },
+  {
+   "title": "觀點有沒有變",
+   "start": 204.71
+  },
+  {
+   "title": "台股個股：創意",
+   "start": 293.58
+  },
+  {
+   "title": "美股個股：特斯拉",
+   "start": 384.21
+  },
+  {
+   "title": "其他市場與新聞",
+   "start": 480.86
+  },
+  {
+   "title": "明天看什麼",
+   "start": 554.38
+  }
+ ]
+}
