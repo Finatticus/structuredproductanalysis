@@ -1,0 +1,46 @@
+{
+ "voice": "zh-TW-HsiaoChenNeural",
+ "duration": 654.85,
+ "chapters": [
+  {
+   "title": "開場與今天重點",
+   "start": 0.0
+  },
+  {
+   "title": "公債標售與利率",
+   "start": 47.98
+  },
+  {
+   "title": "晶片法案倒數",
+   "start": 152.74
+  },
+  {
+   "title": "美國與古巴",
+   "start": 232.38
+  },
+  {
+   "title": "台股",
+   "start": 289.96
+  },
+  {
+   "title": "美股",
+   "start": 396.6
+  },
+  {
+   "title": "其他市場",
+   "start": 480.74
+  },
+  {
+   "title": "總經",
+   "start": 514.71
+  },
+  {
+   "title": "其他新聞",
+   "start": 549.87
+  },
+  {
+   "title": "行事曆與收尾",
+   "start": 606.42
+  }
+ ]
+}
