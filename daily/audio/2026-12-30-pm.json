@@ -1,0 +1,38 @@
+{
+ "voice": "zh-TW-HsiaoChenNeural",
+ "duration": 578.14,
+ "chapters": [
+  {
+   "title": "開場與今天重點",
+   "start": 0.0
+  },
+  {
+   "title": "台股盤勢",
+   "start": 50.45
+  },
+  {
+   "title": "籌碼",
+   "start": 138.18
+  },
+  {
+   "title": "觀點有沒有變",
+   "start": 190.52
+  },
+  {
+   "title": "台股個股：啟碁",
+   "start": 274.6
+  },
+  {
+   "title": "美股個股：博通",
+   "start": 355.29
+  },
+  {
+   "title": "其他市場與新聞",
+   "start": 463.92
+  },
+  {
+   "title": "明天看什麼",
+   "start": 527.45
+  }
+ ]
+}
