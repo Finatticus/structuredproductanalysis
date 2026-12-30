@@ -1,0 +1,42 @@
+{
+ "voice": "zh-TW-HsiaoChenNeural",
+ "duration": 645.94,
+ "chapters": [
+  {
+   "title": "開場與今天重點",
+   "start": 0.0
+  },
+  {
+   "title": "聯準會會議紀錄",
+   "start": 54.99
+  },
+  {
+   "title": "紅海港口與伊朗",
+   "start": 143.53
+  },
+  {
+   "title": "晶片法案倒數",
+   "start": 233.48
+  },
+  {
+   "title": "台股",
+   "start": 295.02
+  },
+  {
+   "title": "美股",
+   "start": 393.96
+  },
+  {
+   "title": "其他市場與總經",
+   "start": 468.62
+  },
+  {
+   "title": "其他新聞",
+   "start": 538.71
+  },
+  {
+   "title": "行事曆與收尾",
+   "start": 588.42
+  }
+ ]
+}
