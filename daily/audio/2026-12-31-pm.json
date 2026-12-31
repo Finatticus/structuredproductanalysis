@@ -1,0 +1,38 @@
+{
+ "voice": "zh-TW-HsiaoChenNeural",
+ "duration": 543.89,
+ "chapters": [
+  {
+   "title": "開場與今天重點",
+   "start": 0.0
+  },
+  {
+   "title": "台股盤勢",
+   "start": 57.94
+  },
+  {
+   "title": "籌碼",
+   "start": 138.68
+  },
+  {
+   "title": "觀點有沒有變",
+   "start": 188.08
+  },
+  {
+   "title": "台股個股：智邦",
+   "start": 254.46
+  },
+  {
+   "title": "美股個股：CrowdStrike",
+   "start": 335.95
+  },
+  {
+   "title": "其他市場與新聞",
+   "start": 427.44
+  },
+  {
+   "title": "下一個交易日看什麼",
+   "start": 495.0
+  }
+ ]
+}
