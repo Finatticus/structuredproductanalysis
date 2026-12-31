@@ -1,0 +1,46 @@
+{
+ "voice": "zh-TW-HsiaoChenNeural",
+ "duration": 619.86,
+ "chapters": [
+  {
+   "title": "開場與今天重點",
+   "start": 0.0
+  },
+  {
+   "title": "專題一 伊朗與油價",
+   "start": 64.61
+  },
+  {
+   "title": "專題二 晶片法案",
+   "start": 153.7
+  },
+  {
+   "title": "專題三 銅關稅",
+   "start": 231.71
+  },
+  {
+   "title": "台股",
+   "start": 278.25
+  },
+  {
+   "title": "美股",
+   "start": 354.96
+  },
+  {
+   "title": "其他市場",
+   "start": 421.46
+  },
+  {
+   "title": "總經",
+   "start": 460.18
+  },
+  {
+   "title": "其他新聞",
+   "start": 501.03
+  },
+  {
+   "title": "行事曆與收尾",
+   "start": 575.63
+  }
+ ]
+}
